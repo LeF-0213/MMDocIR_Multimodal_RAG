@@ -312,7 +312,7 @@ def parse_page(context: DocumentContext, number: int, document, record: dict) ->
 def add_page_review(context: DocumentContext, number: int, document, review, record: dict) -> None:
     """원본 페이지 복사본에 bbox를 표시해 검토 PDF에 추가하고, 실패를 페이지 상태에 반영한다."""
     from .pdf_parser import error_info
-    from .review_pdf import add_review_page
+    from .review_pdf import add_review_page, pixel_size_points
 
     try:
         record["review"] = add_review_page(
@@ -328,6 +328,8 @@ def add_page_review(context: DocumentContext, number: int, document, review, rec
                 "blocks": record.get("parsing", {}).get("blocks", []),
             },
             document_path(context.doc_id, f"{page_stem(number)}.json"),
+            # 렌더링 1픽셀의 PDF 크기를 경계 허용 오차로 쓴다. 고정값이 아니라 이 페이지의 행렬에서 계산한다.
+            boundary_tolerance_points=pixel_size_points((record.get("render") or {}).get("pixel_to_pdf_matrix")),
         )
         record["review"]["path"] = context.review_pdf
         if (

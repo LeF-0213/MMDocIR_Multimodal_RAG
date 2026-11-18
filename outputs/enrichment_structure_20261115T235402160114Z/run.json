@@ -1,0 +1,45 @@
+{
+  "code_sha256": {
+    "common/__init__.py": "c2c9f12cc6310f7d84a98fa585b2943a51efed69bb708260526d65f2f413635a",
+    "common/files.py": "298c1f68e948e8ee41f895788014e83dcd1374642132c3e30625992a48a07a99",
+    "common/redaction.py": "b155c293493e1643807eb8aaf696ba89202c431d6a67c09653effccc29831c93",
+    "parsing/enrich.py": "36a22ac766f9efd5a3a1585663a4424604b05181c18c828c9b6212aecc4574c5",
+    "parsing/pdf_source.py": "bf8f763de977872dd5a3b70e5e7b26891a1e1aef8c2d345e65302f14014e55e6",
+    "parsing/text_layer.py": "02afad3396fbd4e8e9672c88995bd9d4266f7dad17aa92df3367d971de08465a"
+  },
+  "config": {
+    "dropped_layout": {
+      "labels": [
+        "image",
+        "chart"
+      ],
+      "match_iou": 0.5,
+      "min_score": 0.5
+    },
+    "input_run": "../outputs/parsing_structure_20261115T230635858744Z",
+    "output_root": "../outputs",
+    "regroup": {
+      "line_overlap_ratio": 0.6,
+      "paragraph_gap_ratio": 0.8,
+      "same_line_gap_ratio": 1.5
+    },
+    "rules": [
+      "region_ocr",
+      "dropped_layout",
+      "table_unplaced_ocr",
+      "table_pdf_images",
+      "uncovered_text_layer"
+    ],
+    "schema_version": "project.enrichment.v1",
+    "uncovered_text_layer": {
+      "min_lines": 10
+    }
+  },
+  "config_path": "/home/yeeun-hwang/abs-sandbox/MMDocIR_Multimodal_RAG/configs/enrichment.json",
+  "config_sha256": "51cf0df4204317a7f5c9193389cbc1ff4770d7354a74235a4bf1ac03ca9f822c",
+  "input_parser": "structure",
+  "input_run": "/home/yeeun-hwang/abs-sandbox/MMDocIR_Multimodal_RAG/outputs/parsing_structure_20261115T230635858744Z",
+  "input_run_json_sha256": "80701374fb05dafafec6b7058bf8c772b9afd9c2d28462b4949e847406de985c",
+  "schema_version": "project.enrichment.v1",
+  "started_at_utc": "2026-11-15T23:54:02.160245+00:00"
+}

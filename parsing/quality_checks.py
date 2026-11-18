@@ -3,6 +3,8 @@
 입력은 저장된 페이지 JSON이며, 출력은 측정값과 검토 항목이다.
 원본을 수정하거나 모델을 호출하지 않는다. 파일 조회·결과 저장은 validate_run.py가 맡는다.
 검사 통과는 원문 내용의 정확성 보장이 아니며, 반복 임계값은 개발용 초기값이다.
+0.4.0부터 PDF 텍스트층(text_layer.py)과 모델 출력을 대조하는 신호를 더했다. 텍스트층은 모델이 아닌 원문 글자라
+대조 기준으로 쓰되, 이미지 속 글자가 없고 단어 좌표가 어림값이라 신호는 검토 후보일 뿐이다.
 """
 
 # 표준 라이브러리: math는 좌표의 유한성을, re는 출력의 단어를 검사한다.
@@ -12,10 +14,15 @@ import re
 from collections import Counter
 from html.parser import HTMLParser
 
+# 내부 모듈: text_layer는 저장된 텍스트층을 단어·줄·숫자로 꺼낸다. 모델 출력과 대조할 근거다.
+from . import text_layer
+
 # 0.2.0: 생략 가능한 표 종료 태그 허용, 미해결만 있는 페이지의 검토 상태 분리
 # 0.3.0: 반복·길이 검사를 content_findings()로 분리, Structure 표 구조 토큰 상한(table_structure_limit) 추가
 # 0.3.1: 번호 자릿수 상한을 LIMITS의 maximum_sequence_digits로 옮김. 값(9자리)과 판정은 0.3.0과 같다
-RULE_VERSION = "0.3.1"
+# 0.4.0: 텍스트층 대조 신호(잘린 단어·표 숫자·표 열 수·그림 단어 재현율·블록 밖 줄), 내용 신호(영문 블록의 한중일 문자,
+#        등차 숫자 행, 긴 등차 숫자열) 추가. 기존 규칙의 판정은 0.3.1과 같다
+RULE_VERSION = "0.4.0"
 # 아래 수치는 개발용 초기값이며 환각 확정 기준이 아니다. 신호는 원본과 대조할 후보를 고를 뿐이다.
 # 반복·길이 수치를 처음 정한 이유는 커밋·문서 어디에도 기록되지 않았다. 그래서 값마다 단위·역할과
 # 저장된 실행에서 잰 분포만 적는다. 측정은 tools/limits_distribution.py로 2026-11-12에 했고, 대상은
@@ -52,6 +59,39 @@ LIMITS = {
     # 디코더는 이 길이까지만 구조 토큰을 내므로, 이 수에 닿은 표는 뒤쪽 행이 잘렸을 수 있다.
     # 근거: docs/parsing/log/2026-11-11_structure.md 3.1절(RAG 논문 p6, 다시 센 구조 토큰 501개).
     "table_structure_tokens": 500,
+
+    # 아래는 0.4.0에서 더한 값이다. 근거는 docs/parsing/log/2026-11-13_vl.md·2026-11-13_structure.md의 원인 조사이며,
+    # 개발 표본(선정 27페이지)에서 정한 값이라 일반 기준이 아니다. 판정은 검토 후보 표시만 한다.
+    # 단위: 단어 넓이 중 블록 안에 든 비율. 어느 블록에도 상한 이상 들지 않고 하한 이상 걸친 단어를 "잘린 단어"로 본다.
+    # 3M p9 Elected(블록과 겹침 0.40)가 걸리고, 재파싱 VL 12,417단어 중 9개가 걸렸다(P-06).
+    "truncated_word_min_overlap": 0.10,
+    "truncated_word_max_overlap": 0.70,
+    # 영문 블록 안 한중일 문자 신호(P-07). 라틴 단어가 이 수 이상인 블록에서만 본다.
+    "cjk_min_latin_tokens": 20,
+    # 단위: 한중일 문자 수 / (한중일 문자 수 + 라틴 글자 수). 이 비율 미만으로 섞이면 오인식 후보로 본다.
+    # 일본어 그림처럼 한중일 문자가 많은 블록은 이 비율을 넘어 걸리지 않는다. RAG p3의 原始 2자가 대상이다.
+    "cjk_minority_ratio": 0.05,
+    # 표·그림 텍스트층 대조에 필요한 최소 근거 수다. 근거가 적으면 우연한 차이가 신호가 된다.
+    "table_text_layer_min_numbers": 5,
+    "visual_text_layer_min_words": 20,
+    # 단위: PDF point. 텍스트층 단어를 줄(세로 중심 차)과 칸(가로 간격)으로 묶는 기준이다.
+    # DETR p13 Table 3 표 점수에서 쓴 조건(줄 3pt, 칸 간격 6pt)을 그대로 쓴다(P-10).
+    "table_row_y_tolerance": 3.0,
+    "table_cell_gap": 6.0,
+    # 단위: 텍스트층 단어 중 블록 내용에도 있는 비율. NUS p9 그림(0.882)을 잡는 값이다(P-06 NUS).
+    "visual_text_layer_recall": 0.9,
+    # 페이지 단위: 어느 블록에도 들지 않은 텍스트층 줄 수. Toyota p21은 18~23줄, 다른 페이지는 0~5줄이었다(P-03).
+    "uncovered_text_lines": 10,
+    # 등차 숫자 행(P-15): 한 행에서 이 수 이상의 숫자가 0이 아닌 같은 차로 늘면 생성된 값의 후보로 본다.
+    # 연도 머리 행(2006, 2007, …)은 정상이라 모든 값이 연도 범위인 행은 뺀다.
+    # 열 방향은 한 열 안에서 이 수 이상 연속으로 같은 차인 구간을 본다. 슬라이드 p15 RGB 출력은 행이 아니라 열마다
+    # ±100,000씩 7~8개가 이어졌다. 1씩 느는 정수(번호 열)와 연도 구간은 정상 값으로 보고 뺀다.
+    # 27페이지 두 파서에서 이 조건에 걸린 것은 값 라벨이 없는 차트 두 개(슬라이드 p15, 산점도 p16)뿐이었다.
+    "arithmetic_row_min_values": 5,
+    "year_range": [1900, 2100],
+    # 긴 등차 숫자열(P-04): 출력의 숫자를 나온 순서대로 읽어 같은 차로 이어지는 길이. 숫자만 있는 줄이나 표 칸 안 소수처럼
+    # 기존 연속 번호 검사(줄 머리 "N |"·"N.")가 못 보는 숫자 이어 세기를 잡는다. 슬라이드 p6 재인식 출력(58.5…131.5, 74개)이 대상이다.
+    "arithmetic_run_length": 50,
 }
 # 표 구조 토큰 상한을 적용할 파싱 출처다. VL 표는 VLM이 직접 만들어 이 상한과 관계없다.
 STRUCTURE_TABLE_SOURCE = "pp_structure_v3"
@@ -61,7 +101,10 @@ STRUCTURE_SECTION_TOKENS = ("<thead>", "</thead>", "<tbody>", "</tbody>")
 SPAN_ATTRIBUTE = re.compile(r'\s(?:colspan|rowspan)="\d+"')
 TABLE_CELL = re.compile(r"<td(\s[^>]*)?>.*?</td>", re.IGNORECASE | re.DOTALL)
 # content_findings()가 내는 규칙 이름이다. 블록 내용을 다른 글자로 바꿨을 때 다시 계산할 대상이다.
-CONTENT_RULES = frozenset({"dominant_token", "repeated_trigrams", "long_number_sequence", "output_length"})
+CONTENT_RULES = frozenset({"dominant_token", "repeated_trigrams", "long_number_sequence", "output_length",
+                           "long_arithmetic_run", "cjk_in_latin_block"})
+# 텍스트층과 대조하는 블록 라벨 묶음이다. 그림 단어 재현율은 글자가 그림 안에 있는 라벨만 본다.
+VISUAL_LABELS = frozenset({"image", "chart"})
 
 
 class TableGrid(HTMLParser):
@@ -232,7 +275,101 @@ def content_measurements(content, label):
             streak = streak + 1 if current == previous + 1 else 1
             longest = max(longest, streak)
         measured["sequence_lengths"].append(longest)
+    measured["arithmetic_run"] = arithmetic_run(text_layer.numbers(text))
+    latin = sum(ch.isascii() and ch.isalpha() for ch in content)
+    cjk = sum(text_layer.is_cjk(ch) for ch in content)
+    measured["latin_tokens"] = len(re.findall(r"[A-Za-z]{2,}", content))
+    measured["cjk_characters"] = cjk
+    measured["cjk_ratio"] = cjk / (cjk + latin) if cjk + latin else 0.0
     return measured
+
+
+def as_number(token):
+    """정규화한 숫자 토큰을 float로 바꾼다. 소수 쉼표처럼 해석할 수 없으면 None이다."""
+    try:
+        return float(token)
+    except ValueError:
+        return None
+
+
+def arithmetic_run(tokens):
+    """숫자 토큰을 나온 순서대로 읽어 0이 아닌 같은 차로 이어지는 가장 긴 길이를 센다."""
+    values = [v for v in (as_number(t) for t in tokens) if v is not None]
+    longest = 1 if values else 0
+    run, step = 1, None
+    for previous, current in zip(values, values[1:]):
+        difference = round(current - previous, 6)
+        if difference != 0 and difference == step:
+            run += 1
+        else:
+            run, step = 2, difference if difference != 0 else None
+            if step is None:
+                run = 1
+        longest = max(longest, run)
+    return longest
+
+
+def arithmetic_rows(content, label):
+    """표·차트 행 중 숫자가 같은 차로만 늘어나는 행을 찾는다(P-15). 모든 값이 연도인 행은 뺀다."""
+    if label == "table":
+        rows = [re.sub(r"<[^>]*>", " | ", row) for row in re.split(r"(?i)</tr>", content)]
+    else:
+        rows = content.splitlines()
+    low, high = LIMITS["year_range"]
+    found = []
+    for row in rows:
+        values = [v for v in (as_number(t) for t in text_layer.numbers(row)) if v is not None]
+        if len(values) < LIMITS["arithmetic_row_min_values"]:
+            continue
+        if all(v.is_integer() and low <= v <= high for v in values):
+            continue
+        steps = {round(b - a, 6) for a, b in zip(values, values[1:])}
+        if len(steps) == 1 and 0 not in steps:
+            found.append({"direction": "row", "values": len(values), "step": steps.pop(), "row": row.strip()[:120]})
+    return found
+
+
+def value_grid(content, label):
+    """표·차트 출력을 칸 글자의 2차원 목록으로 나눈다. 표는 td·th, 차트는 줄과 "|" 구분이다."""
+    if label == "table":
+        rows = [re.findall(r"(?is)<t[dh][^>]*>(.*?)</t[dh]>", row) for row in re.split(r"(?i)</tr>", content)]
+    else:
+        rows = [line.split("|") for line in content.splitlines()]
+    return [row for row in rows if row]
+
+
+def arithmetic_columns(content, label):
+    """표·차트 열 중 같은 차로 이어지는 구간이 설정 길이 이상인 열을 찾는다(P-15 열 방향).
+
+    칸마다 숫자가 정확히 하나일 때만 값으로 읽고, 아니면 구간을 끊는다. 1씩 느는 정수와 연도만으로 된 구간은 뺀다.
+    """
+    grid = value_grid(content, label)
+    low, high = LIMITS["year_range"]
+    minimum = LIMITS["arithmetic_row_min_values"]
+    found = []
+    for column in range(max((len(row) for row in grid), default=0)):
+        values = []
+        for row in grid:
+            numbers = text_layer.numbers(re.sub(r"<[^>]*>", " ", row[column])) if column < len(row) else []
+            values.append(as_number(numbers[0]) if len(numbers) == 1 else None)
+        best, run, step, start = 0, 1, None, 0
+        for index, (a, b) in enumerate(zip(values, values[1:])):
+            if a is None or b is None:
+                run, step = 1, None
+                continue
+            difference = round(b - a, 6)
+            if difference != 0 and difference == step:
+                run += 1
+            else:
+                run, step, start = (2, difference, index) if difference != 0 else (1, None, index)
+            segment = values[start:index + 2]
+            numbering = abs(difference) == 1 and all(v.is_integer() for v in segment)
+            years = all(v.is_integer() and low <= v <= high for v in segment)
+            if not numbering and not years:
+                best = max(best, run)
+        if best >= minimum:
+            found.append({"direction": "column", "column": column, "run": best})
+    return found
 
 
 def content_findings(content, label):
@@ -256,6 +393,85 @@ def content_findings(content, label):
             break
     if measured["characters"] > LIMITS["maximum_characters"]:
         found.append(("output_length", {"characters": measured["characters"]}))
+    if measured["arithmetic_run"] >= LIMITS["arithmetic_run_length"]:
+        found.append(("long_arithmetic_run", {"length": measured["arithmetic_run"]}))
+    if (measured["latin_tokens"] >= LIMITS["cjk_min_latin_tokens"] and measured["cjk_characters"]
+            and measured["cjk_ratio"] < LIMITS["cjk_minority_ratio"]):
+        found.append(("cjk_in_latin_block", {"cjk_characters": measured["cjk_characters"],
+                                             "ratio": measured["cjk_ratio"]}))
+    return found
+
+
+def table_output_numbers(content):
+    """표 출력에 든 숫자 다중집합이다. HTML 태그를 먼저 지워 colspan="6" 같은 속성 값이 숫자로 섞이지 않게 한다."""
+    return Counter(text_layer.numbers(re.sub(r"<[^>]*>", " ", content)))
+
+
+def text_layer_findings(record, blocks, table_columns):
+    """텍스트층과 블록을 대조한 (규칙, 요소 ID, 근거) 목록이다. 텍스트층이 없거나 회전된 페이지는 빈 목록이다.
+
+    table_columns: {요소 ID: 출력 표의 열 수}. TableGrid로 잰 값이며 표 구조를 읽지 못한 표는 없다.
+    """
+    if not text_layer.has_text_layer(record):
+        return []
+    found = []
+    boxes = [(b["element_id"], b["bbox_pdf_points"]) for b in blocks
+             if isinstance(b.get("bbox_pdf_points"), list) and len(b["bbox_pdf_points"]) == 4]
+    words = text_layer.text_words(record)
+
+    # 잘린 단어(P-06): 단어가 어느 블록에도 충분히 들지 않고 어떤 블록에는 일부만 걸쳤다.
+    truncated = {}
+    for word in words:
+        word_area = text_layer.area(word["bbox"])
+        if not word_area or not text_layer.WORD.search(word["text"]):
+            continue
+        shares = [(text_layer.intersection(word["bbox"], box) / word_area, eid) for eid, box in boxes]
+        best, eid = max(shares, default=(0.0, None))
+        if LIMITS["truncated_word_min_overlap"] <= best < LIMITS["truncated_word_max_overlap"]:
+            truncated.setdefault(eid, []).append({"word": word["text"], "overlap": round(best, 3)})
+    for eid, items in truncated.items():
+        found.append(("truncated_text_layer_word", eid, {"words": items}))
+
+    # 블록 밖 텍스트층 줄(P-03): 검출 누락이나 겹침 제거로 내용이 사라진 페이지를 드러낸다.
+    uncovered = [line["text"] for line in text_layer.text_lines(record)
+                 if not any(text_layer.center_inside(line["bbox"], box) for _, box in boxes)]
+    if len(uncovered) >= LIMITS["uncovered_text_lines"]:
+        found.append(("uncovered_text_layer_lines", None, {"lines": len(uncovered), "examples": uncovered[:10]}))
+
+    for block in blocks:
+        box = block.get("bbox_pdf_points")
+        if not isinstance(box, list) or len(box) != 4:
+            continue
+        inside = [w for w in words if text_layer.center_inside(w["bbox"], box)]
+        eid, content = block["element_id"], block["content"]
+        if block["label"] == "table":
+            # 표 숫자 대조(P-10): 텍스트층에는 있는데 출력에 없는 숫자와 그 반대를 다중집합으로 센다.
+            layer = Counter(n for w in inside for n in text_layer.numbers(w["text"]))
+            output = table_output_numbers(content)
+            if sum(layer.values()) >= LIMITS["table_text_layer_min_numbers"]:
+                missing, added = layer - output, output - layer
+                if missing:
+                    found.append(("table_number_mismatch", eid,
+                                  {"text_layer_numbers": sum(layer.values()), "missing": sorted(missing.elements()),
+                                   "added": sorted(added.elements())}))
+            # 표 열 수 대조(P-10): 텍스트층 단어를 줄·칸으로 묶어 가장 많은 칸 수를 출력 열 수와 비교한다.
+            # 머리글 어긋남은 숫자 대조로 보이지 않아 따로 센다. 떨어진 통화 기호($)처럼 텍스트층이 칸을 더 잘게 나눌 수 있다.
+            if eid in table_columns and inside:
+                rows = text_layer.group_rows(inside, LIMITS["table_row_y_tolerance"])
+                layer_columns = max(text_layer.row_cells(row, LIMITS["table_cell_gap"]) for row in rows)
+                if layer_columns > table_columns[eid]:
+                    found.append(("table_column_mismatch", eid,
+                                  {"text_layer_columns": layer_columns, "output_columns": table_columns[eid]}))
+        elif block["label"] in VISUAL_LABELS:
+            # 그림 단어 재현율(P-06 NUS): 그림 안 텍스트층 단어 중 출력에도 있는 비율. 같은 단어가 여러 번 나오는 그림
+            # (부채꼴마다 Economics)에서 한 번만 옮겨도 다 맞은 것으로 세지 않도록 횟수까지 맞춰 센다(다중집합).
+            layer_tokens = Counter(t for w in inside for t in text_layer.word_tokens(w["text"]))
+            if sum(layer_tokens.values()) >= LIMITS["visual_text_layer_min_words"]:
+                output_tokens = Counter(text_layer.word_tokens(content))
+                recall = sum((layer_tokens & output_tokens).values()) / sum(layer_tokens.values())
+                if recall < LIMITS["visual_text_layer_recall"]:
+                    found.append(("visual_text_layer_recall", eid,
+                                  {"recall": round(recall, 3), "text_layer_tokens": sum(layer_tokens.values())}))
     return found
 
 
@@ -384,6 +600,10 @@ def inspect_page(record):
 
         for rule, evidence in content_findings(content, block["label"]):
             add(rule, "suspected", eid, evidence)
+        if block["label"] in ("table", "chart"):
+            rows = arithmetic_rows(content, block["label"]) + arithmetic_columns(content, block["label"])
+            if rows:
+                add("arithmetic_sequence_rows", "suspected", eid, {"rows": rows})
 
         if block["label"] == "table":
             try:
@@ -394,8 +614,9 @@ def inspect_page(record):
             except (ValueError, TypeError) as exc:
                 add("table_grid", "unresolved", eid, {"reason": str(exc)})
             # 구조 토큰이 모델 상한에 닿은 표는 뒤쪽 행이 잘리고 남은 글자가 마지막 칸에 몰렸을 수 있다.
-            # 내용은 고치지 않고 신호만 남긴다.
-            if parsing.get("source") == STRUCTURE_TABLE_SOURCE:
+            # 내용은 고치지 않고 신호만 남긴다. 프로젝트가 만든 내용(content_origin이 있는 블록, 예: 표 재분할로 조각마다
+            # 상한 아래에서 인식해 이은 표)은 모델 한 번의 출력이 아니므로 이 상한을 적용하지 않는다.
+            if parsing.get("source") == STRUCTURE_TABLE_SOURCE and not block.get("content_origin"):
                 tokens_used = structure_token_count(content)
                 if tokens_used >= LIMITS["table_structure_tokens"]:
                     add("table_structure_limit", "suspected", eid,
@@ -405,6 +626,9 @@ def inspect_page(record):
         if len(members) > 1 and any(not filled for _, filled in members):
             add("merged_content_scope", "suspected", None,
                 {"group_id": gid, "members": [eid for eid, _ in members]})
+    columns = {t["element_id"]: t["columns"] for t in tables}
+    for rule, eid, evidence in text_layer_findings(record, blocks, columns):
+        add(rule, "suspected", eid, evidence)
     return {
         "page_id": record["page_id"],
         "processing_status": record["status"],

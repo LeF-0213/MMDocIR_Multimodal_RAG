@@ -7,6 +7,9 @@
         "parsing/**/*.py",
         "configs/parsing_run.json",
         "configs/rerecognition.json",
+        "configs/enrichment.json",
+        "configs/table_resplit.json",
+        "configs/parsing_run_local_*.json",
         "configs/experiment_recording.json"
       ],
       "require_any": [
@@ -27,7 +30,9 @@
       "name": "새 파싱·재인식 실행 결과",
       "when": [
         "outputs/parsing_*/**",
-        "outputs/rerecognition_*/**"
+        "outputs/rerecognition_*/**",
+        "outputs/enrichment_*/**",
+        "outputs/table_resplit_*/**"
       ],
       "require_any": [
         "docs/parsing/log/**"

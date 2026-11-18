@@ -4,6 +4,7 @@
 검증하는 경계는 병합 설정의 기록·덮어쓰기, 병합 그룹 번호 보존,
 그림 참조 경로의 폴더 이탈 거부, 그림 수집 실패가 문자 결과를 지우지 않는지,
 run.py가 저장한 그림을 validate_run.py가 참조와 해시로 다시 찾는지다.
+2026-11-15에 프로젝트 보정(VLM 입력 RGB, 표 인식 입력의 수식 영역 복원)과 검토 PDF 경계 허용 오차 경계를 더했다.
 인식 품질이나 실제 PaddleX 결과의 정확성을 확인하는 테스트는 아니다.
 """
 
@@ -24,7 +25,8 @@ from PIL import Image
 
 # 내부 모듈: 검증 대상인 어댑터 설정·결과 변환·저장·실행 진입점·검사기를 가져온다.
 from common.files import file_hash, read_json, write_json
-from parsing import vl_parser
+from parsing import structure_parser, vl_parser
+from parsing.review_pdf import add_review_page, pixel_size_points
 from parsing.model_result import normalize_result_blocks, predict_page, result_images
 from parsing.result_store import save_bytes_under
 from parsing.run import main as parsing_main
@@ -66,6 +68,63 @@ class OptionTests(unittest.TestCase):
         self.assertIs(vl_parser.parser_options("cpu", 1)["merge_layout_blocks"], False)
         overridden = vl_parser.parser_options("cpu", 1, overrides={"merge_layout_blocks": True})
         self.assertIs(overridden["merge_layout_blocks"], True)
+
+
+class CorrectionTests(unittest.TestCase):
+    """모델을 대신하는 가짜 객체로 보정이 입력만 바꾸고 원래 배열·속성 경로를 지키는지 본다."""
+
+    def test_vlm_inputs_are_reversed_to_rgb_without_touching_original(self):
+        bgr = np.zeros((2, 2, 3), dtype=np.uint8)
+        bgr[..., 0] = 255  # BGR의 B 채널
+        seen = []
+        model = SimpleNamespace(predict=lambda inputs, **kwargs: seen.append(inputs) or iter([]))
+        parser = SimpleNamespace(paddlex_pipeline=SimpleNamespace(_pipeline=SimpleNamespace(vl_rec_model=model)))
+        vl_parser.apply_vlm_channel_order(parser, "rgb")
+        list(model.predict([{"image": bgr, "query": "OCR:"}]))
+        self.assertEqual(int(seen[0][0]["image"][0, 0, 2]), 255)
+        self.assertEqual(int(bgr[0, 0, 0]), 255)
+        with self.assertRaises(TypeError):
+            vl_parser.rgb_vlm_inputs([{"image": "path.png", "query": "OCR:"}])
+        library, project = vl_parser.split_project_options(vl_parser.parser_options("cpu", 1))
+        self.assertNotIn("project_vlm_input_channel_order", library)
+        self.assertEqual(project, {"project_vlm_input_channel_order": "rgb"})
+
+    def test_table_recognition_receives_page_before_formula_painting(self):
+        received = {}
+
+        def formula(images, **kwargs):
+            # 라이브러리처럼 수식 인식 뒤 호출부가 수식 영역을 흰색으로 칠한다고 가정한다.
+            return [{"formula_res_list": []}]
+
+        table = MagicMock(side_effect=lambda image, **kwargs: received.setdefault("image", image.copy()))
+        table.table_cls_model = "binding"
+        pipeline = SimpleNamespace(formula_recognition_pipeline=formula, table_recognition_pipeline=table)
+        parser = SimpleNamespace(paddlex_pipeline=SimpleNamespace(_pipeline=pipeline))
+        structure_parser.apply_table_input_image(parser, "restore_formula_regions")
+        page = np.zeros((4, 4, 3), dtype=np.uint8)
+        pipeline.formula_recognition_pipeline([page])
+        page[0:2, 0:2, :] = 255
+        pipeline.table_recognition_pipeline(page, use_ocr_model=False)
+        self.assertEqual(int(received["image"].max()), 0)
+        # 실행 기록이 읽는 하위 모델 속성 경로는 그대로 남는다.
+        self.assertEqual(pipeline.table_recognition_pipeline.table_cls_model, "binding")
+
+    def test_review_tolerates_one_render_pixel_but_not_more(self):
+        matrix = [0.5, 0, 0, 0.5, 0, 0]
+        self.assertEqual(pixel_size_points(matrix), 0.5)
+        with pymupdf.open() as source, pymupdf.open() as review:
+            source.new_page(width=100, height=100)
+
+            def report(x1):
+                block = {"element_id": "e", "label": "text", "content": "", "source_list_index": 0,
+                         "bbox_pdf_points": [10, 10, x1, 20]}
+                return add_review_page(review, source, 1, {"status": "ok", "blocks": [block]}, "p.json",
+                                       boundary_tolerance_points=pixel_size_points(matrix))
+
+            rounded = report(100.11)
+            self.assertEqual(rounded["status"], "ok")
+            self.assertAlmostEqual(rounded["boundary_rounding"][0]["overshoot_points"], 0.11, places=6)
+            self.assertEqual(report(101)["status"], "warning")
 
 
 class ResultTests(unittest.TestCase):

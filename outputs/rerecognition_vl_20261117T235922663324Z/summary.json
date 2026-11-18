@@ -1,0 +1,423 @@
+{
+  "accepted": 6,
+  "blocks": [
+    {
+      "attempts": [
+        {
+          "accepted": false,
+          "dpi": 144,
+          "ended_before_limit": true,
+          "findings": [],
+          "mode": "block",
+          "output_tokens": 10,
+          "prompt": "OCR:",
+          "skipped": null,
+          "target_grades": {
+            "truncated_text_layer_word": "not_worse"
+          }
+        }
+      ],
+      "element_id": "3afd24a8ec589157f414f587ae100795b54063144a228a08c69a792cb5dae943:p1:vl:0",
+      "label": "header",
+      "mode": null,
+      "original_tokens": 10,
+      "status": "kept_original",
+      "targets": [
+        "truncated_text_layer_word"
+      ]
+    },
+    {
+      "attempts": [
+        {
+          "accepted": false,
+          "dpi": 576,
+          "ended_before_limit": false,
+          "findings": [
+            "long_number_sequence",
+            "long_arithmetic_run"
+          ],
+          "mode": "block",
+          "output_tokens": 4096,
+          "prompt": "Chart Recognition:",
+          "skipped": null,
+          "target_grades": {
+            "generation_limit": "worse"
+          }
+        },
+        {
+          "accepted": false,
+          "dpi": 576,
+          "ended_before_limit": false,
+          "findings": [
+            "long_arithmetic_run"
+          ],
+          "mode": "block",
+          "output_tokens": 4098,
+          "prompt": "OCR:",
+          "skipped": null,
+          "target_grades": {
+            "generation_limit": "worse"
+          }
+        }
+      ],
+      "element_id": "670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82:p6:vl:0",
+      "label": "chart",
+      "mode": null,
+      "original_tokens": 4095,
+      "status": "unresolved",
+      "targets": [
+        "generation_limit"
+      ]
+    },
+    {
+      "attempts": [
+        {
+          "accepted": true,
+          "dpi": 144,
+          "ended_before_limit": true,
+          "findings": [],
+          "mode": "block",
+          "output_tokens": 490,
+          "prompt": "Table Recognition:",
+          "skipped": null,
+          "target_grades": {
+            "truncated_text_layer_word": "resolved"
+          }
+        }
+      ],
+      "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p9:vl:1",
+      "label": "table",
+      "mode": "block",
+      "original_tokens": 490,
+      "status": "accepted",
+      "targets": [
+        "truncated_text_layer_word"
+      ]
+    },
+    {
+      "attempts": [
+        {
+          "accepted": true,
+          "dpi": 308,
+          "ended_before_limit": true,
+          "findings": [],
+          "mode": "block",
+          "output_tokens": 320,
+          "prompt": "OCR:",
+          "skipped": null,
+          "target_grades": {
+            "cjk_in_latin_block": "resolved"
+          }
+        }
+      ],
+      "element_id": "de7c2798d40a0c5c32b38e3ba65c0e70f93ab1ddad234a554ed74afa49ccf9b1:p3:vl:1",
+      "label": "image",
+      "mode": "block",
+      "original_tokens": 313,
+      "status": "accepted",
+      "targets": [
+        "cjk_in_latin_block"
+      ]
+    },
+    {
+      "attempts": [
+        {
+          "accepted": true,
+          "dpi": 576,
+          "ended_before_limit": true,
+          "findings": [],
+          "mode": "block",
+          "output_tokens": 1326,
+          "prompt": "OCR:",
+          "skipped": null,
+          "target_grades": {
+            "generation_limit": "resolved"
+          }
+        }
+      ],
+      "element_id": "2eaa8902b6ea6415e13186080fa7b9f310e6c49a358438097677c2f91deb4298:p2:vl:20",
+      "label": "image",
+      "mode": "block",
+      "original_tokens": 4096,
+      "status": "accepted",
+      "targets": [
+        "generation_limit"
+      ]
+    },
+    {
+      "attempts": [
+        {
+          "accepted": true,
+          "dpi": 576,
+          "ended_before_limit": true,
+          "findings": [],
+          "mode": "block",
+          "output_tokens": 103,
+          "prompt": "OCR:",
+          "skipped": null,
+          "target_grades": {
+            "generation_limit": "resolved"
+          }
+        },
+        {
+          "accepted": true,
+          "dpi": 288,
+          "ended_before_limit": true,
+          "findings": [],
+          "mode": "tile",
+          "output_tokens": 29,
+          "prompt": "OCR:",
+          "skipped": null,
+          "target_grades": {
+            "generation_limit": "resolved"
+          }
+        },
+        {
+          "accepted": true,
+          "dpi": 288,
+          "ended_before_limit": true,
+          "findings": [],
+          "mode": "tile",
+          "output_tokens": 15,
+          "prompt": "OCR:",
+          "skipped": null,
+          "target_grades": {
+            "generation_limit": "resolved"
+          }
+        },
+        {
+          "accepted": true,
+          "dpi": 288,
+          "ended_before_limit": true,
+          "findings": [],
+          "mode": "tile",
+          "output_tokens": 35,
+          "prompt": "OCR:",
+          "skipped": null,
+          "target_grades": {
+            "generation_limit": "resolved"
+          }
+        },
+        {
+          "accepted": false,
+          "dpi": 288,
+          "ended_before_limit": false,
+          "findings": [
+            "dominant_token",
+            "repeated_trigrams"
+          ],
+          "mode": "tile",
+          "output_tokens": 4096,
+          "prompt": "OCR:",
+          "skipped": null,
+          "target_grades": {
+            "generation_limit": "worse"
+          }
+        },
+        {
+          "accepted": true,
+          "dpi": 288,
+          "ended_before_limit": true,
+          "findings": [],
+          "mode": "tile",
+          "output_tokens": 38,
+          "prompt": "OCR:",
+          "skipped": null,
+          "target_grades": {
+            "generation_limit": "resolved"
+          }
+        },
+        {
+          "accepted": true,
+          "dpi": 288,
+          "ended_before_limit": true,
+          "findings": [],
+          "mode": "tile",
+          "output_tokens": 6,
+          "prompt": "OCR:",
+          "skipped": null,
+          "target_grades": {
+            "generation_limit": "resolved"
+          }
+        },
+        {
+          "accepted": true,
+          "dpi": 288,
+          "ended_before_limit": true,
+          "findings": [],
+          "mode": "tile",
+          "output_tokens": 72,
+          "prompt": "OCR:",
+          "skipped": null,
+          "target_grades": {
+            "generation_limit": "resolved"
+          }
+        },
+        {
+          "accepted": true,
+          "dpi": 288,
+          "ended_before_limit": true,
+          "findings": [],
+          "mode": "tile",
+          "output_tokens": 110,
+          "prompt": "OCR:",
+          "skipped": null,
+          "target_grades": {
+            "generation_limit": "resolved"
+          }
+        },
+        {
+          "accepted": true,
+          "dpi": 288,
+          "ended_before_limit": true,
+          "findings": [],
+          "mode": "tile",
+          "output_tokens": 12,
+          "prompt": "OCR:",
+          "skipped": null,
+          "target_grades": {
+            "generation_limit": "resolved"
+          }
+        },
+        {
+          "accepted": true,
+          "dpi": 288,
+          "ended_before_limit": true,
+          "findings": [],
+          "mode": "tile",
+          "output_tokens": 51,
+          "prompt": "OCR:",
+          "skipped": null,
+          "target_grades": {
+            "generation_limit": "resolved"
+          }
+        },
+        {
+          "accepted": true,
+          "dpi": 288,
+          "ended_before_limit": true,
+          "findings": [],
+          "mode": "tile",
+          "output_tokens": 311,
+          "prompt": "OCR:",
+          "skipped": null,
+          "target_grades": {
+            "generation_limit": "resolved"
+          }
+        },
+        {
+          "accepted": true,
+          "dpi": 288,
+          "ended_before_limit": true,
+          "findings": [],
+          "mode": "tile",
+          "output_tokens": 23,
+          "prompt": "OCR:",
+          "skipped": null,
+          "target_grades": {
+            "generation_limit": "resolved"
+          }
+        },
+        {
+          "accepted": true,
+          "dpi": 288,
+          "ended_before_limit": true,
+          "findings": [],
+          "mode": "tile",
+          "output_tokens": 57,
+          "prompt": "OCR:",
+          "skipped": null,
+          "target_grades": {
+            "generation_limit": "resolved"
+          }
+        }
+      ],
+      "element_id": "2eaa8902b6ea6415e13186080fa7b9f310e6c49a358438097677c2f91deb4298:p7:vl:15",
+      "label": "image",
+      "mode": "tiles",
+      "original_tokens": 4096,
+      "status": "accepted",
+      "targets": [
+        "generation_limit"
+      ]
+    },
+    {
+      "attempts": [
+        {
+          "accepted": true,
+          "dpi": 144,
+          "ended_before_limit": true,
+          "findings": [],
+          "mode": "block",
+          "output_tokens": 1364,
+          "prompt": "Table Recognition:",
+          "skipped": null,
+          "target_grades": {
+            "table_number_recall": "resolved",
+            "truncated_text_layer_word": "not_worse"
+          }
+        }
+      ],
+      "element_id": "2eaa8902b6ea6415e13186080fa7b9f310e6c49a358438097677c2f91deb4298:p32:vl:18",
+      "label": "table",
+      "mode": "block",
+      "original_tokens": 13,
+      "status": "accepted",
+      "targets": [
+        "truncated_text_layer_word",
+        "table_number_recall"
+      ]
+    },
+    {
+      "attempts": [
+        {
+          "accepted": true,
+          "dpi": 144,
+          "ended_before_limit": true,
+          "findings": [],
+          "mode": "block",
+          "output_tokens": 85,
+          "prompt": "OCR:",
+          "skipped": null,
+          "target_grades": {
+            "truncated_text_layer_word": "resolved"
+          }
+        }
+      ],
+      "element_id": "2eaa8902b6ea6415e13186080fa7b9f310e6c49a358438097677c2f91deb4298:p34:vl:16",
+      "label": "text",
+      "mode": "block",
+      "original_tokens": 85,
+      "status": "accepted",
+      "targets": [
+        "truncated_text_layer_word"
+      ]
+    }
+  ],
+  "by_target": {
+    "cjk_in_latin_block": {
+      "accepted": 1
+    },
+    "generation_limit": {
+      "accepted": 2,
+      "unresolved": 1
+    },
+    "table_number_recall": {
+      "accepted": 1
+    },
+    "truncated_text_layer_word": {
+      "accepted": 3,
+      "kept_original": 1
+    }
+  },
+  "elapsed_seconds": 7654.112126220018,
+  "finished_at_utc": "2026-11-18T02:06:56.775415+00:00",
+  "input_run": "/home/yeeun-hwang/abs-sandbox/MMDocIR_Multimodal_RAG/outputs/parsing_vl_20261115T235327333287Z",
+  "kept_original": 1,
+  "output_dir": "/home/yeeun-hwang/abs-sandbox/MMDocIR_Multimodal_RAG/outputs/rerecognition_vl_20261117T235922663324Z",
+  "schema_version": "project.rerecognition.v2",
+  "skipped_unsupported_label": 0,
+  "status": "completed",
+  "targets": 8,
+  "unresolved": 1
+}

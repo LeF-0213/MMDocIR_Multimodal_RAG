@@ -1,0 +1,18 @@
+{
+  "schema_version": "project.table_resplit.v1",
+  "input_run": "../outputs/parsing_structure_20261111T073737685789Z",
+  "output_root": "../outputs",
+  "device": "cpu",
+  "cpu_threads": 4,
+  "max_pieces": 4,
+  "white_threshold": 245,
+  "min_band_pixels": 2,
+  "table_options": {
+    "use_e2e_wired_table_rec_model": false,
+    "use_e2e_wireless_table_rec_model": true,
+    "use_wired_table_cells_trans_to_html": false,
+    "use_wireless_table_cells_trans_to_html": false,
+    "use_table_orientation_classify": true,
+    "use_ocr_results_with_table_cells": true
+  }
+}

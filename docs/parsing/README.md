@@ -9,7 +9,9 @@ PDF → 파싱〔현재〕 → 청킹 → 임베딩 → 인덱스 → 검색·�
 - 구현 코드: [parsing/](../../parsing/). 모듈별 역할과 호출 순서는 루트 [README의 구조와 코드 읽는 순서](../../README.md#구조와-코드-읽는-순서)에 있다.
 - 설정 파일: [configs/parsing_run.json](../../configs/parsing_run.json)(입력·파서·장치·DPI·출력),
   [configs/experiment_recording.json](../../configs/experiment_recording.json)(`pipeline_options`·`predict_options` 덮어쓰기),
-  [configs/selection.json](../../configs/selection.json)(문서·페이지), [configs/rerecognition.json](../../configs/rerecognition.json)(재인식)
+  [configs/selection.json](../../configs/selection.json)(문서·페이지), [configs/rerecognition.json](../../configs/rerecognition.json)(재인식),
+  [configs/enrichment.json](../../configs/enrichment.json)(파생 보정), [configs/table_resplit.json](../../configs/table_resplit.json)(표 재분할),
+  [configs/parsing_run_local_vl.json](../../configs/parsing_run_local_vl.json)·[parsing_run_local_structure.json](../../configs/parsing_run_local_structure.json)(로컬 PDF 입력 실행)
 - 실행 기록: [파싱 기록 타임라인](log/README.md)
 - 검증 계획: [파싱 품질 검증 단계 계획](../planning/PARSING_VALIDATION_PLAN.md)
 
@@ -53,6 +55,15 @@ flowchart TD
     REREC -->|"⑪"| CHUNK
 ```
 
+2026-11-15부터 ⑩ 자리의 후처리가 셋으로 늘었다. 그림은 아직 고치지 않았다(그림 검사 도구를 이 환경에서 실행하지 못함).
+셋 다 끝난 파싱 실행을 읽기만 하고 새 폴더에 결과를 쓰며, 청킹이 입력 실행의 `run.json` 해시가 같을 때만 적용한다.
+
+| 후처리 | 대상 파서 | 입력 → 출력 | 다루는 이슈 |
+|---|---|---|---|
+| [rerecognize](../../parsing/rerecognize.py) | VL | 문제 신호 블록 → `rerecognition_vl_*/blocks.jsonl`(모델 다시 실행) | 생성 한도 반복(P-04·C-02), 잘린 단어(P-06), 한중일 문자 오인식(P-07), 큰 그림 부분 전사(C-01), 숫자가 대부분 빠진 표(P-05 후속) |
+| [enrich](../../parsing/enrich.py) | 주로 Structure | 저장된 원시 결과 → `enrichment_*/blocks.jsonl`(모델 없음) | 그림 속 글자 섞임(P-08), 지어낸 차트 표(P-16), 지워진 상자(P-03), 표에 못 들어간 글자(P-02·P-14), 표 안 아이콘(P-09) |
+| [table_resplit](../../parsing/table_resplit.py) | Structure | 구조 토큰 상한에 닿은 표 → `table_resplit_structure_*/blocks.jsonl`(표 모델 다시 실행) | 표 구조 토큰 상한(P-12) |
+
 | 화살표 | 함수 | 하는 일 |
 |---|---|---|
 | ① | `pdf_source.read_pdf_bytes` | 선정 문서의 PDF를 HTTP 주소나 로컬 폴더에서 읽는다 |
@@ -64,7 +75,7 @@ flowchart TD
 | ⑦ | `review_pdf.add_review_page` | 원본 페이지 사본 위에 블록 bbox와 번호를 표시한다 |
 | ⑧ | `run.save_page` | 텍스트층(`native`), 렌더링 정보, 모델 원본(`parsing.raw`), 공통 블록을 한 JSON으로 저장한다 |
 | ⑨ | `validate_run.inspect_run` | 저장된 페이지를 읽기만 하고 규칙 신호를 별도 보고서로 낸다 |
-| ⑩ | `rerecognize` | 출력이 4,080토큰 이상인 VL 블록만 골라 `source.pdf` 사본에서 그 영역을 576 DPI로 다시 렌더링해 다시 인식한다 |
+| ⑩ | `rerecognize` | 문제 신호(생성 한도, 잘린 단어, 한중일 문자, 낮은 표 숫자 재현율)가 있는 VL 블록만 골라 `source.pdf` 사본에서 그 영역을 대상별 DPI로 다시 렌더링해 다시 인식한다. 파생 보정·표 재분할은 위 후처리 표에 있다 |
 | ⑪ | `chunking.run` | 페이지 JSON의 블록과 재인식 결과를 함께 읽어 청크를 만든다 |
 
 ## 2. 결정 사항과 이유
@@ -85,7 +96,14 @@ flowchart TD
 | 규칙 검사 | 별도 실행, 별도 보고서, 원본 결과 수정 없음 | 반복·병합·표 격자 같은 신호는 원문 대조가 필요한 후보다. 신호로 확정 오류를 판정하지 않는다 | [검증 계획](../planning/PARSING_VALIDATION_PLAN.md) |
 | 규칙 검사의 선정 목록 | 기본은 실행 폴더에 저장된 `selection.json`. `--selection`으로 다른 목록을 주면 저장된 목록과의 차이를 요약에 남김(2026-11-12) | 예전 기본값 `configs/selection.json`은 실행 뒤 바뀔 수 있어, 검사 범위가 실행과 달라져도 드러나지 않았다. 저장된 목록이 없으면 멈춘다 | [코드 리뷰 기록](../reviews/2026-11-06_code-review.md#3-수정하지-않은-항목) 2번 |
 | 규칙 검사 임계값 | 개발용 초기값 유지(`quality_checks.LIMITS`) | 처음 정한 이유가 기록에 없다. 값마다 단위·역할과 저장된 실행 4개에서 잰 분포를 주석에 적었다. 표본에서는 0.5 같은 값 자체를 뒷받침하지 못한다 | `quality_checks.py`, [tools/limits_distribution.py](../../tools/limits_distribution.py) |
-| 생성 한도 블록 | 끝난 실행의 해당 블록만 576 DPI로 다시 인식, 별도 폴더 저장 | 원래 결과를 덮어쓰지 않는다. 채택은 "반복 없이 스스로 끝남"이며 정확성 보증이 아니다 | [VL 생성 한도 반복](log/2026-11-11_vl.md#4-vlm-영역-인식-생성-한도까지-반복된-출력) 4.3절 |
+| 생성 한도 블록 | 끝난 실행의 해당 블록만 라벨별 (프롬프트, DPI) 시도 목록으로 다시 인식, 별도 폴더 저장. chart는 차트 프롬프트 다음 `OCR:`. 같은 모델 입력이나 원본 해상도 2배를 넘는 시도는 건너뜀. 큰 그림은 타일로 나누고, 한도에 닿은 타일은 한 번 더 4등분(2026-11-16) | 원래 결과를 덮어쓰지 않는다. 채택은 "반복 없이 스스로 끝남"이며 정확성 보증이 아니다. 시도 목록은 2026-11-15 확장 | [VL 생성 한도 반복](log/2026-11-11_vl.md#4-vlm-영역-인식-생성-한도까지-반복된-출력) 4.3절, [원인 조사 7.1절](log/2026-11-13_vl.md#71-생성-한도-반복이-576-dpi로-남은-이유) |
+| 재인식 채택 판정 | 대상 신호마다 해소·나쁘지 않음·나빠짐을 매겨, 나빠진 신호가 없고 하나 이상 해소일 때 채택(2026-11-16) | 처음에는 모든 대상 신호가 해소돼야 채택해, 원래 출력에도 없던 경계 단어 하나 때문에 빈 표를 되살린 출력(숫자 재현율 0→0.938)을 버렸다. 표 숫자 재현율 기준 0.5는 27페이지에서 무너진 표(0.0)와 일부만 빠진 표(0.72~0.97)를 가르는 값이다 | [VL 기록 7.1절](log/2026-11-16_vl.md#71-채택-판정-보완과-표-숫자-재현율-대상) |
+| VLM 입력 색 순서 | RGB(`project_vlm_input_channel_order`, 2026-11-15) | PaddleX 로컬 경로만 BGR 배열을 그대로 VLM에 넣고 서버 경로·모델 카드는 RGB다. 블록 실험에서 영향 방향이 일정하지 않아 27페이지 재파싱으로 이전 BGR 실행과 비교한다. 재인식의 `channel_order`도 같은 값으로 둔다 | [원인 조사 2절](log/2026-11-13_vl.md#2-입력렌더링-vlm-입력-색-순서) |
+| Structure 표 인식 입력 | 수식 영역을 칠하기 전 페이지(`project_table_input_image`, 2026-11-15) | 라이브러리는 수식 영역을 흰색으로 칠한 페이지로 표를 인식해 머리글의 수식 칸이 빈다. 표 인식에만 원래 페이지를 넣고 OCR은 그대로 둔다. 라이브러리 내부 하위 파이프라인을 감싸므로 PaddleX 버전이 바뀌면 경로를 다시 확인한다 | [원인 조사 5.3절](log/2026-11-13_structure.md#53-detr-p13-table-4-머리글과-체크-표시) |
+| 검토 PDF 경계 검사 | 렌더링 1픽셀(행렬로 계산)까지는 경고로 보지 않고 초과량만 기록(2026-11-15) | PyMuPDF가 렌더링 크기를 정수 픽셀로 올림해 이미지 끝에 닿은 상자가 1픽셀 미만 넘는다. 좌표 오류가 아니라 `partial`로 올리지 않는다 | [원인 조사 6절](log/2026-11-13_vl.md#6-결과-변환저장-bbox-경계-초과와-partial) |
+| 텍스트층 대조 신호 | 규칙 0.4.0(2026-11-15). 잘린 단어, 표 숫자·열 수, 그림 단어 재현율, 블록 밖 줄, 영문 블록의 한중일 문자, 등차 숫자(행 방향, 2026-11-16부터 열 방향 구간도) | VL의 바꾸기·누락은 원시 근거가 없어 원문 텍스트층과 대조해야 드러난다. 기준값은 선정 27페이지 개발 표본에서 정했다 | `quality_checks.py`, [text_layer.py](../../parsing/text_layer.py) |
+| 파생 보정 | 저장된 원시 결과로만 계산, 원래 내용은 보존하고 출처(`content_origin`) 표시(2026-11-15) | Structure는 원시 OCR 줄과 상자가 남아 모델을 다시 돌리지 않고 되돌릴 수 있다. 블록 밖 텍스트층 줄은 두 파서 모두 원문 글자로 보충한다 | [Structure 원인 조사 8.1절](log/2026-11-13_structure.md#81-하이브리드-파싱이-필요한-이유) |
+| 표 재분할 | 구조 토큰 상한에 닿은 Structure 표만 흰 띠에서 2~4조각으로 나눠 다시 인식(2026-11-15) | 상한은 모델 그래프에 고정돼 바꿀 수 없다. 조각마다 상한 미만·빈 칸 없음·행 수가 텍스트층 줄 수 이하인 분할 중 행이 가장 많은 쪽을 고른다 | [원인 조사 5.2절](log/2026-11-13_structure.md#52-구조-토큰-상한-501) |
 
 ## 3. 실행
 
@@ -115,6 +133,7 @@ flowchart TD
 | [chunking/run.py](../../chunking/run.py)·[structure.py](../../chunking/structure.py) | 청크 생성 |
 | [parsing/quality_checks.py](../../parsing/quality_checks.py)·[validate_run.py](../../parsing/validate_run.py) | 규칙 검사 |
 | [parsing/rerecognize.py](../../parsing/rerecognize.py) | 재인식 대상 선택 |
+| [parsing/enrich.py](../../parsing/enrich.py)·[table_resplit.py](../../parsing/table_resplit.py) | 파생 보정·표 재분할 대상 선택 |
 | [parsing/resume.py](../../parsing/resume.py) | 중단 실행의 저장 페이지 재사용 |
 | [experiments/compare.py](../../experiments/compare.py)·[evaluate.py](../../experiments/evaluate.py) | 실행 전후 비교·정답 기반 평가 |
 
@@ -122,14 +141,20 @@ flowchart TD
 
 - 정답 전사본이 없어 문자·표·문장 위치 정확도를 측정하지 않았다. 지금까지의 판단은 정성 대조와 규칙 신호다.
 - 미해결 문제는 [파싱 이슈 목록](log/README.md#이슈-목록)에서 상태가 "미해결"·"부분 해결"인 행을 본다.
-  2026-11-13에 "관찰만"이던 이슈까지 원인을 조사했고([VL](log/2026-11-13_vl.md), [Structure](log/2026-11-13_structure.md)), 수정은 아직 적용하지 않았다.
+  2026-11-13에 "관찰만"이던 이슈까지 원인을 조사했고([VL](log/2026-11-13_vl.md), [Structure](log/2026-11-13_structure.md)),
+  2026-11-15~17에 수정을 적용해 다시 파싱했다([VL](log/2026-11-16_vl.md), [Structure](log/2026-11-16_structure.md)).
+- 텍스트층 대조 신호와 재인식·파생 보정의 기준값은 선정 27페이지 개발 표본에서 정했다. 전체 문서에서 거짓 양성과 대상 수를 다시 재야 한다.
+  잘린 단어 신호(`truncated_text_layer_word`)는 상자 위치만 보고 내용은 보지 않아, 단어가 내용에 있어도 걸린다([청킹 기록 3절](../chunking/log/2026-11-16_vl.md#3-검사-신호-규칙-040과-대체-글자-재검사)).
 - VL의 실수 중 일부(값 라벨 없는 차트의 수치 생성, 생성 중 항목 누락, 처음부터 틀린 표 열 수)는 우리 코드로 고칠 수 없고 탐지만 할 수 있다.
   두 파서의 고칠 수 있는 것과 없는 것의 비교는 [Structure 원인 조사 8.1절](log/2026-11-13_structure.md#81-하이브리드-파싱이-필요한-이유)에 있다.
 - 수식 첨자(DETR p5)는 원문 PDF의 조판 그대로라 파싱 오류가 아니었다.
 
 ## 6. 현재 상태
 
-- 최신 파싱 실행: VL [parsing_vl_20261110T233124280038Z](../../outputs/parsing_vl_20261110T233124280038Z),
-  Structure [parsing_structure_20261111T073737685789Z](../../outputs/parsing_structure_20261111T073737685789Z)(병합 해제 재파싱)
-- 최신 재인식: [rerecognition_vl_20261111T101144801007Z](../../outputs/rerecognition_vl_20261111T101144801007Z)
-- 규칙 검사 버전: 0.3.1(번호 자릿수 상한에 이름만 붙였고 판정은 0.3.0과 같다. 저장된 실행 4개의 보고서로 확인)
+- 최신 파싱 실행: VL [parsing_vl_20261115T235327333287Z](../../outputs/parsing_vl_20261115T235327333287Z),
+  Structure [parsing_structure_20261115T230635858744Z](../../outputs/parsing_structure_20261115T230635858744Z)(이슈 수정 재파싱)
+- 최신 후처리: 재인식 [rerecognition_vl_20261117T235922663324Z](../../outputs/rerecognition_vl_20261117T235922663324Z),
+  파생 보정 [VL](../../outputs/enrichment_vl_20261116T042632043127Z)·[Structure](../../outputs/enrichment_structure_20261115T235402160114Z),
+  표 재분할 [table_resplit_structure_20261116T042750414220Z](../../outputs/table_resplit_structure_20261116T042750414220Z)
+- 규칙 검사 버전: 0.4.0(텍스트층 대조 신호 추가, 2026-11-15)
+- 파싱 이슈 19개 중 해결 8, 부분 해결 7, 표시만 2, 미해결 1(P-11 3M p15 행 이동), 정상 동작 1이다([이슈 목록](log/README.md#이슈-목록)).

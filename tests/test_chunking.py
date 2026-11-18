@@ -16,7 +16,7 @@ from unittest.mock import patch
 # 내부 모듈: common은 JSON·해시, chunking은 표 변환·페이지 청킹·실행 진입점이다.
 from common.files import digest, file_hash, read_json, write_json
 from chunking.structure import build_page_chunks
-from chunking.tables import html_table_rows, pipe_table_rows
+from chunking.tables import HEADER_RULES, html_table_rows, pipe_table_rows
 
 # 모의 측정기의 끝 토큰 수다. 실제 Qwen 토크나이저도 문서 입력 끝에 토큰 하나를 붙인다.
 FAKE_SPECIAL_TOKENS = 1
@@ -37,18 +37,23 @@ class WordCounter:
         return [" ".join(words[i:i + size]) for i in range(0, len(words), size)]
 
 
-def settings(max_tokens=50, overlap_tokens=0):
+def settings(max_tokens=50, overlap_tokens=0, **rules):
+    """새 규칙(C-08·C-09·C-12·C-14)은 기본으로 꺼 두고, 그 규칙을 보는 테스트만 rules로 켠다."""
     return {"max_tokens": max_tokens, "overlap_tokens": overlap_tokens, "caption_max_gap_points": 20,
             "table_header_rows_without_th": 1,
+            "table_header_rules": rules.get("table_header_rules", []),
+            "caption_min_horizontal_overlap": rules.get("caption_min_horizontal_overlap", 0.0),
+            "title_rules": {"stack_unused_same_level": rules.get("stack", False), "reanchor": rules.get("reanchor", False),
+                            "column_overlap_ratio": 0.5, "vertical_margin_points": 2},
             "kind_markers": {"table": "[Table]", "chart": "[Chart]", "visual": "[Figure]", "caption": "Caption:"},
             "labels": {"title_levels": [["doc_title"], ["paragraph_title"]], "text": ["text"],
                        "table": ["table"], "chart": ["chart"], "visual": ["image"], "caption": ["figure_title"],
                        "excluded": ["header", "number"]}}
 
 
-def block(index, label, content, top=0, bottom=10):
+def block(index, label, content, top=0, bottom=10, left=0, right=100):
     return {"element_id": f"doc:p1:vl:{index}", "label": label, "content": content,
-            "bbox_pdf_points": [0, top, 100, bottom], "bbox_image_pixels": [0, top * 2, 200, bottom * 2]}
+            "bbox_pdf_points": [left, top, right, bottom], "bbox_image_pixels": [left * 2, top * 2, right * 2, bottom * 2]}
 
 
 def page(blocks, status="ok"):
@@ -155,6 +160,59 @@ class StructureTests(unittest.TestCase):
         self.assertEqual([c["text"] for c in chunks if "title_only" in c["flags"]], ["Mission"])
 
 
+class RuleTests(unittest.TestCase):
+    """2026-11-15에 더한 청킹 규칙의 경계 조건이다. 입력은 테스트 안에서 만든 작은 페이지다."""
+
+    def build(self, blocks, **rules):
+        return build_page_chunks(page(blocks), settings(**rules), WordCounter(), {}, "vl")
+
+    def test_header_rules_extend_rowspan_empty_and_year_rows_but_keep_data(self):
+        rowspan = ("<table><tr><td rowspan='2'>Name</td><td colspan='2'>Score</td></tr>"
+                   "<tr><td>A</td><td>B</td></tr><tr><td>x</td><td>1</td><td>2</td></tr></table>")
+        table = html_table_rows(rowspan, 1, ["rowspan"])
+        self.assertEqual(table.headers, ["Name", "Score / A", "Score / B"])
+        self.assertEqual(table.rows, [["x", "1", "2"]])
+        years = ("<table><tr><td></td><td colspan='2'>Year ended</td></tr><tr><td></td><td>2018</td><td>2017</td></tr>"
+                 "<tr><td>EPS</td><td>7.93</td><td>8.16</td></tr></table>")
+        self.assertEqual(html_table_rows(years, 1, ["year_row"]).headers, ["", "Year ended / 2018", "Year ended / 2017"])
+        empty = "<table><tr><td></td><td></td></tr><tr><td>Name</td><td>Age</td></tr><tr><td>Kim</td><td>50</td></tr></table>"
+        self.assertEqual(html_table_rows(empty, 1, ["empty_header"]).headers, ["Name", "Age"])
+        # 연도가 하나뿐인 데이터 행은 머리글이 되지 않는다. 마지막 행은 규칙이 늘려도 데이터로 남는다.
+        data = "<table><tr><td>Item</td><td>Year</td></tr><tr><td>Launch</td><td>2019</td></tr></table>"
+        self.assertEqual(html_table_rows(data, 1, list(HEADER_RULES)).rows, [["Launch", "2019"]])
+
+    def test_caption_attaches_only_to_horizontally_overlapping_target(self):
+        blocks = [block(0, "table", "<table><tr><td>a</td></tr><tr><td>1</td></tr></table>", 0, 50, 0, 100),
+                  block(1, "table", "<table><tr><td>b</td></tr><tr><td>2</td></tr></table>", 70, 120, 200, 300),
+                  block(2, "figure_title", "Table 2", 55, 65, 200, 300)]
+        chunks, _, _ = self.build(blocks, caption_min_horizontal_overlap=0.5)
+        captioned = [c for c in chunks if c["caption_element_ids"]]
+        self.assertEqual([c["element_ids"][0] for c in captioned], ["doc:p1:vl:1"])
+
+    def test_unused_same_level_titles_stack_and_reset_after_content(self):
+        blocks = [block(0, "paragraph_title", "Chapter 2", 0, 10), block(1, "paragraph_title", "2.1 Remote", 12, 20),
+                  block(2, "text", "body one", 22, 30), block(3, "paragraph_title", "2.2 Menu", 32, 40),
+                  block(4, "text", "body two", 42, 50)]
+        chunks, _, stats = self.build(blocks, stack=True)
+        self.assertEqual([c["heading"] for c in chunks], ["Chapter 2 > 2.1 Remote", "2.2 Menu"])
+        self.assertEqual(stats["title_only_chunks"], 0)
+
+    def test_reanchor_moves_title_before_its_own_body_and_after_upper_blocks(self):
+        # R1: 제목이 같은 열의 자기 본문 뒤에 왔다. R2: 다른 열 위쪽 블록 앞에 끼어들었다.
+        r1 = [block(0, "text", "body", 30, 40), block(1, "paragraph_title", "Head", 10, 20)]
+        chunks, _, stats = self.build(r1, reanchor=True)
+        self.assertEqual(chunks[0]["heading"], "Head")
+        self.assertEqual(stats["titles_reanchored"][0]["rule"], "R1")
+        r2 = [block(0, "paragraph_title", "Left", 100, 110, 0, 100), block(1, "text", "upper right", 10, 20, 200, 300),
+              block(2, "text", "left body", 120, 130, 0, 100)]
+        chunks, _, stats = self.build(r2, reanchor=True)
+        self.assertEqual({c["text"].split("\n")[-1]: c["heading"] for c in chunks},
+                         {"upper right": None, "left body": "Left"})
+        # 뒤에 같은 열 아래 블록이 없으면(열 바닥 제목의 본문이 다음 열에서 이어짐) 옮기지 않는다.
+        normal = [block(0, "paragraph_title", "Bottom", 100, 110, 0, 100), block(1, "text", "next column", 10, 20, 200, 300)]
+        self.assertEqual(self.build(normal, reanchor=True)[2]["titles_reanchored"], [])
+
+
 class RunTests(unittest.TestCase):
     def make_inputs(self, root):
         """파싱 실행 폴더 하나와 청킹 설정을 임시 폴더에 만든다."""
@@ -175,6 +233,7 @@ class RunTests(unittest.TestCase):
         write_json(root / "selection.json", {"page_numbering": "pdf_viewer_1_based",
                                              "documents": [{"document_name": "synthetic", "page_numbers": [1, 2]}]})
         config = {"schema_version": "project.chunking.v1", "input_runs": [str(run)], "rerecognition_runs": [],
+                  "enrichment_runs": [],
                   "selection": "selection.json",
                   "output_root": "out", "tokenizer": {"repo_id": "synthetic", "revision": "synthetic",
                   "tokenizer_file": "tokenizer.json", "model_config_file": "config.json", "add_special_tokens": True},

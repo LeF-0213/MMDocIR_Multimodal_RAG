@@ -1,0 +1,35 @@
+{
+  "code_sha256": {
+    "common/__init__.py": "c2c9f12cc6310f7d84a98fa585b2943a51efed69bb708260526d65f2f413635a",
+    "common/files.py": "298c1f68e948e8ee41f895788014e83dcd1374642132c3e30625992a48a07a99",
+    "common/redaction.py": "b155c293493e1643807eb8aaf696ba89202c431d6a67c09653effccc29831c93",
+    "parsing/quality_checks.py": "8b6da3e3d82b8646b9ba80c2ad8197b3be04bffe66897bfd5c81e10833c461c2",
+    "parsing/structure_parser.py": "b3a1a8352a7a92d98a9f39cb4fa3e6a482b1ea41c4550f72deab30a938ed2d6b",
+    "parsing/table_resplit.py": "d267228a3d121d09b56696c1ea060ae3b011afce52248fc78df8e0c3d32f0394",
+    "parsing/text_layer.py": "02afad3396fbd4e8e9672c88995bd9d4266f7dad17aa92df3367d971de08465a"
+  },
+  "config": {
+    "cpu_threads": 4,
+    "device": "cpu",
+    "input_run": "../outputs/parsing_structure_20261115T230635858744Z",
+    "max_pieces": 4,
+    "min_band_pixels": 2,
+    "output_root": "../outputs",
+    "schema_version": "project.table_resplit.v1",
+    "table_options": {
+      "use_e2e_wired_table_rec_model": false,
+      "use_e2e_wireless_table_rec_model": true,
+      "use_ocr_results_with_table_cells": true,
+      "use_table_orientation_classify": true,
+      "use_wired_table_cells_trans_to_html": false,
+      "use_wireless_table_cells_trans_to_html": false
+    },
+    "white_threshold": 245
+  },
+  "config_path": "/home/yeeun-hwang/abs-sandbox/MMDocIR_Multimodal_RAG/configs/table_resplit.json",
+  "config_sha256": "8474ba8f12cb04bcf906df71d5470f6272fd25c2171c97ebce65fbf99ed2fe5b",
+  "input_run": "/home/yeeun-hwang/abs-sandbox/MMDocIR_Multimodal_RAG/outputs/parsing_structure_20261115T230635858744Z",
+  "input_run_json_sha256": "80701374fb05dafafec6b7058bf8c772b9afd9c2d28462b4949e847406de985c",
+  "schema_version": "project.table_resplit.v1",
+  "started_at_utc": "2026-11-16T04:27:50.415084+00:00"
+}

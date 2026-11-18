@@ -1,6 +1,6 @@
 {
-  "schema_version": "project.rerecognition.v1",
-  "input_run": "../outputs/parsing_vl_20261110T233124280038Z",
+  "schema_version": "project.rerecognition.v2",
+  "input_run": "../outputs/parsing_vl_20261115T235327333287Z",
   "output_root": "../outputs",
   "model": {
     "model_name": "PaddleOCR-VL-1.6-0.9B",
@@ -10,18 +10,46 @@
   "generation_limit_tokens": 4096,
   "limit_margin_tokens": 16,
   "max_new_tokens": 4096,
-  "render_dpis": [576],
   "min_pixels": 112896,
   "max_pixels": 1003520,
-  "channel_order": "bgr",
+  "channel_order": "rgb",
+  "targets": ["generation_limit", "truncated_text_layer_word", "cjk_in_latin_block", "table_number_recall"],
+  "table_number_recall": {
+    "min_recall": 0.5
+  },
+  "attempts": {
+    "default": [{"prompt": "OCR:", "dpi": 576}],
+    "by_label": {
+      "chart": [{"prompt": "Chart Recognition:", "dpi": 576}, {"prompt": "OCR:", "dpi": 576}],
+      "table": [{"prompt": "Table Recognition:", "dpi": 288}]
+    }
+  },
   "prompts": {
     "default": "OCR:",
     "by_label": {
+      "table": "Table Recognition:",
       "chart": "Chart Recognition:"
     }
   },
+  "expand": {
+    "margin_points": 2
+  },
+  "raster": {
+    "min_ratio": 1.2,
+    "max_render_dpi": 576,
+    "max_effective_ratio": 2.0,
+    "min_coverage": 0.5
+  },
+  "tiles": {
+    "labels": ["image"],
+    "size_points": 120,
+    "overlap_ratio": 0.2,
+    "dpi": 288,
+    "min_ink_ratio": 0.01,
+    "ink_threshold": 200,
+    "max_split_depth": 1
+  },
   "unsupported_labels": [
-    "table",
     "display_formula",
     "inline_formula",
     "formula",
@@ -32,6 +60,7 @@
     "dominant_token",
     "repeated_trigrams",
     "long_number_sequence",
-    "output_length"
+    "output_length",
+    "long_arithmetic_run"
   ]
 }

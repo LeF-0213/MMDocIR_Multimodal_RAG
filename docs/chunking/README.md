@@ -57,8 +57,8 @@ flowchart TD
 
 | 화살표 | 함수 | 하는 일 |
 |---|---|---|
-| ① | `run.page_flags` → `parsing.quality_checks.inspect_page` | 페이지 JSON의 블록마다 반복·병합·표 격자·표 구조 상한 신호를 계산한다 |
-| ② | `run.load_rerecognition`·`run.replacement_flags` | 입력 실행 `run.json`·페이지 JSON 해시가 같을 때만 재인식 결과를 읽어, 채택 블록은 새 글자와 새 신호로, 나머지는 제외 사유로 바꾼다 |
+| ① | `run.page_flags` → `parsing.quality_checks.inspect_page` | 페이지 JSON의 블록마다 반복·병합·표 격자·표 구조 상한·텍스트층 대조 신호를 계산한다. 대체 글자가 있는 블록은 그 글자를 넣은 페이지 사본으로 검사한다(2026-11-16) |
+| ② | `run.load_rerecognition`·`run.load_enrichment` | 입력 실행 `run.json`·페이지 JSON 해시가 같을 때만 재인식·파생 보정 결과를 읽어, 채택 블록은 새 글자로, 나머지는 제외 사유로 바꾼다 |
 | ③ | `structure.build_page_chunks` | 설정(`configs/chunking.json`)의 라벨 역할에 따라 블록에 역할을 붙인다 |
 | ④ | `structure.PageChunker.exclude` | 제외 라벨·빈 내용·재인식 미복구 블록을 사유와 함께 따로 모은다 |
 | ⑤ | `structure.PageChunker` | 캡션을 가장 가까운 표·차트·그림에 붙이고, 제목이 바뀔 때마다 본문 묶음을 끊는다 |
@@ -70,20 +70,31 @@ flowchart TD
 
 1. **역할 분류**: 라벨을 제목(단계별)·본문·표·차트·그림·캡션·제외로 나눈다. 설정에 없는 라벨은 본문으로 다루고
    `unmapped_labels`에 센다. 내용이 빈 블록은 `empty_content`, 머리글·바닥글·쪽 번호는 `excluded_label`로 남긴다.
-2. **캡션 연결**: 캡션을 세로 간격이 가장 가까운 표·차트·그림에 붙인다. 간격이 설정값을 넘으면 본문으로 다룬다.
-3. **제목 묶음**: 블록 순서대로 걸으며 제목이 바뀔 때 본문 묶음을 끊는다. 상위 제목이 바뀌면 하위 제목을 지운다.
+2. **캡션 연결**: 캡션을 가로로 겹치는(좁은 쪽 폭의 `caption_min_horizontal_overlap` 이상) 표·차트·그림 중 세로 간격이
+   가장 가까운 대상에 붙인다. 간격이 설정값을 넘거나 겹치는 대상이 없으면 본문으로 다룬다(2026-11-15, C-14).
+3. **제목 위치 보정**: 파서 순서에서 제목이 같은 열의 자기 본문 뒤에 왔거나(R1), 위쪽 다른 블록 앞에 끼어들었으면서
+   뒤에 같은 열 본문이 있는 경우(R2)만 bbox로 제목 위치를 옮긴다. 옮긴 기록은 `summary.json`의 페이지별
+   `titles_reanchored`에 남는다(2026-11-15, C-09).
+4. **제목 묶음**: 블록 순서대로 걸으며 제목이 바뀔 때 본문 묶음을 끊는다. 같은 단계 이상의 제목이 오면 그 단계와 하위 단계
+   제목을 지운다. 다만 앞 제목이 아직 어떤 청크의 문맥으로도 쓰이지 않았고 단계가 같으면 지우지 않고 그 아래에 쌓는다
+   (2026-11-15, C-08). 파서가 절 > 하위 절을 같은 단계 라벨로 낸 경우가 대부분이었다.
    표·차트·그림은 별도 청크다. 모든 청크 앞에 `상위 제목 > 하위 제목`을 붙인다.
-4. **길이 맞추기**: 아래 2.2절.
-5. **누락 확인**: 모든 블록이 청크 내용·제목 문맥·제외 기록 중 한 곳에 있는지 대조한다(`blocks.unassigned`).
+5. **길이 맞추기**: 아래 2.2절.
+6. **누락 확인**: 모든 블록이 청크 내용·제목 문맥·제외 기록 중 한 곳에 있는지 대조한다(`blocks.unassigned`).
 
-재인식 결과는 1단계에서 적용한다. 원래 페이지 JSON은 바꾸지 않는다.
+재인식 결과와 파생 보정 결과는 1단계에서 적용한다. 원래 페이지 JSON은 바꾸지 않는다.
 입력 실행 폴더에서 페이지 JSON을 찾는 규칙(문서 ID, `documents/<문서 ID>/page_00001.json`)은 파싱 저장 모듈
 [parsing/result_store.py](../../parsing/result_store.py)의 정의를 그대로 쓴다. 파싱이 저장 규칙을 바꾸면 청킹도 같이 따라간다.
 
-- `accepted` 블록: 재인식 글자로 청크를 만든다. 원래 글자로 계산한 반복·길이 신호는 지우고 새 글자로 다시 계산한다.
-  좌표·병합 같은 다른 신호는 글자와 관계없어 그대로 둔다.
-- `unresolved`·`skipped_unsupported_label` 블록: 청크에서 빼고 `excluded.jsonl`에
+- `accepted` 블록: 재인식 글자로 청크를 만든다. 신호는 대체 글자를 넣은 페이지 사본을 다시 검사해 계산한다(2026-11-16).
+  예전에는 반복·길이 신호만 다시 계산해, 표 재분할로 바꾼 표에 원래 출력의 표 구조 상한 신호가 남았다.
+  사본의 대체 블록에는 `content_origin`을 붙여, 모델 한 번의 출력에만 뜻이 있는 표 구조 상한 신호는 계산하지 않는다.
+- `unresolved`·`skipped_unsupported_label` 블록(생성 한도 대상): 청크에서 빼고 `excluded.jsonl`에
   `generation_limit_unrecovered`·`generation_limit_not_rerecognized`와 재인식 근거를 남긴다.
+- `kept_original` 블록(잘린 단어·한중일 문자 대상에서 채택하지 못함): 원래 글자를 그대로 쓴다.
+- 파생 보정 결과(`enrichment_runs`, 2026-11-15): `replace`는 블록 내용을 바꾸고(예: Structure 그림·차트의 원시 OCR 다시 묶기,
+  표 재분할), `add`는 파생 블록을 지정한 위치에 끼우며(지워진 레이아웃 상자의 OCR, 표에 들어가지 못한 글자, 블록 밖 텍스트층 줄),
+  `annotate`는 표 안 PDF 이미지 참조를 청크의 `blocks`에 붙인다. 재인식과 파생 보정이 같은 블록 내용을 바꾸면 멈춘다.
 
 뒤따르는 내용이 없어 어떤 청크의 제목 문맥으로도 쓰이지 않은 제목은 단독 청크로 남기고 `title_only`로 표시한다.
 
@@ -122,17 +133,21 @@ flowchart LR
 | 필드 | 현재 값 | 의미·선택 이유 |
 |---|---|---|
 | `input_runs` | VL·Structure 재파싱 실행(2026-11-10·11) | 청킹할 파싱 실행 폴더. `--input-run`으로 바꿀 수 있다 |
-| `rerecognition_runs` | `rerecognition_vl_20261111T101144801007Z` | 적용할 재인식 결과. 입력 실행의 `run.json` 해시가 같을 때만 쓴다 |
+| `rerecognition_runs` | 재인식 실행 폴더 목록 | 적용할 재인식 결과. 입력 실행의 `run.json` 해시가 같을 때만 쓴다 |
+| `enrichment_runs` | 파생 보정·표 재분할 실행 폴더 목록 | 적용할 파생 보정 결과([parsing/enrich.py](../../parsing/enrich.py)·[table_resplit.py](../../parsing/table_resplit.py)). 같은 해시 조건이다 |
 | `selection` | `selection.json` | 처리할 문서·페이지. 3M은 8·9·15쪽 |
 | `tokenizer.repo_id`·`revision` | `Qwen/Qwen3-Embedding-8B`·`1d8ad4ca9b3d…` | 2026-11-10 조회한 저장소 최신 commit으로 고정 |
 | `tokenizer.add_special_tokens` | `true` | 문서 입력 끝에 붙는 `<|endoftext|>`까지 센다 |
 | `max_tokens` | 512 | 계획의 256/512/1024 후보 중 시작값. 검색 품질로 정한 값이 아니다 |
 | `overlap_tokens` | 0 | 겹침 없이 시작. 문장·행 단위로만 겹친다 |
 | `caption_max_gap_points` | 72 | 캡션–대상 세로 간격 한도(PDF point, 1인치). 측정으로 정한 값이 아니다 |
-| `table_header_rows_without_th` | 1 | `<th>`가 없는 표에서 헤더로 볼 앞 행 수 |
+| `caption_min_horizontal_overlap` | 0.5 | 캡션과 대상의 가로 겹침 비율 하한(좁은 쪽 폭 기준). 같은 열이면 1에 가깝고 다른 열이면 0이다. 효과로 정한 값이 아니다 |
+| `title_rules` | 쌓기·위치 보정 켬, 같은 열 0.5, 여유 2pt | C-08·C-09 규칙의 켜기와 같은 열 판정 비율, 위·아래 판정 여유(PDF point). 원인 조사의 시뮬레이션과 같은 값이다 |
+| `table_header_rows_without_th` | 1 | `<th>`가 없는 표에서 헤더로 볼 기본 앞 행 수 |
+| `table_header_rules` | `rowspan`·`empty_header`·`year_row` | 기본 행 수에서 다단 머리글을 늘리는 규칙(C-12). 머리글 rowspan 끝까지, 빈 머리글 다음 행, 첫 열 뺀 칸이 모두 연도·날짜인 행 |
 | `kind_markers` | `[Table]`·`[Chart]`·`[Figure]`·`Caption:` | 청크 텍스트 안 종류 표시. 임베딩 입력에 들어간다 |
 | `labels` | 두 파서 결과에서 관찰한 라벨만 | 다른 라벨은 본문으로 처리하고 따로 센다 |
-| `flag_rules` | 반복·번호 나열·길이·병합 그룹·표 격자·표 구조 상한 | 청크에 표시할 파싱 검사 신호 |
+| `flag_rules` | 반복·번호 나열·길이·병합 그룹·표 격자·표 구조 상한, 2026-11-15부터 텍스트층 대조 신호(잘린 단어·표 숫자·표 열 수·그림 단어 재현율)·등차 숫자·한중일 문자 | 청크에 표시할 파싱 검사 신호 |
 
 ## 4. 실행
 
@@ -148,7 +163,7 @@ flowchart LR
 ## 5. 출력 형식
 
 `outputs/chunking_<파서>_<UTC>/`에 네 파일을 만든다. 쓰는 코드는 [chunking/run.py](../../chunking/run.py)와
-[structure.py](../../chunking/structure.py)다. 이 형식을 읽는 다음 단계 코드는 아직 없다(임베딩 미구현).
+[structure.py](../../chunking/structure.py)다. 이 형식은 임베딩([embedding/run.py](../../embedding/run.py)의 `text_inputs`)이 읽는다.
 
 | 파일 | 내용 |
 |---|---|
@@ -168,7 +183,7 @@ flowchart LR
 | `token_count` | 정수 | `text`의 토큰 수(끝 토큰 포함) |
 | `heading`·`heading_element_ids` | 문자열·목록 | 붙인 제목 경로와 그 제목 블록 ID |
 | `element_ids`·`caption_element_ids` | 목록 | 청크 내용에 들어간 블록 ID, 붙인 캡션 블록 ID |
-| `blocks` | 목록 | 블록마다 `element_id`·`label`·`role`·`bbox_pdf_points`·`bbox_image_pixels`·`content_source`(`parsing`·`rerecognition`). 재인식 글자면 `rerecognition`에 결과 폴더·상태·DPI·원래 출력 해시·새 글자 해시 |
+| `blocks` | 목록 | 블록마다 `element_id`·`label`·`role`·`bbox_pdf_points`·`bbox_image_pixels`·`content_source`(`parsing`·`rerecognition`·`enrichment`). 재인식 글자면 `rerecognition`에 결과 폴더·상태·DPI·대상 규칙·채택 방식·원래 출력 해시·새 글자 해시, 파생 보정이면 `enrichment`에 결과 폴더·규칙·`content_origin`. 표 안 PDF 이미지 참조가 있으면 `pdf_images` |
 | `flags` | 목록 | 파싱 검사 신호와 청킹 신호(`hard_split`·`title_only` 등) |
 | `split` | 객체 | 한 블록·묶음을 나눈 조각의 `index`·`count` |
 | `table` | 객체 | 표·차트 청크만. `format`·`headers`·`row_count`·`piece_rows`·`empty_cells`·`image_cells`·`source_content`(원본 HTML) |
@@ -178,28 +193,27 @@ flowchart LR
 
 ## 6. 알려진 한계
 
-- `<th>` 없이 헤더가 두 줄인 표는 둘째 헤더 줄이 데이터 행이 된다. 예: VL 3M 15쪽 표의
-  `December 31, 2018 / 2018 / 2017` 줄. 규칙으로 안정적으로 구분하기 어려워 설정값(1행)으로 둔다.
-  2026-11-13 조사에서 선정 표 27개 모두 `<th>`가 없고 피해 표가 7개임을 확인했다. 머리글 행을 늘리는 규칙 후보는
-  [원인 조사](log/2026-11-13_vl.md#51-th-없는-다단-머리글)에 있다(미적용).
+- `<th>` 없이 머리글이 여러 줄인 표는 2026-11-15부터 `table_header_rules`로 머리글 행을 늘린다. 규칙은 선정 표 27개에서
+  만든 것이라 다른 표에서 데이터 행을 머리글로 잘못 넣을 수 있다. 머리글이 없는 표(Toyota p34 Table 1)의 첫 행이 머리글이 되는
+  반대 방향 오류는 이 규칙으로 막지 못한다([원인 조사](log/2026-11-13_vl.md#51-th-없는-다단-머리글)).
 - 표 변환은 파서가 만든 표 구조를 그대로 따른다. Structure의 3M 15쪽처럼 값이 다른 행으로 옮겨진 표는 청크에서도 틀린다.
 - 문장 분할은 영어 규칙이다. `e.g.` 같은 약어에서 잘못 나눌 수 있다. 최신 실행에서 실제로 잘못 나눈 곳은 0건이다
   ([측정](log/2026-11-13_vl.md#52-약어에서-문장-분할)).
-- 읽기 순서는 파서가 돌려준 블록 순서를 따른다. 다단 본문에서 순서가 틀리면 제목 묶음도 틀린다.
-  Structure에서 실제 사례 3건을 확인했다([원인 조사](log/2026-11-13_structure.md#3-제목-묶음-읽기-순서-오류-3건)).
-- 캡션은 세로 간격이 가장 가까운 대상에 붙고 가로 위치는 보지 않는다. 여러 열에 표가 나란히 있으면 다른 열의 표에 붙을 수 있다
-  ([원인 조사](log/2026-11-13_vl.md#3-캡션-연결-세로-간격만-보고-붙임)).
+- 읽기 순서는 파서가 돌려준 블록 순서를 따르고, 제목 위치만 R1·R2 규칙으로 국소 보정한다. 본문끼리의 순서 오류는 고치지 않는다.
+  규칙은 54쪽 표본에서 정확히 3건만 옮기는 것을 확인한 것이라 일반화하지 않는다([원인 조사](log/2026-11-13_structure.md#3-제목-묶음-읽기-순서-오류-3건)).
+- 같은 단계 제목 쌓기는 형제 제목(목차 항목)을 부모·자식 경로로 만들 수 있다([원인 조사](log/2026-11-13_vl.md#4-제목-묶음-제목-단독-청크-10개의-원인)).
 - 청크가 검색 정답 근거를 보존하는지(핵심 근거 보존)는 질의·정답 라벨이 없어 아직 측정하지 않았다.
 - 실행 기록은 청킹 폴더의 `run.json`에 남기며 `experiments`의 공통 기록기·자동 비교와는 아직 연결하지 않았다.
-- 재인식으로 바꾼 글자도 완전한 원문은 아니다. Toyota p7은 영어 라벨과 일본어 아래쪽 상자만 나왔다.
+- 재인식으로 바꾼 글자도 완전한 원문은 아니다. Toyota p7은 타일 재인식으로 일본어 항목을 대체로 읽었지만 오인식이 많고,
+  타일이 겹친 곳의 줄이 두 번 들어간다([VL 파싱 기록 7.2절](../parsing/log/2026-11-16_vl.md#72-생성-한도-블록-타일-재분할)).
 - 복구하지 못해 뺀 블록은 원래 출력에 맞는 글자가 일부 있어도 함께 빠진다(`excluded.jsonl`에서 확인).
-- Structure 슬라이드 p6 차트의 지어낸 값과 RAG p6 표 마지막 행은 신호만 붙이고 그대로 둔다
-  ([차트 환각](../parsing/log/2026-11-11_structure.md#4-차트-인식-연표-그림을-표로-바꾸며-값을-지어냄),
-  [표 구조 토큰 상한](../parsing/log/2026-11-11_structure.md#31-구조-토큰-상한에서-잘려-마지막-행에-여러-행이-합쳐짐)).
+- Structure 차트는 2026-11-16부터 차트→표 출력 대신 원시 OCR 글자로 바꿔 넣는다. 지어낸 값은 빠지지만, 값 라벨이 인쇄된 차트도
+  표 형태를 잃고 OCR 오인식이 섞인다([Structure 파싱 기록 5절](../parsing/log/2026-11-16_structure.md#5-차트-인식-지어낸-표-대신-ocr-글자)).
 - 재인식 결과 적용은 파일 해시로 판정하므로 줄바꿈이 바뀐 작업 사본에서는 실패한다
   ([CRLF 해시 불일치](../environment/log/2026-11-11_windows-crlf-hash-mismatch.md)).
 
 ## 7. 현재 상태
 
-최신 실행은 2026-11-11 묶음이다([VL](log/2026-11-11_vl.md), [Structure](log/2026-11-11_structure.md)).
-VL 170개·Structure 147개 청크이고 미배정 블록과 512토큰 초과 청크는 없다.
+최신 실행은 2026-11-16 묶음이다([VL](log/2026-11-16_vl.md), [Structure](log/2026-11-16_structure.md), 실행은 2026-11-18).
+VL 161개·Structure 134개 청크이고 미배정 블록과 512토큰 초과 청크, 제목 단독 청크는 없다.
+청킹 이슈 14개 중 남은 것은 VL 재인식 글자의 오인식(C-01)과 복구하지 못한 슬라이드 p6(C-02), 표 구조 신호(C-05)다.

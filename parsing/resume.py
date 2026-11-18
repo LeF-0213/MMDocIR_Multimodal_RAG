@@ -357,13 +357,16 @@ class ResumeSession:
 
     def reuse_page(self, context, number: int, document, review, record: dict, report: dict) -> dict:
         """저장된 블록으로 검토 PDF 페이지를 다시 만들고 결과물로 등록한 뒤 문서 요약 항목을 반환한다."""
-        from .review_pdf import add_review_page
+        from .review_pdf import add_review_page, pixel_size_points
 
         if number <= len(document):
+            # 처음 처리할 때와 같은 허용 오차(렌더링 1픽셀)로 다시 만들어야 저장된 검토 기록과 비교할 수 있다.
             rebuilt = add_review_page(review, document, number,
                                       {"status": record["status"],
                                        "blocks": (record.get("parsing") or {}).get("blocks", [])},
-                                      document_path(context.doc_id, f"{page_stem(number)}.json"))
+                                      document_path(context.doc_id, f"{page_stem(number)}.json"),
+                                      boundary_tolerance_points=pixel_size_points(
+                                          (record.get("render") or {}).get("pixel_to_pdf_matrix")))
             saved = record.get("review") or {}
             keys = ("review_page_number", "status", "drawn_count", "warnings")
             if any(rebuilt.get(key) != saved.get(key) for key in keys):

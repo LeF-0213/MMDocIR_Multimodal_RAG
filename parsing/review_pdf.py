@@ -26,14 +26,38 @@ LABEL_OFFSET_Y = 7
 LABEL_BOTTOM_MARGIN = 2
 
 
+def pixel_size_points(pixel_to_pdf_matrix: list | None) -> float:
+    """렌더링 이미지 1픽셀이 PDF에서 차지하는 길이(point)다. 행렬이 없으면 0(허용 오차 없음)이다.
+
+    행렬 (a, b, c, d, e, f)에서 x로 1픽셀 움직이면 (a, b), y로 1픽셀 움직이면 (c, d)만큼 PDF 좌표가 바뀐다.
+    회전이 있어도 두 벡터 길이 중 큰 값을 쓰면 어느 방향의 1픽셀도 덮는다.
+    """
+    if not pixel_to_pdf_matrix:
+        return 0.0
+    a, b, c, d = pixel_to_pdf_matrix[:4]
+    return max((a * a + b * b) ** 0.5, (c * c + d * d) ** 0.5)
+
+
+def boundary_overshoot(rect: pymupdf.Rect, bounds: pymupdf.Rect) -> float:
+    """상자가 페이지 경계 밖으로 나간 최대 길이(point)다. 안에 있으면 0이다."""
+    return max(0.0, bounds.x0 - rect.x0, bounds.y0 - rect.y0, rect.x1 - bounds.x1, rect.y1 - bounds.y1)
+
+
 def add_review_page(
     review: pymupdf.Document,
     source: pymupdf.Document,
     page_number: int,
     result: dict,
     json_reference: str,
+    boundary_tolerance_points: float = 0.0,
 ) -> dict:
-    """선택 페이지 한 장을 복사하고 PDF 좌표 기준의 영역을 표시한다."""
+    """선택 페이지 한 장을 복사하고 PDF 좌표 기준의 영역을 표시한다.
+
+    boundary_tolerance_points: 경계 초과를 경고로 보지 않는 최대 길이(point). 호출부는 렌더링 1픽셀의 PDF 크기를 넘긴다.
+    PyMuPDF가 렌더링 크기를 정수 픽셀로 올림해 이미지 오른쪽·아래 끝이 페이지보다 1픽셀 미만 넓다. 모델 상자가
+    이미지 끝에 닿으면 PDF 좌표가 그만큼 넘는다(docs/parsing/log/2026-11-13_vl.md 6절, P-19). 이 크기 이하의 초과는
+    좌표 오류가 아니므로 경고 대신 `boundary_rounding`에 초과량만 남긴다. 원래 좌표는 자르지 않는다.
+    """
     # 원본의 내용·회전·주석을 복사한다. 원본 파일에 save하지 않는다.
     review.insert_pdf(
         source,
@@ -48,6 +72,8 @@ def add_review_page(
         "status": "ok",
         "drawn_count": 0,
         "warnings": [],
+        "boundary_rounding": [],
+        "boundary_tolerance_points": boundary_tolerance_points,
         "json_path": json_reference,
     }
 
@@ -77,8 +103,12 @@ def add_review_page(
 
         # 경계 초과는 경고로 남긴다. JSON의 원래 좌표를 잘라 정상처럼 숨기지 않는다.
         visible = rect & bounds
-        if not bounds.contains(rect):
-            report["warnings"].append({"element_id": element_id, "reason": "페이지 경계 초과"})
+        overshoot = boundary_overshoot(rect, bounds)
+        if overshoot > boundary_tolerance_points:
+            report["warnings"].append({"element_id": element_id, "reason": "페이지 경계 초과",
+                                       "overshoot_points": overshoot})
+        elif overshoot > 0:
+            report["boundary_rounding"].append({"element_id": element_id, "overshoot_points": overshoot})
         if visible.is_empty:
             continue
 

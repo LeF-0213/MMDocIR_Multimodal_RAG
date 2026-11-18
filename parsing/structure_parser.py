@@ -6,6 +6,7 @@ run.py가 전달한 BGR 페이지 이미지를 model_result.py의 저장 규칙�
 모델 초기화 시 다운로드와 캐시 생성이 발생할 수 있다.
 생성자 설정은 parser_options(), 페이지별 predict 설정은 predict_options()가 정하며
 run.py는 같은 함수의 반환값을 run.json에 기록한다.
+`project_`로 시작하는 옵션은 PaddleOCR 생성자 옵션이 아니라 이 모듈이 모델 로딩 뒤 적용하는 프로젝트 보정이다.
 
 옵션 근거는 설치된 PaddleOCR 3.7.0의 PPStructureV3 생성자와 predict다.
 https://github.com/PaddlePaddle/PaddleOCR/blob/v3.7.0/paddleocr/_pipelines/pp_structurev3.py
@@ -16,6 +17,12 @@ from copy import deepcopy
 
 # NumPy(별칭 np)는 PDF 렌더링에서 받은 uint8 BGR 배열의 타입을 표현한다.
 import numpy as np
+
+# 프로젝트 보정 옵션의 키 접두사와 표 입력 이미지 선택지다(P-13).
+# "library_default": 라이브러리 그대로, 수식 영역을 흰색으로 칠한 페이지로 표를 인식한다.
+# "restore_formula_regions": 수식 영역을 칠하기 전 픽셀로 되돌린 사본으로 표를 인식한다.
+PROJECT_OPTION_PREFIX = "project_"
+TABLE_INPUT_MODES = ("library_default", "restore_formula_regions")
 
 # 내부 결과 모듈은 JSON 변환·영역 검증·오류·시간 기록을 맡는다.
 # VL과 같은 형식으로 저장하되 source와 요소 ID 접두사는 구분한다.
@@ -68,6 +75,13 @@ def parser_options(device: str, formula_model: str, cpu_threads: int, *, overrid
         # 원본 라벨·내용을 비교할 수 있도록 추가 서식화와 Markdown 라벨 제외를 끈다.
         "format_block_content": False,
         "markdown_ignore_labels": [],
+        # 프로젝트 보정(P-13): 라이브러리는 수식 인식 뒤 페이지 이미지의 수식 영역을 흰색(255)으로 칠하고,
+        # 그 이미지로 OCR과 표 인식을 한 다음에야 원래 픽셀로 되돌린다(layout_parsing/pipeline_v2.py:1102-1105, 1297-1301).
+        # 표 머리글에 수식(ℓ1, AP50 등)이 있으면 표 구조 모델이 머리글 절반이 빈 이미지를 본다.
+        # DETR p13 Table 4는 칠하지 않으면 머리글이 원본대로 10칸이 됐다(docs/parsing/log/2026-11-13_structure.md 5.3절).
+        # 2026-11-15 결정: 표 인식에만 칠하기 전 이미지를 넣는다. OCR은 그대로 칠한 이미지를 써서 수식 글자를
+        # 두 번 읽지 않고, 표 칸에 넣는 글자 후보(OCR 줄 + $수식$)도 라이브러리 그대로다.
+        "project_table_input_image": "restore_formula_regions",
     }
     options.update(deepcopy(overrides or {}))
     return options
@@ -81,13 +95,75 @@ def predict_options() -> dict:
     return {}
 
 
+class _Delegate:
+    """하위 파이프라인 객체를 감싸 호출만 바꾸고 나머지 속성은 원래 객체에서 읽는다.
+
+    실행 기록(experiments)이 formula_recognition_pipeline.formula_rec_model 같은 속성 경로로 모델 정보를 읽으므로
+    함수로 바꿔 끼우면 그 경로가 끊긴다. __getattr__은 이 객체에 없는 속성을 원래 객체로 넘긴다.
+    """
+
+    def __init__(self, wrapped, call):
+        self._wrapped = wrapped
+        self._call = call
+
+    def __call__(self, *args, **kwargs):
+        return self._call(self._wrapped, *args, **kwargs)
+
+    def __getattr__(self, name):
+        return getattr(self._wrapped, name)
+
+
+def apply_table_input_image(parser, mode: str) -> None:
+    """표 인식 하위 파이프라인이 수식을 칠하기 전 페이지 사본을 받게 한다. library_default면 바꾸지 않는다.
+
+    수식 인식이 불릴 때(아직 칠하기 전) 입력 페이지의 사본을 객체 id로 보관하고, 표 인식이 같은 페이지
+    배열로 불리면 그 사본을 대신 넘긴다. 수식 인식을 끄면 보관한 것이 없어 라이브러리 동작 그대로다.
+    """
+    if mode not in TABLE_INPUT_MODES:
+        raise ValueError(f"project_table_input_image는 {TABLE_INPUT_MODES} 중 하나여야 합니다.")
+    if mode == "library_default":
+        return
+    # 경로: PPStructureV3.paddlex_pipeline(병렬 래퍼)._pipeline(LayoutParsingPipelineV2).
+    # 파이프라인은 self.formula_recognition_pipeline(images, ...)와 self.table_recognition_pipeline(image, ...)를 부른다.
+    # 경로가 없으면 버전이 바뀐 것이므로 보정 없이 실행하지 않고 멈춘다.
+    try:
+        pipeline = parser.paddlex_pipeline._pipeline
+        formula, table = pipeline.formula_recognition_pipeline, pipeline.table_recognition_pipeline
+    except AttributeError as exc:
+        raise RuntimeError("수식·표 인식 하위 파이프라인 경로를 찾지 못했습니다. PaddleX 버전을 확인하세요.") from exc
+    unpainted = {}
+
+    def formula_call(original, images, *args, **kwargs):
+        # 페이지 묶음마다 새로 채운다. 이전 페이지 사본이 메모리를 잡거나 재사용된 id와 섞이지 않게 한다.
+        unpainted.clear()
+        for image in images:
+            if isinstance(image, np.ndarray):
+                unpainted[id(image)] = image.copy()
+        return original(images, *args, **kwargs)
+
+    def table_call(original, image, *args, **kwargs):
+        return original(unpainted.get(id(image), image), *args, **kwargs)
+
+    pipeline.formula_recognition_pipeline = _Delegate(formula, formula_call)
+    pipeline.table_recognition_pipeline = _Delegate(table, table_call)
+
+
 def build_parser(device: str, formula_model: str, cpu_threads: int, *, overrides: dict | None = None):
-    """명시한 설정으로 모델을 로딩한다. 초기화 실패는 실행부에 전달한다."""
+    """명시한 설정으로 모델을 로딩하고 프로젝트 보정을 적용한다. 초기화 실패는 실행부에 전달한다."""
+    options = parser_options(device, formula_model, cpu_threads, overrides=overrides)
+    library = {k: v for k, v in options.items() if not k.startswith(PROJECT_OPTION_PREFIX)}
+    project = {k: v for k, v in options.items() if k.startswith(PROJECT_OPTION_PREFIX)}
+    unknown = set(project) - {"project_table_input_image"}
+    if unknown:
+        raise ValueError(f"알 수 없는 프로젝트 보정 옵션입니다: {sorted(unknown)}")
+
     # PaddleOCR의 PPStructureV3는 레이아웃·OCR·표·수식 모델을 연결한다.
     # 지연 import로 도움말·설정 조회만으로 모델을 로딩하지 않게 한다.
     from paddleocr import PPStructureV3
 
-    return PPStructureV3(**parser_options(device, formula_model, cpu_threads, overrides=overrides))
+    parser = PPStructureV3(**library)
+    apply_table_input_image(parser, project["project_table_input_image"])
+    return parser
 
 
 def parse_image(parser, image: np.ndarray, page_id: str, *, predict_overrides: dict | None = None) -> dict:
