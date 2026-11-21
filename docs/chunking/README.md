@@ -23,7 +23,7 @@ PDF → 파싱 → 청킹〔현재〕 → 임베딩 → 인덱스 → 검색·�
 | 입력 | 병합 해제 재파싱의 VL·Structure 실행 둘 다 + VL 재인식 결과 | 같은 설정으로 두 파서 결과의 청크 수·길이·제외 블록을 비교한다. 2026-11-11에 기준 파싱 실행에서 바꿨다 |
 | 표 표현 | 행별 "열 제목: 값" + 원본 HTML 보존 | 값마다 열 제목을 붙여 조각만 봐도 숫자의 의미가 남게 한다. 원본은 `table.source_content`에 둔다 |
 | 길이 측정 | Qwen3-Embedding-8B 토크나이저 | 텍스트 임베딩 우선 후보. 실제 임베딩 입력과 같은 기준으로 세려고 토크나이저 파일만 받고 가중치는 받지 않았다 |
-| 생성 한도에 닿은 VL 블록 | 재인식 글자로 바꾸거나, 복구하지 못하면 청크에서 빼고 사유를 남긴다 | 2026-11-11 결정. 한도에서 잘린 반복 출력은 원문이 아님을 확인했다([VL 생성 한도 반복](../parsing/log/2026-11-11_vl.md#4-vlm-영역-인식-생성-한도까지-반복된-출력)). 원문이 아닌 글자를 임베딩하지 않는다. 지우지 않고 `excluded.jsonl`에 남겨 누락이 드러나게 한다 |
+| 최대 생성 길이에 닿은 VL 블록 | 재인식 글자로 바꾸거나, 복구하지 못하면 청크에서 빼고 사유를 남긴다 | 2026-11-11 결정. 한도에서 잘린 반복 출력은 원문이 아님을 확인했다([VL 최대 생성 길이까지 반복](../parsing/log/2026-11-11_vl.md#4-vlm-영역-인식-최대-생성-길이까지-반복된-출력)). 원문이 아닌 글자를 임베딩하지 않는다. 지우지 않고 `excluded.jsonl`에 남겨 누락이 드러나게 한다 |
 | 여러 페이지 여백에 반복되는 블록 | 청크에서 빼고 `repeated_margin` 사유를 남긴다 | 2026-11-21 결정(P-22). 레이아웃 모델이 반복 목차 탭을 페이지마다 다른 라벨로 내서 본문 청크에 섞였다. 블록 전체가 위·아래 여백 안이고 텍스트층 줄 절반 이상이 같은 문서 다른 페이지에도 있을 때만 뺀다. 텍스트층이 없는 페이지는 판정하지 않는다([계획 2.1절](../planning/PARSING_SIGNAL_FOLLOWUP_PLAN.md#21-반복되는-상단-목차-탭이-청크에-섞임새-이슈-p-22)) |
 | 그 밖의 반복·이상 신호 | 청크로 만들고 신호만 표시 | 원문일 가능성이 남아 있어 지우면 근거까지 잃을 수 있다. 크기 통계는 신호 없는 청크(`unflagged`)를 따로 집계한다 |
 | 재인식 결과 적용 조건 | 입력 실행 `run.json` 해시가 같을 때만 적용, 재인식 뒤 페이지 JSON이 바뀌었으면 실행 중단 | 폴더 이름만 같고 내용이 다른 실행에 엉뚱한 결과를 덮어쓰지 않기 위해서다 |
@@ -59,7 +59,7 @@ flowchart TD
 | 화살표 | 함수 | 하는 일 |
 |---|---|---|
 | ① | `run.page_flags` → `parsing.quality_checks.inspect_page` | 페이지 JSON의 블록마다 반복·병합·표 격자·표 구조 상한·텍스트층 대조 신호를 계산한다. 대체 글자가 있는 블록은 그 글자를 넣은 페이지 사본으로 검사한다(2026-11-16) |
-| ② | `run.load_rerecognition`·`run.load_enrichment` | 입력 실행 `run.json`·페이지 JSON 해시가 같을 때만 재인식·파생 보정 결과를 읽어, 채택 블록은 새 글자로, 나머지는 제외 사유로 바꾼다 |
+| ② | `run.load_rerecognition`·`run.load_enrichment` | 입력 실행 `run.json`·페이지 JSON 해시가 같을 때만 재인식·보강(enrichment) 결과를 읽어, 채택 블록은 새 글자로, 나머지는 제외 사유로 바꾼다 |
 | ③ | `structure.build_page_chunks` | 설정(`configs/chunking.json`)의 라벨 역할에 따라 블록에 역할을 붙인다 |
 | ④ | `structure.PageChunker.exclude` | 제외 라벨·빈 내용·재인식 미복구 블록을 사유와 함께 따로 모은다 |
 | ⑤ | `structure.PageChunker` | 캡션을 가장 가까운 표·차트·그림에 붙이고, 제목이 바뀔 때마다 본문 묶음을 끊는다 |
@@ -83,21 +83,21 @@ flowchart TD
 5. **길이 맞추기**: 아래 2.2절.
 6. **누락 확인**: 모든 블록이 청크 내용·제목 문맥·제외 기록 중 한 곳에 있는지 대조한다(`blocks.unassigned`).
 
-재인식 결과와 파생 보정 결과는 1단계에서 적용한다. 원래 페이지 JSON은 바꾸지 않는다.
+재인식 결과와 보강 결과는 1단계에서 적용한다. 원래 페이지 JSON은 바꾸지 않는다.
 입력 실행 폴더에서 페이지 JSON을 찾는 규칙(문서 ID, `documents/<문서 ID>/page_00001.json`)은 파싱 저장 모듈
 [parsing/result_store.py](../../parsing/result_store.py)의 정의를 그대로 쓴다. 파싱이 저장 규칙을 바꾸면 청킹도 같이 따라간다.
 
 - `accepted` 블록: 재인식 글자로 청크를 만든다. 신호는 대체 글자를 넣은 페이지 사본을 다시 검사해 계산한다(2026-11-16).
   예전에는 반복·길이 신호만 다시 계산해, 표 재분할로 바꾼 표에 원래 출력의 표 구조 상한 신호가 남았다.
   사본의 대체 블록에는 `content_origin`을 붙여, 모델 한 번의 출력에만 뜻이 있는 표 구조 상한 신호는 계산하지 않는다.
-- `unresolved`·`skipped_unsupported_label` 블록(생성 한도 대상): 청크에서 빼고 `excluded.jsonl`에
+- `unresolved`·`skipped_unsupported_label` 블록(최대 생성 길이 대상): 청크에서 빼고 `excluded.jsonl`에
   `generation_limit_unrecovered`·`generation_limit_not_rerecognized`와 재인식 근거를 남긴다.
 - `kept_original` 블록(잘린 단어·한중일 문자 대상에서 채택하지 못함): 원래 글자를 그대로 쓴다.
-- 파생 보정 결과(`enrichment_runs`, 2026-11-15): `replace`는 블록 내용을 바꾸고(예: Structure 그림·차트의 원시 OCR 다시 묶기,
+- 보강 결과(`enrichment_runs`, 2026-11-15): `replace`는 블록 내용을 바꾸고(예: Structure 그림·차트의 원시 OCR 다시 묶기,
   표 재분할), `add`는 파생 블록을 지정한 위치에 끼우며(지워진 레이아웃 상자의 OCR, 표에 들어가지 못한 글자, 블록 밖 텍스트층 줄),
-  `annotate`는 표 안 PDF 이미지 참조를 청크의 `blocks`에 붙인다. 같은 블록 내용을 두 단계(재인식·표 재분할·파생 보정)가 바꾸면,
+  `annotate`는 표 안 PDF 이미지 참조를 청크의 `blocks`에 붙인다. 같은 블록 내용을 두 단계(재인식·표 재분할·보강)가 바꾸면,
   한쪽 행의 `original_content_sha256`이 다른 쪽이 바꾼 내용의 해시와 같을 때만 뒤 단계 내용을 쓰고 앞 단계 출처를 `base`로 남긴다
-  (2026-11-21, `run.chain_replacement`). 파생 보정이 재인식 결과 위에서 계산한 경우다. 이어지지 않으면 어느 쪽을 쓸지 정할 수 없어 멈춘다.
+  (2026-11-21, `run.chain_replacement`). 보강이 재인식 결과 위에서 계산한 경우다. 이어지지 않으면 어느 쪽을 쓸지 정할 수 없어 멈춘다.
 
 뒤따르는 내용이 없어 어떤 청크의 제목 문맥으로도 쓰이지 않은 제목은 단독 청크로 남기고 `title_only`로 표시한다.
 
@@ -137,7 +137,7 @@ flowchart LR
 |---|---|---|
 | `input_runs` | VL·Structure 재파싱 실행(2026-11-10·11) | 청킹할 파싱 실행 폴더. `--input-run`으로 바꿀 수 있다 |
 | `rerecognition_runs` | 재인식 실행 폴더 목록 | 적용할 재인식 결과. 입력 실행의 `run.json` 해시가 같을 때만 쓴다 |
-| `enrichment_runs` | 파생 보정·표 재분할 실행 폴더 목록 | 적용할 파생 보정 결과([parsing/enrich.py](../../parsing/enrich.py)·[table_resplit.py](../../parsing/table_resplit.py)). 같은 해시 조건이다 |
+| `enrichment_runs` | 보강·표 재분할 실행 폴더 목록 | 적용할 보강 결과([parsing/enrich.py](../../parsing/enrich.py)·[table_resplit.py](../../parsing/table_resplit.py)). 같은 해시 조건이다 |
 | `selection` | `selection.json` | 처리할 문서·페이지. 3M은 8·9·15쪽 |
 | `tokenizer.repo_id`·`revision` | `Qwen/Qwen3-Embedding-8B`·`1d8ad4ca9b3d…` | 2026-11-10 조회한 저장소 최신 commit으로 고정 |
 | `tokenizer.add_special_tokens` | `true` | 문서 입력 끝에 붙는 `<|endoftext|>`까지 센다 |
@@ -151,7 +151,7 @@ flowchart LR
 | `kind_markers` | `[Table]`·`[Chart]`·`[Figure]`·`Caption:` | 청크 텍스트 안 종류 표시. 임베딩 입력에 들어간다 |
 | `labels` | 두 파서 결과에서 관찰한 라벨만 | 다른 라벨은 본문으로 처리하고 따로 센다 |
 | `flag_rules` | 반복·번호 나열·길이·병합 그룹·표 격자·표 구조 상한, 2026-11-15부터 텍스트층 대조 신호(잘린 단어·표 숫자·표 열 수·그림 단어 재현율)·등차 숫자·한중일 문자, 2026-11-21부터 표 행 정렬·그림 빠진 줄·글 블록 텍스트층 재현율 | 청크에 표시할 파싱 검사 신호 |
-| `repeated_margin` | 여백 0.05, 다른 페이지 1곳, 줄 비율 0.5 | 반복 여백 제외(P-22). `margin_ratio`는 페이지 높이 대비 위·아래 여백, `min_pages`는 같은 줄이 나와야 하는 다른 페이지 수, `min_line_share`는 블록 안 텍스트층 줄 중 반복 줄 비율 하한. 선정 27쪽에서 정했다(목차 탭은 위쪽 4.1% 안, 진짜 제목은 6.2%부터) |
+| `repeated_margin` | 여백 0.05, 다른 페이지 1곳, 줄 비율 0.5 | 반복 머리말·꼬리말 제외(P-22). `margin_ratio`는 페이지 높이 대비 위·아래 여백, `min_pages`는 같은 줄이 나와야 하는 다른 페이지 수, `min_line_share`는 블록 안 텍스트층 줄 중 반복 줄 비율 하한. 선정 27쪽에서 정했다(목차 탭은 위쪽 4.1% 안, 진짜 제목은 6.2%부터) |
 
 ## 4. 실행
 
@@ -173,7 +173,7 @@ flowchart LR
 |---|---|
 | `run.json` | 설정 내용·해시, 입력 실행 경로와 `run.json` 해시, 적용한 재인식 결과, 선정 목록 해시, 토크나이저 출처, 규칙 검사 버전, 코드 해시, 환경 |
 | `chunks.jsonl` | 청크 한 줄에 하나 |
-| `excluded.jsonl` | 청크에 넣지 않은 블록 한 줄에 하나. `element_id`·`label`·`page_id`·`page_json`·`reason`·`characters`, 재인식으로 뺀 블록은 `rerecognition`, 반복 여백으로 뺀 블록은 `source`(쪽 번호·위치·줄 수·반복 줄 수) |
+| `excluded.jsonl` | 청크에 넣지 않은 블록 한 줄에 하나. `element_id`·`label`·`page_id`·`page_json`·`reason`·`characters`, 재인식으로 뺀 블록은 `rerecognition`, 반복 머리말·꼬리말로 뺀 블록은 `source`(쪽 번호·위치·줄 수·반복 줄 수) |
 | `summary.json` | 페이지·블록·청크 수, 토큰 분포, 제외 사유별 수, 재인식 적용 수, 캡션·제목 단독·강제 분할 수, 페이지별 통계 |
 
 `chunks.jsonl`의 필드:
@@ -187,7 +187,7 @@ flowchart LR
 | `token_count` | 정수 | `text`의 토큰 수(끝 토큰 포함) |
 | `heading`·`heading_element_ids` | 문자열·목록 | 붙인 제목 경로와 그 제목 블록 ID |
 | `element_ids`·`caption_element_ids` | 목록 | 청크 내용에 들어간 블록 ID, 붙인 캡션 블록 ID |
-| `blocks` | 목록 | 블록마다 `element_id`·`label`·`role`·`bbox_pdf_points`·`bbox_image_pixels`·`content_source`(`parsing`·`rerecognition`·`enrichment`). 재인식 글자면 `rerecognition`에 결과 폴더·상태·DPI·대상 규칙·채택 방식·원래 출력 해시·새 글자 해시, 파생 보정이면 `enrichment`에 결과 폴더·규칙·`content_origin`. 표 안 PDF 이미지 참조가 있으면 `pdf_images` |
+| `blocks` | 목록 | 블록마다 `element_id`·`label`·`role`·`bbox_pdf_points`·`bbox_image_pixels`·`content_source`(`parsing`·`rerecognition`·`enrichment`). 재인식 글자면 `rerecognition`에 결과 폴더·상태·DPI·대상 규칙·채택 방식·원래 출력 해시·새 글자 해시, 보강이면 `enrichment`에 결과 폴더·규칙·`content_origin`. 표 안 PDF 이미지 참조가 있으면 `pdf_images` |
 | `flags` | 목록 | 파싱 검사 신호와 청킹 신호(`hard_split`·`title_only` 등) |
 | `split` | 객체 | 한 블록·묶음을 나눈 조각의 `index`·`count` |
 | `table` | 객체 | 표·차트 청크만. `format`·`headers`·`row_count`·`piece_rows`·`empty_cells`·`image_cells`·`source_content`(원본 HTML) |
@@ -209,7 +209,7 @@ flowchart LR
 - 청크가 검색 정답 근거를 보존하는지(핵심 근거 보존)는 질의·정답 라벨이 없어 아직 측정하지 않았다.
 - 실행 기록은 청킹 폴더의 `run.json`에 남기며 `experiments`의 공통 기록기·자동 비교와는 아직 연결하지 않았다.
 - 재인식으로 바꾼 글자도 완전한 원문은 아니다. Toyota p7은 타일 재인식으로 일본어 항목을 대체로 읽었지만 오인식이 많고,
-  타일이 겹친 곳의 줄이 두 번 들어간다([VL 파싱 기록 7.2절](../parsing/log/2026-11-16_vl.md#72-생성-한도-블록-타일-재분할)).
+  타일이 겹친 곳의 줄이 두 번 들어간다([VL 파싱 기록 7.2절](../parsing/log/2026-11-16_vl.md#72-최대-생성-길이에-닿은-블록-타일-재분할)).
 - 복구하지 못해 뺀 블록은 원래 출력에 맞는 글자가 일부 있어도 함께 빠진다(`excluded.jsonl`에서 확인).
 - Structure 차트는 2026-11-16부터 차트→표 출력 대신 원시 OCR 글자로 바꿔 넣는다. 지어낸 값은 빠지지만, 값 라벨이 인쇄된 차트도
   표 형태를 잃고 OCR 오인식이 섞인다([Structure 파싱 기록 5절](../parsing/log/2026-11-16_structure.md#5-차트-인식-지어낸-표-대신-ocr-글자)).
