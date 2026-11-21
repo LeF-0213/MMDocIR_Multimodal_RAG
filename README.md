@@ -14,7 +14,7 @@ PDF의 텍스트·표·수식·그림을 원본 위치와 연결하고, 검색 �
 | 항목 | 상태 |
 |---|---|
 | 입력 | 영어 PDF 9개 문서·27페이지의 특성별 표본 |
-| 파싱 | PaddleOCR-VL v1.6 주 경로·PP-StructureV3 비교 경로, 좌표 연결·저장·실행 코드 |
+| 파싱 | PP-StructureV3 주 경로·PaddleOCR-VL v1.6 비교 경로(2026-11-21 변경, [주 파서 선택](docs/planning/MAIN_PARSER_DECISION.md)), 좌표 연결·저장·실행 코드 |
 | 실행 연결 | VL의 `parser_options()`·`build_parser()` 인자를 `run.py`와 맞추고 공통 추론 모듈 사용 |
 | 검증 | 모델 없는 모의 결과·PDF 텍스트 추출·회전·CropBox 좌표 검증 수행 |
 | 실제 실행 | 기존 VL 실행의 27페이지 처리 기록: `ok` 26개·`partial` 1개. 처리 상태이며 품질 판정이 아님 |
@@ -184,6 +184,7 @@ PP-StructureV3 비교 경로를 다시 복구했다. 이전 27페이지 실패 �
 │  │  ├─ PROJECT_PLAN.md  # 설계·기술 선정 근거·실험 계획
 │  │  ├─ PARSING_VALIDATION_PLAN.md # 파싱 품질 검증 구현 계획
 │  │  ├─ PARSING_REMAINING_ISSUES_PLAN.md # 남은 파싱 이슈의 원인·수정 계획(2026-11-21)
+│  │  ├─ MAIN_PARSER_DECISION.md # 주 파서를 Structure로 바꾼 경위·근거·재검토 조건(2026-11-21)
 │  │  ├─ EXPERIMENT_COMPARISON_PLAN.md # 공통 실행 기록·단계별 전후 비교 설계
 │  │  ├─ EXPERIMENT_COMPARISON_USAGE.md # 현재 기록·비교·평가 사용법과 한계
 │  │  └─ RAG_LEARNING_PLAN.md # 기본 학습 커리큘럼
@@ -689,6 +690,7 @@ python3 -I tools/diagram_check.py --config .github/docs-check.json
 | [DATA_SPEC.md](docs/data/DATA_SPEC.md) | 선정 문서·페이지·관찰 특성 |
 | [PARSING_VALIDATION_PLAN.md](docs/planning/PARSING_VALIDATION_PLAN.md) | 공통 품질 검증 단계의 입력·출력, 규칙·원본 대조·재인식, 지표·완료 기준 |
 | [PARSING_REMAINING_ISSUES_PLAN.md](docs/planning/PARSING_REMAINING_ISSUES_PLAN.md) | 해결 상태가 아닌 파싱 이슈 10개의 남은 원인, 텍스트층 표 대조·XY-cut·문자 OCR·구조 분할 수정안, 버린 대안, 검증 방법 |
+| [MAIN_PARSER_DECISION.md](docs/planning/MAIN_PARSER_DECISION.md) | 주 파서를 VL에서 Structure로 바꾼 경위, 27쪽 근거(시간·메모리·고칠 수 없는 실수), 검토한 하이브리드 선택지, 다시 검토할 조건 |
 | [파싱 README](docs/parsing/README.md) | 파서·옵션·DPI·재인식 등 설계 결정과 이유, 페이지 JSON을 읽는 코드, 현재 상태 |
 | [파싱 기록](docs/parsing/log/README.md) | 실행 묶음(첫 실행, 병합 해제 재파싱, 원인 조사, 이슈 수정 재파싱)·모델(VL, Structure)별 기록, 타임라인, 이슈 목록(모듈 > 유형 > 케이스, 상태·해결 방법). 영역 병합, 생성 한도 반복과 재인식, 색 순서, Structure 표·차트 문제 |
 | [청킹 README](docs/chunking/README.md) | 구조 기반 청킹의 결정·데이터 흐름·강제 분할·설정·출력 형식·한계 |

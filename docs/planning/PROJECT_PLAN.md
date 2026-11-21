@@ -60,6 +60,7 @@
 ### 현재 파싱 방향
 
 PaddleOCR-VL을 주 경로로 유지하고 PP-StructureV3 비교 경로를 다시 복구했다.
+2026-11-21에 주 경로를 PP-StructureV3로 바꾸고 VL은 비교 경로로 남겼다. 경위와 근거는 [주 파서 선택](MAIN_PARSER_DECISION.md)에 있다.
 VL은 VLM 기반 인식, Structure는 OCR·표·수식 등 모듈을 연결한 결과를 반환한다.
 같은 원본 PDF·선정 페이지·DPI를 사용하되 출력은 별도 보관하고 원본과 대조한다.
 PaddlePaddle은 실행 프레임워크이며, 프레임워크 이름만으로 수식 인식 품질을 판단하지 않는다.
