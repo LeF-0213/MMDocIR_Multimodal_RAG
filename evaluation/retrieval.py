@@ -2,7 +2,7 @@
 
 전체 위치: … → 검색·리랭킹(outputs/retrieval_*) → 평가〔현재〕(outputs/evaluation_retrieval_*)
 입력: configs/evaluation_retrieval.json
-  rankings.jsonl  검색 실행의 질의별 순위(채널별·결합·리랭킹)
+  rankings.jsonl  검색 실행의 질의별 순위(채널별, 결합 설정별, 리랭킹 설정별)
   qrels.jsonl     한 줄에 {"query_id", "page_id", "relevance"}. relevance > 0이면 관련 페이지다.
 평가 단위는 페이지다. 관련성은 이진(0/1)으로 본다. 정의(질의 하나, 관련 페이지 집합 R, 순위 목록 L):
   Recall@k = |R ∩ L[:k]| / |R|
@@ -10,7 +10,9 @@
   MRR@k    = 첫 관련 페이지의 순위가 r ≤ k이면 1/r, 없으면 0
   nDCG@k   = Σ_{i≤k, L[i]∈R} 1/log2(i+1) ÷ Σ_{i≤min(k,|R|)} 1/log2(i+1)
   모든 지표는 질의 평균이다. 관련 페이지가 없는 질의는 평균에서 빼고 개수를 따로 센다.
-실패 단계(최종 순위 기준, 질의마다 첫 관련 페이지 하나로 판정):
+채점 대상(시스템): channel:<컬렉션>, fused:<결합 설정 이름>, rerank:<리랭킹 설정 이름>. 같은 검색 결과에서 나온 순위라
+방식끼리 바로 비교할 수 있다.
+실패 단계(설정 final_system 하나의 최종 순위 기준, 질의마다 첫 관련 페이지 하나로 판정):
   not_in_candidates   어느 채널도 k_retrieve 안에서 찾지 못함 → 파싱·청킹·임베딩·질의 표현 쪽
   outside_rerank      결합 순위가 k_rerank 밖이라 리랭커가 보지 못함 → 후보 수·결합 쪽
   ranked_below_final  리랭킹 창 안에 있었지만 최종 순위가 k_final 밖 → 리랭킹 쪽
@@ -31,8 +33,11 @@ from pathlib import Path
 from common.files import file_hash, read_json, write_json
 
 DEFAULT_CONFIG = Path(__file__).resolve().parents[1] / "configs" / "evaluation_retrieval.json"
-CONFIG_SCHEMA = "project.evaluation_retrieval.v1"
-CONFIG_FIELDS = frozenset({"schema_version", "retrieval_run", "qrels", "output_root", "k_values", "k_final"})
+CONFIG_SCHEMA = "project.evaluation_retrieval.v2"
+CONFIG_FIELDS = frozenset({"schema_version", "retrieval_run", "qrels", "output_root", "k_values", "k_final",
+                           "final_system"})
+# 검색 실행 설정의 스키마. 결합·리랭킹 설정 목록을 읽어 final_system이 가리키는 단계를 찾는다.
+RETRIEVAL_SCHEMA = "project.retrieval.v2"
 QREL_FIELDS = frozenset({"query_id", "page_id", "relevance"})
 RUN_TIMESTAMP_FORMAT = "%Y%m%dT%H%M%S%fZ"
 RANKINGS_FILE, RUN_FILE, PER_QUERY_FILE, SUMMARY_FILE = "rankings.jsonl", "run.json", "per_query.jsonl", "summary.json"
@@ -60,23 +65,40 @@ def first_rank(ranking, relevant):
 
 
 def system_rankings(row):
-    """채점할 순위 목록들. 채널별, RRF 결합, 리랭킹(있을 때)."""
+    """채점할 순위 목록들. 채널별, 결합 설정별, 리랭킹 설정별."""
     systems = {f"channel:{name}": [p["page_id"] for p in pages] for name, pages in row["channels"].items()}
-    systems["fused_rrf"] = [p["page_id"] for p in row["fused"]]
-    if row["reranked"] is not None:
-        systems["fused_rrf+rerank"] = [p["page_id"] for p in row["reranked"]]
+    systems |= {f"fused:{name}": [p["page_id"] for p in pages] for name, pages in row["fused"].items()}
+    systems |= {f"rerank:{name}": [p["page_id"] for p in pages] for name, pages in row["reranked"].items()}
     return systems
 
 
-def failure_stage(row, relevant, k_rerank, k_final):
-    final = [p["page_id"] for p in (row["reranked"] or row["fused"])]
-    fused_rank = first_rank([p["page_id"] for p in row["fused"]], relevant)
+def final_pipeline(retrieval_config, final_system):
+    """final_system("fused:<이름>" 또는 "rerank:<이름>")이 쓰는 결합 설정, 리랭킹 설정, k_rerank를 찾는다."""
+    kind, _, name = final_system.partition(":")
+    fusion_names = {v["name"] for v in retrieval_config["fusion"]["variants"]}
+    if kind == "fused" and name in fusion_names:
+        return {"fusion": name, "rerank": None, "k_rerank": None}
+    for variant in retrieval_config["rerank"]["variants"]:
+        if kind == "rerank" and variant["name"] == name:
+            return {"fusion": variant["fusion"], "rerank": name, "k_rerank": variant["k_rerank"]}
+    raise ValueError(f"검색 실행에 없는 final_system입니다: {final_system}")
+
+
+def failure_stage(row, relevant, pipeline, k_final):
+    """최종 순위 기준 실패 단계. pipeline은 final_pipeline의 반환값이다."""
+    fused = [p["page_id"] for p in row["fused"][pipeline["fusion"]]]
+    final = [p["page_id"] for p in row["reranked"][pipeline["rerank"]]] if pipeline["rerank"] else fused
+    fused_rank = first_rank(fused, relevant)
     final_rank = first_rank(final, relevant)
-    if fused_rank is None:
+    # 후보에 없다는 판정은 정의대로 채널 결과에서 본다. 결합 방식이 후보를 줄이더라도 원인을 파싱·임베딩 쪽으로 돌리지 않기 위해서다.
+    found = {p["page_id"] for pages in row["channels"].values() for p in pages}
+    if not relevant & found:
         return "not_in_candidates", None, None
+    if fused_rank is None:
+        return "outside_rerank", None, final_rank
     if final_rank is not None and final_rank <= k_final:
         return "hit", fused_rank, final_rank
-    if row["reranked"] is not None and fused_rank > k_rerank:
+    if pipeline["rerank"] and fused_rank > pipeline["k_rerank"]:
         return "outside_rerank", fused_rank, final_rank
     return "ranked_below_final", fused_rank, final_rank
 
@@ -96,7 +118,10 @@ def main(argv=None):
         retrieval_summary = read_json(retrieval_run / SUMMARY_FILE)
         if file_hash(retrieval_run / RANKINGS_FILE) != retrieval_summary["rankings_sha256"]:
             raise ValueError("rankings.jsonl 해시가 검색 요약과 다릅니다.")
-        k_rerank = read_json(retrieval_run / RUN_FILE)["config"]["rerank"]["k_rerank"]
+        retrieval_config = read_json(retrieval_run / RUN_FILE)["config"]
+        if retrieval_config["schema_version"] != RETRIEVAL_SCHEMA:
+            raise ValueError(f"검색 실행 설정 스키마가 {RETRIEVAL_SCHEMA}가 아닙니다.")
+        pipeline = final_pipeline(retrieval_config, config["final_system"])
         relevant = {}
         for line in qrels_path.read_text(encoding="utf-8").splitlines():
             if line.strip():
@@ -123,7 +148,7 @@ def main(argv=None):
                 scores[system] = metrics
                 for name, value in metrics.items():
                     totals.setdefault(system, {}).setdefault(name, []).append(value)
-            stage, fused_rank, final_rank = failure_stage(row, pages, k_rerank, config["k_final"])
+            stage, fused_rank, final_rank = failure_stage(row, pages, pipeline, config["k_final"])
             stages[stage] += 1
             per_query.append({"query_id": row["query_id"], "relevant_pages": sorted(pages), "stage": stage,
                               "fused_rank": fused_rank, "final_rank": final_rank, "scores": scores})
@@ -140,7 +165,8 @@ def main(argv=None):
             for item in per_query:
                 stream.write(json.dumps(item, ensure_ascii=False, allow_nan=False) + "\n")
         summary = {"schema_version": CONFIG_SCHEMA, "queries_scored": len(per_query),
-                   "queries_without_relevant": without_relevant, "k_rerank": k_rerank, "k_final": config["k_final"],
+                   "queries_without_relevant": without_relevant, "final_system": config["final_system"],
+                   "final_pipeline": pipeline, "k_final": config["k_final"],
                    "metrics": {system: {name: sum(v) / len(v) for name, v in values.items()}
                                for system, values in totals.items()},
                    "failure_stages": dict(stages), "output_dir": str(output)}

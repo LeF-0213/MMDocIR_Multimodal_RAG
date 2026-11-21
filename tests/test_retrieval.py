@@ -1,24 +1,27 @@
-"""임베딩 정규화·포인트 ID·질의 파일·문서 필터·페이지 집계·RRF·검색 지표·실패 단계의 경계 조건을 검증한다.
+"""임베딩 정규화·포인트 ID·질의 파일·문서 필터·페이지 집계·결합 방식·리랭킹 설정·검색 지표·실패 단계의 경계 조건을 검증한다.
 
 모델·네트워크·Qdrant 없이 순수 함수만 검사한다. 입력은 테스트 안에서 만든 작은 예시이고 실제 결과와 무관하다.
 """
 
-# 표준 라이브러리: json·tempfile·Path는 임시 질의 파일, math는 nDCG 기대값 계산, unittest는 테스트 실행이다.
+# 표준 라이브러리: json·tempfile·Path는 임시 질의·청크 파일, math는 nDCG 기대값 계산, unittest는 테스트 실행,
+# mock.patch는 리랭커 모델 대신 가짜 점수기를 넣는다.
 import json
 import math
 from pathlib import Path
 import tempfile
 import unittest
+from unittest import mock
 
 # NumPy: 정규화 입력 배열.
 import numpy as np
 
 # 내부 모듈: 임베딩 정규화, 인덱싱 ID 규칙, 검색 집계·결합, 평가 지표.
 from embedding.encoders import normalize_rows
-from evaluation.retrieval import failure_stage, mrr_at, ndcg_at, recall_at
+from evaluation.retrieval import failure_stage, final_pipeline, mrr_at, ndcg_at, recall_at
 from indexing.store import point_id, record_id
-from retrieval.fusion import pages_by_max, reciprocal_rank_fusion
-from retrieval.run import DOCUMENT_FIELD, document_filter, load_queries
+from retrieval.fusion import TIED_SCORE, distribution_normalize, fuse, minmax, pages_by_max
+from retrieval.run import (DOCUMENT_FIELD, check_fusion_variants, check_rerank, document_filter, load_queries,
+                           page_texts, rerank_variants)
 
 
 class EmbeddingAndIndexTest(unittest.TestCase):
@@ -59,16 +62,153 @@ class QueryScopeTest(unittest.TestCase):
         self.assertEqual((condition.key, condition.match.value), (DOCUMENT_FIELD, "doc-a"))
 
 
+def pages(*items):
+    return [{"page_id": p, "score": score} for p, score in items]
+
+
+RRF = {"name": "rrf", "method": "rrf", "k": 60, "weights": None}
+COMBSUM = {"name": "sum", "method": "combsum", "normalization": "minmax", "weights": None}
+COMBMNZ = {"name": "mnz", "method": "combmnz", "normalization": "minmax", "weights": None}
+DBSF = {"name": "dbsf", "method": "dbsf", "sigmas": 3, "weights": None}
+
+
 class FusionTest(unittest.TestCase):
     def test_pages_by_max_keeps_best_chunk_per_page(self):
-        pages = pages_by_max([("p1", 0.2, "a"), ("p2", 0.5, "b"), ("p1", 0.7, "c")])
-        self.assertEqual([(p["page_id"], p["best_record_id"]) for p in pages], [("p1", "c"), ("p2", "b")])
+        result = pages_by_max([("p1", 0.2, "a"), ("p2", 0.5, "b"), ("p1", 0.7, "c")])
+        self.assertEqual([(p["page_id"], p["best_record_id"]) for p in result], [("p1", "c"), ("p2", "b")])
 
     def test_rrf_rewards_agreement_and_counts_single_channel(self):
-        fused = dict(reciprocal_rank_fusion([["a", "b"], ["b", "c"]], k=60))
+        fused = dict(fuse([pages(("a", 0.9), ("b", 0.8)), pages(("b", 0.3), ("c", 0.2))], RRF, ["x", "y"]))
         self.assertAlmostEqual(fused["b"], 1 / 62 + 1 / 61)
         self.assertAlmostEqual(fused["c"], 1 / 62)
         self.assertGreater(fused["b"], fused["a"])
+
+    def test_minmax_and_tie(self):
+        self.assertEqual(minmax([3.0, 2.0, 1.0]), [1.0, 0.5, 0.0])
+        # 후보 하나·같은 점수는 순서 정보가 없어 모두 같은 값이다.
+        self.assertEqual(minmax([0.4]), [TIED_SCORE])
+        self.assertEqual(minmax([0.4, 0.4]), [TIED_SCORE, TIED_SCORE])
+        # 한 채널이 이 질의에 후보를 하나도 내지 못해도 결합은 멈추지 않는다.
+        self.assertEqual(minmax([]), [])
+        self.assertEqual(dict(fuse([pages(("a", 0.9)), []], COMBSUM, ["x", "y"])), {"a": TIED_SCORE})
+
+    def test_combsum_uses_normalized_scores_not_raw_scale(self):
+        # 채널 y의 원점수가 훨씬 커도 정규화 뒤에는 같은 범위라, 채널 x의 1위 a가 채널 y의 2위 b와 비교된다.
+        channels = [pages(("a", 0.9), ("b", 0.1)), pages(("c", 90.0), ("b", 50.0), ("a", 10.0))]
+        fused = dict(fuse(channels, COMBSUM, ["x", "y"]))
+        self.assertAlmostEqual(fused["a"], 1.0 + 0.0)
+        self.assertAlmostEqual(fused["b"], 0.0 + 0.5)
+        self.assertAlmostEqual(fused["c"], 1.0)
+
+    def test_combmnz_multiplies_by_channels_that_found_page(self):
+        channels = [pages(("a", 0.9), ("b", 0.5), ("d", 0.1)), pages(("b", 0.8), ("c", 0.2))]
+        summed, mnz = dict(fuse(channels, COMBSUM, ["x", "y"])), dict(fuse(channels, COMBMNZ, ["x", "y"]))
+        self.assertAlmostEqual(mnz["b"], summed["b"] * 2)
+        self.assertAlmostEqual(mnz["a"], summed["a"])
+        # 채널의 마지막 페이지는 정규화 점수가 0이라 찾은 채널 수에 들어가지 않는다.
+        self.assertEqual(mnz["d"], 0.0)
+
+    def test_dbsf_clips_outside_sigma_range_and_ties(self):
+        values = distribution_normalize([10.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], sigmas=1)
+        self.assertEqual(values[0], 1.0)
+        self.assertTrue(all(0.0 <= v <= 1.0 for v in values))
+        self.assertEqual(distribution_normalize([0.3], sigmas=3), [TIED_SCORE])
+
+    def test_weights_scale_one_channel(self):
+        weighted = RRF | {"weights": {"y": 2.0}}
+        fused = dict(fuse([pages(("a", 0.9)), pages(("b", 0.9))], weighted, ["x", "y"]))
+        self.assertAlmostEqual(fused["b"], 2 * fused["a"])
+
+
+MODEL = {"repo_id": "r", "revision": "v", "device": "cpu", "dtype": "float32", "cpu_threads": 1, "instruction": "i"}
+
+
+def rerank_config(variants, page_text=None, page_image_run="run"):
+    return {"enabled": True, "page_image_run": page_image_run, "page_text": page_text, "models": {"m": MODEL},
+            "variants": variants}
+
+
+def variant(name, input_="image", fusion="rrf", k_rerank=2):
+    return {"name": name, "model": "m", "input": input_, "fusion": fusion, "k_rerank": k_rerank}
+
+
+class ConfigTest(unittest.TestCase):
+    def test_fusion_variants_require_method_fields_and_known_collections(self):
+        self.assertEqual(check_fusion_variants([RRF, COMBSUM, COMBMNZ, DBSF], ["x"]), ["rrf", "sum", "mnz", "dbsf"])
+        for broken in ([RRF, RRF], [RRF | {"normalization": "minmax"}], [COMBSUM | {"normalization": "zscore"}],
+                       [RRF | {"weights": {"z": 1.0}}], [RRF | {"weights": {"x": 0}}], [DBSF | {"sigmas": 0}],
+                       [RRF | {"weights": {"x": float("inf")}}], [DBSF | {"sigmas": float("nan")}]):
+            with self.assertRaises(ValueError):
+                check_fusion_variants(broken, ["x"])
+
+    def test_rerank_checks_references_and_inputs(self):
+        check_rerank(rerank_config([variant("img")]), ["rrf"])
+        check_rerank({"enabled": False, "page_image_run": None, "page_text": None, "models": {}, "variants": []}, ["rrf"])
+        text = {"chunking_run": "c", "max_chars": 10}
+        check_rerank(rerank_config([variant("t", "text")], page_text=text, page_image_run=None), ["rrf"])
+        for broken in (rerank_config([variant("t", "text")]),                       # 글 입력인데 page_text 없음
+                       rerank_config([variant("i")], page_image_run=None),            # 이미지 입력인데 이미지 실행 없음
+                       rerank_config([variant("i", fusion="none")]),                  # 없는 결합 설정
+                       rerank_config([variant("i", input_="audio")]),
+                       rerank_config([variant("i"), variant("i")]),
+                       {"enabled": False, "page_image_run": None, "page_text": "c", "models": {}, "variants": []}):
+            with self.assertRaises(ValueError):
+                check_rerank(broken, ["rrf"])
+
+
+class PageTextTest(unittest.TestCase):
+    def test_page_texts_join_in_chunk_order_and_record_truncation(self):
+        folder = tempfile.TemporaryDirectory()
+        self.addCleanup(folder.cleanup)
+        run = Path(folder.name)
+        rows = [{"page_id": "p1", "text": "first"}, {"page_id": "p2", "text": "x" * 20}, {"page_id": "p1", "text": "second"}]
+        (run / "chunks.jsonl").write_text("".join(json.dumps(r) + "\n" for r in rows), encoding="utf-8")
+        texts, record = page_texts(run, max_chars=15)
+        self.assertEqual(texts["p1"], "first\n\nsecond")
+        self.assertEqual(texts["p2"], "x" * 15)
+        self.assertEqual(record["truncated_pages"], [{"page_id": "p2", "characters": 20}])
+
+
+class FakeReranker:
+    """질문과 문서 글자 길이로 점수를 내는 가짜 리랭커. 호출한 쌍 수를 센다."""
+    calls = 0
+
+    def __init__(self, settings):
+        pass
+
+    def score(self, question, documents):
+        FakeReranker.calls += len(documents)
+        return [float(len(str(d))) for d in documents]
+
+    def record(self):
+        return {"pairs": FakeReranker.calls}
+
+
+class RerankVariantTest(unittest.TestCase):
+    def test_variants_share_scores_and_keep_tail_in_fused_order(self):
+        FakeReranker.calls = 0
+        queries = [{"query_id": "q1", "question": "?"}]
+        fused = {"rrf": [[("a", 0.3), ("bbb", 0.2), ("cc", 0.1)]]}
+        config = {"rerank": rerank_config([variant("k2", k_rerank=2), variant("k3", k_rerank=3)])}
+        with mock.patch("retrieval.run.QwenVLReranker", FakeReranker):
+            results, record = rerank_variants(config, queries, fused, lambda kind, page: page)
+        self.assertEqual([p["page_id"] for p in results["k2"][0]], ["bbb", "a", "cc"])
+        self.assertIsNone(results["k2"][0][2]["rerank_score"])
+        self.assertEqual([p["page_id"] for p in results["k3"][0]], ["bbb", "cc", "a"])
+        # k2의 두 쌍은 k3에서 다시 계산하지 않는다.
+        self.assertEqual((FakeReranker.calls, record["pairs_scored"]), (3, 3))
+
+    def test_unscorable_pages_follow_scored_pages_in_fused_order(self):
+        FakeReranker.calls = 0
+        queries = [{"query_id": "q1", "question": "?"}]
+        fused = {"rrf": [[("a", 0.3), ("bbb", 0.2), ("cc", 0.1)]]}
+        config = {"rerank": rerank_config([variant("t", input_="text", k_rerank=3)], page_text={})}
+        documents = lambda kind, page: None if page == "a" else page
+        with mock.patch("retrieval.run.QwenVLReranker", FakeReranker):
+            results, record = rerank_variants(config, queries, fused, documents)
+        self.assertEqual([(p["page_id"], p["rerank_score"]) for p in results["t"][0]],
+                         [("bbb", 3.0), ("cc", 2.0), ("a", None)])
+        self.assertEqual((record["pairs_scored"], record["pairs_unscorable"]), (2, 1))
 
 
 class MetricTest(unittest.TestCase):
@@ -84,12 +224,19 @@ class MetricTest(unittest.TestCase):
         self.assertAlmostEqual(ndcg_at(["a", "b", "c"], {"a", "b", "c"}, 2), 1.0)
 
     def test_failure_stage(self):
-        row = {"fused": [{"page_id": p} for p in ["a", "b", "c", "d"]],
-               "reranked": [{"page_id": p} for p in ["b", "a", "c", "d"]]}
-        self.assertEqual(failure_stage(row, {"z"}, 2, 1)[0], "not_in_candidates")
-        self.assertEqual(failure_stage(row, {"b"}, 2, 1)[0], "hit")
-        self.assertEqual(failure_stage(row, {"a"}, 2, 1)[0], "ranked_below_final")
-        self.assertEqual(failure_stage(row, {"d"}, 2, 1)[0], "outside_rerank")
+        row = {"channels": {"x": [{"page_id": p} for p in ["a", "b", "c", "d"]]},
+               "fused": {"rrf": [{"page_id": p} for p in ["a", "b", "c", "d"]]},
+               "reranked": {"img": [{"page_id": p} for p in ["b", "a", "c", "d"]]}}
+        config = {"fusion": {"variants": [RRF]}, "rerank": {"variants": [variant("img")]}}
+        pipeline = final_pipeline(config, "rerank:img")
+        self.assertEqual(failure_stage(row, {"z"}, pipeline, 1)[0], "not_in_candidates")
+        self.assertEqual(failure_stage(row, {"b"}, pipeline, 1)[0], "hit")
+        self.assertEqual(failure_stage(row, {"a"}, pipeline, 1)[0], "ranked_below_final")
+        self.assertEqual(failure_stage(row, {"d"}, pipeline, 1)[0], "outside_rerank")
+        # 결합만 최종으로 보면 리랭킹 창이 없어 outside_rerank가 나오지 않는다.
+        self.assertEqual(failure_stage(row, {"d"}, final_pipeline(config, "fused:rrf"), 1)[0], "ranked_below_final")
+        with self.assertRaises(ValueError):
+            final_pipeline(config, "rerank:none")
 
 
 if __name__ == "__main__":
