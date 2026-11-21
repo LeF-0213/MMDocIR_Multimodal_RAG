@@ -186,6 +186,8 @@ PP-StructureV3 비교 경로를 다시 복구했다. 이전 27페이지 실패 �
 │  │  ├─ PARSING_VALIDATION_PLAN.md # 파싱 품질 검증 구현 계획
 │  │  ├─ PARSING_REMAINING_ISSUES_PLAN.md # 남은 파싱 이슈의 원인·수정 계획(2026-11-21)
 │  │  ├─ MAIN_PARSER_DECISION.md # 주 파서를 Structure로 바꾼 경위·근거·재검토 조건(2026-11-21)
+│  │  ├─ PARSING_SIGNAL_FOLLOWUP_PLAN.md # 남은 신호 원인과 수정 계획(2026-11-21, 적용)
+│  │  ├─ PARSING_PARTIAL_ISSUES_PLAN.md # 부분 해결·한계 파싱 이슈의 원인과 해결 방안(2026-11-21, 미적용)
 │  │  ├─ EXPERIMENT_COMPARISON_PLAN.md # 공통 실행 기록·단계별 전후 비교 설계
 │  │  ├─ EXPERIMENT_COMPARISON_USAGE.md # 현재 기록·비교·평가 사용법과 한계
 │  │  └─ RAG_LEARNING_PLAN.md # 기본 학습 커리큘럼
@@ -692,6 +694,8 @@ python3 -I tools/diagram_check.py --config .github/docs-check.json
 | [PARSING_VALIDATION_PLAN.md](docs/planning/PARSING_VALIDATION_PLAN.md) | 공통 품질 검증 단계의 입력·출력, 규칙·원본 대조·재인식, 지표·완료 기준 |
 | [PARSING_REMAINING_ISSUES_PLAN.md](docs/planning/PARSING_REMAINING_ISSUES_PLAN.md) | 해결 상태가 아닌 파싱 이슈 10개의 남은 원인, 텍스트층 표 대조·XY-cut·문자 OCR·구조 분할 수정안, 버린 대안, 검증 방법 |
 | [MAIN_PARSER_DECISION.md](docs/planning/MAIN_PARSER_DECISION.md) | 주 파서를 VL에서 Structure로 바꾼 경위, 27쪽 근거(시간·메모리·고칠 수 없는 실수), 검토한 하이브리드 선택지, 다시 검토할 조건 |
+| [PARSING_SIGNAL_FOLLOWUP_PLAN.md](docs/planning/PARSING_SIGNAL_FOLLOWUP_PLAN.md) | 규칙 0.5.0 뒤 남은 신호의 원인, 반복 목차 탭 제외·깨진 각주 교체·span 단위 칸 규칙·거짓 신호 수정(적용) |
+| [PARSING_PARTIAL_ISSUES_PLAN.md](docs/planning/PARSING_PARTIAL_ISSUES_PLAN.md) | 부분 해결·한계 이슈(P-23 표 칸, P-02, P-24, 스캔 페이지 OCR, P-09)의 원인과 해결 방안: 공백·선 기준 표 후보와 칸 글자 교정, 벡터 그래픽으로 표 상자 나누기, 아이콘 OCR 글자 거르기, 스캔 페이지 렌더링 해상도. 미적용 |
 | [파싱 README](docs/parsing/README.md) | 파서·옵션·DPI·재인식 등 설계 결정과 이유, 페이지 JSON을 읽는 코드, 현재 상태 |
 | [파싱 기록](docs/parsing/log/README.md) | 실행 묶음(첫 실행, 병합 해제 재파싱, 원인 조사, 이슈 수정 재파싱)·모델(VL, Structure)별 기록, 타임라인, 이슈 목록(모듈 > 유형 > 케이스, 상태·해결 방법). 영역 병합, 생성 한도 반복과 재인식, 색 순서, Structure 표·차트 문제 |
 | [청킹 README](docs/chunking/README.md) | 구조 기반 청킹의 결정·데이터 흐름·강제 분할·설정·출력 형식·한계 |
