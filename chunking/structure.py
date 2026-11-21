@@ -218,7 +218,8 @@ class PageChunker:
                 continue
             override = self.overrides.get(data["element_id"])
             if override and "exclude" in override:
-                # 생성 한도에서 잘린 반복 출력을 복구하지 못한 블록이다. 지우지 않고 사유·출처를 남긴다.
+                # 생성 한도에서 잘린 반복 출력을 복구하지 못한 블록, 여러 페이지 여백에 반복되는 블록(repeated_margin)이다.
+                # 지우지 않고 사유·출처를 남긴다.
                 self.exclude(data, override["exclude"], override["source"])
                 continue
             raw = override["content"] if override else data["content"]
@@ -236,7 +237,8 @@ class PageChunker:
         item = {"element_id": data["element_id"], "label": data["label"], "reason": reason,
                 "characters": len(data.get("content") or "")}
         if source is not None:
-            item["rerecognition"] = source
+            # 재인식이 뺀 블록은 예전 형식대로 rerecognition에, 그 밖의 단계(반복 여백 등)는 source에 출처를 남긴다.
+            item["rerecognition" if source.get("stage") == "rerecognition" else "source"] = source
         self.excluded.append(item)
 
     # 2. 캡션 연결 ---------------------------------------------------------------

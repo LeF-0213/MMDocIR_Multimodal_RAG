@@ -47,23 +47,57 @@ def text_lines(record: dict) -> list[dict]:
     return lines
 
 
-def text_words(record: dict) -> list[dict]:
-    """텍스트층의 단어 목록이다. span을 공백으로 나누고 좌표는 글자 수 비례로 어림한다. 반환: [{"text", "bbox"}]."""
+def text_words(record: dict, join_gap_em: float) -> list[dict]:
+    """텍스트층의 단어 목록이다. 반환: [{"text", "bbox", "span", "last_span", "size"}].
+
+    줄 안 span을 차례로 이어 글자마다 x 범위를 어림하고(span 폭을 글자 수로 나눔) 공백에서 단어를 나눈다.
+    - 앞 span 끝과 뒤 span 시작에 공백이 없고 둘 사이 간격이 글꼴 크기의 join_gap_em배 이하면 한 단어로 잇는다.
+      작은 대문자처럼 글꼴이 바뀌는 단어(RAG p6 `S`+`UMMARY`)가 한 span씩 나뉘어 있기 때문이다. 간격이 더 넓으면 다른 단어로 본다.
+    - span·last_span은 단어의 첫 글자·끝 글자가 든 span 번호(페이지 안에서 고유)다. 칸 나누기가 같은 span 안에서는 나누지 않는 데 쓴다.
+    - size는 단어 글자들의 span 글꼴 크기 최댓값(PDF point)이다. 크기가 없는 span만 있으면 None이다.
+    """
     words = []
+    span_id = 0
     for block in (record.get("native") or {}).get("raw", {}).get("blocks", []):
         if block.get("type") != 0:
             continue
         for line in block.get("lines", []):
+            # 글자 목록: (글자, x0, x1, y0, y1, span 번호, 글꼴 크기). 이어지지 않는 span 사이에는 공백 글자를 끼운다.
+            chars = []
+            previous = None
             for span in line.get("spans", []):
                 text = span.get("text", "")
                 x0, y0, x1, y1 = span["bbox"]
+                span_id += 1
                 if not text or x1 <= x0:
                     continue
+                size = span.get("size")
+                if previous is not None and not previous["text"][-1].isspace() and not text[0].isspace():
+                    gap = x0 - previous["bbox"][2]
+                    sizes = [v for v in (size, previous.get("size")) if v is not None]
+                    # 글꼴 크기를 모르면 잇지 않는다(간격의 기준이 없다).
+                    if not sizes or gap > join_gap_em * max(sizes):
+                        chars.append((" ", x0, x0, y0, y1, span_id, size))
                 step = (x1 - x0) / len(text)
-                for match in re.finditer(r"\S+", text):
-                    words.append({"text": match.group(),
-                                  "bbox": [x0 + step * match.start(), y0, x0 + step * match.end(), y1]})
+                chars += [(ch, x0 + step * i, x0 + step * (i + 1), y0, y1, span_id, size) for i, ch in enumerate(text)]
+                previous = span
+            word = []
+            for item in chars + [(" ", 0, 0, 0, 0, None, None)]:
+                if not item[0].isspace():
+                    word.append(item)
+                    continue
+                if word:
+                    sizes = [c[6] for c in word if c[6] is not None]
+                    words.append({"text": "".join(c[0] for c in word),
+                                  "bbox": [word[0][1], min(c[3] for c in word), word[-1][2], max(c[4] for c in word)],
+                                  "span": word[0][5], "last_span": word[-1][5], "size": max(sizes) if sizes else None})
+                    word = []
     return words
+
+
+def same_span(left: dict, right: dict) -> bool:
+    """두 이웃 단어가 한 span 안에 있는지 본다. span 번호가 없는 단어(손으로 만든 입력)는 같은 span으로 보지 않는다."""
+    return left.get("last_span") is not None and left.get("last_span") == right.get("span")
 
 
 def area(box) -> float:
@@ -119,9 +153,13 @@ def group_rows(words: list[dict], y_tolerance: float) -> list[list[dict]]:
 
 
 def row_cells(row: list[dict], cell_gap: float) -> int:
-    """한 줄의 단어를 가로 간격이 cell_gap 미만이면 같은 칸으로 묶어 칸 수를 센다."""
+    """한 줄의 단어를 가로 간격이 cell_gap 미만이면 같은 칸으로 묶어 칸 수를 센다.
+
+    같은 span 안의 이웃 단어는 간격과 관계없이 같은 칸이다. 단어 좌표는 글자 수 비례 어림이라 공백 두 칸이 칸 간격만큼 벌어져 보일 수 있다
+    (UHD p8 `Open OSD Menu`, 3M p15 `Year ended  December 31,`).
+    """
     cells = 1 if row else 0
     for left, right in zip(row, row[1:]):
-        if right["bbox"][0] - left["bbox"][2] >= cell_gap:
+        if right["bbox"][0] - left["bbox"][2] >= cell_gap and not same_span(left, right):
             cells += 1
     return cells

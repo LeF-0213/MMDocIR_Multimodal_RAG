@@ -32,7 +32,10 @@ from . import table_text_layer, text_layer
 #        그림 속 빠진 텍스트층 줄(visual_text_layer_missing_lines), 표 행 정렬(table_row_misalignment) 추가.
 #        표 열 수 대조는 텍스트층 격자의 열 띠 수로 센다(떨어진 통화 기호를 열로 세던 거짓 양성).
 #        근거: docs/planning/PARSING_REMAINING_ISSUES_PLAN.md 2.1·2.5·2.8절
-RULE_VERSION = "0.5.0"
+# 0.6.0: 텍스트층 단어를 공백 없이 붙은 span끼리 잇고(작은 대문자), 같은 span 안은 칸을 나누지 않는다. 표 열 수는 격자가 깨끗할 때만 격자로 센다.
+#        그림 단어 재현율도 글꼴 하한 미만 글자를 뺀다. 글 블록의 텍스트층 단어 재현율 신호(text_block_text_layer_recall) 추가.
+#        근거: docs/planning/PARSING_SIGNAL_FOLLOWUP_PLAN.md 2.2·3.1~3.4절
+RULE_VERSION = "0.6.0"
 # 아래 수치는 개발용 초기값이며 환각 확정 기준이 아니다. 신호는 원본과 대조할 후보를 고를 뿐이다.
 # 반복·길이 수치를 처음 정한 이유는 커밋·문서 어디에도 기록되지 않았다. 그래서 값마다 단위·역할과
 # 저장된 실행에서 잰 분포만 적는다. 측정은 tools/limits_distribution.py로 2026-11-12에 했고, 대상은
@@ -108,6 +111,16 @@ LIMIT_KEYS = (
     # 긴 등차 숫자열(P-04): 출력의 숫자를 나온 순서대로 읽어 같은 차로 이어지는 길이. 숫자만 있는 줄이나 표 칸 안 소수처럼
     # 기존 연속 번호 검사(줄 머리 "N |"·"N.")가 못 보는 숫자 이어 세기를 잡는다. 슬라이드 p6 재인식 출력(58.5…131.5, 74개)이 대상이다.
     "arithmetic_run_length",
+
+    # 아래는 0.6.0에서 더한 값이다. 근거는 docs/planning/PARSING_SIGNAL_FOLLOWUP_PLAN.md이고 개발 표본(선정 27페이지)에서 정했다.
+    # 단위: 글꼴 크기 대비 비율(em). 같은 줄에서 공백 없이 맞붙은 span 사이 간격이 이 이하면 한 단어로 잇는다.
+    # 측정: 맞붙은 span 235쌍의 간격은 중앙값 0.0em, 90% 0.05em, 99% 0.31em. 단어 사이 공백(약 0.25em)보다 충분히 작게 잡았다.
+    "span_join_max_gap_em",
+    # 글 블록 텍스트층 재현율 신호(P-23)를 볼 최소 텍스트층 단어 수다. 짧은 블록은 단어 하나 차이로 비율이 크게 흔들린다.
+    "text_block_min_tokens",
+    # 단위: 글 블록 안 텍스트층 단어 중 출력에도 있는 비율. 이 미만이면 OCR이 글을 깨뜨린 후보로 본다.
+    # 측정: Structure 글 블록 248개 중 최솟값 0.0(Toyota p34 각주 `No une t.`), 하위 2% 0.6, 중앙값 1.0. 0.5~0.8은 숫자·단어가 붙은 출력이 대부분이다.
+    "text_block_text_layer_recall",
 )
 
 # 기준값 설정 파일과 그 스키마다. 저장소 루트의 configs/ 아래에 있고, 값을 바꿀 때는 이 파일만 고친다.
@@ -155,6 +168,10 @@ CONTENT_RULES = frozenset({"dominant_token", "repeated_trigrams", "long_number_s
                            "long_arithmetic_run", "cjk_in_latin_block"})
 # 텍스트층과 대조하는 블록 라벨 묶음이다. 그림 단어 재현율은 글자가 그림 안에 있는 라벨만 본다.
 VISUAL_LABELS = frozenset({"image", "chart"})
+# 글 블록 텍스트층 재현율(0.6.0)을 보는 라벨이다. 두 파서 실행에서 나온 레이아웃 라벨 중 내용이 평문인 것이고,
+# 수식(LaTeX)·표(HTML)·그림, 청크에서 빼는 머리말·꼬리말·쪽 번호는 뺀다. 모델 라벨 이름의 정의라 설정값이 아니다.
+TEXT_BLOCK_LABELS = frozenset({"text", "paragraph_title", "doc_title", "figure_title", "footnote", "vision_footnote",
+                               "aside_text", "vertical_text"})
 
 
 class TableGrid(HTMLParser):
@@ -467,7 +484,7 @@ def text_layer_findings(record, blocks, table_columns):
     found = []
     boxes = [(b["element_id"], b["bbox_pdf_points"]) for b in blocks
              if isinstance(b.get("bbox_pdf_points"), list) and len(b["bbox_pdf_points"]) == 4]
-    words = text_layer.text_words(record)
+    words = text_layer.text_words(record, LIMITS["span_join_max_gap_em"])
 
     # 잘린 단어(P-06): 단어가 어느 블록에도 충분히 들지 않고 어떤 블록에는 일부만 걸쳤다.
     # 0.5.0: 그 단어의 토큰이 모두 블록 내용에 있으면 모델이 단어를 읽은 것이라 뺀다. 위치만 보면 재인식으로 단어를
@@ -515,7 +532,8 @@ def text_layer_findings(record, blocks, table_columns):
             # 0.5.0: 텍스트층 격자가 있으면 그 열 띠 수(통화 기호를 값 칸에 붙여 센 수)와 비교하고, 출력 열이 많은 경우(빈 열)도
             # 신호로 본다. 격자가 없으면(데이터 값 줄 없음) 0.4.0처럼 한 줄의 가장 많은 칸 수가 출력보다 클 때만 본다.
             if eid in table_columns and inside:
-                if grid is not None:
+                # 0.6.0: 격자가 깨끗할 때만 열 띠 수를 믿는다. 칸마다 여러 줄 글이 든 표는 열 띠가 합쳐진다(Toyota p34 평가표).
+                if grid is not None and table_text_layer.clean_grid(grid):
                     layer_columns = len(grid["bands"])
                     differs = layer_columns != table_columns[eid]
                 else:
@@ -533,7 +551,9 @@ def text_layer_findings(record, blocks, table_columns):
         elif block["label"] in VISUAL_LABELS:
             # 그림 단어 재현율(P-06 NUS): 그림 안 텍스트층 단어 중 출력에도 있는 비율. 같은 단어가 여러 번 나오는 그림
             # (부채꼴마다 Economics)에서 한 번만 옮겨도 다 맞은 것으로 세지 않도록 횟수까지 맞춰 센다(다중집합).
-            layer_tokens = Counter(t for w in inside for t in text_layer.word_tokens(w["text"]))
+            # 0.6.0: 글꼴 하한 미만 단어(다른 페이지 섬네일 글자)는 세지 않는다. 빠진 줄 신호와 같은 하한이다.
+            legible = [w for w in inside if w.get("size") is None or w["size"] >= LIMITS["visual_text_layer_min_font_points"]]
+            layer_tokens = Counter(t for w in legible for t in text_layer.word_tokens(w["text"]))
             if sum(layer_tokens.values()) >= LIMITS["visual_text_layer_min_words"]:
                 output_tokens = Counter(text_layer.word_tokens(content))
                 recall = sum((layer_tokens & output_tokens).values()) / sum(layer_tokens.values())
@@ -543,7 +563,25 @@ def text_layer_findings(record, blocks, table_columns):
             missing = missing_visual_lines(record, box, content)
             if missing:
                 found.append(("visual_text_layer_missing_lines", eid, {"lines": missing}))
+        elif block["label"] in TEXT_BLOCK_LABELS:
+            # 글 블록 텍스트층 재현율(P-23, 0.6.0): OCR이 작은 글씨를 깨뜨린 블록(`No une t.`)을 찾는다.
+            measured = text_block_recall(inside, content)
+            if measured is not None and measured["recall"] < LIMITS["text_block_text_layer_recall"]:
+                found.append(("text_block_text_layer_recall", eid, measured))
     return found
+
+
+def text_block_recall(words, content):
+    """블록 안 텍스트층 단어 중 출력에도 있는 비율이다(다중집합). 단어가 text_block_min_tokens 미만이면 None이다.
+
+    파생 보정(enrich.py의 text_layer_text)도 같은 함수로 교체 대상을 고른다. 반환: {"recall", "text_layer_tokens"}.
+    """
+    layer = Counter(t for w in words for t in text_layer.word_tokens(w["text"]))
+    total = sum(layer.values())
+    if total < LIMITS["text_block_min_tokens"]:
+        return None
+    recall = sum((layer & Counter(text_layer.word_tokens(content))).values()) / total
+    return {"recall": round(recall, 3), "text_layer_tokens": total}
 
 
 def missing_visual_lines(record, box, content):

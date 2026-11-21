@@ -4,7 +4,7 @@
   "base_runs": ["../outputs/rerecognition_vl_20261121T012133440656Z", "../outputs/table_resplit_structure_20261121T012223242334Z"],
   "output_root": "../outputs",
   "rules": ["region_ocr", "dropped_layout", "table_text_layer", "table_unplaced_ocr", "table_pdf_images",
-            "uncovered_text_layer", "visual_text_layer_lines"],
+            "uncovered_text_layer", "visual_text_layer_lines", "text_layer_text"],
   "regroup": {
     "line_overlap_ratio": 0.6,
     "same_line_gap_ratio": 1.5,

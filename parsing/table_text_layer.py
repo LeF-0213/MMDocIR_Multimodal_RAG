@@ -62,7 +62,9 @@ def row_cells(row: list[dict], settings: dict) -> list[dict]:
     """한 줄의 단어를 가로 간격으로 칸으로 나눈다. 통화 기호만 있는 칸은 오른쪽 칸에 붙인다. 반환: [{"text", "x0", "x1"}]."""
     groups: list[list[dict]] = []
     for word in sorted(row, key=lambda w: w["bbox"][0]):
-        if groups and word["bbox"][0] - max(w["bbox"][2] for w in groups[-1]) < settings["cell_gap"]:
+        # 같은 span 안의 이웃 단어는 간격과 관계없이 같은 칸이다(text_layer.row_cells와 같은 규칙).
+        if groups and (word["bbox"][0] - max(w["bbox"][2] for w in groups[-1]) < settings["cell_gap"]
+                       or text_layer.same_span(groups[-1][-1], word)):
             groups[-1].append(word)
         else:
             groups.append([word])

@@ -72,7 +72,7 @@ from common.files import digest, file_hash, read_json, write_json
 from .enrich import regroup
 from .pdf_source import load_selection
 from .result_store import SELECTION_FILE, SOURCE_PDF_FILE, document_id, document_path, page_stem
-from .quality_checks import (LIMITS_RECORD, RULE_VERSION, arithmetic_columns, arithmetic_rows, content_findings, inspect_page,
+from .quality_checks import (LIMITS, LIMITS_RECORD, RULE_VERSION, arithmetic_columns, arithmetic_rows, content_findings, inspect_page,
                              table_output_numbers)
 from . import text_layer
 
@@ -258,7 +258,7 @@ def find_targets(input_run: Path, config: dict, counter: TokenCounter) -> list[d
                         findings.setdefault((finding["element_id"], finding["rule"]), finding["evidence"])
                 except (KeyError, TypeError, ValueError):
                     findings = {}
-            words = text_layer.text_words(record) if text_layer.has_text_layer(record) else []
+            words = text_layer.text_words(record, LIMITS["span_join_max_gap_em"]) if text_layer.has_text_layer(record) else []
             page_rect = (record.get("geometry") or {}).get("cropbox") or [0, 0, math.inf, math.inf]
             parse_dpi = (record.get("render") or {}).get("dpi")
             for block in (record.get("parsing") or {}).get("blocks", []):

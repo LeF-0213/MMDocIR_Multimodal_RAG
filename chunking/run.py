@@ -43,7 +43,8 @@ from parsing.pdf_source import load_selection
 from parsing.quality_checks import LIMITS_RECORD, RULE_VERSION, inspect_page
 from parsing.result_store import document_id, document_path, page_stem
 
-# 내부 청킹 모듈: structure는 페이지별 청크 생성, tokens는 토크나이저 로딩을 맡는다.
+# 내부 청킹 모듈: structure는 페이지별 청크 생성, tokens는 토크나이저 로딩, margins는 여러 페이지 여백에 반복되는 블록 찾기를 맡는다.
+from .margins import repeated_margin_blocks
 from .structure import build_page_chunks, label_roles
 from .tables import HEADER_RULES
 
@@ -54,8 +55,12 @@ CONFIG_SCHEMA = "project.chunking.v1"
 CONFIG_FIELDS = frozenset({"schema_version", "input_runs", "rerecognition_runs", "enrichment_runs", "selection", "output_root",
                            "tokenizer", "max_tokens", "overlap_tokens", "caption_max_gap_points",
                            "table_header_rows_without_th", "table_header_rules", "caption_min_horizontal_overlap",
-                           "title_rules", "kind_markers", "labels", "flag_rules"})
+                           "title_rules", "kind_markers", "labels", "flag_rules", "repeated_margin"})
 TITLE_RULE_FIELDS = frozenset({"stack_unused_same_level", "reanchor", "column_overlap_ratio", "vertical_margin_points"})
+# 반복 여백 제외(margins.py) 설정 필드다. margin_ratio·min_line_share는 0~1 비율, min_pages는 다른 페이지 수다.
+MARGIN_FIELDS = frozenset({"margin_ratio", "min_pages", "min_line_share"})
+# 반복 여백으로 뺀 블록의 제외 사유다(excluded.jsonl의 reason).
+MARGIN_REASON = "repeated_margin"
 # 재인식 결과 폴더의 파일 이름과 상태 값이다(parsing/rerecognize.py의 출력 형식).
 REREC_RUN_FILE, REREC_BLOCKS_FILE = "run.json", "blocks.jsonl"
 # 파생 보정 결과 폴더의 파일 이름이다(parsing/enrich.py의 출력 형식).
@@ -108,6 +113,11 @@ def load_config(path: Path) -> tuple[dict, dict]:
             or type(rules["column_overlap_ratio"]) not in (int, float) or not 0 <= rules["column_overlap_ratio"] <= 1
             or type(rules["vertical_margin_points"]) not in (int, float) or rules["vertical_margin_points"] < 0):
         raise ValueError(f"title_rules 필드와 값을 확인하세요: {sorted(TITLE_RULE_FIELDS)}")
+    margin = config["repeated_margin"]
+    if (not isinstance(margin, dict) or set(margin) != MARGIN_FIELDS
+            or any(type(margin[k]) not in (int, float) or not 0 <= margin[k] <= 1 for k in ("margin_ratio", "min_line_share"))
+            or type(margin["min_pages"]) is not int or margin["min_pages"] < 1):
+        raise ValueError(f"repeated_margin 필드와 값을 확인하세요: {sorted(MARGIN_FIELDS)}")
     if not isinstance(config["input_runs"], list) or not config["input_runs"]:
         raise ValueError("input_runs에는 파싱 실행 폴더가 하나 이상 필요합니다.")
     for key in ("rerecognition_runs", "enrichment_runs"):
@@ -270,7 +280,8 @@ def code_hashes() -> dict:
     """청크 결과에 영향을 주는 코드의 해시다. 청킹 전체와 사용한 파싱 검사·공통 모듈을 포함한다."""
     root = Path(__file__).resolve().parents[1]
     files = sorted(Path(__file__).parent.glob("*.py")) + sorted(Path(common.__file__).parent.glob("*.py"))
-    files += [root / "parsing" / "quality_checks.py", root / "parsing" / "pdf_source.py"]
+    # quality_checks가 쓰는 텍스트층·표 격자 모듈도 신호 결과를 바꾸므로 함께 남긴다(margins.py도 text_layer를 쓴다).
+    files += [root / "parsing" / name for name in ("quality_checks.py", "pdf_source.py", "text_layer.py", "table_text_layer.py")]
     return {path.relative_to(root).as_posix(): file_hash(path) for path in files}
 
 
@@ -282,6 +293,27 @@ def environment() -> dict:
         except PackageNotFoundError:
             packages[name] = None
     return {"python": sys.version, "platform": platform.platform(), "packages": packages}
+
+
+def margin_exclusions(input_run: Path, selection: dict, settings: dict) -> dict:
+    """문서마다 여러 페이지 여백에 반복되는 블록을 찾아 청킹 제외 항목({요소 ID: override})으로 만든다(P-22).
+
+    판정은 margins.repeated_margin_blocks가 한다. 선정 목록의 페이지끼리만 비교하므로 선정 페이지가 적은 문서는 반복을 덜 찾는다.
+    """
+    exclusions = {}
+    for item in selection["documents"]:
+        doc_id = document_id(item["document_name"])
+        paths = [input_run / document_path(doc_id, f"{page_stem(n)}.json") for n in sorted(item["page_numbers"])]
+        records = {path: read_json(path) for path in paths if path.is_file()}
+        found = repeated_margin_blocks(list(records.values()), settings)
+        for path, record in records.items():
+            for block in (record.get("parsing") or {}).get("blocks", []):
+                if block["element_id"] in found:
+                    exclusions[block["element_id"]] = {
+                        "exclude": MARGIN_REASON, "label": block["label"],
+                        "source": {"stage": MARGIN_REASON, **found[block["element_id"]]},
+                        "page_json": path.relative_to(input_run).as_posix(), "page_json_sha256": file_hash(path)}
+    return exclusions
 
 
 def selected_pages(input_run: Path, selection: dict):
@@ -312,6 +344,11 @@ def chunk_run(input_run: Path, config: dict, context: dict, selection: dict, cou
             raise ValueError(f"재인식이 제외한 블록을 파생 보정이 바꿉니다: {element_id}")
         enriched[element_id] = chain_replacement(element_id, overrides[element_id], enriched[element_id])
     overrides = {**overrides, **enriched}
+    # 반복 여백 블록은 청크에서 뺀다. 앞 단계가 내용을 바꾼 블록이어도 빼고, 바꾼 단계를 출처에 남긴다.
+    for element_id, item in margin_exclusions(input_run, selection, config["repeated_margin"]).items():
+        if element_id in overrides:
+            item["source"]["replaced_by"] = overrides[element_id]["source"].get("stage")
+        overrides[element_id] = item
     stamp = datetime.now(timezone.utc).strftime(RUN_TIMESTAMP_FORMAT)
     output = context["paths"]["output_root"] / f"chunking_{parser}_{stamp}"
     output.mkdir(parents=True, exist_ok=False)

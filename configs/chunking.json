@@ -64,6 +64,12 @@
     "table_column_mismatch",
     "table_row_misalignment",
     "visual_text_layer_recall",
-    "visual_text_layer_missing_lines"
-  ]
+    "visual_text_layer_missing_lines",
+    "text_block_text_layer_recall"
+  ],
+  "repeated_margin": {
+    "margin_ratio": 0.05,
+    "min_pages": 2,
+    "min_line_share": 0.5
+  }
 }

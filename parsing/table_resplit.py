@@ -229,7 +229,7 @@ def resplit(input_run: Path, config: dict, context: dict, pipeline) -> dict:
         bands = white_bands(gray, config["white_threshold"], config["min_band_pixels"])
         layer_rows = None
         if text_layer.has_text_layer(record):
-            words = [w for w in text_layer.text_words(record) if text_layer.center_inside(w["bbox"], block["bbox_pdf_points"])]
+            words = [w for w in text_layer.text_words(record, LIMITS["span_join_max_gap_em"]) if text_layer.center_inside(w["bbox"], block["bbox_pdf_points"])]
             layer_rows = len(text_layer.group_rows(words, LIMITS["table_row_y_tolerance"])) if words else None
         tried = []
         for pieces in range(2, config["max_pieces"] + 1):
@@ -293,7 +293,7 @@ def split_structures(pipeline, record: dict, block: dict, crop: np.ndarray, gray
     htmls = [recognize_piece(pipeline, crop[a:d, x:c].copy(), config["table_options"]) for x, a, c, d in pieces]
     words = []
     if text_layer.has_text_layer(record):
-        words = [t for w in text_layer.text_words(record) if text_layer.center_inside(w["bbox"], block["bbox_pdf_points"])
+        words = [t for w in text_layer.text_words(record, LIMITS["span_join_max_gap_em"]) if text_layer.center_inside(w["bbox"], block["bbox_pdf_points"])
                  for t in text_layer.word_tokens(w["text"])]
     original = {"unfilled_slots": unfilled(block["content"]), "word_recall": word_recall(block["content"], words)}
     split = {"unfilled_slots": [unfilled(h) for h in htmls], "word_recall": word_recall(" ".join(htmls), words)}

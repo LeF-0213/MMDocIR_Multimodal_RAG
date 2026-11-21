@@ -23,6 +23,8 @@
   기호 칸(칸 상자 안 텍스트층 한 글자), 빈 머리글 칸(모델 표에 없는 텍스트층 머리글), 빈 아이콘 칸(PDF 이미지)이다.
 - visual_text_layer_lines(P-06, 두 파서): 그림 블록 출력에 없는 텍스트층 줄이 있으면, 그 줄이 든 문단을 그림 바로 뒤
   파생 블록으로 넣는다. 원래 그림 내용은 바꾸지 않는다.
+- text_layer_text(P-23, 두 파서): 평문 블록의 텍스트층 단어 재현율이 기준 미만이면(OCR이 작은 글씨를 깨뜨림) 블록 내용을
+  블록 안 텍스트층 줄을 다시 묶은 글로 바꾼다. 대상 선정은 규칙 검사의 text_block_text_layer_recall 신호와 같은 함수다.
 줄 묶음 순서(P-03): regroup은 다시 묶은 문단을 XY-cut 순서로 놓는다. 나란히 놓인 도식의 글이 위→아래 순서로 섞이지 않게 한다.
 앞 단계 결과(base_runs): 재인식·표 재분할이 바꾼 블록은 바뀐 내용을 기준으로 규칙을 계산하고, 행에 그 기준을 남긴다.
 청킹은 original_content_sha256이 앞 단계 내용의 해시와 같을 때만 이어서 적용한다.
@@ -46,7 +48,8 @@ from time import perf_counter
 import common
 from common.files import digest, file_hash, read_json, write_json
 from .pdf_source import load_selection
-from .quality_checks import LIMITS, LIMITS_RECORD, TableGrid, missing_visual_lines, visual_lines
+from .quality_checks import (LIMITS, LIMITS_RECORD, TEXT_BLOCK_LABELS, TableGrid, missing_visual_lines, text_block_recall,
+                             visual_lines)
 from .result_store import SELECTION_FILE, document_id, document_path, page_stem
 from . import table_text_layer, text_layer
 
@@ -55,7 +58,7 @@ CONFIG_SCHEMA = "project.enrichment.v2"
 CONFIG_FIELDS = frozenset({"schema_version", "input_run", "base_runs", "output_root", "rules", "regroup", "dropped_layout",
                            "uncovered_text_layer", "table_text_layer"})
 RULES = ("region_ocr", "dropped_layout", "table_text_layer", "table_unplaced_ocr", "table_pdf_images",
-         "uncovered_text_layer", "visual_text_layer_lines")
+         "uncovered_text_layer", "visual_text_layer_lines", "text_layer_text")
 REGROUP_FIELDS = frozenset({"line_overlap_ratio", "same_line_gap_ratio", "paragraph_gap_ratio", "xycut_gap_ratio"})
 DROPPED_FIELDS = frozenset({"labels", "min_score", "match_iou"})
 UNCOVERED_FIELDS = frozenset({"min_lines"})
@@ -285,7 +288,7 @@ def page_rows(record: dict, page_json: str, page_hash: str, config: dict, base: 
     rules = set(config["rules"])
     structure = parsing.get("source") == STRUCTURE_SOURCE
     has_layer = text_layer.has_text_layer(record)
-    words = text_layer.text_words(record) if has_layer else []
+    words = text_layer.text_words(record, LIMITS["span_join_max_gap_em"]) if has_layer else []
     images = (record.get("images") or {}).get("items") or []
     common_fields = {"page_id": record["page_id"], "page_json": page_json, "page_json_sha256": page_hash,
                      "id_origin": "project_generated"}
@@ -414,6 +417,22 @@ def page_rows(record: dict, page_json: str, page_hash: str, config: dict, base: 
                                        "content": group["text"], "bbox_image_pixels": None,
                                        "bbox_pdf_points": group["box"], "content_origin": "pdf_text_layer_uncovered"},
                              "evidence": {"page_uncovered_lines": len(uncovered)}})
+
+    if "text_layer_text" in rules and has_layer:
+        for block in blocks:
+            box = block.get("bbox_pdf_points")
+            if block["label"] not in TEXT_BLOCK_LABELS or not box or block["element_id"] in replaced:
+                continue
+            inside = [w for w in words if text_layer.center_inside(w["bbox"], box)]
+            measured = text_block_recall(inside, current[block["element_id"]])
+            if measured is None or measured["recall"] >= LIMITS["text_block_text_layer_recall"]:
+                continue
+            # 텍스트층 줄을 같은 규칙으로 다시 묶는다. 줄 높이 기준이라 단위(PDF point)와 무관하다.
+            layer_lines = [{"text": l["text"], "box": l["bbox"]} for l in text_layer.text_lines(record)
+                           if text_layer.center_inside(l["bbox"], box)]
+            groups = regroup(layer_lines, config["regroup"])
+            replace(block, "text_layer_text", "\n".join(g["text"] for g in groups), "pdf_text_layer_text",
+                    {**measured, "lines": len(layer_lines)})
 
     if "visual_text_layer_lines" in rules and has_layer:
         for block in blocks:

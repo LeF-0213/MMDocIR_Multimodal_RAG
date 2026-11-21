@@ -237,7 +237,9 @@ class RunTests(unittest.TestCase):
                   "selection": "selection.json",
                   "output_root": "out", "tokenizer": {"repo_id": "synthetic", "revision": "synthetic",
                   "tokenizer_file": "tokenizer.json", "model_config_file": "config.json", "add_special_tokens": True},
-                  "flag_rules": ["dominant_token"], **copy.deepcopy(settings())}
+                  "flag_rules": ["dominant_token"],
+                  "repeated_margin": {"margin_ratio": 0.05, "min_pages": 2, "min_line_share": 0.5},
+                  **copy.deepcopy(settings())}
         write_json(root / "chunking.json", config)
         return run
 
