@@ -11,7 +11,7 @@
 - 회전이 있는 페이지는 텍스트층 좌표와 블록 좌표의 기준이 같은지 확인하지 않았으므로 호출부가 걸러야 한다.
 """
 
-# 표준 라이브러리: re는 단어·숫자 토큰 분리, unicodedata는 한중일 문자 판별에 쓴다.
+# 표준 라이브러리: re는 단어·숫자 토큰 분리, unicodedata는 한중일 문자 판별과 단어 토큰의 호환 정규화(NFKC)에 쓴다.
 import re
 import unicodedata
 
@@ -30,15 +30,20 @@ def has_text_layer(record: dict) -> bool:
 
 
 def text_lines(record: dict) -> list[dict]:
-    """텍스트층의 줄 목록이다. 빈 줄은 뺀다. 반환: [{"text", "bbox"}]."""
+    """텍스트층의 줄 목록이다. 빈 줄은 뺀다. 반환: [{"text", "bbox", "size"}].
+
+    size는 줄 안 span 글꼴 크기(PyMuPDF span "size", PDF point)의 최댓값이다. 크기가 없는 span만 있으면 None이다.
+    """
     lines = []
     for block in (record.get("native") or {}).get("raw", {}).get("blocks", []):
         if block.get("type") != 0:
             continue
         for line in block.get("lines", []):
-            text = "".join(span.get("text", "") for span in line.get("spans", []))
+            spans = line.get("spans", [])
+            text = "".join(span.get("text", "") for span in spans)
+            sizes = [span["size"] for span in spans if "size" in span]
             if text.strip():
-                lines.append({"text": text, "bbox": list(line["bbox"])})
+                lines.append({"text": text, "bbox": list(line["bbox"]), "size": max(sizes) if sizes else None})
     return lines
 
 
@@ -88,7 +93,11 @@ def numbers(text: str) -> list[str]:
 
 
 def word_tokens(text: str) -> list[str]:
-    return [w.casefold() for w in WORD.findall(text)]
+    """단어 비교용 토큰이다. 유니코드 호환 정규화(NFKC)로 아래 첨자·합자·전각 글자를 기본 글자로 바꾼 뒤 대소문자를 접는다.
+
+    모델은 CO₂처럼 첨자로 쓰고 텍스트층은 CO2로 쓰는 경우가 있어(Toyota p21), 정규화하지 않으면 같은 단어를 다르게 센다.
+    """
+    return [w.casefold() for w in WORD.findall(unicodedata.normalize("NFKC", text))]
 
 
 def is_cjk(character: str) -> bool:

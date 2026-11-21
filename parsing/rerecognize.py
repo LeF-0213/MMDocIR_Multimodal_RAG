@@ -23,6 +23,12 @@
   인식해 잇는다. 큰 혼합 그림을 한 번에 넣으면 크고 깨끗한 글자만 옮기고 끝냈다. 통과하지 못한 타일(빽빽한 글자에서 반복)은
   max_split_depth까지 4등분해 다시 인식한다. 같은 원인(한 입력에 글자가 너무 많음)을 한 단계 더 작게 나눠 다룬다.
   나눈 조각까지 모두 통과해야 채택한다.
+- arithmetic_sequence_rows(P-15): 값 라벨이 없는 차트에서 VLM이 같은 차로 늘어나는 수치표를 지어낸 블록. 설정한 라벨만 대상이고,
+  문자 OCR로 인쇄된 글자만 다시 읽는다. 등차 수치 신호가 사라져야 해소다.
+- 문자 OCR 시도(P-04·P-15): 시도 목록 항목에 prompt 대신 engine("text_ocr")을 쓰면 VLM 대신 문자 검출·인식 모델
+  (PP-OCRv6, Structure 파서와 같은 모델)로 읽고, 줄을 파생 보정과 같은 regroup(XY-cut 순서)으로 묶는다. 생성 모델이 아니라
+  반복·지어낸 값이 생기지 않는다. 대신 차트 값이 아니라 인쇄된 글자(축·범례·라벨)만 나오므로 accepted_engine으로 남긴다.
+  근거: docs/planning/PARSING_REMAINING_ISSUES_PLAN.md 2.6절(슬라이드 p6·p15 시험).
 채택 판정: 한도 전에 끝나고 반복·길이 신호가 없어야 한다. 그리고 대상 신호마다 "해소(resolved)", "원래 출력보다 나쁘지 않음
 (not_worse)", "나빠짐(worse)"을 매겨, 모두 해소이거나 나쁘지 않고 하나 이상 해소일 때 채택한다. 신호 하나가 원래 출력에서도
 풀리지 않은 채로 남았다고(예: 원래 출력에도 없던 경계 단어) 다른 신호를 해소한 출력을 버리지 않기 위해서다.
@@ -60,22 +66,31 @@ from tokenizers import Tokenizer
 # 내부 모듈: common은 엄격한 JSON 읽기·배타적 저장·해시, pdf_source는 선정 목록 검증, result_store는 실행 폴더 규칙,
 # quality_checks는 원래 출력과 재인식 출력을 같은 반복·길이 규칙으로 판정하고 대상 신호를 만든다,
 # text_layer는 단어 토큰·한중일 문자·사각형 계산을 맡는다.
+# enrich의 regroup은 문자 OCR 줄을 파생 보정과 같은 규칙으로 문단·XY-cut 순서로 묶는다.
 import common
 from common.files import digest, file_hash, read_json, write_json
+from .enrich import regroup
 from .pdf_source import load_selection
 from .result_store import SELECTION_FILE, SOURCE_PDF_FILE, document_id, document_path, page_stem
-from .quality_checks import RULE_VERSION, content_findings, inspect_page, table_output_numbers
+from .quality_checks import (RULE_VERSION, arithmetic_columns, arithmetic_rows, content_findings, inspect_page,
+                             table_output_numbers)
 from . import text_layer
 
 DEFAULT_CONFIG = Path(__file__).resolve().parents[1] / "configs" / "rerecognition.json"
-CONFIG_SCHEMA = "project.rerecognition.v2"
+CONFIG_SCHEMA = "project.rerecognition.v3"
 CONFIG_FIELDS = frozenset({"schema_version", "input_run", "output_root", "model", "generation_limit_tokens",
                            "limit_margin_tokens", "max_new_tokens", "min_pixels", "max_pixels", "channel_order",
                            "targets", "attempts", "prompts", "expand", "raster", "tiles", "unsupported_labels",
-                           "rejection_rules", "table_number_recall"})
+                           "rejection_rules", "table_number_recall", "arithmetic_sequence_rows", "text_ocr"})
 MODEL_FIELDS = frozenset({"model_name", "model_dir", "device"})
-TARGETS = ("generation_limit", "truncated_text_layer_word", "cjk_in_latin_block", "table_number_recall")
+TARGETS = ("generation_limit", "truncated_text_layer_word", "cjk_in_latin_block", "table_number_recall",
+           "arithmetic_sequence_rows")
 TABLE_NUMBER_RECALL_FIELDS = frozenset({"min_recall"})
+ARITHMETIC_FIELDS = frozenset({"labels", "attempts"})
+TEXT_OCR_FIELDS = frozenset({"model_root", "text_detection_model_name", "text_recognition_model_name",
+                             "use_textline_orientation", "textline_orientation_model_name", "cpu_threads", "regroup"})
+# 시도 목록 항목에 쓸 수 있는 VLM 밖 인식기다. text_ocr은 문자 검출·인식 모델이다.
+ENGINES = ("text_ocr",)
 RESOLVED, NOT_WORSE, WORSE = "resolved", "not_worse", "worse"
 EXPAND_FIELDS = frozenset({"margin_points"})
 RASTER_FIELDS = frozenset({"min_ratio", "max_render_dpi", "max_effective_ratio", "min_coverage"})
@@ -115,11 +130,14 @@ def load_config(path: Path) -> tuple[dict, dict]:
     attempts = config["attempts"]
     if not isinstance(attempts, dict) or set(attempts) != {"default", "by_label"}:
         raise ValueError("attempts에는 default 목록과 by_label 객체가 필요합니다.")
-    for plan in [attempts["default"], *attempts["by_label"].values()]:
-        if not isinstance(plan, list) or not plan or any(
-                set(a) != {"prompt", "dpi"} or not isinstance(a["prompt"], str) or type(a["dpi"]) is not int or a["dpi"] < 1
-                for a in plan):
-            raise ValueError("시도 목록의 항목은 prompt 문자열과 1 이상의 정수 dpi여야 합니다.")
+    arithmetic = config["arithmetic_sequence_rows"]
+    if not isinstance(arithmetic, dict) or set(arithmetic) != ARITHMETIC_FIELDS or not isinstance(arithmetic["labels"], list):
+        raise ValueError(f"arithmetic_sequence_rows 필드를 확인하세요: {sorted(ARITHMETIC_FIELDS)}")
+    for plan in [attempts["default"], *attempts["by_label"].values(), arithmetic["attempts"]]:
+        if not isinstance(plan, list) or not plan or any(not valid_step(a) for a in plan):
+            raise ValueError("시도 목록의 항목은 prompt 문자열 또는 engine 이름과 1 이상의 정수 dpi여야 합니다.")
+    if not isinstance(config["text_ocr"], dict) or set(config["text_ocr"]) != TEXT_OCR_FIELDS:
+        raise ValueError(f"text_ocr 필드를 확인하세요: {sorted(TEXT_OCR_FIELDS)}")
     prompts = config["prompts"]
     if (not isinstance(prompts, dict) or set(prompts) != {"default", "by_label"}
             or not isinstance(prompts["default"], str) or not isinstance(prompts["by_label"], dict)):
@@ -139,8 +157,18 @@ def load_config(path: Path) -> tuple[dict, dict]:
     base = path.parent
     paths = {"input_run": (base / config["input_run"]).resolve(),
              "output_root": (base / config["output_root"]).resolve(),
-             "model_dir": Path(config["model"]["model_dir"]).expanduser().resolve()}
+             "model_dir": Path(config["model"]["model_dir"]).expanduser().resolve(),
+             "text_ocr_root": Path(config["text_ocr"]["model_root"]).expanduser().resolve()}
     return config, {"path": str(path), "sha256": file_hash(path), "paths": paths}
+
+
+def valid_step(step) -> bool:
+    """시도 항목 하나: {"prompt", "dpi"}(VLM) 또는 {"engine", "dpi"}(VLM 밖 인식기)."""
+    if not isinstance(step, dict) or type(step.get("dpi")) is not int or step["dpi"] < 1:
+        return False
+    if set(step) == {"prompt", "dpi"}:
+        return isinstance(step["prompt"], str)
+    return set(step) == {"engine", "dpi"} and step["engine"] in ENGINES
 
 
 class TokenCounter:
@@ -267,9 +295,17 @@ def find_targets(input_run: Path, config: dict, counter: TokenCounter) -> list[d
                         notes["text_layer_numbers"] = layer_numbers
                         notes["original_number_recall"] = recall
                         # 잘린 단어 대상이 이미 같은 프롬프트·DPI 시도(넓힌 영역)를 만들었으면 그 시도로 함께 판정한다.
-                        if not any(s["prompt"] == prompt_for(label, config) and s["dpi"] == parse_dpi for s in plan):
+                        if not any(s.get("prompt") == prompt_for(label, config) and s["dpi"] == parse_dpi for s in plan):
                             plan.append({"prompt": prompt_for(label, config), "dpi": parse_dpi, "mode": "block",
                                          "region_points": list(box)})
+                arithmetic = config["arithmetic_sequence_rows"]
+                if ("arithmetic_sequence_rows" in enabled and label in arithmetic["labels"]
+                        and (eid, "arithmetic_sequence_rows") in findings):
+                    rules.append("arithmetic_sequence_rows")
+                    notes["original_arithmetic_rows"] = arithmetic_count(block["content"], label)
+                    for step in arithmetic["attempts"]:
+                        if step not in [{k: s[k] for k in step if k in s} for s in plan]:
+                            plan.append({**step, "mode": "block", "region_points": list(box)})
                 if not rules:
                     continue
                 skip = None
@@ -327,6 +363,34 @@ def load_model(config: dict, model_dir: Path):
                         device=config["model"]["device"])
 
 
+def load_text_ocr(config: dict):
+    """문자 검출·인식 파이프라인(PaddleOCR)을 불러온다. 문자 OCR 시도가 처음 필요할 때만 부른다.
+
+    모델 이름은 Structure 파서(structure_parser.py)와 같은 PP-OCRv6 medium이다. 문서 방향 분류·펴기는 끈다.
+    재인식 영역은 이미 PDF에서 바로 렌더링한 것이라 회전·휨 보정이 필요 없고, 좌표 역변환도 하지 않는다.
+    oneDNN은 Structure 파서와 같은 이유(Windows 실행 오류 기록)로 끈다.
+    """
+    from paddleocr import PaddleOCR
+    settings = config["text_ocr"]
+    return PaddleOCR(text_detection_model_name=settings["text_detection_model_name"],
+                     text_recognition_model_name=settings["text_recognition_model_name"],
+                     textline_orientation_model_name=settings["textline_orientation_model_name"],
+                     use_doc_orientation_classify=False, use_doc_unwarping=False,
+                     use_textline_orientation=settings["use_textline_orientation"], enable_mkldnn=False,
+                     device=config["model"]["device"], cpu_threads=settings["cpu_threads"])
+
+
+def read_text_ocr(ocr, image_rgb: np.ndarray, settings: dict) -> str:
+    """영역 이미지를 문자 OCR로 읽고 줄을 regroup으로 묶어 줄바꿈으로 잇는다.
+
+    PaddleOCR은 numpy 배열을 OpenCV 관례인 BGR로 받으므로 채널을 뒤집어 넣는다.
+    """
+    result = next(iter(ocr.predict(image_rgb[..., ::-1].copy())))
+    lines = [{"text": text, "box": list(map(float, box))}
+             for text, box in zip(result["rec_texts"], result["rec_boxes"]) if text.strip()]
+    return "\n".join(group["text"] for group in regroup(lines, settings["regroup"])) if lines else ""
+
+
 def recognize(model, image_rgb: np.ndarray, prompt: str, config: dict) -> str:
     """영역 이미지를 설정한 채널 순서·픽셀 범위로 모델에 넣고 생성 글자를 받는다.
 
@@ -356,6 +420,11 @@ def cjk_count(text: str) -> int:
     return sum(text_layer.is_cjk(ch) for ch in text)
 
 
+def arithmetic_count(text: str, label: str) -> int:
+    """같은 차로 늘어나는 행·열 수다(규칙 검사의 arithmetic_sequence_rows와 같은 함수)."""
+    return len(arithmetic_rows(text, label)) + len(arithmetic_columns(text, label))
+
+
 def grade(done: bool, value: float, original: float, higher_is_better: bool = True) -> str:
     """대상 신호 하나의 판정. done이면 해소, 아니면 원래 출력과 비교해 나쁘지 않음·나빠짐이다."""
     if done:
@@ -382,6 +451,10 @@ def judge(text: str, label: str, counter: TokenCounter, config: dict, target: di
         recall = number_recall(text, notes["text_layer_numbers"])
         grades["table_number_recall"] = grade(recall >= config["table_number_recall"]["min_recall"], recall,
                                               notes["original_number_recall"])
+    if "arithmetic_sequence_rows" in target["targets"]:
+        count = arithmetic_count(text, label)
+        grades["arithmetic_sequence_rows"] = grade(count == 0, count, notes["original_arithmetic_rows"],
+                                                   higher_is_better=False)
     accepted = (ended and not findings and WORSE not in grades.values() and RESOLVED in grades.values())
     return {"output_tokens": tokens, "ended_before_limit": ended, "findings": findings, "target_grades": grades,
             "accepted": accepted}
@@ -402,7 +475,8 @@ def dedupe_tiles(texts: list[str]) -> str:
 def code_hashes() -> dict:
     root = Path(__file__).resolve().parents[1]
     files = [Path(__file__), Path(__file__).parent / "quality_checks.py", Path(__file__).parent / "pdf_source.py",
-             Path(__file__).parent / "text_layer.py"]
+             Path(__file__).parent / "text_layer.py", Path(__file__).parent / "table_text_layer.py",
+             Path(__file__).parent / "enrich.py"]
     files += sorted(Path(common.__file__).parent.glob("*.py"))
     return {path.relative_to(root).as_posix(): file_hash(path) for path in files}
 
@@ -430,21 +504,27 @@ def write_jsonl(path: Path, rows: list[dict]) -> None:
 
 
 class Runner:
-    """대상 하나의 시도들을 실행하고 기록한다. 모델·측정기·출력 폴더를 묶는다."""
+    """대상 하나의 시도들을 실행하고 기록한다. 모델·측정기·출력 폴더를 묶는다.
 
-    def __init__(self, model, counter, config, output, factor):
+    문자 OCR은 필요한 시도가 있을 때 text_ocr_loader로 한 번만 불러온다.
+    """
+
+    def __init__(self, model, counter, config, output, factor, text_ocr_loader=None):
         self.model, self.counter, self.config, self.output, self.factor = model, counter, config, output, factor
+        self.text_ocr_loader, self.text_ocr = text_ocr_loader, None
 
     def attempt(self, target, pdf_path, step, seen_inputs, suffix):
         """시도 하나. 건너뛸 조건이면 모델을 부르지 않고 사유만 남긴다."""
         image = render_region(pdf_path, target["page_index"], step["region_points"], step["dpi"])
-        size = model_input_size(image.shape[0], image.shape[1], self.factor, self.config)
+        engine = step.get("engine")
+        # 문자 OCR은 VLM의 smart_resize를 거치지 않아 입력 크기·유효 해상도 비교를 하지 않는다.
+        size = None if engine else model_input_size(image.shape[0], image.shape[1], self.factor, self.config)
         region_width = step["region_points"][2] - step["region_points"][0]
         effective_dpi = size[0] / (region_width / POINTS_PER_INCH) if size and region_width > 0 else None
-        record = {"mode": step["mode"], "prompt": step["prompt"], "dpi": step["dpi"],
+        record = {"mode": step["mode"], "prompt": step.get("prompt"), "engine": engine, "dpi": step["dpi"],
                   "region_points": step["region_points"], "input_size": [int(image.shape[1]), int(image.shape[0])],
                   "model_input_size": size, "effective_dpi": effective_dpi, "accepted": False}
-        key = (step["prompt"], step["mode"], tuple(size) if size else None, tuple(step["region_points"]))
+        key = (step.get("prompt") or engine, step["mode"], tuple(size) if size else None, tuple(step["region_points"]))
         source = target["source_raster_dpi"]
         if size is not None and key in seen_inputs:
             return {**record, "skipped": "same_model_input"}, None
@@ -455,8 +535,13 @@ class Runner:
         crop_name = f"{target['element_id'].replace(':', '_')}_{suffix}.png"
         Image.fromarray(image).save(self.output / CROPS_DIRECTORY / crop_name)
         began = perf_counter()
-        text = recognize(self.model, image, step["prompt"], self.config)
-        if target["label"] == TABLE_LABEL and step["prompt"] == prompt_for(TABLE_LABEL, self.config):
+        if engine:
+            if self.text_ocr is None:
+                self.text_ocr = self.text_ocr_loader()
+            text = read_text_ocr(self.text_ocr, image, self.config["text_ocr"])
+        else:
+            text = recognize(self.model, image, step["prompt"], self.config)
+        if target["label"] == TABLE_LABEL and step.get("prompt") == prompt_for(TABLE_LABEL, self.config):
             text = table_html(text)
         verdict = judge(text, target["label"], self.counter, self.config, target)
         print(json.dumps({"element_id": target["element_id"], "suffix": suffix,
@@ -525,7 +610,7 @@ class Runner:
         if chosen is not None:
             record, text = chosen
             row.update(status=ACCEPTED, mode=record["mode"], content=text, content_sha256=digest(text.encode("utf-8")),
-                       accepted_prompt=record.get("prompt"))
+                       accepted_prompt=record.get("prompt"), accepted_engine=record.get("engine"))
         else:
             row["status"] = UNRESOLVED if "generation_limit" in target["targets"] else KEPT
         return row
@@ -545,10 +630,16 @@ def rerecognize(input_run: Path, config: dict, context: dict, counter: TokenCoun
         "input_run": str(input_run), "input_run_json_sha256": file_hash(input_run / RUN_FILE),
         "model": {**config["model"], "resolved_model_dir": str(model_dir), "files": model_files(model_dir),
                   "resize_factor": factor},
+        # 문자 OCR 시도에 쓰는 모델 폴더의 파일 해시다. 실제로 불렀는지는 blocks.jsonl의 시도 기록(engine)으로 본다.
+        "text_ocr": {name: model_files(context["paths"]["text_ocr_root"] / name)
+                     for name in (config["text_ocr"]["text_detection_model_name"],
+                                  config["text_ocr"]["text_recognition_model_name"],
+                                  config["text_ocr"]["textline_orientation_model_name"])
+                     if (context["paths"]["text_ocr_root"] / name).is_dir()},
         "tokenizer": counter.record, "quality_rule_version": RULE_VERSION,
         "code_sha256": code_hashes(), "environment": environment()})
 
-    runner = Runner(model, counter, config, output, factor)
+    runner = Runner(model, counter, config, output, factor, text_ocr_loader=lambda: load_text_ocr(config))
     rows = []
     for target in find_targets(input_run, config, counter):
         if target["skip"] is not None:
@@ -574,7 +665,7 @@ def rerecognize(input_run: Path, config: dict, context: dict, counter: TokenCoun
                "targets": len(rows), **counts, "by_target": by_target,
                "blocks": [{"element_id": r["element_id"], "label": r["label"], "targets": r["targets"],
                            "status": r["status"], "mode": r["mode"], "original_tokens": r["original"]["tokens"],
-                           "attempts": [{k: a.get(k) for k in ("mode", "prompt", "dpi", "output_tokens",
+                           "attempts": [{k: a.get(k) for k in ("mode", "prompt", "engine", "dpi", "output_tokens",
                                                                "ended_before_limit", "findings", "target_grades", "skipped",
                                                                "accepted")}
                                         for a in r["attempts"]]} for r in rows]}
@@ -603,7 +694,8 @@ def main(argv: list[str] | None = None) -> int:
             print(json.dumps({"status": "configuration_valid", "input_run": str(input_run),
                               "targets": [{k: t[k] for k in ("element_id", "label", "targets", "skip")}
                                           | {"original_tokens": t["original"]["tokens"],
-                                             "plan": [(s["prompt"], s["dpi"]) for s in t["plan"]]} for t in targets]},
+                                             "plan": [(s.get("prompt") or s.get("engine"), s["dpi"]) for s in t["plan"]]}
+                                          for t in targets]},
                              ensure_ascii=False, indent=2))
             return 0
         model = load_model(config, context["paths"]["model_dir"])

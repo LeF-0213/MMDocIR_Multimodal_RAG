@@ -1,0 +1,776 @@
+{
+  "code_sha256": {
+    "common/__init__.py": "c2c9f12cc6310f7d84a98fa585b2943a51efed69bb708260526d65f2f413635a",
+    "common/files.py": "298c1f68e948e8ee41f895788014e83dcd1374642132c3e30625992a48a07a99",
+    "common/redaction.py": "b155c293493e1643807eb8aaf696ba89202c431d6a67c09653effccc29831c93",
+    "parsing/enrich.py": "9b7bffa17294a26eed3d3b4283ac2f0249ce1d040bad6ec5ea3e0d43fe9f9b07",
+    "parsing/pdf_source.py": "bf8f763de977872dd5a3b70e5e7b26891a1e1aef8c2d345e65302f14014e55e6",
+    "parsing/quality_checks.py": "27107b4c4fb3049832f493f05807736dc3bb947b7d10743331c881a1d908cfd2",
+    "parsing/rerecognize.py": "42857c9c149e378af58063c232970aaea6866dc990b1aa876b0e1618394ae27e",
+    "parsing/table_text_layer.py": "a1fe54794c5ad86a0ed342caa27e081f3a386f40fb7829b3d21cf00b65a74a57",
+    "parsing/text_layer.py": "02afad3396fbd4e8e9672c88995bd9d4266f7dad17aa92df3367d971de08465a"
+  },
+  "config": {
+    "arithmetic_sequence_rows": {
+      "attempts": [
+        {
+          "dpi": 288,
+          "engine": "text_ocr"
+        }
+      ],
+      "labels": [
+        "chart"
+      ]
+    },
+    "attempts": {
+      "by_label": {
+        "chart": [
+          {
+            "dpi": 576,
+            "prompt": "Chart Recognition:"
+          },
+          {
+            "dpi": 576,
+            "prompt": "OCR:"
+          },
+          {
+            "dpi": 288,
+            "engine": "text_ocr"
+          }
+        ],
+        "table": [
+          {
+            "dpi": 288,
+            "prompt": "Table Recognition:"
+          }
+        ]
+      },
+      "default": [
+        {
+          "dpi": 576,
+          "prompt": "OCR:"
+        }
+      ]
+    },
+    "channel_order": "rgb",
+    "expand": {
+      "margin_points": 2
+    },
+    "generation_limit_tokens": 4096,
+    "input_run": "../outputs/parsing_vl_20261115T235327333287Z",
+    "limit_margin_tokens": 16,
+    "max_new_tokens": 4096,
+    "max_pixels": 1003520,
+    "min_pixels": 112896,
+    "model": {
+      "device": "cpu",
+      "model_dir": "~/.paddlex/official_models/PaddleOCR-VL-1.6",
+      "model_name": "PaddleOCR-VL-1.6-0.9B"
+    },
+    "output_root": "../outputs",
+    "prompts": {
+      "by_label": {
+        "chart": "Chart Recognition:",
+        "table": "Table Recognition:"
+      },
+      "default": "OCR:"
+    },
+    "raster": {
+      "max_effective_ratio": 2.0,
+      "max_render_dpi": 576,
+      "min_coverage": 0.5,
+      "min_ratio": 1.2
+    },
+    "rejection_rules": [
+      "dominant_token",
+      "repeated_trigrams",
+      "long_number_sequence",
+      "output_length",
+      "long_arithmetic_run"
+    ],
+    "schema_version": "project.rerecognition.v3",
+    "table_number_recall": {
+      "min_recall": 0.5
+    },
+    "targets": [
+      "generation_limit",
+      "truncated_text_layer_word",
+      "cjk_in_latin_block",
+      "table_number_recall",
+      "arithmetic_sequence_rows"
+    ],
+    "text_ocr": {
+      "cpu_threads": 8,
+      "model_root": "~/.paddlex/official_models",
+      "regroup": {
+        "line_overlap_ratio": 0.6,
+        "paragraph_gap_ratio": 0.8,
+        "same_line_gap_ratio": 1.5,
+        "xycut_gap_ratio": 1.0
+      },
+      "text_detection_model_name": "PP-OCRv6_medium_det",
+      "text_recognition_model_name": "PP-OCRv6_medium_rec",
+      "textline_orientation_model_name": "PP-LCNet_x1_0_textline_ori",
+      "use_textline_orientation": true
+    },
+    "tiles": {
+      "dpi": 288,
+      "ink_threshold": 200,
+      "labels": [
+        "image"
+      ],
+      "max_split_depth": 1,
+      "min_ink_ratio": 0.01,
+      "overlap_ratio": 0.2,
+      "size_points": 120
+    },
+    "unsupported_labels": [
+      "display_formula",
+      "inline_formula",
+      "formula",
+      "seal",
+      "spotting"
+    ]
+  },
+  "config_path": "/home/yeeun-hwang/abs-sandbox/MMDocIR_Multimodal_RAG/configs/rerecognition.json",
+  "config_sha256": "d8fe8b769105febfda64d27867f4c4da18d29a47cdc3c2680379e7524f29a320",
+  "environment": {
+    "packages": {
+      "numpy": "2.3.5",
+      "paddleocr": "3.7.0",
+      "paddlepaddle": "3.3.1",
+      "paddlex": "3.7.2",
+      "pillow": "13.0.0",
+      "pymupdf": "1.28.2",
+      "tokenizers": "0.23.3"
+    },
+    "platform": "Linux-6.8.0-147-generic-x86_64-with-glibc2.39",
+    "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]"
+  },
+  "input_run": "/home/yeeun-hwang/abs-sandbox/MMDocIR_Multimodal_RAG/outputs/parsing_vl_20261115T235327333287Z",
+  "input_run_json_sha256": "e36cb88b8772b2d8c3c1ea9bfbceec11c3838fcf78da2cbd0f508d8b1a56e68c",
+  "model": {
+    "device": "cpu",
+    "files": [
+      {
+        "path": ".cache/huggingface/.gitignore",
+        "sha256": "684888c0ebb17f374298b65ee2807526c066094c701bcc7ebbe1c1095f494fc1",
+        "size": 1
+      },
+      {
+        "path": ".cache/huggingface/CACHEDIR.TAG",
+        "sha256": "f6572428f6d5e1575e73a1502895a8731f10757dfbb634909c6e154b849af91d",
+        "size": 191
+      },
+      {
+        "path": ".cache/huggingface/download/.eval_results/real5_omnidocbench.yaml.lock",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size": 0
+      },
+      {
+        "path": ".cache/huggingface/download/.eval_results/real5_omnidocbench.yaml.metadata",
+        "sha256": "d80cee988581cffdd50ea51d6aa29ad8c96026c42e75471348c75675fc97d054",
+        "size": 101
+      },
+      {
+        "path": ".cache/huggingface/download/.gitattributes.lock",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size": 0
+      },
+      {
+        "path": ".cache/huggingface/download/.gitattributes.metadata",
+        "sha256": "e8ac6646495390f8477667ce6337d010ad09f41260bbd36b25397018ae4bfd1e",
+        "size": 101
+      },
+      {
+        "path": ".cache/huggingface/download/LICENSE.lock",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size": 0
+      },
+      {
+        "path": ".cache/huggingface/download/LICENSE.metadata",
+        "sha256": "73bd08235f643638cfc0f15ce58679bc4295045cfb032592c30e0d1c1567f591",
+        "size": 101
+      },
+      {
+        "path": ".cache/huggingface/download/README.md.lock",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size": 0
+      },
+      {
+        "path": ".cache/huggingface/download/README.md.metadata",
+        "sha256": "78be83f40e42b8bd45f1207f9b204a1a9a3664a368af9dab19cba26b86a12d48",
+        "size": 101
+      },
+      {
+        "path": ".cache/huggingface/download/added_tokens.json.lock",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size": 0
+      },
+      {
+        "path": ".cache/huggingface/download/added_tokens.json.metadata",
+        "sha256": "ae1402251e263182571a9005ae2660b5ee68c5fd95afdb9f92720570b2ddf45b",
+        "size": 100
+      },
+      {
+        "path": ".cache/huggingface/download/chat_template.jinja.lock",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size": 0
+      },
+      {
+        "path": ".cache/huggingface/download/chat_template.jinja.metadata",
+        "sha256": "6a5ed9665d9ee6df65bddd7379200f1d7e8dd092e878b4c8e9d8b26de526e28c",
+        "size": 101
+      },
+      {
+        "path": ".cache/huggingface/download/config.json.lock",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size": 0
+      },
+      {
+        "path": ".cache/huggingface/download/config.json.metadata",
+        "sha256": "6b96cc6b26e9a461cd18ba4ee40f106b863d6749cd9b4d86df647a6685050542",
+        "size": 101
+      },
+      {
+        "path": ".cache/huggingface/download/configuration_paddleocr_vl.py.lock",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size": 0
+      },
+      {
+        "path": ".cache/huggingface/download/configuration_paddleocr_vl.py.metadata",
+        "sha256": "1d497df38ea2cd43ce47f64cab9911548b4ffe7018b029b57c2d7ff3a2d46199",
+        "size": 101
+      },
+      {
+        "path": ".cache/huggingface/download/generation_config.json.lock",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size": 0
+      },
+      {
+        "path": ".cache/huggingface/download/generation_config.json.metadata",
+        "sha256": "83212a156e9930eeed6391a98a2a937f4111e6a46bf7003b37d6c90111131c06",
+        "size": 101
+      },
+      {
+        "path": ".cache/huggingface/download/image_processing_paddleocr_vl.py.lock",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size": 0
+      },
+      {
+        "path": ".cache/huggingface/download/image_processing_paddleocr_vl.py.metadata",
+        "sha256": "264112c91cebb35e2a29ac0ea9bf7b5476bd24b0a812a42acfe7198f0af6e2f3",
+        "size": 101
+      },
+      {
+        "path": ".cache/huggingface/download/inference.yml.lock",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size": 0
+      },
+      {
+        "path": ".cache/huggingface/download/inference.yml.metadata",
+        "sha256": "2f3d40a46d6aa499447e5c520d6d055bc8dfab3963df412e9594d57ae1706121",
+        "size": 101
+      },
+      {
+        "path": ".cache/huggingface/download/model.safetensors.lock",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size": 0
+      },
+      {
+        "path": ".cache/huggingface/download/model.safetensors.metadata",
+        "sha256": "c04f370073b0d1767886b22408d59de988d0ba6651aaf455f8881f2ecf59ecdf",
+        "size": 125
+      },
+      {
+        "path": ".cache/huggingface/download/modeling_paddleocr_vl.py.lock",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size": 0
+      },
+      {
+        "path": ".cache/huggingface/download/modeling_paddleocr_vl.py.metadata",
+        "sha256": "b711532176514f0cfe47d76e3780c765b512b84d1080187691a28e0937dd697e",
+        "size": 101
+      },
+      {
+        "path": ".cache/huggingface/download/preprocessor_config.json.lock",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size": 0
+      },
+      {
+        "path": ".cache/huggingface/download/preprocessor_config.json.metadata",
+        "sha256": "a75389d2156b6a9eded73d91aa3b5accc36e2a5e58771178cd0ecedd1d6f36a8",
+        "size": 100
+      },
+      {
+        "path": ".cache/huggingface/download/processing_paddleocr_vl.py.lock",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size": 0
+      },
+      {
+        "path": ".cache/huggingface/download/processing_paddleocr_vl.py.metadata",
+        "sha256": "e50c5b4248e7669b6fe9c0f7ccd894c8708614395d85121e4d25b459b2a9a7b0",
+        "size": 100
+      },
+      {
+        "path": ".cache/huggingface/download/processor_config.json.lock",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size": 0
+      },
+      {
+        "path": ".cache/huggingface/download/processor_config.json.metadata",
+        "sha256": "e233d03a827126fb366b53f8fa05716c88e4811c3b5984c599efa45f3d0aad86",
+        "size": 101
+      },
+      {
+        "path": ".cache/huggingface/download/special_tokens_map.json.lock",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size": 0
+      },
+      {
+        "path": ".cache/huggingface/download/special_tokens_map.json.metadata",
+        "sha256": "3f99d832a05dd0c37f7ff313d46da12ee0accaf388a050e1f8616ee02d5f90b9",
+        "size": 99
+      },
+      {
+        "path": ".cache/huggingface/download/tokenizer.json.lock",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size": 0
+      },
+      {
+        "path": ".cache/huggingface/download/tokenizer.json.metadata",
+        "sha256": "d0bbc2856bf2f54d6a141d7d5e5331438800d2177d5b23aac97aa33f70ee620d",
+        "size": 125
+      },
+      {
+        "path": ".cache/huggingface/download/tokenizer.model.lock",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size": 0
+      },
+      {
+        "path": ".cache/huggingface/download/tokenizer.model.metadata",
+        "sha256": "6b61582770966bef297d7b38ac828d435bcfbbd656e1297026df8a627dd3d1d6",
+        "size": 125
+      },
+      {
+        "path": ".cache/huggingface/download/tokenizer_config.json.lock",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size": 0
+      },
+      {
+        "path": ".cache/huggingface/download/tokenizer_config.json.metadata",
+        "sha256": "158dbeb776ccb2adcaf82798baca43bb65fe82d7203f9ddf97a7be25a0d146d3",
+        "size": 101
+      },
+      {
+        "path": ".cache/huggingface/trees/132c45f52c0a26ed5a6b2f6bd8e3985794cc27dd.json",
+        "sha256": "3b92d96131bf1ad7ddf3be6f72e523d266a4edd6468aa95190ee4b360f01e517",
+        "size": 2771
+      },
+      {
+        "path": ".eval_results/real5_omnidocbench.yaml",
+        "sha256": "99219214a2793f849b55dc875a356917b8fc6d178455467e5a98e71a00689cf5",
+        "size": 1418
+      },
+      {
+        "path": ".gitattributes",
+        "sha256": "34448b82c17d60fec9b65b1f093c115ddbaadc04beb1b0140b6bfed2e012a930",
+        "size": 1570
+      },
+      {
+        "path": "LICENSE",
+        "sha256": "b8c4d7deccd236af023af1c88c4d4e8f0fc2f41914e0fb23a3ec9678fb5a8456",
+        "size": 11376
+      },
+      {
+        "path": "README.md",
+        "sha256": "d6c5b77a660577f6e18021defccd835bdc93a8c6538f5a479d597f3e94288abf",
+        "size": 21424
+      },
+      {
+        "path": "added_tokens.json",
+        "sha256": "f59f889088e0fe21c523e7cf121bb6dca3b0bb148cb7159fbb4572c74dfc5644",
+        "size": 25381
+      },
+      {
+        "path": "chat_template.jinja",
+        "sha256": "2f27812dab7f333e471884e0c803d807f11953d5453140dfb1aaba234f872bc8",
+        "size": 1474
+      },
+      {
+        "path": "config.json",
+        "sha256": "ce7f4565f8b1db78532ad5d1b9ebe55c2139d49bd4cb04778b580a08a598f171",
+        "size": 2059
+      },
+      {
+        "path": "configuration_paddleocr_vl.py",
+        "sha256": "753dd93654c3a9c8c85a3eaee1e3092dd12591b0f2dce0305e1abfb7a41ff160",
+        "size": 8104
+      },
+      {
+        "path": "generation_config.json",
+        "sha256": "a6701d78ab3b4d972307cdec3b69d4c13f46e0d5140514f50ab7d84259324b94",
+        "size": 133
+      },
+      {
+        "path": "image_processing_paddleocr_vl.py",
+        "sha256": "a4fa521b9cb16e207f94b7f2d16427771776dfc634420d319fc4916ee58049ec",
+        "size": 25032
+      },
+      {
+        "path": "inference.yml",
+        "sha256": "1587aece2d6442366efce34161d5f7d5f67f09ebfbf043168e5fade892c2780e",
+        "size": 43
+      },
+      {
+        "path": "model.safetensors",
+        "sha256": "85a479d506a11e724e7285d395c551be69f41dbc16b6342d3cacfb189aed71db",
+        "size": 1917255968
+      },
+      {
+        "path": "modeling_paddleocr_vl.py",
+        "sha256": "4b2f0c894be95b48fa6dcf18745b8307efe1290725a258f65c6c8b503b69c060",
+        "size": 110957
+      },
+      {
+        "path": "preprocessor_config.json",
+        "sha256": "111872ab1e8bb7fd040ac5087bfced7ab8f011f02139b088cba294964c3b1d0e",
+        "size": 641
+      },
+      {
+        "path": "processing_paddleocr_vl.py",
+        "sha256": "e29cb1e5f275f2bd3ce051bd5c9983a33894e693b2823a0e13d4c07c8c4f9e13",
+        "size": 12253
+      },
+      {
+        "path": "processor_config.json",
+        "sha256": "1568858960a9760c54431dae693a6152e601ff55cdf6d2eab97a4a99958faea0",
+        "size": 137
+      },
+      {
+        "path": "special_tokens_map.json",
+        "sha256": "d3a125c03103deb2acaf7730791bdbbf196f620e5a2213b664511ff9b4b25bab",
+        "size": 1151
+      },
+      {
+        "path": "tokenizer.json",
+        "sha256": "c8a215a59183d0d0781adc33bacd3ce6162716f7fd568fb30234a74d69803a7d",
+        "size": 11189060
+      },
+      {
+        "path": "tokenizer.model",
+        "sha256": "34ef7db83df785924fb83d7b887b6e822a031c56e15cff40aaf9b982988180df",
+        "size": 1614363
+      },
+      {
+        "path": "tokenizer_config.json",
+        "sha256": "1f979337347cc0cb72a6282d8a23ed183539aa81a87a906f022aee2bab83c7c5",
+        "size": 186947
+      }
+    ],
+    "model_dir": "~/.paddlex/official_models/PaddleOCR-VL-1.6",
+    "model_name": "PaddleOCR-VL-1.6-0.9B",
+    "resize_factor": 28,
+    "resolved_model_dir": "/home/yeeun-hwang/.paddlex/official_models/PaddleOCR-VL-1.6"
+  },
+  "quality_rule_version": "0.5.0",
+  "schema_version": "project.rerecognition.v3",
+  "started_at_utc": "2026-11-21T01:21:33.445399+00:00",
+  "text_ocr": {
+    "PP-LCNet_x1_0_textline_ori": [
+      {
+        "path": ".cache/huggingface/.gitignore",
+        "sha256": "684888c0ebb17f374298b65ee2807526c066094c701bcc7ebbe1c1095f494fc1",
+        "size": 1
+      },
+      {
+        "path": ".cache/huggingface/CACHEDIR.TAG",
+        "sha256": "f6572428f6d5e1575e73a1502895a8731f10757dfbb634909c6e154b849af91d",
+        "size": 191
+      },
+      {
+        "path": ".cache/huggingface/download/.gitattributes.lock",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size": 0
+      },
+      {
+        "path": ".cache/huggingface/download/.gitattributes.metadata",
+        "sha256": "7be76d84012886f7cad9c83ced1de4533f0d74bad7e7c1ccd136e454f485fd5e",
+        "size": 100
+      },
+      {
+        "path": ".cache/huggingface/download/README.md.lock",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size": 0
+      },
+      {
+        "path": ".cache/huggingface/download/README.md.metadata",
+        "sha256": "16ef2aa536143ec3e5debe56cec30a5ade2afdf644ba3d89d5dd55d2448c9e27",
+        "size": 100
+      },
+      {
+        "path": ".cache/huggingface/download/config.json.lock",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size": 0
+      },
+      {
+        "path": ".cache/huggingface/download/config.json.metadata",
+        "sha256": "e664a33346bcd1b05fb920d4aacd58810961e0bbb5eea62c810739c87e6d9a65",
+        "size": 100
+      },
+      {
+        "path": ".cache/huggingface/download/inference.json.lock",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size": 0
+      },
+      {
+        "path": ".cache/huggingface/download/inference.json.metadata",
+        "sha256": "fff47dee4cf6a6e3e1f13b0a4ecf0e28680c1118dceded94156eb2c43724c348",
+        "size": 101
+      },
+      {
+        "path": ".cache/huggingface/download/inference.pdiparams.lock",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size": 0
+      },
+      {
+        "path": ".cache/huggingface/download/inference.pdiparams.metadata",
+        "sha256": "eca608f0a2525f5fb1732efbffeeb03f61f49810161a171ec12dcd04c4a3569c",
+        "size": 125
+      },
+      {
+        "path": ".cache/huggingface/download/inference.yml.lock",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size": 0
+      },
+      {
+        "path": ".cache/huggingface/download/inference.yml.metadata",
+        "sha256": "f0595993c71115ebedc3ad4315a13e01e294c553325c063e1c39df6d75257f5b",
+        "size": 101
+      },
+      {
+        "path": ".cache/huggingface/trees/cd237a44b0e359d4fe38310a416203cf7403faa5.json",
+        "sha256": "917b0a39da002b79d233b76eda3d740624390ed6e5ab4dc4615050d5217f4c00",
+        "size": 837
+      },
+      {
+        "path": ".gitattributes",
+        "sha256": "a3a43406012ee8c7b9b38dfab1b11610f33e8245cd864a9a9302d042616a859e",
+        "size": 1575
+      },
+      {
+        "path": "README.md",
+        "sha256": "c2de067422621e296f697b849b90b8f6cae090a8e0a27d8b04eeb8d68ffb8ce0",
+        "size": 3554
+      },
+      {
+        "path": "config.json",
+        "sha256": "c1a2576f9713adabdc4a58d9d654fcc9ea93b6efd0e2d3581d5aab409a33f14f",
+        "size": 2487
+      },
+      {
+        "path": "inference.json",
+        "sha256": "b81929eeaff8e52db0fafb49c9fbfc5bc0572f81641fe0179cc52096323fb4d4",
+        "size": 104399
+      },
+      {
+        "path": "inference.pdiparams",
+        "sha256": "0de2bcf996cf553e2b848dd7b1769dafffc6917b1ccdf55c1d8efe7909fbf743",
+        "size": 6743918
+      },
+      {
+        "path": "inference.yml",
+        "sha256": "8d5120d0e1a30a9df7ed46aa9119da3796ed066777089d1c1d705f132d5e90f9",
+        "size": 735
+      }
+    ],
+    "PP-OCRv6_medium_det": [
+      {
+        "path": ".cache/huggingface/.gitignore",
+        "sha256": "684888c0ebb17f374298b65ee2807526c066094c701bcc7ebbe1c1095f494fc1",
+        "size": 1
+      },
+      {
+        "path": ".cache/huggingface/CACHEDIR.TAG",
+        "sha256": "f6572428f6d5e1575e73a1502895a8731f10757dfbb634909c6e154b849af91d",
+        "size": 191
+      },
+      {
+        "path": ".cache/huggingface/download/.gitattributes.lock",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size": 0
+      },
+      {
+        "path": ".cache/huggingface/download/.gitattributes.metadata",
+        "sha256": "df9c1c7c6c0a181b1a7afeee0eaac9619a440a2c68ce05c4125a6db470dcc69e",
+        "size": 101
+      },
+      {
+        "path": ".cache/huggingface/download/README.md.lock",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size": 0
+      },
+      {
+        "path": ".cache/huggingface/download/README.md.metadata",
+        "sha256": "d8c3391319255db5dbad0fe42156be513f9f6d2a01ced7a67655a6997f401eea",
+        "size": 101
+      },
+      {
+        "path": ".cache/huggingface/download/inference.json.lock",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size": 0
+      },
+      {
+        "path": ".cache/huggingface/download/inference.json.metadata",
+        "sha256": "8132aefb4fea78ac1809690843c6cbe8cb6a2385b3b4077e619a8969cf8ad1e9",
+        "size": 101
+      },
+      {
+        "path": ".cache/huggingface/download/inference.pdiparams.lock",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size": 0
+      },
+      {
+        "path": ".cache/huggingface/download/inference.pdiparams.metadata",
+        "sha256": "8e17eb18fadc1ad4a7ae4dce768fb7651e18a6e00f3347552260b61d723077ec",
+        "size": 125
+      },
+      {
+        "path": ".cache/huggingface/download/inference.yml.lock",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size": 0
+      },
+      {
+        "path": ".cache/huggingface/download/inference.yml.metadata",
+        "sha256": "84ca52cd28edaafa6976b5cfd2e6f471df6ad72dd42137c4fef2524ecf214287",
+        "size": 100
+      },
+      {
+        "path": ".cache/huggingface/trees/8e0f56fb2ef86b461d99cfc7ac5c137738985f61.json",
+        "sha256": "d6dec43ad472c585bdf253f8b7ce1b6be1bf8a134b54e638e87e7976cabf08e6",
+        "size": 742
+      },
+      {
+        "path": ".gitattributes",
+        "sha256": "a3a43406012ee8c7b9b38dfab1b11610f33e8245cd864a9a9302d042616a859e",
+        "size": 1575
+      },
+      {
+        "path": "README.md",
+        "sha256": "59f37b08a9a49aa6c1275e7b0363991353582f4dc7676539a5d2b05aab57e744",
+        "size": 23247
+      },
+      {
+        "path": "inference.json",
+        "sha256": "0f1a7ec35da36173529c7a60238b7f7919e3831929c3f700ad90ad4896adecd5",
+        "size": 312150
+      },
+      {
+        "path": "inference.pdiparams",
+        "sha256": "85218d2e3d98f5a21c58b4220627be923a97aee5db3cc71f39536ab31ac53960",
+        "size": 61960476
+      },
+      {
+        "path": "inference.yml",
+        "sha256": "7298d5ead546584af2504d03355f881ac7a7bc0eb1e282d3e159277c1d0af871",
+        "size": 886
+      }
+    ],
+    "PP-OCRv6_medium_rec": [
+      {
+        "path": ".cache/huggingface/.gitignore",
+        "sha256": "684888c0ebb17f374298b65ee2807526c066094c701bcc7ebbe1c1095f494fc1",
+        "size": 1
+      },
+      {
+        "path": ".cache/huggingface/CACHEDIR.TAG",
+        "sha256": "f6572428f6d5e1575e73a1502895a8731f10757dfbb634909c6e154b849af91d",
+        "size": 191
+      },
+      {
+        "path": ".cache/huggingface/download/.gitattributes.lock",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size": 0
+      },
+      {
+        "path": ".cache/huggingface/download/.gitattributes.metadata",
+        "sha256": "b679c711c940c67153ec1fbe649678433d662e33abc60c02c6fbda6b7d89c6e0",
+        "size": 101
+      },
+      {
+        "path": ".cache/huggingface/download/README.md.lock",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size": 0
+      },
+      {
+        "path": ".cache/huggingface/download/README.md.metadata",
+        "sha256": "169eedb22298fe8dee136837ae64245871b9661ee19f0d4e8a9717959d336605",
+        "size": 100
+      },
+      {
+        "path": ".cache/huggingface/download/inference.json.lock",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size": 0
+      },
+      {
+        "path": ".cache/huggingface/download/inference.json.metadata",
+        "sha256": "c1ff4fa9496fafd662b5a35286dea44d1524582e8a1f3b26f89461ca8ff94aad",
+        "size": 100
+      },
+      {
+        "path": ".cache/huggingface/download/inference.pdiparams.lock",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size": 0
+      },
+      {
+        "path": ".cache/huggingface/download/inference.pdiparams.metadata",
+        "sha256": "ebd09aeee6dba5b7b8a7e2ac268a35c659ce5ab03ecd6fa946789f1af382c1d7",
+        "size": 125
+      },
+      {
+        "path": ".cache/huggingface/download/inference.yml.lock",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size": 0
+      },
+      {
+        "path": ".cache/huggingface/download/inference.yml.metadata",
+        "sha256": "ebd461342b656d1cf15254773c304e6dd5e3d87154f7306bde71980a8c635f64",
+        "size": 101
+      },
+      {
+        "path": ".cache/huggingface/trees/e5a92bcbc5cc1b494628e458d267778f0704fd7c.json",
+        "sha256": "473ee72e5ab2239159c446b85a8be9cdba977911dcd8879ba04c9c34b25a473c",
+        "size": 745
+      },
+      {
+        "path": ".gitattributes",
+        "sha256": "a3a43406012ee8c7b9b38dfab1b11610f33e8245cd864a9a9302d042616a859e",
+        "size": 1575
+      },
+      {
+        "path": "README.md",
+        "sha256": "75ff9c4853ed171f36224127805062f9bcd1cfbbcacae3d577344866df74f6d3",
+        "size": 23474
+      },
+      {
+        "path": "inference.json",
+        "sha256": "0b2e25e990bd072f1bf77d59d67d508bce6c4bd44af6624e0fb27d6da2cd00e8",
+        "size": 221814
+      },
+      {
+        "path": "inference.pdiparams",
+        "sha256": "1b01c79a914587933f615569e75de54f2e638ebb5d3f3b3c1b38c24ede8c7319",
+        "size": 76465087
+      },
+      {
+        "path": "inference.yml",
+        "sha256": "991b700facf5b50a7de193468207d5f4255b538dde0d312ae3b7c7a9b6873129",
+        "size": 150580
+      }
+    ]
+  },
+  "tokenizer": {
+    "path": "/home/yeeun-hwang/.paddlex/official_models/PaddleOCR-VL-1.6/tokenizer.json",
+    "sha256": "c8a215a59183d0d0781adc33bacd3ce6162716f7fd568fb30234a74d69803a7d"
+  }
+}

@@ -5,12 +5,12 @@
     "../outputs/parsing_structure_20261115T230635858744Z"
   ],
   "rerecognition_runs": [
-    "../outputs/rerecognition_vl_20261117T235922663324Z"
+    "../outputs/rerecognition_vl_20261121T012133440656Z"
   ],
   "enrichment_runs": [
-    "../outputs/enrichment_vl_20261116T042632043127Z",
-    "../outputs/enrichment_structure_20261115T235402160114Z",
-    "../outputs/table_resplit_structure_20261116T042750414220Z"
+    "../outputs/enrichment_vl_20261121T032228271060Z",
+    "../outputs/enrichment_structure_20261121T032227892960Z",
+    "../outputs/table_resplit_structure_20261121T012223242334Z"
   ],
   "selection": "selection.json",
   "output_root": "../outputs",
@@ -62,6 +62,8 @@
     "truncated_text_layer_word",
     "table_number_mismatch",
     "table_column_mismatch",
-    "visual_text_layer_recall"
+    "table_row_misalignment",
+    "visual_text_layer_recall",
+    "visual_text_layer_missing_lines"
   ]
 }

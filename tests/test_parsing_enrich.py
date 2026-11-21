@@ -13,7 +13,8 @@ from chunking import run as chunking_run
 from parsing.quality_checks import LIMITS, arithmetic_columns, arithmetic_rows, content_findings, inspect_page
 
 MATRIX = [0.5, 0, 0, 0.5, 0, 0]
-REGROUP = {"line_overlap_ratio": 0.6, "same_line_gap_ratio": 1.5, "paragraph_gap_ratio": 0.8}
+REGROUP = {"line_overlap_ratio": 0.6, "same_line_gap_ratio": 1.5, "paragraph_gap_ratio": 0.8, "xycut_gap_ratio": 1.0}
+TABLE_TEXT_LAYER = {"row_y_tolerance": 3.0, "cell_gap": 6.0, "cell_image_min_coverage": 0.5}
 
 
 def span(text, x0, y0, x1, y1):
@@ -113,7 +114,7 @@ class EnrichTests(unittest.TestCase):
         page["native"] = {"status": "empty"}
         config = {"rules": list(enrich.RULES), "regroup": REGROUP,
                   "dropped_layout": {"labels": ["image"], "min_score": 0.5, "match_iou": 0.5},
-                  "uncovered_text_layer": {"min_lines": 1}}
+                  "uncovered_text_layer": {"min_lines": 1}, "table_text_layer": TABLE_TEXT_LAYER}
         rows = {r["rule"]: r for r in enrich.page_rows(page, "p.json", "hash", config)}
         self.assertEqual(rows["region_ocr"]["content"], "ICBM 1957 Lunar Flyby")
         self.assertEqual(rows["dropped_layout"]["block"]["content"], "orphan text")

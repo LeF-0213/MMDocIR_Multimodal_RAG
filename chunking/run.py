@@ -5,7 +5,8 @@
       재인식 결과(outputs/rerecognition_vl_*)는 입력 실행의 run.json 해시가 일치할 때만 적용한다.
       채택된 블록은 재인식 글자로 청크를 만들고, 복구하지 못한 블록은 청크에서 빼고 사유를 남긴다.
       파생 보정 결과(outputs/enrichment_*)도 같은 조건으로 적용한다. 블록 내용 대체(replace), 파생 블록 추가(add),
-      참조 정보(annotate)이며, 같은 블록을 재인식과 파생 보정이 함께 바꾸면 어느 쪽을 쓸지 정할 수 없어 멈춘다.
+      참조 정보(annotate)이며, 같은 블록을 두 단계가 함께 바꾸면 뒤 단계 행의 original_content_sha256이 앞 단계가 바꾼
+      내용의 해시와 같을 때만 이어서 적용한다(파생 보정이 재인식 결과를 기준으로 계산한 경우). 아니면 어느 쪽을 쓸지 정할 수 없어 멈춘다.
 출력: 입력 실행마다 새 폴더 outputs/chunking_<파서>_<UTC 시각>/
   run.json        설정 내용·해시, 입력 실행·페이지 JSON 해시, 토크나이저 출처, 코드 해시, 환경
   chunks.jsonl    청크 한 줄에 하나. 텍스트·토큰 수·원래 블록 ID·좌표·검사 신호
@@ -222,19 +223,20 @@ def load_enrichment(input_run: Path, candidates: list[Path]) -> tuple[dict | Non
 
 
 def add_enrichment_row(row: dict, folder: Path, replaced: dict, added: list, annotations: dict) -> None:
-    """파생 보정 결과 한 줄을 종류별 사전·목록에 넣는다. 같은 블록의 내용을 두 결과가 바꾸면 멈춘다.
+    """파생 보정 결과 한 줄을 종류별 사전·목록에 넣는다. 같은 블록의 내용을 두 결과가 바꾸면 이어진 경우만 받는다.
 
     내용 대체(replace)와 참조 정보(annotate)는 서로 다른 필드라 같은 블록에 함께 붙을 수 있다.
+    표 재분할이 바꾼 표를 파생 보정이 다시 바꾼 경우처럼, 한쪽의 원래 내용 해시가 다른 쪽이 바꾼 내용의 해시와 같으면
+    뒤 단계 내용을 쓰고 앞 단계 출처를 base로 남긴다(chain_replacement).
     """
     source = {"stage": "enrichment", "run": folder.name, "rule": row["rule"]}
     if row["kind"] == "replace":
-        if row["element_id"] in replaced:
-            raise ValueError(f"여러 파생 보정 결과가 같은 블록 내용을 바꿉니다: {row['element_id']}")
-        replaced[row["element_id"]] = {
-            "content": row["content"], "label": row["label"], "page_json": row["page_json"],
-            "page_json_sha256": row["page_json_sha256"],
-            "source": {**source, "content_origin": row["content_origin"], "content_sha256": row["content_sha256"],
-                       "original_content_sha256": row["original_content_sha256"]}}
+        item = {"content": row["content"], "label": row["label"], "page_json": row["page_json"],
+                "page_json_sha256": row["page_json_sha256"],
+                "source": {**source, "content_origin": row["content_origin"], "content_sha256": row["content_sha256"],
+                           "original_content_sha256": row["original_content_sha256"]}}
+        existing = replaced.get(row["element_id"])
+        replaced[row["element_id"]] = item if existing is None else chain_replacement(row["element_id"], existing, item)
     elif row["kind"] == "add":
         added.append({**row, "source": {**source, "content_origin": row["block"]["content_origin"]}})
     elif row["kind"] == "annotate":
@@ -244,6 +246,15 @@ def add_enrichment_row(row: dict, folder: Path, replaced: dict, added: list, ann
                                           "pdf_images": row["pdf_images"]}
     else:
         raise ValueError(f"알 수 없는 파생 보정 종류입니다: {row['kind']!r}")
+
+
+def chain_replacement(element_id: str, first: dict, second: dict) -> dict:
+    """같은 블록의 두 대체 중 다른 쪽 결과 위에서 계산된 것을 고르고 앞 단계 출처를 base로 남긴다. 이어지지 않으면 멈춘다."""
+    if second["source"].get("original_content_sha256") == first["source"].get("content_sha256"):
+        return {**second, "source": {**second["source"], "base": first["source"]}}
+    if first["source"].get("original_content_sha256") == second["source"].get("content_sha256"):
+        return {**first, "source": {**first["source"], "base": second["source"]}}
+    raise ValueError(f"두 단계가 같은 블록 내용을 서로 다른 기준에서 바꿉니다: {element_id}")
 
 
 def distribution(values: list[int]) -> dict:
@@ -295,9 +306,11 @@ def chunk_run(input_run: Path, config: dict, context: dict, selection: dict, cou
     parser = parsing_run["parser"]
     rerecognition, overrides = load_rerecognition(input_run, context["paths"]["rerecognition_runs"])
     enrichment, enriched, additions, annotations = load_enrichment(input_run, context["paths"]["enrichment_runs"])
-    conflict = set(overrides) & set(enriched)
-    if conflict:
-        raise ValueError(f"재인식과 파생 보정이 같은 블록을 바꿉니다: {sorted(conflict)}")
+    # 재인식이 바꾼 블록을 파생 보정이 다시 바꿨으면 이어서 적용한다. 재인식이 청킹에서 뺀 블록(exclude)은 내용이 없어 잇지 않는다.
+    for element_id in set(overrides) & set(enriched):
+        if "content" not in overrides[element_id]:
+            raise ValueError(f"재인식이 제외한 블록을 파생 보정이 바꿉니다: {element_id}")
+        enriched[element_id] = chain_replacement(element_id, overrides[element_id], enriched[element_id])
     overrides = {**overrides, **enriched}
     stamp = datetime.now(timezone.utc).strftime(RUN_TIMESTAMP_FORMAT)
     output = context["paths"]["output_root"] / f"chunking_{parser}_{stamp}"

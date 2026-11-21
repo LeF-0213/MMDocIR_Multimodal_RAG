@@ -1,5 +1,5 @@
 {
-  "schema_version": "project.table_resplit.v1",
+  "schema_version": "project.table_resplit.v2",
   "input_run": "../outputs/parsing_structure_20261115T230635858744Z",
   "output_root": "../outputs",
   "device": "cpu",
@@ -7,6 +7,10 @@
   "max_pieces": 4,
   "white_threshold": 245,
   "min_band_pixels": 2,
+  "structures": {
+    "min_piece_pixels": 20,
+    "min_vertical_band_pixels": 20
+  },
   "table_options": {
     "use_e2e_wired_table_rec_model": false,
     "use_e2e_wireless_table_rec_model": true,

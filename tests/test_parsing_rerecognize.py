@@ -91,7 +91,13 @@ class Fixture:
                       "min_ink_ratio": 0.01, "ink_threshold": 200, "max_split_depth": 1},
             "unsupported_labels": ["table"],
             "rejection_rules": ["dominant_token", "repeated_trigrams", "long_number_sequence", "output_length"],
-            "table_number_recall": {"min_recall": 0.5}})
+            "table_number_recall": {"min_recall": 0.5},
+            "arithmetic_sequence_rows": {"labels": ["chart"], "attempts": [{"engine": "text_ocr", "dpi": 72}]},
+            "text_ocr": {"model_root": str(root / "ocr_models"), "text_detection_model_name": "fixture-det",
+                         "text_recognition_model_name": "fixture-rec", "use_textline_orientation": False,
+                         "textline_orientation_model_name": "fixture-ori", "cpu_threads": 1,
+                         "regroup": {"line_overlap_ratio": 0.6, "same_line_gap_ratio": 1.5,
+                                     "paragraph_gap_ratio": 0.8, "xycut_gap_ratio": 1.0}}})
 
     def run_with(self, outputs: list[str]):
         """모델이 호출 순서대로 outputs를 돌려준다. 받은 입력 배열도 기록한다."""
@@ -131,6 +137,35 @@ class RerecognizeTests(unittest.TestCase):
             self.assertTrue((folder / image["attempts"][1]["crop"]).is_file())
             self.assertEqual(read_json(folder / "summary.json")["accepted"], 1)
             self.assertEqual(before, {p: file_hash(p) for p in fixture.run.rglob("*") if p.is_file()})
+
+    def test_text_ocr_is_last_attempt_for_chart_that_loops(self):
+        # 차트 프롬프트가 한도까지 반복하면 문자 OCR로 인쇄된 글자를 읽어 채택한다(P-04). OCR 모델은 모의 객체다.
+        with tempfile.TemporaryDirectory() as directory:
+            fixture = Fixture(Path(directory))
+            page = read_json(fixture.page)
+            page["parsing"]["blocks"][0]["label"] = "chart"
+            fixture.page.unlink()
+            write_json(fixture.page, page)
+            config = read_json(fixture.config)
+            config["attempts"]["by_label"] = {"chart": [{"prompt": "Chart Recognition:", "dpi": 72},
+                                                        {"engine": "text_ocr", "dpi": 72}]}
+            fixture.config.unlink()
+            write_json(fixture.config, config)
+            seen = []
+
+            def ocr_predict(image):
+                seen.append(image.shape)
+                return iter([{"rec_texts": ["real text", "body"], "rec_boxes": [[0, 0, 40, 10], [0, 12, 40, 22]]}])
+
+            with patch.object(rerecognize, "load_text_ocr", return_value=SimpleNamespace(predict=ocr_predict)):
+                code, calls, rows, _ = fixture.run_with([repeated("loop", LIMIT)])
+            chart = next(row for row in rows if row["label"] == "chart")
+            self.assertEqual(chart["status"], rerecognize.ACCEPTED)
+            self.assertEqual(chart["accepted_engine"], "text_ocr")
+            self.assertIsNone(chart["accepted_prompt"])
+            self.assertEqual(chart["content"], "real text body")
+            self.assertEqual(len(calls), 1)
+            self.assertEqual(len(seen), 1)
 
     def test_bgr_channel_order_reverses_rendered_rgb(self):
         with tempfile.TemporaryDirectory() as directory:
@@ -237,6 +272,20 @@ class RuleUnitTests(unittest.TestCase):
             cjk = {"targets": ["cjk_in_latin_block"], "notes": {"original_cjk_characters": 2}}
             self.assertFalse(rerecognize.judge("sudden 原始 by", "image", counter, config, cjk)["accepted"])
             self.assertTrue(rerecognize.judge("sudden dismissal by", "image", counter, config, cjk)["accepted"])
+
+    def test_arithmetic_chart_values_must_disappear(self):
+        # 값 라벨 없는 차트의 지어낸 수치표(P-15)는 등차 행이 사라진 출력만 채택한다.
+        with tempfile.TemporaryDirectory() as directory:
+            counter = self.counter(Path(directory))
+            config = {"generation_limit_tokens": LIMIT, "limit_margin_tokens": 0, "rejection_rules": [],
+                      "table_number_recall": {"min_recall": 0.5}}
+            invented = "Year | Value\n" + "\n".join(f"{2000 + i} | {3100000 + 100000 * i}" for i in range(8))
+            target = {"targets": ["arithmetic_sequence_rows"],
+                      "notes": {"original_arithmetic_rows": rerecognize.arithmetic_count(invented, "chart")}}
+            self.assertGreater(target["notes"]["original_arithmetic_rows"], 0)
+            self.assertFalse(rerecognize.judge(invented, "chart", counter, config, target)["accepted"])
+            printed = "Export von Bananen\n5.000.000\n4.500.000\nEcuador\nPanama"
+            self.assertTrue(rerecognize.judge(printed, "chart", counter, config, target)["accepted"])
 
     def test_unresolved_signal_does_not_block_other_resolved_signal_unless_worse(self):
         # 빈 표(숫자 재현율 0)를 다시 인식해 숫자는 돌아왔지만, 원래 출력에도 없던 경계 단어는 여전히 없다.

@@ -1,0 +1,67 @@
+{
+  "base_runs": [
+    {
+      "blocks_jsonl_sha256": "14bec98a2c01cabad8968d4ccb6196a826bfd621d653d320f07d83af1a11e400",
+      "path": "/home/yeeun-hwang/abs-sandbox/MMDocIR_Multimodal_RAG/outputs/table_resplit_structure_20261121T012223242334Z",
+      "run_json_sha256": "de99a876a8c33aacd9c25bd8f5acf0f0a1de9429ce6f4ea8d8a787c5912cb727",
+      "stage": "table_resplit"
+    }
+  ],
+  "code_sha256": {
+    "common/__init__.py": "c2c9f12cc6310f7d84a98fa585b2943a51efed69bb708260526d65f2f413635a",
+    "common/files.py": "298c1f68e948e8ee41f895788014e83dcd1374642132c3e30625992a48a07a99",
+    "common/redaction.py": "b155c293493e1643807eb8aaf696ba89202c431d6a67c09653effccc29831c93",
+    "parsing/enrich.py": "46add46c52565ddc98808c8aa1a36a5bdded71d418f8fa44a8840dfd56dddd3c",
+    "parsing/pdf_source.py": "bf8f763de977872dd5a3b70e5e7b26891a1e1aef8c2d345e65302f14014e55e6",
+    "parsing/quality_checks.py": "7ff3ee24da41a4d4b32ddfbeaed8d4c6e91a9dee2e6994a9b899eeda45174040",
+    "parsing/table_text_layer.py": "30cc91031cac65810368b67836478e5980fab593f203ffb3e9ea118da0a8bbcc",
+    "parsing/text_layer.py": "b9198b7b2e98676278f406cf7e0db07bda84d1efade734bbd198a815b22e035f"
+  },
+  "config": {
+    "base_runs": [
+      "../outputs/rerecognition_vl_20261121T012133440656Z",
+      "../outputs/table_resplit_structure_20261121T012223242334Z"
+    ],
+    "dropped_layout": {
+      "labels": [
+        "image",
+        "chart"
+      ],
+      "match_iou": 0.5,
+      "min_score": 0.5
+    },
+    "input_run": "../outputs/parsing_structure_20261115T230635858744Z",
+    "output_root": "../outputs",
+    "regroup": {
+      "line_overlap_ratio": 0.6,
+      "paragraph_gap_ratio": 0.8,
+      "same_line_gap_ratio": 1.5,
+      "xycut_gap_ratio": 1.0
+    },
+    "rules": [
+      "region_ocr",
+      "dropped_layout",
+      "table_text_layer",
+      "table_unplaced_ocr",
+      "table_pdf_images",
+      "uncovered_text_layer",
+      "visual_text_layer_lines"
+    ],
+    "schema_version": "project.enrichment.v2",
+    "table_text_layer": {
+      "cell_gap": 6.0,
+      "cell_image_min_coverage": 0.5,
+      "row_y_tolerance": 3.0
+    },
+    "uncovered_text_layer": {
+      "min_lines": 10
+    }
+  },
+  "config_path": "/home/yeeun-hwang/abs-sandbox/MMDocIR_Multimodal_RAG/configs/enrichment.json",
+  "config_sha256": "7fdf946ca4370a35cf8fff7374f9ca2965da457de092aaf4a36563ff9bb1f2f1",
+  "input_parser": "structure",
+  "input_run": "/home/yeeun-hwang/abs-sandbox/MMDocIR_Multimodal_RAG/outputs/parsing_structure_20261115T230635858744Z",
+  "input_run_json_sha256": "80701374fb05dafafec6b7058bf8c772b9afd9c2d28462b4949e847406de985c",
+  "schema_version": "project.enrichment.v2",
+  "started_at_utc": "2026-11-21T03:22:27.893535+00:00"
+}

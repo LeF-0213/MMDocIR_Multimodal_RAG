@@ -1,18 +1,19 @@
-"""Structure 실행에서 표 구조 토큰 상한에 닿은 표만 가로로 나눠 다시 인식하고 행을 이어 붙이는 후처리 단계다(P-12).
+"""Structure 실행에서 구조가 깨진 표만 흰 띠에서 나눠 다시 인식하는 후처리 단계다(P-12 행 분할, P-02 구조 분할).
 
 전체 위치: PDF → 파싱(outputs/parsing_structure_*) → 표 재분할〔현재〕(outputs/table_resplit_structure_*) → 청킹
 입력: configs/table_resplit.json(입력 실행·분할 수·흰 띠 기준·표 인식 옵션), 입력 실행의 run.json(파서 설정)·
       페이지 JSON·페이지 PNG.
 출력: 새 폴더 outputs/table_resplit_structure_<UTC 시각>/
   run.json      설정 내용·해시, 입력 실행 run.json 해시, 코드 해시
-  blocks.jsonl  대상 표마다 한 줄. 파생 보정(enrich.py)과 같은 replace 형식이라 청킹이 enrichment_runs로 읽는다.
+  blocks.jsonl  채택한 표마다 replace 한 줄(구조 분할은 나머지 조각마다 add 한 줄 더). 파생 보정(enrich.py)과 같은
+                형식이라 청킹이 enrichment_runs로 읽는다.
   summary.json  대상·채택 수와 분할별 결과
 
 왜 필요한가(docs/parsing/log/2026-11-13_structure.md 5.2절)
 - 표 구조 모델(SLANet_plus·SLANeXt_wired)은 구조 토큰을 501개까지만 낸다. 상한은 내보낸 모델 그래프에 고정돼 바꿀 수 없다.
 - 상한에 닿은 RAG p6 표는 63행에서 잘렸고 남은 글자가 마지막 칸에 몰렸다. 표를 3조각으로 나눠 다시 인식하자 72행이 됐다.
 
-처리
+처리 A: 행 분할(rows, P-12)
 1. 규칙 검사(quality_checks)가 table_structure_limit 신호를 낸 표만 대상이다.
 2. 저장된 페이지 PNG에서 표 영역을 자르고, 표 너비 전체가 흰색인 가로 띠를 분할 후보로 찾는다.
 3. 조각 수 2..max_pieces마다 높이를 고르게 나누는 띠에서 자르고, 파싱 때와 같은 Structure 파서의 OCR·표 인식
@@ -20,11 +21,22 @@
 4. 채택 후보: 모든 조각의 구조 토큰이 상한 미만이고, 이은 표의 빈 자리(unfilled_slots)가 0이며, 행 수가 텍스트층 줄 수를
    넘지 않는다(텍스트층이 있을 때). 후보 중 행이 가장 많은 분할을 고르고, 같으면 조각이 적은 쪽을 고른다.
    행이 많을수록 여러 행이 한 칸에 몰리지 않았다는 뜻이고, 텍스트층 줄 수는 행을 잘못 쪼갠 경우를 막는 상한이다.
+
+처리 B: 구조 분할(structures, P-02, docs/planning/PARSING_REMAINING_ISSUES_PLAN.md 2.3절)
+1. 상한 신호는 없고 표 격자에 빈 자리가 있는(table_grid) 표가 대상이다. 레이아웃 모델이 서로 다른 구조(연표 표와 두 목록)를
+   상자 하나로 낸 경우다.
+2. 표 너비 전체가 흰 가로 띠에서 모두 자르되, 위·아래 조각이 min_piece_pixels보다 얇아지는 띠는 쓰지 않는다(범례 한 줄 같은
+   조각을 표로 인식하지 않기 위해서다). 조각마다 높이 전체가 흰 세로 띠 중 가장 넓은 것 하나(min_vertical_band_pixels 이상,
+   가장자리에 붙은 띠 제외)에서 한 번만 나눈다. 세로 선이 없는 표는 열 사이가 모두 흰 세로 띠라 여러 번 나누면 열마다 쪼개진다.
+3. 채택: 조각들의 빈 자리 합이 원래보다 적고, 조각 HTML에 든 텍스트층 단어 재현율이 원래 표보다 낮지 않다.
+4. 출력: 첫 조각은 원래 블록 내용을 바꾸고(content_bbox_pdf_points에 조각 영역), 나머지 조각은 바로 뒤 파생 표 블록(add)이다.
 원래 페이지 JSON은 읽기만 한다. 실행 부작용: Structure 모델 로딩과 조각당 수십 초의 CPU 추론.
 """
 
-# 표준 라이브러리: argparse는 CLI, datetime은 UTC 실행 이름, json은 JSONL, re는 표 행 추출, Path는 경로, perf_counter는 시간이다.
+# 표준 라이브러리: argparse는 CLI, Counter는 단어 다중집합, datetime은 UTC 실행 이름, json은 JSONL, re는 표 행 추출,
+# Path는 경로, perf_counter는 시간이다.
 import argparse
+from collections import Counter
 from datetime import datetime, timezone
 import json
 from pathlib import Path
@@ -36,18 +48,22 @@ import numpy as np
 from PIL import Image
 
 # 내부 모듈: common은 JSON·해시, pdf_source·result_store는 선정 목록과 실행 폴더 규칙, quality_checks는 대상 신호·표 격자·구조 토큰,
-# text_layer는 텍스트층 줄 수, structure_parser는 파싱 때와 같은 설정으로 Structure 파서를 만든다.
+# text_layer는 텍스트층 줄 수·단어 토큰, enrich.to_pdf는 조각 픽셀 좌표를 PDF point로 바꾸고,
+# structure_parser는 파싱 때와 같은 설정으로 Structure 파서를 만든다.
 import common
 from common.files import digest, file_hash, read_json, write_json
 from .pdf_source import load_selection
 from .result_store import SELECTION_FILE, document_id, document_path, page_stem
+from .enrich import to_pdf
 from .quality_checks import LIMITS, TableGrid, inspect_page, structure_token_count
 from . import text_layer
 
 DEFAULT_CONFIG = Path(__file__).resolve().parents[1] / "configs" / "table_resplit.json"
-CONFIG_SCHEMA = "project.table_resplit.v1"
+CONFIG_SCHEMA = "project.table_resplit.v2"
 CONFIG_FIELDS = frozenset({"schema_version", "input_run", "output_root", "device", "cpu_threads", "max_pieces",
-                           "white_threshold", "min_band_pixels", "table_options"})
+                           "white_threshold", "min_band_pixels", "structures", "table_options"})
+STRUCTURE_FIELDS = frozenset({"min_piece_pixels", "min_vertical_band_pixels"})
+ROWS, STRUCTURES = "rows", "structures"
 SUPPORTED_SOURCE = "pp_structure_v3"
 RUN_TIMESTAMP_FORMAT = "%Y%m%dT%H%M%S%fZ"
 RUN_FILE, BLOCKS_FILE, SUMMARY_FILE = "run.json", "blocks.jsonl", "summary.json"
@@ -62,6 +78,9 @@ def load_config(path: Path) -> tuple[dict, dict]:
     for key in ("cpu_threads", "max_pieces", "min_band_pixels"):
         if type(config[key]) is not int or config[key] < 1:
             raise ValueError(f"{key}는 1 이상의 정수여야 합니다.")
+    if (not isinstance(config["structures"], dict) or set(config["structures"]) != STRUCTURE_FIELDS
+            or any(type(v) is not int or v < 1 for v in config["structures"].values())):
+        raise ValueError(f"structures 필드는 1 이상의 정수여야 합니다: {sorted(STRUCTURE_FIELDS)}")
     if config["max_pieces"] < 2:
         raise ValueError("max_pieces는 2 이상이어야 합니다.")
     base = path.parent
@@ -69,18 +88,44 @@ def load_config(path: Path) -> tuple[dict, dict]:
     return config, {"path": str(path), "sha256": file_hash(path), "paths": paths}
 
 
+def white_runs(white: np.ndarray, min_size: int) -> list[tuple[int, int]]:
+    """참(흰색)이 min_size 이상 이어진 구간 [시작, 끝)이다. 양 끝에 붙은 구간은 뺀다(여백이지 구조 사이 띠가 아니다)."""
+    runs, start = [], None
+    for index, is_white in enumerate(list(white) + [False]):
+        if is_white and start is None:
+            start = index
+        elif not is_white and start is not None:
+            if index - start >= min_size and start > 0 and index < len(white):
+                runs.append((start, index))
+            start = None
+    return runs
+
+
 def white_bands(gray: np.ndarray, threshold: int, min_height: int) -> list[int]:
     """표 너비 전체가 threshold 이상(흰색)인 가로 띠의 가운데 행 번호다. 위·아래 끝에 붙은 띠는 뺀다."""
-    white = (gray >= threshold).all(axis=1)
-    centers, start = [], None
-    for y, is_white in enumerate(list(white) + [False]):
-        if is_white and start is None:
-            start = y
-        elif not is_white and start is not None:
-            if y - start >= min_height and start > 0 and y < len(white):
-                centers.append((start + y - 1) // 2)
-            start = None
-    return centers
+    return [(a + b - 1) // 2 for a, b in white_runs((gray >= threshold).all(axis=1), min_height)]
+
+
+def structure_pieces(gray: np.ndarray, config: dict) -> list[list[int]]:
+    """구조 분할 조각의 [x0, y0, x1, y1](자른 이미지 픽셀)이다. 나눌 띠가 없으면 원래 영역 하나다(처리 B의 2)."""
+    settings = config["structures"]
+    height, width = gray.shape
+    rows, top = [], 0
+    for center in white_bands(gray, config["white_threshold"], config["min_band_pixels"]):
+        if center - top >= settings["min_piece_pixels"] and height - center >= settings["min_piece_pixels"]:
+            rows.append((top, center))
+            top = center
+    rows.append((top, height))
+    pieces = []
+    for y0, y1 in rows:
+        columns = white_runs((gray[y0:y1] >= config["white_threshold"]).all(axis=0), settings["min_vertical_band_pixels"])
+        if columns:
+            a, b = max(columns, key=lambda run: run[1] - run[0])
+            middle = (a + b) // 2
+            pieces += [[0, y0, middle, y1], [middle, y0, width, y1]]
+        else:
+            pieces.append([0, y0, width, y1])
+    return pieces
 
 
 def choose_cuts(bands: list[int], height: int, pieces: int) -> list[int] | None:
@@ -111,8 +156,11 @@ def recognize_piece(pipeline, piece_bgr: np.ndarray, options: dict) -> str:
     return tables[0]["pred_html"] if tables else ""
 
 
-def find_targets(input_run: Path) -> list[tuple[Path, dict, dict]]:
-    """table_structure_limit 신호가 난 Structure 표 블록이다. 반환: [(페이지 경로, 페이지 기록, 블록)]."""
+def find_targets(input_run: Path) -> list[tuple[Path, dict, dict, str]]:
+    """처리할 Structure 표 블록과 방식이다. 상한 신호가 있으면 행 분할, 없고 격자 빈 자리만 있으면 구조 분할이다.
+
+    반환: [(페이지 경로, 페이지 기록, 블록, 방식)].
+    """
     selection = load_selection(input_run / SELECTION_FILE)
     targets = []
     for item in selection["documents"]:
@@ -124,9 +172,30 @@ def find_targets(input_run: Path) -> list[tuple[Path, dict, dict]]:
             record = read_json(path)
             if (record.get("parsing") or {}).get("source") != SUPPORTED_SOURCE:
                 continue
-            limited = {f["element_id"] for f in inspect_page(record)["findings"] if f["rule"] == "table_structure_limit"}
-            targets += [(path, record, b) for b in record["parsing"]["blocks"] if b["element_id"] in limited]
+            findings = inspect_page(record)["findings"]
+            limited = {f["element_id"] for f in findings if f["rule"] == "table_structure_limit"}
+            irregular = {f["element_id"] for f in findings if f["rule"] == "table_grid" and f["status"] == "suspected"}
+            for b in record["parsing"]["blocks"]:
+                if b["element_id"] in limited:
+                    targets.append((path, record, b, ROWS))
+                elif b["element_id"] in irregular:
+                    targets.append((path, record, b, STRUCTURES))
     return targets
+
+
+def word_recall(content: str, words: list[str]) -> float:
+    """표 영역 텍스트층 단어 토큰(다중집합) 중 표 HTML에도 있는 비율이다. 단어가 없으면 1."""
+    layer = Counter(words)
+    output = Counter(text_layer.word_tokens(re.sub(r"<[^>]*>", " ", content)))
+    total = sum(layer.values())
+    return sum((layer & output).values()) / total if total else 1.0
+
+
+def unfilled(content: str) -> int | None:
+    try:
+        return TableGrid().measure(content)["unfilled_slots"]
+    except ValueError:
+        return None
 
 
 def resplit(input_run: Path, config: dict, context: dict, pipeline) -> dict:
@@ -136,6 +205,7 @@ def resplit(input_run: Path, config: dict, context: dict, pipeline) -> dict:
     output.mkdir(parents=True, exist_ok=False)
     root = Path(__file__).resolve().parents[1]
     code = [Path(__file__), Path(__file__).parent / "quality_checks.py", Path(__file__).parent / "text_layer.py",
+            Path(__file__).parent / "table_text_layer.py", Path(__file__).parent / "enrich.py",
             Path(__file__).parent / "structure_parser.py"] + sorted(Path(common.__file__).parent.glob("*.py"))
     write_json(output / RUN_FILE, {
         "schema_version": CONFIG_SCHEMA, "started_at_utc": datetime.now(timezone.utc).isoformat(),
@@ -143,12 +213,19 @@ def resplit(input_run: Path, config: dict, context: dict, pipeline) -> dict:
         "input_run": str(input_run), "input_run_json_sha256": file_hash(input_run / RUN_FILE),
         "code_sha256": {p.relative_to(root).as_posix(): file_hash(p) for p in code}})
     rows, attempts_summary = [], []
-    for path, record, block in find_targets(input_run):
+    for path, record, block, mode in find_targets(input_run):
         image = np.array(Image.open(input_run / record["page_image"]["path"]).convert("RGB"))
         x0, y0, x1, y1 = (int(round(v)) for v in block["bbox_image_pixels"])
         # 파싱 단계는 BGR 배열을 넘긴다(pdf_parser.prepare_page). 같은 입력을 만들려고 채널을 뒤집는다.
         crop = image[y0:y1, x0:x1][..., ::-1].copy()
         gray = crop.mean(axis=2)
+        common_fields = {"page_id": record["page_id"], "page_json": path.relative_to(input_run).as_posix(),
+                         "page_json_sha256": file_hash(path), "id_origin": "project_generated"}
+        if mode == STRUCTURES:
+            found, summary_item = split_structures(pipeline, record, block, crop, gray, config, common_fields)
+            attempts_summary.append(summary_item)
+            rows += found
+            continue
         bands = white_bands(gray, config["white_threshold"], config["min_band_pixels"])
         layer_rows = None
         if text_layer.has_text_layer(record):
@@ -177,14 +254,13 @@ def resplit(input_run: Path, config: dict, context: dict, pipeline) -> dict:
                               "candidate": ok}, ensure_ascii=False), flush=True)
         candidates = [t for t in tried if t.get("candidate")]
         best = max(candidates, key=lambda t: (t["grid"]["rows"], -t["pieces"]), default=None)
-        attempts_summary.append({"element_id": block["element_id"], "text_layer_rows": layer_rows,
+        attempts_summary.append({"element_id": block["element_id"], "mode": ROWS, "text_layer_rows": layer_rows,
                                  "original_grid": TableGrid().measure(block["content"]),
                                  "tried": [{k: v for k, v in t.items() if k != "content"} for t in tried],
                                  "chosen_pieces": best["pieces"] if best else None})
         if best is None:
             continue
-        rows.append({"page_id": record["page_id"], "page_json": path.relative_to(input_run).as_posix(),
-                     "page_json_sha256": file_hash(path), "id_origin": "project_generated", "kind": "replace",
+        rows.append({**common_fields, "kind": "replace",
                      "rule": "table_resplit", "element_id": block["element_id"], "label": "table",
                      "content": best["content"], "content_sha256": digest(best["content"].encode("utf-8")),
                      "content_origin": "table_resplit_rerecognized",
@@ -196,15 +272,61 @@ def resplit(input_run: Path, config: dict, context: dict, pipeline) -> dict:
         for row in rows:
             stream.write(json.dumps(row, ensure_ascii=False, allow_nan=False) + "\n")
     summary = {"schema_version": CONFIG_SCHEMA, "status": "completed", "input_run": str(input_run),
-               "output_dir": str(output), "targets": len(attempts_summary), "accepted": len(rows),
+               "output_dir": str(output), "targets": len(attempts_summary),
+               "accepted": sum(row["kind"] == "replace" for row in rows), "added_tables": sum(row["kind"] == "add" for row in rows),
                "tables": attempts_summary, "blocks_jsonl_sha256": file_hash(output / BLOCKS_FILE),
                "finished_at_utc": datetime.now(timezone.utc).isoformat(), "elapsed_seconds": perf_counter() - started}
     write_json(output / SUMMARY_FILE, summary)
     return summary
 
 
+def split_structures(pipeline, record: dict, block: dict, crop: np.ndarray, gray: np.ndarray, config: dict,
+                     common_fields: dict) -> tuple[list[dict], dict]:
+    """구조 분할(처리 B)을 시도하고 (채택 행 목록, 요약 항목)을 돌려준다. 채택하지 않으면 행 목록이 비어 있다."""
+    pieces = structure_pieces(gray, config)
+    item = {"element_id": block["element_id"], "mode": STRUCTURES,
+            "pieces": [[int(v) for v in piece] for piece in pieces], "accepted": False}
+    if len(pieces) < 2:
+        item["skipped"] = "no_white_band"
+        return [], item
+    began = perf_counter()
+    htmls = [recognize_piece(pipeline, crop[a:d, x:c].copy(), config["table_options"]) for x, a, c, d in pieces]
+    words = []
+    if text_layer.has_text_layer(record):
+        words = [t for w in text_layer.text_words(record) if text_layer.center_inside(w["bbox"], block["bbox_pdf_points"])
+                 for t in text_layer.word_tokens(w["text"])]
+    original = {"unfilled_slots": unfilled(block["content"]), "word_recall": word_recall(block["content"], words)}
+    split = {"unfilled_slots": [unfilled(h) for h in htmls], "word_recall": word_recall(" ".join(htmls), words)}
+    item.update(original=original, split=split, seconds=perf_counter() - began)
+    if (original["unfilled_slots"] is None or None in split["unfilled_slots"] or not all(htmls)
+            or sum(split["unfilled_slots"]) >= original["unfilled_slots"]
+            or split["word_recall"] < original["word_recall"]):
+        return [], item
+    item["accepted"] = True
+    matrix = record["render"]["pixel_to_pdf_matrix"]
+    left, top = block["bbox_image_pixels"][0], block["bbox_image_pixels"][1]
+    boxes = [[left + x, top + a, left + c, top + d] for x, a, c, d in pieces]
+    evidence = {"mode": STRUCTURES, "pieces": len(pieces), "original": original, "split": split}
+    rows = [{**common_fields, "kind": "replace", "rule": "table_resplit", "element_id": block["element_id"],
+             "label": "table", "content": htmls[0], "content_sha256": digest(htmls[0].encode("utf-8")),
+             "content_origin": "table_resplit_structure_piece",
+             "original_content_sha256": digest(block["content"].encode("utf-8")),
+             # 원래 블록 상자 중 이 내용이 다루는 부분이다. 파생 보정의 텍스트층 대조는 이 영역의 단어만 본다.
+             "content_bbox_pdf_points": to_pdf(boxes[0], matrix), "evidence": evidence}]
+    previous = block["element_id"]
+    for index, (html, box) in enumerate(zip(htmls[1:], boxes[1:]), start=1):
+        derived = f"{record['page_id']}:pp_structure_v3:derived:table_resplit:{index - 1}"
+        rows.append({**common_fields, "kind": "add", "rule": "table_resplit", "after_element_id": previous,
+                     "block": {"element_id": derived, "label": "table", "content": html, "bbox_image_pixels": box,
+                               "bbox_pdf_points": to_pdf(box, matrix), "content_origin": "table_resplit_structure_piece",
+                               "table_element_id": block["element_id"]},
+                     "evidence": evidence})
+        previous = derived
+    return rows, item
+
+
 def main(argv: list[str] | None = None) -> int:
-    cli = argparse.ArgumentParser(description="구조 토큰 상한에 닿은 Structure 표의 분할 재인식")
+    cli = argparse.ArgumentParser(description="구조가 깨진 Structure 표의 흰 띠 분할 재인식")
     cli.add_argument("--config", type=Path, default=DEFAULT_CONFIG, help="표 재분할 설정 JSON")
     cli.add_argument("--input-run", type=Path, help="설정의 input_run 대신 처리할 Structure 파싱 실행 폴더")
     cli.add_argument("--check", action="store_true", help="대상 표만 출력. 모델 로딩·파일 생성 없음")
@@ -220,7 +342,8 @@ def main(argv: list[str] | None = None) -> int:
             raise ValueError(f"Structure 파싱 실행만 처리합니다(입력 parser={run.get('parser')!r}).")
         if options.check:
             print(json.dumps({"status": "configuration_valid",
-                              "targets": [b["element_id"] for _, _, b in find_targets(input_run)]}, ensure_ascii=False))
+                              "targets": [{"element_id": b["element_id"], "mode": mode}
+                                          for _, _, b, mode in find_targets(input_run)]}, ensure_ascii=False))
             return 0
         # 파싱 실행에 기록된 생성자 설정 그대로 파서를 만든다. 프로젝트 보정(project_*)도 같이 적용된다.
         from .structure_parser import build_parser

@@ -15,14 +15,19 @@ from collections import Counter
 from html.parser import HTMLParser
 
 # 내부 모듈: text_layer는 저장된 텍스트층을 단어·줄·숫자로 꺼낸다. 모델 출력과 대조할 근거다.
-from . import text_layer
+# table_text_layer는 텍스트층으로 표 격자를 만들어 모델 표의 행 정렬을 잰다(0.5.0).
+from . import table_text_layer, text_layer
 
 # 0.2.0: 생략 가능한 표 종료 태그 허용, 미해결만 있는 페이지의 검토 상태 분리
 # 0.3.0: 반복·길이 검사를 content_findings()로 분리, Structure 표 구조 토큰 상한(table_structure_limit) 추가
 # 0.3.1: 번호 자릿수 상한을 LIMITS의 maximum_sequence_digits로 옮김. 값(9자리)과 판정은 0.3.0과 같다
 # 0.4.0: 텍스트층 대조 신호(잘린 단어·표 숫자·표 열 수·그림 단어 재현율·블록 밖 줄), 내용 신호(영문 블록의 한중일 문자,
 #        등차 숫자 행, 긴 등차 숫자열) 추가. 기존 규칙의 판정은 0.3.1과 같다
-RULE_VERSION = "0.4.0"
+# 0.5.0: 잘린 단어 신호에서 블록 내용에 이미 있는 단어를 뺌(재인식으로 단어를 되찾은 블록의 거짓 양성).
+#        그림 속 빠진 텍스트층 줄(visual_text_layer_missing_lines), 표 행 정렬(table_row_misalignment) 추가.
+#        표 열 수 대조는 텍스트층 격자의 열 띠 수로 센다(떨어진 통화 기호를 열로 세던 거짓 양성).
+#        근거: docs/planning/PARSING_REMAINING_ISSUES_PLAN.md 2.1·2.5·2.8절
+RULE_VERSION = "0.5.0"
 # 아래 수치는 개발용 초기값이며 환각 확정 기준이 아니다. 신호는 원본과 대조할 후보를 고를 뿐이다.
 # 반복·길이 수치를 처음 정한 이유는 커밋·문서 어디에도 기록되지 않았다. 그래서 값마다 단위·역할과
 # 저장된 실행에서 잰 분포만 적는다. 측정은 tools/limits_distribution.py로 2026-11-12에 했고, 대상은
@@ -80,6 +85,10 @@ LIMITS = {
     "table_cell_gap": 6.0,
     # 단위: 텍스트층 단어 중 블록 내용에도 있는 비율. NUS p9 그림(0.882)을 잡는 값이다(P-06 NUS).
     "visual_text_layer_recall": 0.9,
+    # 단위: PDF point(글꼴 크기). 그림 속 빠진 줄(0.5.0)은 이보다 작은 글자의 줄을 보지 않는다. 다른 페이지를 줄여 넣은
+    # 섬네일 속 글자는 화면에서 읽을 수 없는 크기인데, 빠진 줄로 세면 다른 페이지 본문이 이 페이지 내용으로 들어간다.
+    # 측정(선정 27페이지 그림 블록 안 줄): Toyota p2 섬네일 0.7~2.6pt, 그 밖의 그림 글자 4.5pt 이상. 두 무리 사이 값이다.
+    "visual_text_layer_min_font_points": 4.0,
     # 페이지 단위: 어느 블록에도 들지 않은 텍스트층 줄 수. Toyota p21은 18~23줄, 다른 페이지는 0~5줄이었다(P-03).
     "uncovered_text_lines": 10,
     # 등차 숫자 행(P-15): 한 행에서 이 수 이상의 숫자가 0이 아닌 같은 차로 늘면 생성된 값의 후보로 본다.
@@ -420,6 +429,9 @@ def text_layer_findings(record, blocks, table_columns):
     words = text_layer.text_words(record)
 
     # 잘린 단어(P-06): 단어가 어느 블록에도 충분히 들지 않고 어떤 블록에는 일부만 걸쳤다.
+    # 0.5.0: 그 단어의 토큰이 모두 블록 내용에 있으면 모델이 단어를 읽은 것이라 뺀다. 위치만 보면 재인식으로 단어를
+    # 되찾은 블록(3M p9 Elected)에도 신호가 남아 재인식 대상을 다시 고르게 된다.
+    contents = {b["element_id"]: set(text_layer.word_tokens(b["content"])) for b in blocks}
     truncated = {}
     for word in words:
         word_area = text_layer.area(word["bbox"])
@@ -428,6 +440,8 @@ def text_layer_findings(record, blocks, table_columns):
         shares = [(text_layer.intersection(word["bbox"], box) / word_area, eid) for eid, box in boxes]
         best, eid = max(shares, default=(0.0, None))
         if LIMITS["truncated_word_min_overlap"] <= best < LIMITS["truncated_word_max_overlap"]:
+            if set(text_layer.word_tokens(word["text"])) <= contents.get(eid, set()):
+                continue
             truncated.setdefault(eid, []).append({"word": word["text"], "overlap": round(best, 3)})
     for eid, items in truncated.items():
         found.append(("truncated_text_layer_word", eid, {"words": items}))
@@ -454,14 +468,27 @@ def text_layer_findings(record, blocks, table_columns):
                     found.append(("table_number_mismatch", eid,
                                   {"text_layer_numbers": sum(layer.values()), "missing": sorted(missing.elements()),
                                    "added": sorted(added.elements())}))
-            # 표 열 수 대조(P-10): 텍스트층 단어를 줄·칸으로 묶어 가장 많은 칸 수를 출력 열 수와 비교한다.
-            # 머리글 어긋남은 숫자 대조로 보이지 않아 따로 센다. 떨어진 통화 기호($)처럼 텍스트층이 칸을 더 잘게 나눌 수 있다.
+            settings = {"row_y_tolerance": LIMITS["table_row_y_tolerance"], "cell_gap": LIMITS["table_cell_gap"]}
+            grid = table_text_layer.build_grid(inside, settings, LIMITS["year_range"]) if inside else None
+            # 표 열 수 대조(P-10): 텍스트층 열 수를 출력 열 수와 비교한다. 머리글 어긋남은 숫자 대조로 보이지 않아 따로 센다.
+            # 0.5.0: 텍스트층 격자가 있으면 그 열 띠 수(통화 기호를 값 칸에 붙여 센 수)와 비교하고, 출력 열이 많은 경우(빈 열)도
+            # 신호로 본다. 격자가 없으면(데이터 값 줄 없음) 0.4.0처럼 한 줄의 가장 많은 칸 수가 출력보다 클 때만 본다.
             if eid in table_columns and inside:
-                rows = text_layer.group_rows(inside, LIMITS["table_row_y_tolerance"])
-                layer_columns = max(text_layer.row_cells(row, LIMITS["table_cell_gap"]) for row in rows)
-                if layer_columns > table_columns[eid]:
+                if grid is not None:
+                    layer_columns = len(grid["bands"])
+                    differs = layer_columns != table_columns[eid]
+                else:
+                    rows = text_layer.group_rows(inside, LIMITS["table_row_y_tolerance"])
+                    layer_columns = max(text_layer.row_cells(row, LIMITS["table_cell_gap"]) for row in rows)
+                    differs = layer_columns > table_columns[eid]
+                if differs:
                     found.append(("table_column_mismatch", eid,
                                   {"text_layer_columns": layer_columns, "output_columns": table_columns[eid]}))
+            # 표 행 정렬(P-11, 0.5.0): 텍스트층 한 줄에 함께 있는 숫자가 모델 표의 한 행(병합 칸을 펼친 행)에 함께 있지 않다.
+            if grid is not None:
+                aligned, total = table_text_layer.row_alignment(content, grid)
+                if aligned < total:
+                    found.append(("table_row_misalignment", eid, {"aligned_rows": aligned, "rows": total}))
         elif block["label"] in VISUAL_LABELS:
             # 그림 단어 재현율(P-06 NUS): 그림 안 텍스트층 단어 중 출력에도 있는 비율. 같은 단어가 여러 번 나오는 그림
             # (부채꼴마다 Economics)에서 한 번만 옮겨도 다 맞은 것으로 세지 않도록 횟수까지 맞춰 센다(다중집합).
@@ -472,7 +499,47 @@ def text_layer_findings(record, blocks, table_columns):
                 if recall < LIMITS["visual_text_layer_recall"]:
                     found.append(("visual_text_layer_recall", eid,
                                   {"recall": round(recall, 3), "text_layer_tokens": sum(layer_tokens.values())}))
+            missing = missing_visual_lines(record, box, content)
+            if missing:
+                found.append(("visual_text_layer_missing_lines", eid, {"lines": missing}))
     return found
+
+
+def missing_visual_lines(record, box, content):
+    """그림 영역 텍스트층 줄 중 단어 열이 출력에 이어서 나오지 않는 줄이다(P-06 NUS, 0.5.0).
+
+    줄의 단어 토큰이 출력 토큰 흐름에 같은 순서로 붙어 나오면 찾은 것으로 보고 그 자리를 쓴 것으로 표시한다.
+    반환 순서는 맞춰 본 순서(긴 줄 먼저)다.
+    같은 단어가 반복되는 그림(NUS p9의 Business, Economics)에서 단어 다중집합으로 세면 다른 줄의 단어가 대신 세어져
+    빠진 줄(- Business Economics)이 묻힌다. 모델이 줄 안 단어 순서를 바꿔 읽으면 빠진 줄로 잘못 셀 수 있다.
+    파생 보정(enrich.py의 visual_text_layer_lines)도 같은 함수로 빠진 줄을 고른다.
+    """
+    stream = text_layer.word_tokens(content)
+    used = [False] * len(stream)
+    missing = []
+    lines = visual_lines(record, box)
+    # 긴 줄부터 맞춘다. 한 단어 줄((BIZ))이 먼저 긴 구절(Two Minors (non-BIZ)) 안의 같은 단어를 차지하지 않게 한다.
+    for line in sorted(lines, key=lambda item: -len(text_layer.word_tokens(item["text"]))):
+        tokens = text_layer.word_tokens(line["text"])
+        if not tokens:
+            continue
+        size = len(tokens)
+        start = next((i for i in range(len(stream) - size + 1)
+                      if stream[i:i + size] == tokens and not any(used[i:i + size])), None)
+        if start is None:
+            missing.append(line["text"].strip())
+        else:
+            used[start:start + size] = [True] * size
+    return missing
+
+
+def visual_lines(record, box):
+    """그림 영역 안 텍스트층 줄 중 읽을 수 있는 크기(visual_text_layer_min_font_points 이상)의 줄이다.
+
+    글꼴 크기가 없는 줄(크기를 저장하지 않은 기록)은 거르지 않는다.
+    """
+    return [line for line in text_layer.text_lines(record) if text_layer.center_inside(line["bbox"], box)
+            and (line["size"] is None or line["size"] >= LIMITS["visual_text_layer_min_font_points"])]
 
 
 def review_status(findings):
