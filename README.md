@@ -117,6 +117,7 @@ PP-StructureV3 비교 경로를 다시 복구했다. 이전 27페이지 실패 �
 │  ├─ rerecognition.json     # 재인식 대상·시도 목록·채택·타일 설정
 │  ├─ enrichment.json        # 파생 보정 규칙별 설정·앞 단계 실행(base_runs)
 │  ├─ table_resplit.json     # 표 재분할 조각 수·흰 띠 기준·구조 분할 기준
+│  ├─ quality_checks.json    # 규칙 검사 기준값(반복·텍스트층 대조·표 격자). 여러 단계가 함께 읽음
 │  ├─ selection.json
 │  ├─ experiment_recording.json # 기록·소스·메모리·모델 객체·실험 옵션
 │  ├─ experiment_evaluation.json # 매칭·위치·표 평가 설정

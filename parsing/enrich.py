@@ -46,7 +46,7 @@ from time import perf_counter
 import common
 from common.files import digest, file_hash, read_json, write_json
 from .pdf_source import load_selection
-from .quality_checks import LIMITS, TableGrid, missing_visual_lines, visual_lines
+from .quality_checks import LIMITS, LIMITS_RECORD, TableGrid, missing_visual_lines, visual_lines
 from .result_store import SELECTION_FILE, document_id, document_path, page_stem
 from . import table_text_layer, text_layer
 
@@ -59,7 +59,9 @@ RULES = ("region_ocr", "dropped_layout", "table_text_layer", "table_unplaced_ocr
 REGROUP_FIELDS = frozenset({"line_overlap_ratio", "same_line_gap_ratio", "paragraph_gap_ratio", "xycut_gap_ratio"})
 DROPPED_FIELDS = frozenset({"labels", "min_score", "match_iou"})
 UNCOVERED_FIELDS = frozenset({"min_lines"})
-TABLE_TEXT_LAYER_FIELDS = frozenset({"row_y_tolerance", "cell_gap", "cell_image_min_coverage"})
+# 텍스트층 줄·칸 묶음 기준(table_row_y_tolerance·table_cell_gap)은 규칙 검사의 표 열 수·행 정렬 신호와 같은 값이어야 해서
+# 여기 두지 않고 기준값 설정(configs/quality_checks.json)에서 읽는다.
+TABLE_TEXT_LAYER_FIELDS = frozenset({"cell_image_min_coverage"})
 # 그림 라벨이다. visual_text_layer_lines는 규칙 검사의 그림 단어 재현율과 같은 라벨을 본다.
 VISUAL_LABELS = frozenset({"image", "chart"})
 # 표 안 아이콘 칸에 넣는 그림 표시다. 청킹(chunking/tables.py)은 <img>를 [image] 표시로 바꾼다.
@@ -453,7 +455,7 @@ def table_text_layer_row(region: list, content: str, raw: dict, matrix: list, wo
         columns = TableGrid().measure(content)["columns"]
     except (ValueError, TypeError):
         columns = None
-    grid_settings = {"row_y_tolerance": settings["row_y_tolerance"], "cell_gap": settings["cell_gap"]}
+    grid_settings = {"row_y_tolerance": LIMITS["table_row_y_tolerance"], "cell_gap": LIMITS["table_cell_gap"]}
     assessed = (table_text_layer.assess(content, columns, inside, grid_settings, LIMITS["year_range"])
                 if inside else {"grid": None, "replace": False})
     if assessed["replace"]:
@@ -500,7 +502,7 @@ def enrich(input_run: Path, config: dict, context: dict) -> dict:
         "config": config, "config_path": context["path"], "config_sha256": context["sha256"],
         "input_run": str(input_run), "input_parser": parser, "input_run_json_sha256": file_hash(input_run / RUN_FILE),
         # 이 입력 실행에 맞는 앞 단계 결과만 남는다. 목록에 있어도 다른 입력의 결과는 쓰지 않는다.
-        "base_runs": base_runs, "code_sha256": code_hashes()})
+        "base_runs": base_runs, "quality_checks": LIMITS_RECORD, "code_sha256": code_hashes()})
     selection = load_selection(input_run / SELECTION_FILE)
     rows, missing = [], []
     for item in selection["documents"]:

@@ -40,7 +40,7 @@ from common.files import file_hash, read_json, write_json
 # 청킹은 신호 규칙을 따로 두지 않고 파싱 검사(inspect_page)를 청크에 들어갈 글자 기준으로 다시 불러 표시한다.
 # result_store는 파싱 실행 폴더의 문서 ID·페이지 파일 이름 규칙이다. 파싱이 저장한 규칙 그대로 읽는다.
 from parsing.pdf_source import load_selection
-from parsing.quality_checks import RULE_VERSION, inspect_page
+from parsing.quality_checks import LIMITS_RECORD, RULE_VERSION, inspect_page
 from parsing.result_store import document_id, document_path, page_stem
 
 # 내부 청킹 모듈: structure는 페이지별 청크 생성, tokens는 토크나이저 로딩을 맡는다.
@@ -325,7 +325,7 @@ def chunk_run(input_run: Path, config: dict, context: dict, selection: dict, cou
         "selection_sha256": file_hash(context["paths"]["selection"]),
         "rerecognition": rerecognition,
         "enrichment": enrichment,
-        "tokenizer": counter.record, "quality_rule_version": RULE_VERSION,
+        "tokenizer": counter.record, "quality_rule_version": RULE_VERSION, "quality_checks": LIMITS_RECORD,
         "code_sha256": code_hashes(), "environment": environment()})
 
     rules = set(config["flag_rules"])

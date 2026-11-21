@@ -26,7 +26,7 @@ from time import perf_counter
 # 내부 공통 모듈은 엄격한 JSON 읽기·해시, 검사 모듈은 페이지별 측정값·검토 항목을 맡는다.
 from common import files as common_files
 from common.files import file_hash, read_json
-from .quality_checks import LIMITS, RULE_VERSION, inspect_page, review_status
+from .quality_checks import LIMITS, LIMITS_RECORD, RULE_VERSION, inspect_page, review_status
 # pdf_source는 선정 목록의 필드·번호 기준 검증을, result_store는 실행 폴더의 ID·파일 이름 규칙을 맡는다.
 from . import pdf_source, result_store
 from .pdf_source import load_selection
@@ -217,6 +217,7 @@ def inspect_run(root, selection_path, pdf_dir=None):
     return {
         "schema_version": "project.parsing_quality.v1",
         "rule_version": RULE_VERSION, "limits": dict(LIMITS),
+        "limits_config": {"path": LIMITS_RECORD["path"], "sha256": LIMITS_RECORD["sha256"]},
         "input_run": str(root), "selection": str(selection_path),
         "selection_sha256": file_hash(selection_path),
         "pdf_directory": str(pdf_dir) if pdf_dir is not None else None,

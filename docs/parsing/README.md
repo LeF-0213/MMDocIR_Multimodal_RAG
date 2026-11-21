@@ -11,6 +11,7 @@ PDF → 파싱〔현재〕 → 청킹 → 임베딩 → 인덱스 → 검색·�
   [configs/experiment_recording.json](../../configs/experiment_recording.json)(`pipeline_options`·`predict_options` 덮어쓰기),
   [configs/selection.json](../../configs/selection.json)(문서·페이지), [configs/rerecognition.json](../../configs/rerecognition.json)(재인식),
   [configs/enrichment.json](../../configs/enrichment.json)(파생 보정), [configs/table_resplit.json](../../configs/table_resplit.json)(표 재분할),
+  [configs/quality_checks.json](../../configs/quality_checks.json)(규칙 검사 기준값. 규칙 검사·재인식·표 재분할·파생 보정·청킹이 함께 읽음),
   [configs/parsing_run_local_vl.json](../../configs/parsing_run_local_vl.json)·[parsing_run_local_structure.json](../../configs/parsing_run_local_structure.json)(로컬 PDF 입력 실행)
 - 실행 기록: [파싱 기록 타임라인](log/README.md)
 - 검증 계획: [파싱 품질 검증 단계 계획](../planning/PARSING_VALIDATION_PLAN.md), 남은 이슈 수정 계획: [PARSING_REMAINING_ISSUES_PLAN.md](../planning/PARSING_REMAINING_ISSUES_PLAN.md)
@@ -97,7 +98,7 @@ flowchart TD
 | 처리 상태 | `ok`·`empty`·`partial`·`failed` | 처리 상태이며 품질 판정이 아니다. 문자열이 있으면 `ok`다 | [첫 실행 묶음 VL](log/2026-10-30_vl.md) 1.5절 |
 | 규칙 검사 | 별도 실행, 별도 보고서, 원본 결과 수정 없음 | 반복·병합·표 격자 같은 신호는 원문 대조가 필요한 후보다. 신호로 확정 오류를 판정하지 않는다 | [검증 계획](../planning/PARSING_VALIDATION_PLAN.md) |
 | 규칙 검사의 선정 목록 | 기본은 실행 폴더에 저장된 `selection.json`. `--selection`으로 다른 목록을 주면 저장된 목록과의 차이를 요약에 남김(2026-11-12) | 예전 기본값 `configs/selection.json`은 실행 뒤 바뀔 수 있어, 검사 범위가 실행과 달라져도 드러나지 않았다. 저장된 목록이 없으면 멈춘다 | [코드 리뷰 기록](../reviews/2026-11-06_code-review.md#3-수정하지-않은-항목) 2번 |
-| 규칙 검사 임계값 | 개발용 초기값 유지(`quality_checks.LIMITS`) | 처음 정한 이유가 기록에 없다. 값마다 단위·역할과 저장된 실행 4개에서 잰 분포를 주석에 적었다. 표본에서는 0.5 같은 값 자체를 뒷받침하지 못한다 | `quality_checks.py`, [tools/limits_distribution.py](../../tools/limits_distribution.py) |
+| 규칙 검사 임계값 | 개발용 초기값 유지. 2026-11-21부터 값은 [configs/quality_checks.json](../../configs/quality_checks.json)에만 두고, 코드(`quality_checks.LIMIT_KEYS`)에는 이름과 근거 주석만 둔다. 각 단계 `run.json`의 `quality_checks`에 경로·해시·값을 남긴다 | 처음 정한 이유가 기록에 없다. 값마다 단위·역할과 저장된 실행 4개에서 잰 분포를 주석에 적었다. 표본에서는 0.5 같은 값 자체를 뒷받침하지 못한다. 설정으로 옮긴 이유는 코드를 고치지 않고 값을 바꾸고, 실행 기록만 보고 쓴 값을 알며, 파생 보정 설정에 중복으로 있던 표 줄·칸 기준(3pt·6pt)을 한 곳으로 모으기 위해서다 | `quality_checks.py`, [tools/limits_distribution.py](../../tools/limits_distribution.py) |
 | 생성 한도 블록 | 끝난 실행의 해당 블록만 라벨별 (프롬프트, DPI) 시도 목록으로 다시 인식, 별도 폴더 저장. chart는 차트 프롬프트 다음 `OCR:`. 같은 모델 입력이나 원본 해상도 2배를 넘는 시도는 건너뜀. 큰 그림은 타일로 나누고, 한도에 닿은 타일은 한 번 더 4등분(2026-11-16) | 원래 결과를 덮어쓰지 않는다. 채택은 "반복 없이 스스로 끝남"이며 정확성 보증이 아니다. 시도 목록은 2026-11-15 확장 | [VL 생성 한도 반복](log/2026-11-11_vl.md#4-vlm-영역-인식-생성-한도까지-반복된-출력) 4.3절, [원인 조사 7.1절](log/2026-11-13_vl.md#71-생성-한도-반복이-576-dpi로-남은-이유) |
 | 재인식 채택 판정 | 대상 신호마다 해소·나쁘지 않음·나빠짐을 매겨, 나빠진 신호가 없고 하나 이상 해소일 때 채택(2026-11-16) | 처음에는 모든 대상 신호가 해소돼야 채택해, 원래 출력에도 없던 경계 단어 하나 때문에 빈 표를 되살린 출력(숫자 재현율 0→0.938)을 버렸다. 표 숫자 재현율 기준 0.5는 27페이지에서 무너진 표(0.0)와 일부만 빠진 표(0.72~0.97)를 가르는 값이다 | [VL 기록 7.1절](log/2026-11-16_vl.md#71-채택-판정-보완과-표-숫자-재현율-대상) |
 | VLM 입력 색 순서 | RGB(`project_vlm_input_channel_order`, 2026-11-15) | PaddleX 로컬 경로만 BGR 배열을 그대로 VLM에 넣고 서버 경로·모델 카드는 RGB다. 블록 실험에서 영향 방향이 일정하지 않아 27페이지 재파싱으로 이전 BGR 실행과 비교한다. 재인식의 `channel_order`도 같은 값으로 둔다 | [원인 조사 2절](log/2026-11-13_vl.md#2-입력렌더링-vlm-입력-색-순서) |

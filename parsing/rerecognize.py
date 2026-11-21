@@ -72,7 +72,7 @@ from common.files import digest, file_hash, read_json, write_json
 from .enrich import regroup
 from .pdf_source import load_selection
 from .result_store import SELECTION_FILE, SOURCE_PDF_FILE, document_id, document_path, page_stem
-from .quality_checks import (RULE_VERSION, arithmetic_columns, arithmetic_rows, content_findings, inspect_page,
+from .quality_checks import (LIMITS_RECORD, RULE_VERSION, arithmetic_columns, arithmetic_rows, content_findings, inspect_page,
                              table_output_numbers)
 from . import text_layer
 
@@ -636,7 +636,7 @@ def rerecognize(input_run: Path, config: dict, context: dict, counter: TokenCoun
                                   config["text_ocr"]["text_recognition_model_name"],
                                   config["text_ocr"]["textline_orientation_model_name"])
                      if (context["paths"]["text_ocr_root"] / name).is_dir()},
-        "tokenizer": counter.record, "quality_rule_version": RULE_VERSION,
+        "tokenizer": counter.record, "quality_rule_version": RULE_VERSION, "quality_checks": LIMITS_RECORD,
         "code_sha256": code_hashes(), "environment": environment()})
 
     runner = Runner(model, counter, config, output, factor, text_ocr_loader=lambda: load_text_ocr(config))

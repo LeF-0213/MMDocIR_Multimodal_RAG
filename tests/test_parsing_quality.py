@@ -19,8 +19,8 @@ import tempfile
 import unittest
 
 # 내부 모듈: 순수 페이지 검사와 실행 폴더 검사를 서로 구분해 검증한다.
-from parsing.quality_checks import (LIMITS, STRUCTURE_TABLE_SOURCE, TableGrid, content_findings,
-                                    content_measurements, inspect_page, structure_token_count)
+from parsing.quality_checks import (LIMITS, QUALITY_SCHEMA, STRUCTURE_TABLE_SOURCE, TableGrid, content_findings,
+                                    content_measurements, inspect_page, load_limits, structure_token_count)
 from parsing.validate_run import inspect_run
 
 
@@ -54,6 +54,32 @@ def page_record(content="원본 문장", label="text", number=1):
             }]}},
         },
     }
+
+
+class LimitsConfigTests(unittest.TestCase):
+    """기준값 설정 파일(configs/quality_checks.json) 읽기의 경계다. 입력 파일은 임시 폴더에 만든다."""
+
+    def write(self, folder, limits):
+        path = Path(folder) / "quality_checks.json"
+        path.write_text(json.dumps({"schema_version": QUALITY_SCHEMA, "limits": limits}), encoding="utf-8")
+        return path
+
+    def test_values_come_from_file_and_are_recorded(self):
+        with tempfile.TemporaryDirectory() as folder:
+            changed = {**LIMITS, "visual_text_layer_min_font_points": LIMITS["visual_text_layer_min_font_points"] + 1}
+            limits, record = load_limits(self.write(folder, changed))
+            self.assertEqual(limits, changed)
+            self.assertEqual(record["limits"], changed)
+            self.assertEqual(len(record["sha256"]), 64)
+
+    def test_missing_unknown_or_malformed_values_are_rejected(self):
+        missing = {k: v for k, v in LIMITS.items() if k != "minimum_tokens"}
+        unknown = {**LIMITS, "unknown_limit": 1}
+        malformed = {**LIMITS, "year_range": [1900]}
+        boolean = {**LIMITS, "minimum_tokens": True}
+        for limits in (missing, unknown, malformed, boolean):
+            with tempfile.TemporaryDirectory() as folder, self.assertRaises(ValueError):
+                load_limits(self.write(folder, limits))
 
 
 class GridTests(unittest.TestCase):

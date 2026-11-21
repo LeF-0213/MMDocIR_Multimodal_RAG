@@ -14,7 +14,7 @@ from parsing.quality_checks import LIMITS, arithmetic_columns, arithmetic_rows, 
 
 MATRIX = [0.5, 0, 0, 0.5, 0, 0]
 REGROUP = {"line_overlap_ratio": 0.6, "same_line_gap_ratio": 1.5, "paragraph_gap_ratio": 0.8, "xycut_gap_ratio": 1.0}
-TABLE_TEXT_LAYER = {"row_y_tolerance": 3.0, "cell_gap": 6.0, "cell_image_min_coverage": 0.5}
+TABLE_TEXT_LAYER = {"cell_image_min_coverage": 0.5}
 
 
 def span(text, x0, y0, x1, y1):

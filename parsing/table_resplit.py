@@ -55,7 +55,7 @@ from common.files import digest, file_hash, read_json, write_json
 from .pdf_source import load_selection
 from .result_store import SELECTION_FILE, document_id, document_path, page_stem
 from .enrich import to_pdf
-from .quality_checks import LIMITS, TableGrid, inspect_page, structure_token_count
+from .quality_checks import LIMITS, LIMITS_RECORD, TableGrid, inspect_page, structure_token_count
 from . import text_layer
 
 DEFAULT_CONFIG = Path(__file__).resolve().parents[1] / "configs" / "table_resplit.json"
@@ -211,7 +211,7 @@ def resplit(input_run: Path, config: dict, context: dict, pipeline) -> dict:
         "schema_version": CONFIG_SCHEMA, "started_at_utc": datetime.now(timezone.utc).isoformat(),
         "config": config, "config_path": context["path"], "config_sha256": context["sha256"],
         "input_run": str(input_run), "input_run_json_sha256": file_hash(input_run / RUN_FILE),
-        "code_sha256": {p.relative_to(root).as_posix(): file_hash(p) for p in code}})
+        "quality_checks": LIMITS_RECORD, "code_sha256": {p.relative_to(root).as_posix(): file_hash(p) for p in code}})
     rows, attempts_summary = [], []
     for path, record, block, mode in find_targets(input_run):
         image = np.array(Image.open(input_run / record["page_image"]["path"]).convert("RGB"))

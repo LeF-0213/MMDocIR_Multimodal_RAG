@@ -20,8 +20,6 @@
     "min_lines": 10
   },
   "table_text_layer": {
-    "row_y_tolerance": 3.0,
-    "cell_gap": 6.0,
     "cell_image_min_coverage": 0.5
   }
 }

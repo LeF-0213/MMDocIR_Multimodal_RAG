@@ -2,17 +2,22 @@
 파싱 결과의 한 페이지를 검사하는 순수 검사 모듈이다.
 입력은 저장된 페이지 JSON이며, 출력은 측정값과 검토 항목이다.
 원본을 수정하거나 모델을 호출하지 않는다. 파일 조회·결과 저장은 validate_run.py가 맡는다.
+예외로 기준값(LIMITS)은 모듈을 불러올 때 configs/quality_checks.json에서 한 번 읽는다. 값이 빠지거나 형식이 틀리면 불러오기가 실패한다.
 검사 통과는 원문 내용의 정확성 보장이 아니며, 반복 임계값은 개발용 초기값이다.
 0.4.0부터 PDF 텍스트층(text_layer.py)과 모델 출력을 대조하는 신호를 더했다. 텍스트층은 모델이 아닌 원문 글자라
 대조 기준으로 쓰되, 이미지 속 글자가 없고 단어 좌표가 어림값이라 신호는 검토 후보일 뿐이다.
 """
 
-# 표준 라이브러리: math는 좌표의 유한성을, re는 출력의 단어를 검사한다.
-# Counter는 반복 횟수를 집계하고 HTMLParser는 표 태그와 병합 범위를 읽는다.
+# 표준 라이브러리: math는 좌표·기준값의 유한성을, re는 출력의 단어를 검사한다.
+# Counter는 반복 횟수를 집계하고 HTMLParser는 표 태그와 병합 범위를 읽는다. Path는 기준값 설정 파일 경로다.
 import math
 import re
 from collections import Counter
 from html.parser import HTMLParser
+from pathlib import Path
+
+# 내부 모듈: common.files는 기준값 설정 파일을 엄격한 JSON으로 읽고(read_json) 실행 기록용 해시(file_hash)를 계산한다.
+from common.files import file_hash, read_json
 
 # 내부 모듈: text_layer는 저장된 텍스트층을 단어·줄·숫자로 꺼낸다. 모델 출력과 대조할 근거다.
 # table_text_layer는 텍스트층으로 표 격자를 만들어 모델 표의 행 정렬을 잰다(0.5.0).
@@ -33,75 +38,111 @@ RULE_VERSION = "0.5.0"
 # 저장된 실행에서 잰 분포만 적는다. 측정은 tools/limits_distribution.py로 2026-11-12에 했고, 대상은
 # 파싱 실행 4개(VL 2026-10-27·2026-11-10, Structure 2026-10-28·2026-11-11)의 저장된 선정 페이지 블록 1,651개다.
 # 이미 본 개발 표본이므로 일반적인 기준의 근거가 아니며, 평가 성능으로 쓰지 않는다.
-LIMITS = {
+# 기준값 이름이다. 값은 configs/quality_checks.json의 "limits"에만 둔다(코드와 설정에 같은 값을 두 번 두지 않으려고).
+# 아래 주석은 각 값의 단위·역할과 정한 근거다. 값을 바꾸면 이 주석의 측정 근거도 함께 확인한다.
+LIMIT_KEYS = (
     # 단위: \w+ 토큰 수. 이보다 짧은 블록은 반복 비율을 보지 않는다. 짧으면 우연한 반복도 비율이 높다.
     # 측정: 3~39토큰 블록 880개 중 최다 토큰 비율 0.5 이상은 10개였고 모두 4~5토큰 블록이다.
-    "minimum_tokens": 40,
+    "minimum_tokens",
     # 단위: 가장 많은 토큰 수 / 전체 토큰 수. 한 단어가 블록을 차지하는 반복을 찾는다.
     # 측정: 40토큰 이상 485개 중 최댓값 0.99(VL Toyota p2, 두 실행), 그다음 0.35. 표본에서는 0.35~0.99
     # 사이 어느 값이든 결과가 같아, 이 표본이 0.5라는 값 자체를 뒷받침하지는 않는다.
-    "dominant_token_ratio": 0.5,
+    "dominant_token_ratio",
     # 단위: 블록 content의 문자 수. 비정상적으로 긴 출력을 찾는다.
     # 측정: 최댓값 14,355(VL Toyota p2), 그다음 8,068(VL RAG 논문 p6 표). 정상적으로 긴 블록도 걸릴 수 있다.
-    "maximum_characters": 10000,
+    "maximum_characters",
     # 단위: 1 - 고유한 세 단어 묶음 수 / 전체 묶음 수. 한 단어 비율이 낮아도 문장이 반복되면 잡는다.
     # 측정: 40토큰 이상 중 최댓값 0.989(VL Toyota p2), 그다음 0.39. 0.39~0.989 사이면 표본 결과가 같다.
-    "repeated_trigram_ratio": 0.7,
+    "repeated_trigram_ratio",
     # 단위: 1씩 증가하는 번호의 연속 개수. 원문의 정상 목록일 수도 있어 표시만 한다.
     # 측정: 834(VL Toyota p7), 697(VL 슬라이드 p6), 63(Structure 슬라이드 p6), 그다음 3.
     # 3을 넘는 값이면 표본 결과가 같다.
-    "long_sequence_length": 50,
+    "long_sequence_length",
     # 단위: 번호 숫자의 자릿수. 이보다 긴 값은 연속 번호 검사에서 뺀다. 빠진 값은 신호로 남지 않는다.
     # Python int()는 기본 4,300자리를 넘는 문자열을 거부하고 큰 수는 변환 비용도 크므로 상한이 필요하다.
     # 측정: 10자리 이상은 Structure 슬라이드 p15의 '1994199519965' 같은 값뿐이고, 연도가 붙어 읽힌 형태다.
-    "maximum_sequence_digits": 9,
+    "maximum_sequence_digits",
     # 단위: 병합을 펼친 표 격자의 칸 수. 품질 기준이 아니라 잘못된 rowspan·colspan의 자원 한도다.
-    "maximum_grid_slots": 20000,
+    "maximum_grid_slots",
     # 단위: PDF point(1/72 inch). 같은 행렬로 다시 계산한 좌표의 부동소수점 비교용이며
     # 문장 위치의 허용 오차가 아니다.
-    "coordinate_tolerance": 0.00001,
+    "coordinate_tolerance",
     # PP-StructureV3 표 구조 모델(SLANet_plus·SLANeXt_wired)의 inference.yml max_text_length다.
     # 디코더는 이 길이까지만 구조 토큰을 내므로, 이 수에 닿은 표는 뒤쪽 행이 잘렸을 수 있다.
     # 근거: docs/parsing/log/2026-11-11_structure.md 3.1절(RAG 논문 p6, 다시 센 구조 토큰 501개).
-    "table_structure_tokens": 500,
+    "table_structure_tokens",
 
     # 아래는 0.4.0에서 더한 값이다. 근거는 docs/parsing/log/2026-11-13_vl.md·2026-11-13_structure.md의 원인 조사이며,
     # 개발 표본(선정 27페이지)에서 정한 값이라 일반 기준이 아니다. 판정은 검토 후보 표시만 한다.
     # 단위: 단어 넓이 중 블록 안에 든 비율. 어느 블록에도 상한 이상 들지 않고 하한 이상 걸친 단어를 "잘린 단어"로 본다.
     # 3M p9 Elected(블록과 겹침 0.40)가 걸리고, 재파싱 VL 12,417단어 중 9개가 걸렸다(P-06).
-    "truncated_word_min_overlap": 0.10,
-    "truncated_word_max_overlap": 0.70,
+    "truncated_word_min_overlap",
+    "truncated_word_max_overlap",
     # 영문 블록 안 한중일 문자 신호(P-07). 라틴 단어가 이 수 이상인 블록에서만 본다.
-    "cjk_min_latin_tokens": 20,
+    "cjk_min_latin_tokens",
     # 단위: 한중일 문자 수 / (한중일 문자 수 + 라틴 글자 수). 이 비율 미만으로 섞이면 오인식 후보로 본다.
     # 일본어 그림처럼 한중일 문자가 많은 블록은 이 비율을 넘어 걸리지 않는다. RAG p3의 原始 2자가 대상이다.
-    "cjk_minority_ratio": 0.05,
+    "cjk_minority_ratio",
     # 표·그림 텍스트층 대조에 필요한 최소 근거 수다. 근거가 적으면 우연한 차이가 신호가 된다.
-    "table_text_layer_min_numbers": 5,
-    "visual_text_layer_min_words": 20,
+    "table_text_layer_min_numbers",
+    "visual_text_layer_min_words",
     # 단위: PDF point. 텍스트층 단어를 줄(세로 중심 차)과 칸(가로 간격)으로 묶는 기준이다.
     # DETR p13 Table 3 표 점수에서 쓴 조건(줄 3pt, 칸 간격 6pt)을 그대로 쓴다(P-10).
-    "table_row_y_tolerance": 3.0,
-    "table_cell_gap": 6.0,
+    "table_row_y_tolerance",
+    "table_cell_gap",
     # 단위: 텍스트층 단어 중 블록 내용에도 있는 비율. NUS p9 그림(0.882)을 잡는 값이다(P-06 NUS).
-    "visual_text_layer_recall": 0.9,
+    "visual_text_layer_recall",
     # 단위: PDF point(글꼴 크기). 그림 속 빠진 줄(0.5.0)은 이보다 작은 글자의 줄을 보지 않는다. 다른 페이지를 줄여 넣은
     # 섬네일 속 글자는 화면에서 읽을 수 없는 크기인데, 빠진 줄로 세면 다른 페이지 본문이 이 페이지 내용으로 들어간다.
     # 측정(선정 27페이지 그림 블록 안 줄): Toyota p2 섬네일 0.7~2.6pt, 그 밖의 그림 글자 4.5pt 이상. 두 무리 사이 값이다.
-    "visual_text_layer_min_font_points": 4.0,
+    "visual_text_layer_min_font_points",
     # 페이지 단위: 어느 블록에도 들지 않은 텍스트층 줄 수. Toyota p21은 18~23줄, 다른 페이지는 0~5줄이었다(P-03).
-    "uncovered_text_lines": 10,
+    "uncovered_text_lines",
     # 등차 숫자 행(P-15): 한 행에서 이 수 이상의 숫자가 0이 아닌 같은 차로 늘면 생성된 값의 후보로 본다.
     # 연도 머리 행(2006, 2007, …)은 정상이라 모든 값이 연도 범위인 행은 뺀다.
     # 열 방향은 한 열 안에서 이 수 이상 연속으로 같은 차인 구간을 본다. 슬라이드 p15 RGB 출력은 행이 아니라 열마다
     # ±100,000씩 7~8개가 이어졌다. 1씩 느는 정수(번호 열)와 연도 구간은 정상 값으로 보고 뺀다.
     # 27페이지 두 파서에서 이 조건에 걸린 것은 값 라벨이 없는 차트 두 개(슬라이드 p15, 산점도 p16)뿐이었다.
-    "arithmetic_row_min_values": 5,
-    "year_range": [1900, 2100],
+    "arithmetic_row_min_values",
+    "year_range",
     # 긴 등차 숫자열(P-04): 출력의 숫자를 나온 순서대로 읽어 같은 차로 이어지는 길이. 숫자만 있는 줄이나 표 칸 안 소수처럼
     # 기존 연속 번호 검사(줄 머리 "N |"·"N.")가 못 보는 숫자 이어 세기를 잡는다. 슬라이드 p6 재인식 출력(58.5…131.5, 74개)이 대상이다.
-    "arithmetic_run_length": 50,
-}
+    "arithmetic_run_length",
+)
+
+# 기준값 설정 파일과 그 스키마다. 저장소 루트의 configs/ 아래에 있고, 값을 바꿀 때는 이 파일만 고친다.
+# 규칙 검사·재인식·표 재분할·파생 보정·청킹이 모두 이 파일 하나를 읽고, 실행 기록(run.json)에 경로·해시·값을 남긴다.
+QUALITY_CONFIG = Path(__file__).resolve().parent.parent / "configs" / "quality_checks.json"
+QUALITY_SCHEMA = "project.quality_checks.v1"
+# year_range만 [시작 연도, 끝 연도] 목록이고 나머지는 수다.
+RANGE_KEYS = frozenset({"year_range"})
+
+
+def load_limits(path: Path) -> tuple[dict, dict]:
+    """기준값 설정 파일을 읽어 검사한다. 키가 LIMIT_KEYS와 정확히 같아야 하고 값은 수(year_range는 수 두 개의 목록)다.
+
+    반환: (기준값 {이름: 값}, 실행 기록용 {"path", "sha256", "limits"}). 빠진 키나 모르는 키가 있으면 ValueError다.
+    """
+    path = Path(path).resolve()
+    config = read_json(path)
+    if not isinstance(config, dict) or set(config) != {"schema_version", "limits"} or config["schema_version"] != QUALITY_SCHEMA:
+        raise ValueError(f"기준값 설정의 스키마·필드를 확인하세요: {path}")
+    limits = config["limits"]
+    if not isinstance(limits, dict) or set(limits) != set(LIMIT_KEYS):
+        raise ValueError(f"limits 키가 LIMIT_KEYS와 다릅니다. 빠진 키: {sorted(set(LIMIT_KEYS) - set(limits or {}))}, "
+                         f"모르는 키: {sorted(set(limits or {}) - set(LIMIT_KEYS))}")
+    def number(value):
+        return isinstance(value, (int, float)) and not isinstance(value, bool) and math.isfinite(value)
+
+    for key, value in limits.items():
+        valid = (isinstance(value, list) and len(value) == 2 and all(map(number, value))) if key in RANGE_KEYS else number(value)
+        if not valid:
+            raise ValueError(f"기준값 {key}의 값 형식이 틀렸습니다: {value!r}")
+    return dict(limits), {"path": str(path), "sha256": file_hash(path), "limits": dict(limits)}
+
+
+# 모듈을 불러올 때 한 번 읽는다. LIMITS_RECORD는 각 단계가 run.json의 "quality_checks"에 그대로 저장한다.
+LIMITS, LIMITS_RECORD = load_limits(QUALITY_CONFIG)
 # 표 구조 토큰 상한을 적용할 파싱 출처다. VL 표는 VLM이 직접 만들어 이 상한과 관계없다.
 STRUCTURE_TABLE_SOURCE = "pp_structure_v3"
 # 표 구조 모델 사전의 구역 태그다. 각각 구조 토큰 하나로 센다.
