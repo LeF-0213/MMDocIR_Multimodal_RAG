@@ -9,8 +9,8 @@
   ],
   "enrichment_runs": [
     "../outputs/enrichment_vl_20261121T032228271060Z",
-    "../outputs/enrichment_structure_20261121T032227892960Z",
-    "../outputs/table_resplit_structure_20261121T012223242334Z"
+    "../outputs/enrichment_structure_20261121T044428022876Z",
+    "../outputs/table_resplit_structure_20261121T043703131126Z"
   ],
   "selection": "selection.json",
   "output_root": "../outputs",
@@ -69,7 +69,7 @@
   ],
   "repeated_margin": {
     "margin_ratio": 0.05,
-    "min_pages": 2,
+    "min_pages": 1,
     "min_line_share": 0.5
   }
 }

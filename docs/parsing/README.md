@@ -164,6 +164,8 @@ flowchart TD
 - 최신 후처리(2026-11-21 묶음, [VL 기록](log/2026-11-21_vl.md)·[Structure 기록](log/2026-11-21_structure.md)): 재인식 [rerecognition_vl_20261121T012133440656Z](../../outputs/rerecognition_vl_20261121T012133440656Z),
   파생 보정 [VL](../../outputs/enrichment_vl_20261121T032228271060Z)·[Structure](../../outputs/enrichment_structure_20261121T032227892960Z),
   표 재분할 [table_resplit_structure_20261121T012223242334Z](../../outputs/table_resplit_structure_20261121T012223242334Z)
-- 규칙 검사 버전: 0.5.0(잘린 단어 거짓 양성 제외, 표 행 정렬·그림 속 빠진 줄 신호, 2026-11-21)
-- 파싱 이슈 21개 중 해결 16, 부분 해결 2(P-02 Toyota p32 표 구조, P-09 아이콘 뜻), 미해결 1(P-21 격자 머리글 구절 나뉨), 한계 1(P-20 차트 문자 OCR 오인식),
-  정상 동작 1이다([이슈 목록](log/README.md#이슈-목록)).
+- Structure 후속 후처리(2026-11-21, 주 파서 결정 뒤, [Structure 기록 7절](log/2026-11-21_structure.md#7-후속-남은-신호-원인-수정규칙-060)): 표 재분할 [table_resplit_structure_20261121T043703131126Z](../../outputs/table_resplit_structure_20261121T043703131126Z),
+  파생 보정 [enrichment_structure_20261121T044428022876Z](../../outputs/enrichment_structure_20261121T044428022876Z). VL 후처리는 비교 경로라 다시 만들지 않았다.
+- 규칙 검사 버전: 0.6.0(span 잇기·같은 span 칸, 깨끗한 격자만 열 수 비교, 재현율 글꼴 하한, 글 블록 텍스트층 재현율 신호, 2026-11-21). VL 후처리 결과는 0.5.0이다
+- 파싱 이슈 24개 중 해결 18, 부분 해결 3(P-02 Toyota p32 표 구조, P-09 아이콘 뜻, P-23 표 칸 OCR 오류), 한계 2(P-20 차트 문자 OCR 오인식, P-24 아이콘 한자),
+  정상 동작 1이다([이슈 목록](log/README.md#이슈-목록)). 404쪽 전체 파싱은 27쪽 결과를 확인한 뒤 Structure로 한다.

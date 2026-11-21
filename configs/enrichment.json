@@ -1,7 +1,7 @@
 {
   "schema_version": "project.enrichment.v2",
   "input_run": "../outputs/parsing_structure_20261115T230635858744Z",
-  "base_runs": ["../outputs/rerecognition_vl_20261121T012133440656Z", "../outputs/table_resplit_structure_20261121T012223242334Z"],
+  "base_runs": ["../outputs/rerecognition_vl_20261121T012133440656Z", "../outputs/table_resplit_structure_20261121T043703131126Z"],
   "output_root": "../outputs",
   "rules": ["region_ocr", "dropped_layout", "table_text_layer", "table_unplaced_ocr", "table_pdf_images",
             "uncovered_text_layer", "visual_text_layer_lines", "text_layer_text"],
