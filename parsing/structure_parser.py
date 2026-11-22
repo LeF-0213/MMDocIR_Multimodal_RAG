@@ -1,7 +1,7 @@
 """
 PP-StructureV3 비교 경로의 설정·모델 로딩·페이지 추론을 담당한다.
 run.py가 전달한 BGR 페이지 이미지를 model_result.py의 저장 규칙으로 정리한다.
-문자 OCR은 PP-OCRv6 medium, 수식 인식은 실행 시 지정한 모델을 사용한다.
+OCR은 PP-OCRv6 medium, 수식 인식은 실행 시 지정한 모델을 사용한다.
 모델 원본 출력과 영역을 반환하며 PDF 좌표 변환·저장은 run.py에 맡긴다.
 모델 초기화 시 다운로드와 캐시 생성이 발생할 수 있다.
 생성자 설정은 parser_options(), 페이지별 predict 설정은 predict_options()가 정하며
@@ -54,7 +54,7 @@ def parser_options(device: str, formula_model: str, cpu_threads: int, *, overrid
         # v6를 그 옵션에 넣지 않고 설치된 구현이 받는 모델 이름을 직접 지정한다.
         "text_detection_model_name": "PP-OCRv6_medium_det",
         "text_recognition_model_name": "PP-OCRv6_medium_rec",
-        # 수식 인식 모델은 문자 OCR과 별개다. 실행에서 선택한 ID를 기록한다.
+        # 수식 인식 모델은 OCR과 별개다. 실행에서 선택한 ID를 기록한다.
         "formula_recognition_model_name": formula_model,
         "use_formula_recognition": True,
         # 선정 페이지의 표·차트 정보를 보존하려는 설정이며 정확성은 원본과 대조한다.

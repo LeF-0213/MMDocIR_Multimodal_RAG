@@ -1,4 +1,4 @@
-"""텍스트층 대조 신호(quality_checks 0.4.0)와 파생 보정(parsing/enrich.py)의 경계 조건을 검증한다.
+"""텍스트층 대조 신호(quality_checks 0.4.0)와 보강(parsing/enrich.py)의 경계 조건을 검증한다.
 
 모델·파일 없이 테스트 안에서 만든 작은 페이지 기록만 쓴다. 좌표는 PDF point이고 렌더링 배율은 2(144 DPI 가정)다.
 """
@@ -6,7 +6,7 @@
 # 표준 라이브러리: unittest는 테스트 실행이다.
 import unittest
 
-# 내부 모듈: text_layer는 텍스트층 단어·숫자, quality_checks는 신호, enrich는 파생 보정 규칙,
+# 내부 모듈: text_layer는 텍스트층 단어·숫자, quality_checks는 신호, enrich는 보강 규칙,
 # chunking.run은 대체 글자를 넣은 페이지로 신호를 다시 계산하는 page_flags다.
 from parsing import enrich, text_layer
 from chunking import run as chunking_run

@@ -1,6 +1,6 @@
 """저장된 페이지 JSON의 PDF 텍스트층(native.raw)을 단어·줄·숫자 단위로 꺼내는 순수 함수 모음이다.
 
-전체 위치: 파싱 결과(page_N.json) → 규칙 검사(quality_checks)·파생 보정(enrich)이 모델 출력과 대조할 근거로 읽는다.
+전체 위치: 파싱 결과(page_N.json) → 규칙 검사(quality_checks)·보강(enrich)이 모델 출력과 대조할 근거로 읽는다.
 입력: page.get_text("dict")가 만든 블록 → 줄 → span 구조. 좌표는 회전 전 PDF point이고 원점은 왼쪽 위다.
 출력: 단어·줄의 글자와 사각형(PDF point), 숫자 토큰 목록. 원본 기록은 바꾸지 않는다.
 

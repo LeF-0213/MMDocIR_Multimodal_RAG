@@ -1,11 +1,11 @@
-"""Structure 실행에서 구조가 깨진 표만 흰 띠에서 나눠 다시 인식하는 후처리 단계다(P-12 행 분할, P-02 구조 분할).
+"""Structure 실행에서 구조가 깨진 표만 흰 여백에서 나눠 다시 인식하는 후처리 단계다(P-12 행 분할, P-02 표 분할).
 
 전체 위치: PDF → 파싱(outputs/parsing_structure_*) → 표 재분할〔현재〕(outputs/table_resplit_structure_*) → 청킹
-입력: configs/table_resplit.json(입력 실행·분할 수·흰 띠 기준·표 인식 옵션), 입력 실행의 run.json(파서 설정)·
+입력: configs/table_resplit.json(입력 실행·분할 수·흰 여백 기준·표 인식 옵션), 입력 실행의 run.json(파서 설정)·
       페이지 JSON·페이지 PNG.
 출력: 새 폴더 outputs/table_resplit_structure_<UTC 시각>/
   run.json      설정 내용·해시, 입력 실행 run.json 해시, 코드 해시
-  blocks.jsonl  채택한 표마다 replace 한 줄(구조 분할은 나머지 조각마다 add 한 줄 더). 파생 보정(enrich.py)과 같은
+  blocks.jsonl  채택한 표마다 replace 한 줄(표 분할은 나머지 조각마다 add 한 줄 더). 보강(enrich.py)과 같은
                 형식이라 청킹이 enrichment_runs로 읽는다.
   summary.json  대상·채택 수와 분할별 결과
 
@@ -15,20 +15,20 @@
 
 처리 A: 행 분할(rows, P-12)
 1. 규칙 검사(quality_checks)가 table_structure_limit 신호를 낸 표만 대상이다.
-2. 저장된 페이지 PNG에서 표 영역을 자르고, 표 너비 전체가 흰색인 가로 띠를 분할 후보로 찾는다.
-3. 조각 수 2..max_pieces마다 높이를 고르게 나누는 띠에서 자르고, 파싱 때와 같은 Structure 파서의 OCR·표 인식
+2. 저장된 페이지 PNG에서 표 영역을 자르고, 표 너비 전체가 흰색인 가로 여백을 분할 후보로 찾는다.
+3. 조각 수 2..max_pieces마다 높이를 고르게 나누는 흰 여백에서 자르고, 파싱 때와 같은 Structure 파서의 OCR·표 인식
    하위 파이프라인으로 조각마다 인식한다. 조각의 행을 순서대로 이어 하나의 표로 만든다.
-4. 채택 후보: 모든 조각의 구조 토큰이 상한 미만이고, 이은 표의 빈 자리(unfilled_slots)가 0이며, 행 수가 텍스트층 줄 수를
+4. 채택 후보: 모든 조각의 구조 토큰이 상한 미만이고, 이은 표의 셀이 없는 자리(unfilled_slots)가 0이며, 행 수가 텍스트층 줄 수를
    넘지 않는다(텍스트층이 있을 때). 후보 중 행이 가장 많은 분할을 고르고, 같으면 조각이 적은 쪽을 고른다.
    행이 많을수록 여러 행이 한 칸에 몰리지 않았다는 뜻이고, 텍스트층 줄 수는 행을 잘못 쪼갠 경우를 막는 상한이다.
 
-처리 B: 구조 분할(structures, P-02, docs/planning/PARSING_REMAINING_ISSUES_PLAN.md 2.3절)
-1. 상한 신호는 없고 표 격자에 빈 자리가 있는(table_grid) 표가 대상이다. 레이아웃 모델이 서로 다른 구조(연표 표와 두 목록)를
+처리 B: 표 분할(structures, P-02, docs/planning/PARSING_REMAINING_ISSUES_PLAN.md 2.3절)
+1. 상한 신호는 없고 표 격자에 셀이 없는 자리가 있는(table_grid) 표가 대상이다. 레이아웃 모델이 서로 다른 구조(연표 표와 두 목록)를
    상자 하나로 낸 경우다.
-2. 표 너비 전체가 흰 가로 띠에서 모두 자르되, 위·아래 조각이 min_piece_pixels보다 얇아지는 띠는 쓰지 않는다(범례 한 줄 같은
-   조각을 표로 인식하지 않기 위해서다). 조각마다 높이 전체가 흰 세로 띠 중 가장 넓은 것 하나(min_vertical_band_pixels 이상,
-   가장자리에 붙은 띠 제외)에서 한 번만 나눈다. 세로 선이 없는 표는 열 사이가 모두 흰 세로 띠라 여러 번 나누면 열마다 쪼개진다.
-3. 채택: 조각들의 빈 자리 합이 원래보다 적고, 조각 HTML에 든 텍스트층 단어 재현율이 원래 표보다 낮지 않다.
+2. 표 너비 전체가 흰 가로 여백에서 모두 자르되, 위·아래 조각이 min_piece_pixels보다 얇아지는 여백은 쓰지 않는다(범례 한 줄 같은
+   조각을 표로 인식하지 않기 위해서다). 조각마다 높이 전체가 흰 세로 여백 중 가장 넓은 것 하나(min_vertical_band_pixels 이상,
+   가장자리에 붙은 여백 제외)에서 한 번만 나눈다. 세로 선이 없는 표는 열 사이가 모두 흰 세로 여백이라 여러 번 나누면 열마다 쪼개진다.
+3. 채택: 조각들의 셀이 없는 자리 합이 원래보다 적고, 조각 HTML에 든 텍스트층 단어 재현율이 원래 표보다 낮지 않다.
 4. 출력: 첫 조각은 원래 블록 내용을 바꾸고(content_bbox_pdf_points에 조각 영역), 나머지 조각은 바로 뒤 파생 표 블록(add)이다.
 원래 페이지 JSON은 읽기만 한다. 실행 부작용: Structure 모델 로딩과 조각당 수십 초의 CPU 추론.
 """
@@ -43,7 +43,7 @@ from pathlib import Path
 import re
 from time import perf_counter
 
-# 외부 라이브러리: numpy는 흰 띠 계산과 모델 입력 배열, PIL(Pillow)은 저장된 페이지 PNG 읽기다.
+# 외부 라이브러리: numpy는 흰 여백 계산과 모델 입력 배열, PIL(Pillow)은 저장된 페이지 PNG 읽기다.
 import numpy as np
 from PIL import Image
 
@@ -89,7 +89,7 @@ def load_config(path: Path) -> tuple[dict, dict]:
 
 
 def white_runs(white: np.ndarray, min_size: int) -> list[tuple[int, int]]:
-    """참(흰색)이 min_size 이상 이어진 구간 [시작, 끝)이다. 양 끝에 붙은 구간은 뺀다(여백이지 구조 사이 띠가 아니다)."""
+    """참(흰색)이 min_size 이상 이어진 구간 [시작, 끝)이다. 양 끝에 붙은 구간은 뺀다(표 바깥 가장자리라 두 구조를 가르는 흰 여백이 아니다)."""
     runs, start = [], None
     for index, is_white in enumerate(list(white) + [False]):
         if is_white and start is None:
@@ -102,12 +102,12 @@ def white_runs(white: np.ndarray, min_size: int) -> list[tuple[int, int]]:
 
 
 def white_bands(gray: np.ndarray, threshold: int, min_height: int) -> list[int]:
-    """표 너비 전체가 threshold 이상(흰색)인 가로 띠의 가운데 행 번호다. 위·아래 끝에 붙은 띠는 뺀다."""
+    """표 너비 전체가 threshold 이상(흰색)인 가로 여백의 가운데 행 번호다. 위·아래 끝에 붙은 여백은 뺀다."""
     return [(a + b - 1) // 2 for a, b in white_runs((gray >= threshold).all(axis=1), min_height)]
 
 
 def structure_pieces(gray: np.ndarray, config: dict) -> list[list[int]]:
-    """구조 분할 조각의 [x0, y0, x1, y1](자른 이미지 픽셀)이다. 나눌 띠가 없으면 원래 영역 하나다(처리 B의 2)."""
+    """표 분할 조각의 [x0, y0, x1, y1](자른 이미지 픽셀)이다. 나눌 여백이 없으면 원래 영역 하나다(처리 B의 2)."""
     settings = config["structures"]
     height, width = gray.shape
     rows, top = [], 0
@@ -129,7 +129,7 @@ def structure_pieces(gray: np.ndarray, config: dict) -> list[list[int]]:
 
 
 def choose_cuts(bands: list[int], height: int, pieces: int) -> list[int] | None:
-    """높이를 pieces 등분하는 위치에 가장 가까운 흰 띠를 고른다. 서로 다른 띠가 모자라면 None이다."""
+    """높이를 pieces 등분하는 위치에 가장 가까운 흰 여백을 고른다. 서로 다른 여백이 모자라면 None이다."""
     cuts = []
     for k in range(1, pieces):
         target = height * k / pieces
@@ -157,7 +157,7 @@ def recognize_piece(pipeline, piece_bgr: np.ndarray, options: dict) -> str:
 
 
 def find_targets(input_run: Path) -> list[tuple[Path, dict, dict, str]]:
-    """처리할 Structure 표 블록과 방식이다. 상한 신호가 있으면 행 분할, 없고 격자 빈 자리만 있으면 구조 분할이다.
+    """처리할 Structure 표 블록과 방식이다. 상한 신호가 있으면 행 분할, 없고 셀이 없는 자리만 있으면 표 분할이다.
 
     반환: [(페이지 경로, 페이지 기록, 블록, 방식)].
     """
@@ -282,7 +282,7 @@ def resplit(input_run: Path, config: dict, context: dict, pipeline) -> dict:
 
 def split_structures(pipeline, record: dict, block: dict, crop: np.ndarray, gray: np.ndarray, config: dict,
                      common_fields: dict) -> tuple[list[dict], dict]:
-    """구조 분할(처리 B)을 시도하고 (채택 행 목록, 요약 항목)을 돌려준다. 채택하지 않으면 행 목록이 비어 있다."""
+    """표 분할(처리 B)을 시도하고 (채택 행 목록, 요약 항목)을 돌려준다. 채택하지 않으면 행 목록이 비어 있다."""
     pieces = structure_pieces(gray, config)
     item = {"element_id": block["element_id"], "mode": STRUCTURES,
             "pieces": [[int(v) for v in piece] for piece in pieces], "accepted": False}
@@ -311,7 +311,7 @@ def split_structures(pipeline, record: dict, block: dict, crop: np.ndarray, gray
              "label": "table", "content": htmls[0], "content_sha256": digest(htmls[0].encode("utf-8")),
              "content_origin": "table_resplit_structure_piece",
              "original_content_sha256": digest(block["content"].encode("utf-8")),
-             # 원래 블록 상자 중 이 내용이 다루는 부분이다. 파생 보정의 텍스트층 대조는 이 영역의 단어만 본다.
+             # 원래 블록 상자 중 이 내용이 다루는 부분이다. 보강의 텍스트층 대조는 이 영역의 단어만 본다.
              "content_bbox_pdf_points": to_pdf(boxes[0], matrix), "evidence": evidence}]
     previous = block["element_id"]
     for index, (html, box) in enumerate(zip(htmls[1:], boxes[1:]), start=1):
@@ -326,7 +326,7 @@ def split_structures(pipeline, record: dict, block: dict, crop: np.ndarray, gray
 
 
 def main(argv: list[str] | None = None) -> int:
-    cli = argparse.ArgumentParser(description="구조가 깨진 Structure 표의 흰 띠 분할 재인식")
+    cli = argparse.ArgumentParser(description="구조가 깨진 Structure 표의 흰 여백 기준 분할 재인식")
     cli.add_argument("--config", type=Path, default=DEFAULT_CONFIG, help="표 재분할 설정 JSON")
     cli.add_argument("--input-run", type=Path, help="설정의 input_run 대신 처리할 Structure 파싱 실행 폴더")
     cli.add_argument("--check", action="store_true", help="대상 표만 출력. 모델 로딩·파일 생성 없음")

@@ -41,7 +41,7 @@
 | 역할 | 현재 상태 |
 |---|---|
 | 주 파싱 | **PaddleOCR-VL v1.6**. 실제 실행 기록이 있으며 문자·표·수식·읽기 순서 품질은 원본과 대조 |
-| 비교 파싱 | **PP-StructureV3 복구**. PP-OCRv6 medium OCR과 PP-FormulaNet_plus-L 수식 인식으로 실행 확인 중 |
+| 비교 파싱 | **PP-StructureV3 복구**. PP-OCRv6 medium PP-OCR과 PP-FormulaNet_plus-L 수식 인식으로 실행 확인 중 |
 | 파싱 실행 | **PaddlePaddle 사용 방향 유지** |
 | 텍스트 임베딩 | **Qwen3-Embedding-8B, OpenRouter API로 실행**(2026-11-14). 최종 선택으로 단정하지 않음. [임베딩 README](../embedding/README.md) |
 | 이미지 임베딩 | **Qwen3-VL-Embedding-2B로 실행**(2026-11-14 변경). 아래 8B 선택 근거는 그대로 두고, 컨테이너 메모리 한도(16GiB)에서 8B를 올릴 수 없어 2B로 바꿨다. [임베딩 README](../embedding/README.md) |

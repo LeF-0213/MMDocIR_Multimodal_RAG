@@ -1,6 +1,6 @@
 """끝난 파싱 실행의 저장된 원시 결과로 파생 블록·대체 내용을 계산하는 후처리 단계다. 모델을 다시 돌리지 않는다.
 
-전체 위치: PDF → 파싱(outputs/parsing_*) → 파생 보정〔현재〕(outputs/enrichment_*) → 청킹
+전체 위치: PDF → 파싱(outputs/parsing_*) → 보강〔현재〕(outputs/enrichment_*) → 청킹
 입력: configs/enrichment.json(입력 실행·규칙별 설정), 입력 실행의 selection.json·페이지 JSON(parsing.raw·native·images).
 출력: 새 폴더 outputs/enrichment_<파서>_<UTC 시각>/
   run.json      설정 내용·해시, 입력 실행 run.json 해시, 코드 해시
@@ -18,8 +18,8 @@
 - table_pdf_images(P-09, Structure·VL): 표 영역 안에 놓인 PDF 래스터 이미지(아이콘 등)의 참조를 표에 붙인다.
 - uncovered_text_layer(P-03, 두 파서): 어느 블록에도 들지 않은 텍스트층 줄이 설정 수 이상인 페이지에서 그 줄을 묶어
   파생 블록으로 만든다. 텍스트층은 원문 글자이며, 파생 블록에는 출처를 표시한다.
-- table_text_layer(P-10·P-11·P-13·P-14·P-09, 두 파서): 표를 텍스트층 격자와 대조한다(table_text_layer.py).
-  열 수·빠진 숫자·행 정렬 중 하나가 틀리고 격자가 깨끗하면 표를 격자 표로 바꾼다. 아니면 칸 단위로만 고친다.
+- table_text_layer(P-10·P-11·P-13·P-14·P-09, 두 파서): 표를 텍스트층으로 다시 만든 표와 대조한다(table_text_layer.py).
+  열 수·빠진 숫자·행 정렬 중 하나가 틀리고 텍스트층으로 다시 만든 표가 clean_grid 검사를 통과하면 표를 그 표로 바꾼다. 아니면 칸 단위로만 고친다.
   기호 칸(칸 상자 안 텍스트층 한 글자), 빈 머리글 칸(모델 표에 없는 텍스트층 머리글), 빈 아이콘 칸(PDF 이미지)이다.
 - visual_text_layer_lines(P-06, 두 파서): 그림 블록 출력에 없는 텍스트층 줄이 있으면, 그 줄이 든 문단을 그림 바로 뒤
   파생 블록으로 넣는다. 원래 그림 내용은 바꾸지 않는다.
@@ -82,7 +82,7 @@ def load_config(path: Path) -> tuple[dict, dict]:
     path = Path(path).resolve()
     config = read_json(path)
     if not isinstance(config, dict) or set(config) != CONFIG_FIELDS or config["schema_version"] != CONFIG_SCHEMA:
-        raise ValueError(f"파생 보정 설정의 스키마·필드를 확인하세요: {sorted(CONFIG_FIELDS)}")
+        raise ValueError(f"보강 설정의 스키마·필드를 확인하세요: {sorted(CONFIG_FIELDS)}")
     if not isinstance(config["rules"], list) or not set(config["rules"]) <= set(RULES):
         raise ValueError(f"rules는 {RULES} 중에서 고른 목록이어야 합니다.")
     for key, fields in (("regroup", REGROUP_FIELDS), ("dropped_layout", DROPPED_FIELDS),
@@ -101,7 +101,7 @@ def load_base(input_run: Path, folders: list[Path]) -> tuple[dict, list]:
     """앞 단계(재인식·표 재분할)가 바꾼 블록 내용이다. 입력 실행 run.json 해시가 같은 실행만 쓴다.
 
     반환: ({element_id: {"content", "content_sha256", "stage", "run", "bbox_pdf_points", "extra"}}, 쓴 실행 기록 목록).
-    bbox_pdf_points는 내용이 다루는 영역이다. 표 재분할의 구조 분할은 원래 상자 중 첫 조각만 바꾸므로 그 조각 영역이고,
+    bbox_pdf_points는 내용이 다루는 영역이다. 표 재분할의 표 분할은 원래 상자 중 첫 조각만 바꾸므로 그 조각 영역이고,
     나머지 조각 표의 내용은 extra에 둔다(표에 못 들어간 글자를 셀 때 다른 조각에 들어간 글자를 빼기 위해서다).
     같은 블록을 두 실행이 바꾸면 어느 쪽이 기준인지 정할 수 없어 멈춘다.
     """
@@ -308,7 +308,7 @@ def page_rows(record: dict, page_json: str, page_hash: str, config: dict, base: 
         """블록 내용을 바꾸는 행이다. 한 실행에서 한 블록은 한 번만 바꾼다(청킹이 대체 하나만 적용)."""
         eid = block["element_id"]
         if eid in replaced:
-            raise ValueError(f"한 파생 보정 실행에서 같은 블록을 두 규칙이 바꿉니다: {eid}")
+            raise ValueError(f"한 보강 실행에서 같은 블록을 두 규칙이 바꿉니다: {eid}")
         replaced.add(eid)
         row = {**common_fields, "kind": "replace", "rule": rule, "element_id": eid, "label": block["label"],
                "content": content, "content_sha256": digest(content.encode("utf-8")), "content_origin": origin,
@@ -374,7 +374,7 @@ def page_rows(record: dict, page_json: str, page_hash: str, config: dict, base: 
             prediction = result.get("table_ocr_pred") or {}
             if block is None:
                 continue
-            # 이 단계나 앞 단계가 표를 바꿨으면 바뀐 표에 없는 글자만 남긴다. 구조 분할의 다른 조각 표도 같은 표로 본다.
+            # 이 단계나 앞 단계가 표를 바꿨으면 바뀐 표에 없는 글자만 남긴다. 표 분할의 다른 조각 표도 같은 표로 본다.
             content = " ".join([current[block["element_id"]], *(base.get(block["element_id"]) or {}).get("extra", [])])
             table_tokens = text_layer.word_tokens(re.sub(r"<[^>]*>", " ", content))
             missing = [{"text": t, "box": list(map(float, b))}
@@ -466,7 +466,7 @@ def table_text_layer_row(region: list, content: str, raw: dict, matrix: list, wo
                          settings: dict) -> tuple | None:
     """표 하나(내용이 다루는 영역 region, PDF point)를 텍스트층과 대조해 (새 내용, 출처, 근거)를 돌려준다. 바꿀 것이 없으면 None.
 
-    격자로 바꿀 조건(table_text_layer.assess)이면 격자 표, 아니면 칸 단위 수정(기호 칸·빈 아이콘 칸·빈 머리글)이다.
+    텍스트층으로 다시 만든 표로 바꿀 조건(table_text_layer.assess)이면 그 표, 아니면 칸 단위 수정(기호 칸·빈 아이콘 칸·빈 머리글)이다.
     칸 상자는 Structure 원시 결과에서 파싱 때 표 내용과 같은 표를 찾아 쓴다. 앞 단계가 표를 바꿨으면 상자와 칸이 맞지 않아 쓰지 않는다.
     """
     inside = [w for w in words if text_layer.center_inside(w["bbox"], region)]
@@ -550,7 +550,7 @@ def enrich(input_run: Path, config: dict, context: dict) -> dict:
 
 def main(argv: list[str] | None = None) -> int:
     cli = argparse.ArgumentParser(description="저장된 원시 결과로 파생 블록·대체 내용 계산")
-    cli.add_argument("--config", type=Path, default=DEFAULT_CONFIG, help="파생 보정 설정 JSON")
+    cli.add_argument("--config", type=Path, default=DEFAULT_CONFIG, help="보강 설정 JSON")
     cli.add_argument("--input-run", type=Path, help="설정의 input_run 대신 처리할 파싱 실행 폴더")
     options = cli.parse_args(argv)
     try:
@@ -562,7 +562,7 @@ def main(argv: list[str] | None = None) -> int:
         print(json.dumps({k: summary[k] for k in ("output_dir", "rows", "by_rule")}, ensure_ascii=False, indent=2))
         return 0
     except (OSError, ValueError, TypeError, KeyError) as exc:
-        cli.exit(2, f"파생 보정 실패: {exc}\n")
+        cli.exit(2, f"보강 실패: {exc}\n")
 
 
 if __name__ == "__main__":

@@ -1,4 +1,4 @@
-"""텍스트층 표 대조(parsing/table_text_layer.py)와 이를 쓰는 규칙 검사·파생 보정의 경계 조건을 검증한다.
+"""텍스트층 표 대조(parsing/table_text_layer.py)와 이를 쓰는 규칙 검사·보강의 경계 조건을 검증한다.
 
 모델·파일 없이 테스트 안에서 만든 단어 좌표(PDF point)와 표 HTML만 쓴다. 실제 실행 결과를 정답처럼 고정하지 않는다.
 경계 조건은 docs/planning/PARSING_REMAINING_ISSUES_PLAN.md 2.1·2.2·2.4·2.5·2.8절의 채택·탈락 조건이다.
@@ -7,10 +7,10 @@
 # 표준 라이브러리: unittest는 테스트 실행이다.
 import unittest
 
-# 외부 라이브러리: numpy는 표 재분할 띠 계산에 넣을 작은 흑백 이미지를 만든다.
+# 외부 라이브러리: numpy는 표 재분할 흰 여백 계산에 넣을 작은 흑백 이미지를 만든다.
 import numpy as np
 
-# 내부 모듈: table_text_layer는 검증 대상, enrich·quality_checks는 이 함수를 쓰는 규칙, table_resplit은 구조 분할 조각 계산,
+# 내부 모듈: table_text_layer는 검증 대상, enrich·quality_checks는 이 함수를 쓰는 규칙, table_resplit은 표 분할 조각 계산,
 # chunking.run의 chain_replacement는 앞 단계 결과 위에 계산한 대체를 이어서 적용하는 규칙이다.
 # test_parsing_enrich의 block·record·span은 작은 페이지 기록을 만드는 테스트 도우미다.
 from chunking.run import chain_replacement
@@ -62,7 +62,7 @@ class GridTests(unittest.TestCase):
         self.assertFalse(table_text_layer.assess(model, 3, words, GRID, YEARS)["replace"])
 
     def test_text_heavy_grid_is_not_used(self):
-        # 둘째 열에 여러 줄 글이 이어져 한 열만 찬 데이터 행이 생긴다. 격자가 깨끗하지 않아 바꾸지 않는다.
+        # 둘째 열에 여러 줄 글이 이어져 한 열만 찬 데이터 행이 생긴다. clean_grid 검사를 통과하지 못해 바꾸지 않는다.
         words = [word("Name", 10, 10, 40, 20), word("Note", 100, 10, 130, 20),
                  word("Kim", 10, 30, 30, 40), word("12", 60, 30, 70, 40), word("long", 100, 30, 130, 40),
                  word("text", 100, 42, 130, 52)]
@@ -241,7 +241,7 @@ class StructureSplitTests(unittest.TestCase):
 
     def test_pieces_follow_full_white_bands_and_one_widest_vertical_gap(self):
         gray = np.full((100, 200), 255.0)
-        gray[0:4, 10:190] = 0      # 얇은 범례 줄: 그 아래 띠로 자르면 위 조각이 너무 얇아 쓰지 않는다
+        gray[0:4, 10:190] = 0      # 얇은 범례 줄: 그 아래 여백에서 자르면 위 조각이 너무 얇아 쓰지 않는다
         gray[8:48, 10:190] = 0     # 위 구조
         gray[60:95, 10:80] = 0     # 아래 왼쪽 목록
         gray[60:95, 85:95] = 0     # 좁은 틈(5px) 뒤 같은 목록의 둘째 칸

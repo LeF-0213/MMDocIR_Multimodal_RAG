@@ -2,7 +2,7 @@
 
 전체 위치: chunking/run.py가 페이지 JSON을 읽어 이 모듈의 build_page_chunks()에 넘긴다.
 입력: 페이지 기록(parsing.blocks), 청킹 설정, 토큰 측정기(tokens.TokenCounter), 블록별 검사 신호,
-      선택적 재인식·파생 보정 처리(overrides: 대체 글자 또는 제외 사유), 파생 블록(additions), 참조 정보(annotations).
+      선택적 재인식·보강 처리(overrides: 대체 글자 또는 제외 사유), 파생 블록(additions), 참조 정보(annotations).
 출력: 청크 목록, 제외 블록 목록(사유 포함), 페이지 통계.
 
 처리 순서
@@ -175,7 +175,7 @@ class PageChunker:
         self.flags_by_element = flags_by_element
         # {element_id: {"content": 대체 글자, "source": 출처}} 또는 {element_id: {"exclude": 사유, "source": 출처}}
         self.overrides = overrides or {}
-        # 파생 보정이 만든 블록(parsing/enrich.py의 add 행)과 블록별 참조 정보(annotate 행)다.
+        # 보강이 만든 블록(parsing/enrich.py의 add 행)과 블록별 참조 정보(annotate 행)다.
         self.additions = additions or []
         self.annotations = annotations or {}
         self.roles = label_roles(settings["labels"])
@@ -218,7 +218,7 @@ class PageChunker:
                 continue
             override = self.overrides.get(data["element_id"])
             if override and "exclude" in override:
-                # 생성 한도에서 잘린 반복 출력을 복구하지 못한 블록, 여러 페이지 여백에 반복되는 블록(repeated_margin)이다.
+                # 최대 생성 길이에서 잘린 반복 출력을 복구하지 못한 블록, 여러 페이지 여백에 반복되는 블록(repeated_margin)이다.
                 # 지우지 않고 사유·출처를 남긴다.
                 self.exclude(data, override["exclude"], override["source"])
                 continue
@@ -237,7 +237,7 @@ class PageChunker:
         item = {"element_id": data["element_id"], "label": data["label"], "reason": reason,
                 "characters": len(data.get("content") or "")}
         if source is not None:
-            # 재인식이 뺀 블록은 예전 형식대로 rerecognition에, 그 밖의 단계(반복 여백 등)는 source에 출처를 남긴다.
+            # 재인식이 뺀 블록은 예전 형식대로 rerecognition에, 그 밖의 단계(반복 머리말·꼬리말 등)는 source에 출처를 남긴다.
             item["rerecognition" if source.get("stage") == "rerecognition" else "source"] = source
         self.excluded.append(item)
 
@@ -463,7 +463,7 @@ class PageChunker:
             "blocks": [{"element_id": b.element_id, "label": b.data["label"], "role": b.role,
                         "bbox_pdf_points": b.data.get("bbox_pdf_points"),
                         "bbox_image_pixels": b.data.get("bbox_image_pixels"),
-                        # 내용 출처: parsing(파서 출력 그대로), rerecognition(재인식 글자), enrichment(파생 보정)
+                        # 내용 출처: parsing(파서 출력 그대로), rerecognition(재인식 글자), enrichment(보강)
                         "content_source": b.replacement.get("stage", "rerecognition") if b.replacement else "parsing",
                         # 출처 기록의 키는 단계 이름이다(기존 출력 형식의 "rerecognition" 키를 유지한다).
                         **({b.replacement.get("stage", "rerecognition"): b.replacement} if b.replacement else {}),

@@ -30,9 +30,9 @@ from . import table_text_layer, text_layer
 #        등차 숫자 행, 긴 등차 숫자열) 추가. 기존 규칙의 판정은 0.3.1과 같다
 # 0.5.0: 잘린 단어 신호에서 블록 내용에 이미 있는 단어를 뺌(재인식으로 단어를 되찾은 블록의 거짓 양성).
 #        그림 속 빠진 텍스트층 줄(visual_text_layer_missing_lines), 표 행 정렬(table_row_misalignment) 추가.
-#        표 열 수 대조는 텍스트층 격자의 열 띠 수로 센다(떨어진 통화 기호를 열로 세던 거짓 양성).
+#        표 열 수 대조는 텍스트층으로 다시 만든 표의 열 범위 수로 센다(떨어진 통화 기호를 열로 세던 거짓 양성).
 #        근거: docs/planning/PARSING_REMAINING_ISSUES_PLAN.md 2.1·2.5·2.8절
-# 0.6.0: 텍스트층 단어를 공백 없이 붙은 span끼리 잇고(작은 대문자), 같은 span 안은 칸을 나누지 않는다. 표 열 수는 격자가 깨끗할 때만 격자로 센다.
+# 0.6.0: 텍스트층 단어를 공백 없이 붙은 span끼리 잇고(작은 대문자), 같은 span 안은 칸을 나누지 않는다. 표 열 수는 텍스트층으로 다시 만든 표가 clean_grid 검사를 통과할 때만 그 표로 센다.
 #        그림 단어 재현율도 글꼴 하한 미만 글자를 뺀다. 글 블록의 텍스트층 단어 재현율 신호(text_block_text_layer_recall) 추가.
 #        근거: docs/planning/PARSING_SIGNAL_FOLLOWUP_PLAN.md 2.2·3.1~3.4절
 RULE_VERSION = "0.6.0"
@@ -124,7 +124,7 @@ LIMIT_KEYS = (
 )
 
 # 기준값 설정 파일과 그 스키마다. 저장소 루트의 configs/ 아래에 있고, 값을 바꿀 때는 이 파일만 고친다.
-# 규칙 검사·재인식·표 재분할·파생 보정·청킹이 모두 이 파일 하나를 읽고, 실행 기록(run.json)에 경로·해시·값을 남긴다.
+# 규칙 검사·재인식·표 재분할·보강·청킹이 모두 이 파일 하나를 읽고, 실행 기록(run.json)에 경로·해시·값을 남긴다.
 QUALITY_CONFIG = Path(__file__).resolve().parent.parent / "configs" / "quality_checks.json"
 QUALITY_SCHEMA = "project.quality_checks.v1"
 # year_range만 [시작 연도, 끝 연도] 목록이고 나머지는 수다.
@@ -529,10 +529,10 @@ def text_layer_findings(record, blocks, table_columns):
             settings = {"row_y_tolerance": LIMITS["table_row_y_tolerance"], "cell_gap": LIMITS["table_cell_gap"]}
             grid = table_text_layer.build_grid(inside, settings, LIMITS["year_range"]) if inside else None
             # 표 열 수 대조(P-10): 텍스트층 열 수를 출력 열 수와 비교한다. 머리글 어긋남은 숫자 대조로 보이지 않아 따로 센다.
-            # 0.5.0: 텍스트층 격자가 있으면 그 열 띠 수(통화 기호를 값 칸에 붙여 센 수)와 비교하고, 출력 열이 많은 경우(빈 열)도
-            # 신호로 본다. 격자가 없으면(데이터 값 줄 없음) 0.4.0처럼 한 줄의 가장 많은 칸 수가 출력보다 클 때만 본다.
+            # 0.5.0: 텍스트층으로 다시 만든 표가 있으면 그 열 범위 수(통화 기호를 값 칸에 붙여 센 수)와 비교하고, 출력 열이 많은 경우(빈 열)도
+            # 신호로 본다. 텍스트층으로 다시 만든 표가 없으면(데이터 값 줄 없음) 0.4.0처럼 한 줄의 가장 많은 칸 수가 출력보다 클 때만 본다.
             if eid in table_columns and inside:
-                # 0.6.0: 격자가 깨끗할 때만 열 띠 수를 믿는다. 칸마다 여러 줄 글이 든 표는 열 띠가 합쳐진다(Toyota p34 평가표).
+                # 0.6.0: 텍스트층으로 다시 만든 표가 clean_grid 검사를 통과할 때만 열 범위 수를 믿는다. 칸마다 여러 줄 글이 든 표는 열 범위가 합쳐진다(Toyota p34 평가표).
                 if grid is not None and table_text_layer.clean_grid(grid):
                     layer_columns = len(grid["bands"])
                     differs = layer_columns != table_columns[eid]
@@ -574,7 +574,7 @@ def text_layer_findings(record, blocks, table_columns):
 def text_block_recall(words, content):
     """블록 안 텍스트층 단어 중 출력에도 있는 비율이다(다중집합). 단어가 text_block_min_tokens 미만이면 None이다.
 
-    파생 보정(enrich.py의 text_layer_text)도 같은 함수로 교체 대상을 고른다. 반환: {"recall", "text_layer_tokens"}.
+    보강(enrich.py의 text_layer_text)도 같은 함수로 교체 대상을 고른다. 반환: {"recall", "text_layer_tokens"}.
     """
     layer = Counter(t for w in words for t in text_layer.word_tokens(w["text"]))
     total = sum(layer.values())
@@ -591,7 +591,7 @@ def missing_visual_lines(record, box, content):
     반환 순서는 맞춰 본 순서(긴 줄 먼저)다.
     같은 단어가 반복되는 그림(NUS p9의 Business, Economics)에서 단어 다중집합으로 세면 다른 줄의 단어가 대신 세어져
     빠진 줄(- Business Economics)이 묻힌다. 모델이 줄 안 단어 순서를 바꿔 읽으면 빠진 줄로 잘못 셀 수 있다.
-    파생 보정(enrich.py의 visual_text_layer_lines)도 같은 함수로 빠진 줄을 고른다.
+    보강(enrich.py의 visual_text_layer_lines)도 같은 함수로 빠진 줄을 고른다.
     """
     stream = text_layer.word_tokens(content)
     used = [False] * len(stream)

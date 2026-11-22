@@ -1,9 +1,9 @@
 """PDF 텍스트층 단어로 표 격자를 만들고 모델이 낸 표와 대조·수정하는 순수 함수 모음이다.
 
-전체 위치: 파싱 결과(page_N.json) → 파생 보정(enrich.py)의 table_text_layer 규칙과 규칙 검사(quality_checks.py)의
+전체 위치: 파싱 결과(page_N.json) → 보강(enrich.py)의 table_text_layer 규칙과 규칙 검사(quality_checks.py)의
 행 정렬 신호가 부른다. 모델을 부르거나 파일을 쓰지 않는다.
 입력: 표 영역 안 텍스트층 단어([{"text", "bbox"}], PDF point), 모델 표 HTML, 설정(줄·칸 간격 기준).
-출력: 텍스트층 격자(열 띠, 머리글 줄, 데이터 행), 격자 표 HTML, 모델 표와의 대조 값, 칸 단위로 고친 HTML.
+출력: 텍스트층으로 다시 만든 표(열 범위, 머리글 줄, 데이터 행)와 그 HTML, 모델 표와의 대조 값, 칸 단위로 고친 HTML.
 
 왜 필요한가(docs/planning/PARSING_REMAINING_ISSUES_PLAN.md 2.1·2.2절)
 - 모델은 표의 열 수를 처음에 정하고 그 틀대로 생성하거나(VL, P-10), 칸 상자가 어긋나 값을 다음 행 칸에 배정한다
@@ -12,7 +12,7 @@
 
 한계
 - 단어 좌표는 span 폭을 글자 수로 나눈 어림값이다(text_layer.py). 칸 간격 기준보다 좁게 붙은 열은 한 칸으로 합쳐진다.
-- 칸마다 여러 줄 글이 든 글 위주 표는 줄과 행을 구분할 근거가 부족하다. 격자 검사(clean_grid)에서 탈락시켜 바꾸지 않는다.
+- 칸마다 여러 줄 글이 든 글 위주 표는 줄과 행을 구분할 근거가 부족하다. clean_grid 검사에서 탈락시켜 바꾸지 않는다.
 - 텍스트층이 없는 표(스캔 PDF)에는 쓸 수 없다.
 """
 
@@ -81,7 +81,7 @@ def row_cells(row: list[dict], settings: dict) -> list[dict]:
 
 
 def column_bands(rows: list[list[dict]]) -> list[list[float]]:
-    """데이터 행 칸들의 x 범위를 겹치는 것끼리 합친 열 띠다. 왼쪽→오른쪽 순서."""
+    """데이터 행 칸들의 x 범위를 겹치는 것끼리 합친 열 범위다. 왼쪽→오른쪽 순서."""
     bands: list[list[float]] = []
     for x0, x1 in sorted((c["x0"], c["x1"]) for row in rows for c in row):
         if bands and x0 <= bands[-1][1]:
@@ -127,11 +127,11 @@ def merge_continuations(lines: list[list[str]]) -> list[list[str]]:
 
 
 def build_grid(words: list[dict], settings: dict, year_range: list) -> dict | None:
-    """표 영역 텍스트층 단어로 격자를 만든다. 데이터 값이 있는 줄이 없으면 None.
+    """표 영역 텍스트층 단어로 표를 다시 만든다(열 범위·머리글·데이터 행). 데이터 값이 있는 줄이 없으면 None.
 
-    반환: {"bands": 열 띠, "header": [[(시작 열, 끝 열, 글자)]], "body": [[칸 글자]]}.
-    머리글은 연도가 아닌 숫자가 처음 나오는 줄 앞의 줄들이다. 열 띠는 데이터 줄로만 만든다.
-    머리글 글자는 가운데 정렬로 열 띠 여러 개를 덮을 수 있어 띠를 넓히지 않게 하기 위해서다.
+    반환: {"bands": 열 범위, "header": [[(시작 열, 끝 열, 글자)]], "body": [[칸 글자]]}.
+    머리글은 연도가 아닌 숫자가 처음 나오는 줄 앞의 줄들이다. 열 범위는 데이터 줄로만 만든다.
+    머리글 글자는 가운데 정렬로 열 범위 여러 개를 덮을 수 있어 열 범위를 넓히지 않게 하기 위해서다.
     """
     rows = [row_cells(row, settings) for row in text_layer.group_rows(words, settings["row_y_tolerance"])]
     first = next((i for i, row in enumerate(rows) if any(is_data_value(c["text"], year_range) for c in row)), None)
@@ -152,7 +152,7 @@ def build_grid(words: list[dict], settings: dict, year_range: list) -> dict | No
         for cell in row:
             covered = [i for i, band in enumerate(bands) if overlap(cell, band) > 0] or [nearest_band(cell, bands)]
             low, high = min(covered), max(covered)
-            # 같은 열 띠에 떨어져 찍힌 머리글 조각(Year ended / December 31,)은 한 칸으로 합친다.
+            # 같은 열 범위에 떨어져 찍힌 머리글 조각(Year ended / December 31,)은 한 칸으로 합친다.
             if spans and low <= spans[-1][1]:
                 spans[-1] = (spans[-1][0], max(high, spans[-1][1]), f"{spans[-1][2]} {cell['text']}")
             else:
@@ -162,7 +162,7 @@ def build_grid(words: list[dict], settings: dict, year_range: list) -> dict | No
 
 
 def clean_grid(grid: dict) -> bool:
-    """격자로 표를 바꿔도 되는지 본다. 열 띠가 둘 이상이고, 데이터 행마다 비지 않은 칸이 둘 이상이거나
+    """텍스트층으로 다시 만든 표로 바꿔도 되는지 본다. 열 범위가 둘 이상이고, 데이터 행마다 비지 않은 칸이 둘 이상이거나
     첫 열만 있는 구획 행이어야 한다. 칸마다 여러 줄 글이 든 표는 이어진 줄이 한 열에만 남아 여기서 탈락한다."""
     if len(grid["bands"]) < 2:
         return False
@@ -174,7 +174,7 @@ def clean_grid(grid: dict) -> bool:
 
 
 def grid_html(grid: dict) -> str:
-    """격자를 표 HTML로 쓴다. 머리글 줄은 <th>, 열 띠 여러 개를 덮는 머리글은 colspan이다."""
+    """텍스트층으로 다시 만든 표를 HTML로 쓴다. 머리글 줄은 <th>, 열 범위 여러 개를 덮는 머리글은 colspan이다."""
     width = len(grid["bands"])
     parts = ["<table><thead>"]
 
@@ -258,9 +258,9 @@ def output_numbers(content: str) -> Counter:
 
 
 def assess(content: str, model_columns: int | None, words: list[dict], settings: dict, year_range: list) -> dict:
-    """모델 표를 텍스트층 격자와 대조한다(계획 2.1절의 대상·채택 조건).
+    """모델 표를 텍스트층으로 다시 만든 표와 대조한다(계획 2.1절의 대상·채택 조건).
 
-    반환: 격자, 대조 값, 대상 사유(reasons), 격자로 바꿀지(replace).
+    반환: 텍스트층으로 다시 만든 표, 대조 값, 대상 사유(reasons), 그 표로 바꿀지(replace).
     """
     grid = build_grid(words, settings, year_range)
     if grid is None:
@@ -351,7 +351,7 @@ def cell_images(content: str, cell_boxes: list[list[float]], images: list[dict],
 def header_fills(content: str, grid: dict, model_columns: int | None, year_range: list) -> dict[int, dict]:
     """텍스트층 머리글 칸 중 모델 표에 없는 글자를 넣을 자리다(P-14).
 
-    모델 열 수가 텍스트층 열 띠 수와 같을 때만 열 번호로 대응한다. 한 열만 덮는 머리글 칸만 다룬다.
+    모델 열 수가 텍스트층 열 범위 수와 같을 때만 열 번호로 대응한다. 한 열만 덮는 머리글 칸만 다룬다.
     넣는 곳은 모델의 가장 아래 머리글 행(데이터 값이 처음 나오는 행 바로 위)의 같은 열 칸이다.
     - 그 칸이 비었으면 채운다(fill).
     - 글자가 있고 빠진 글자가 텍스트층에서 더 위 줄에 있으면 앞에 붙인다(prepend). 여러 줄 머리글(Year Elected /

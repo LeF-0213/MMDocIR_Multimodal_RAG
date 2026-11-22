@@ -16,7 +16,7 @@ excluded.jsonl에 사유 repeated_margin으로 남긴다(지우지 않음).
 import re
 from collections import defaultdict
 
-# 내부 모듈: text_layer는 페이지 텍스트층의 줄·사각형 계산을 맡는다(규칙 검사·파생 보정과 같은 함수).
+# 내부 모듈: text_layer는 페이지 텍스트층의 줄·사각형 계산을 맡는다(규칙 검사·보강과 같은 함수).
 from parsing import text_layer
 
 # 공백 묶음이다. 줄 글자를 비교할 때 공백 차이(전각 공백·줄 끝 공백)를 하나로 접는다.

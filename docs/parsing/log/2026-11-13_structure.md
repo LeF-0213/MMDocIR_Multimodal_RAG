@@ -139,7 +139,7 @@ wired로 분류됐고, 20행의 칸 수가 6·2…·5·1·3·4·4로 들쭉날�
 
 상태: 해결(P-08). [2026-11-16 Structure 3절](2026-11-16_structure.md#3-영역-인식-그림-속-글자-다시-묶기)에서 원시 OCR 줄을 다시 묶었다.
 
-**1. 어디서 보였나.** [첫 묶음 3절](2026-10-30_structure.md#3-영역-인식ocr-그림-속-문장의-영역-혼합).
+**1. 어디서 보였나.** [첫 묶음 3절](2026-10-30_structure.md#3-영역-인식pp-ocr-그림-속-문장의-영역-혼합).
 RAG p3: 그림 하나가 image 블록 하나로 잡혔고, 내용이 `How do you evaluate the fact Documents User that OpenAl's CEO…`처럼 질의 상자·Indexing 라벨·User 라벨을 한 줄에 이어 붙였다.
 NUS p9: `Primary Major (BIZ)- Leadership & Human`처럼 서로 다른 부채꼴 조각의 글이 섞였다.
 
@@ -293,7 +293,7 @@ NUS p9: `Primary Major (BIZ)- Leadership & Human`처럼 서로 다른 부채꼴 
 
 상태: 부분 해결(P-09). [2026-11-16 Structure 4.3절](2026-11-16_structure.md#43-3m-p8표-안-아이콘-표에-못-들어간-글자와-그림-참조)에서 그림 참조를 붙였다.
 
-**1. 어디서 보였나.** [첫 묶음 3절](2026-10-30_structure.md#3-영역-인식ocr-그림-속-문장의-영역-혼합): 표의 아이콘 칸이 비어 있다. Icon 열의 `rowspan=2` 칸 5개다.
+**1. 어디서 보였나.** [첫 묶음 3절](2026-10-30_structure.md#3-영역-인식pp-ocr-그림-속-문장의-영역-혼합): 표의 아이콘 칸이 비어 있다. Icon 열의 `rowspan=2` 칸 5개다.
 
 **2. 원인을 어떻게 찾았나.**
 - 사실: PDF 텍스트층에서 아이콘 행은 공백 줄이다.

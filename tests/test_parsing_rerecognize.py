@@ -25,7 +25,7 @@ from common.files import digest, file_hash, read_json, write_json
 from parsing import rerecognize
 from parsing.quality_checks import LIMITS
 
-# 테스트용 생성 한도다. 실제 모델 한도와 무관하게 작게 잡되, 반복 신호를 계산하는 최소 단어 수
+# 테스트용 최대 생성 길이다. 실제 모델 한도와 무관하게 작게 잡되, 반복 신호를 계산하는 최소 단어 수
 # (quality_checks.LIMITS["minimum_tokens"])보다 크게 둬서 한도 전에 끝난 반복 출력도 만들 수 있게 한다.
 LIMIT = LIMITS["minimum_tokens"] * 2
 DOCUMENT = "fixture-document"
@@ -139,7 +139,7 @@ class RerecognizeTests(unittest.TestCase):
             self.assertEqual(before, {p: file_hash(p) for p in fixture.run.rglob("*") if p.is_file()})
 
     def test_text_ocr_is_last_attempt_for_chart_that_loops(self):
-        # 차트 프롬프트가 한도까지 반복하면 문자 OCR로 인쇄된 글자를 읽어 채택한다(P-04). OCR 모델은 모의 객체다.
+        # 차트 프롬프트가 한도까지 반복하면 PP-OCR로 인쇄된 글자를 읽어 채택한다(P-04). PP-OCR 모델은 모의 객체다.
         with tempfile.TemporaryDirectory() as directory:
             fixture = Fixture(Path(directory))
             page = read_json(fixture.page)

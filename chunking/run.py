@@ -4,9 +4,9 @@
 입력: configs/chunking.json(입력 파싱 실행·재인식 결과·선정 목록·토크나이저·크기·라벨 역할), 페이지 JSON.
       재인식 결과(outputs/rerecognition_vl_*)는 입력 실행의 run.json 해시가 일치할 때만 적용한다.
       채택된 블록은 재인식 글자로 청크를 만들고, 복구하지 못한 블록은 청크에서 빼고 사유를 남긴다.
-      파생 보정 결과(outputs/enrichment_*)도 같은 조건으로 적용한다. 블록 내용 대체(replace), 파생 블록 추가(add),
+      보강 결과(outputs/enrichment_*)도 같은 조건으로 적용한다. 블록 내용 대체(replace), 파생 블록 추가(add),
       참조 정보(annotate)이며, 같은 블록을 두 단계가 함께 바꾸면 뒤 단계 행의 original_content_sha256이 앞 단계가 바꾼
-      내용의 해시와 같을 때만 이어서 적용한다(파생 보정이 재인식 결과를 기준으로 계산한 경우). 아니면 어느 쪽을 쓸지 정할 수 없어 멈춘다.
+      내용의 해시와 같을 때만 이어서 적용한다(보강이 재인식 결과를 기준으로 계산한 경우). 아니면 어느 쪽을 쓸지 정할 수 없어 멈춘다.
 출력: 입력 실행마다 새 폴더 outputs/chunking_<파서>_<UTC 시각>/
   run.json        설정 내용·해시, 입력 실행·페이지 JSON 해시, 토크나이저 출처, 코드 해시, 환경
   chunks.jsonl    청크 한 줄에 하나. 텍스트·토큰 수·원래 블록 ID·좌표·검사 신호
@@ -57,19 +57,19 @@ CONFIG_FIELDS = frozenset({"schema_version", "input_runs", "rerecognition_runs",
                            "table_header_rows_without_th", "table_header_rules", "caption_min_horizontal_overlap",
                            "title_rules", "kind_markers", "labels", "flag_rules", "repeated_margin"})
 TITLE_RULE_FIELDS = frozenset({"stack_unused_same_level", "reanchor", "column_overlap_ratio", "vertical_margin_points"})
-# 반복 여백 제외(margins.py) 설정 필드다. margin_ratio·min_line_share는 0~1 비율, min_pages는 다른 페이지 수다.
+# 반복 머리말·꼬리말 제외(margins.py) 설정 필드다. margin_ratio·min_line_share는 0~1 비율, min_pages는 다른 페이지 수다.
 MARGIN_FIELDS = frozenset({"margin_ratio", "min_pages", "min_line_share"})
-# 반복 여백으로 뺀 블록의 제외 사유다(excluded.jsonl의 reason).
+# 반복 머리말·꼬리말로 뺀 블록의 제외 사유다(excluded.jsonl의 reason).
 MARGIN_REASON = "repeated_margin"
 # 재인식 결과 폴더의 파일 이름과 상태 값이다(parsing/rerecognize.py의 출력 형식).
 REREC_RUN_FILE, REREC_BLOCKS_FILE = "run.json", "blocks.jsonl"
-# 파생 보정 결과 폴더의 파일 이름이다(parsing/enrich.py의 출력 형식).
+# 보강 결과 폴더의 파일 이름이다(parsing/enrich.py의 출력 형식).
 ENRICH_RUN_FILE, ENRICH_BLOCKS_FILE = "run.json", "blocks.jsonl"
 # 재인식 상태별 청킹 처리다. 채택은 글자 대체, 나머지는 반복 출력이 그대로이므로 청크에서 뺀다.
 REREC_ACCEPTED = "accepted"
 REREC_EXCLUSION_REASONS = {"unresolved": "generation_limit_unrecovered",
                            "skipped_unsupported_label": "generation_limit_not_rerecognized"}
-# 생성 한도가 아닌 대상(잘린 단어·한중일 문자)에서 채택하지 못한 블록은 원래 출력을 그대로 쓴다.
+# 최대 생성 길이가 아닌 대상(잘린 단어·한중일 문자)에서 채택하지 못한 블록은 원래 출력을 그대로 쓴다.
 REREC_KEPT = "kept_original"
 TOKENIZER_FIELDS = frozenset({"repo_id", "revision", "tokenizer_file", "model_config_file", "add_special_tokens"})
 LABEL_FIELDS = frozenset({"title_levels", "text", "table", "chart", "visual", "caption", "excluded"})
@@ -189,7 +189,7 @@ def load_rerecognition(input_run: Path, candidates: list[Path]) -> tuple[dict | 
         source = {"run": folder.name, "status": row["status"],
                   "dpi": next((a["dpi"] for a in row["attempts"] if a["accepted"]), None),
                   "original_content_sha256": row["original"]["content_sha256"],
-                  # v2 재인식 기록의 대상 규칙·채택 방식·프롬프트다. v1 기록에는 없어 생성 한도 대상으로 본다.
+                  # v2 재인식 기록의 대상 규칙·채택 방식·프롬프트다. v1 기록에는 없어 최대 생성 길이 대상으로 본다.
                   "targets": row.get("targets", ["generation_limit"]), "mode": row.get("mode"),
                   "prompt": row.get("accepted_prompt")}
         if row["status"] == REREC_KEPT:
@@ -209,7 +209,7 @@ def load_rerecognition(input_run: Path, candidates: list[Path]) -> tuple[dict | 
 
 
 def load_enrichment(input_run: Path, candidates: list[Path]) -> tuple[dict | None, dict, list, dict]:
-    """입력 실행에 해당하는 파생 보정 결과를 찾아 (요약, 대체, 추가 목록, 참조)로 나눈다.
+    """입력 실행에 해당하는 보강 결과를 찾아 (요약, 대체, 추가 목록, 참조)로 나눈다.
 
     대체는 재인식과 같은 형식({element_id: {"content", "source", ...}})이라 청킹이 같은 경로로 적용한다.
     추가 행은 페이지 JSON 경로와 끼워 넣을 위치(before_element_id·after_element_id)를 담는다.
@@ -219,7 +219,7 @@ def load_enrichment(input_run: Path, candidates: list[Path]) -> tuple[dict | Non
     matches = [(folder, record) for folder, record in matches if record.get("input_run_json_sha256") == run_hash]
     if not matches:
         return None, {}, [], {}
-    # 파생 보정(enrich)과 표 재분할(table_resplit)처럼 한 입력에 여러 결과를 함께 쓸 수 있다.
+    # 보강(enrich)과 표 재분할(table_resplit)처럼 한 입력에 여러 결과를 함께 쓸 수 있다.
     # 같은 블록을 둘 이상이 바꾸면 어느 쪽을 쓸지 정할 수 없어 멈춘다.
     replaced, added, annotations, runs = {}, [], {}, []
     for folder, _ in matches:
@@ -233,10 +233,10 @@ def load_enrichment(input_run: Path, candidates: list[Path]) -> tuple[dict | Non
 
 
 def add_enrichment_row(row: dict, folder: Path, replaced: dict, added: list, annotations: dict) -> None:
-    """파생 보정 결과 한 줄을 종류별 사전·목록에 넣는다. 같은 블록의 내용을 두 결과가 바꾸면 이어진 경우만 받는다.
+    """보강 결과 한 줄을 종류별 사전·목록에 넣는다. 같은 블록의 내용을 두 결과가 바꾸면 이어진 경우만 받는다.
 
     내용 대체(replace)와 참조 정보(annotate)는 서로 다른 필드라 같은 블록에 함께 붙을 수 있다.
-    표 재분할이 바꾼 표를 파생 보정이 다시 바꾼 경우처럼, 한쪽의 원래 내용 해시가 다른 쪽이 바꾼 내용의 해시와 같으면
+    표 재분할이 바꾼 표를 보강이 다시 바꾼 경우처럼, 한쪽의 원래 내용 해시가 다른 쪽이 바꾼 내용의 해시와 같으면
     뒤 단계 내용을 쓰고 앞 단계 출처를 base로 남긴다(chain_replacement).
     """
     source = {"stage": "enrichment", "run": folder.name, "rule": row["rule"]}
@@ -251,11 +251,11 @@ def add_enrichment_row(row: dict, folder: Path, replaced: dict, added: list, ann
         added.append({**row, "source": {**source, "content_origin": row["block"]["content_origin"]}})
     elif row["kind"] == "annotate":
         if row["element_id"] in annotations:
-            raise ValueError(f"여러 파생 보정 결과가 같은 블록에 참조를 붙입니다: {row['element_id']}")
+            raise ValueError(f"여러 보강 결과가 같은 블록에 참조를 붙입니다: {row['element_id']}")
         annotations[row["element_id"]] = {"page_json": row["page_json"], "page_json_sha256": row["page_json_sha256"],
                                           "pdf_images": row["pdf_images"]}
     else:
-        raise ValueError(f"알 수 없는 파생 보정 종류입니다: {row['kind']!r}")
+        raise ValueError(f"알 수 없는 보강 종류입니다: {row['kind']!r}")
 
 
 def chain_replacement(element_id: str, first: dict, second: dict) -> dict:
@@ -338,13 +338,13 @@ def chunk_run(input_run: Path, config: dict, context: dict, selection: dict, cou
     parser = parsing_run["parser"]
     rerecognition, overrides = load_rerecognition(input_run, context["paths"]["rerecognition_runs"])
     enrichment, enriched, additions, annotations = load_enrichment(input_run, context["paths"]["enrichment_runs"])
-    # 재인식이 바꾼 블록을 파생 보정이 다시 바꿨으면 이어서 적용한다. 재인식이 청킹에서 뺀 블록(exclude)은 내용이 없어 잇지 않는다.
+    # 재인식이 바꾼 블록을 보강이 다시 바꿨으면 이어서 적용한다. 재인식이 청킹에서 뺀 블록(exclude)은 내용이 없어 잇지 않는다.
     for element_id in set(overrides) & set(enriched):
         if "content" not in overrides[element_id]:
-            raise ValueError(f"재인식이 제외한 블록을 파생 보정이 바꿉니다: {element_id}")
+            raise ValueError(f"재인식이 제외한 블록을 보강이 바꿉니다: {element_id}")
         enriched[element_id] = chain_replacement(element_id, overrides[element_id], enriched[element_id])
     overrides = {**overrides, **enriched}
-    # 반복 여백 블록은 청크에서 뺀다. 앞 단계가 내용을 바꾼 블록이어도 빼고, 바꾼 단계를 출처에 남긴다.
+    # 반복 머리말·꼬리말 블록은 청크에서 뺀다. 앞 단계가 내용을 바꾼 블록이어도 빼고, 바꾼 단계를 출처에 남긴다.
     for element_id, item in margin_exclusions(input_run, selection, config["repeated_margin"]).items():
         if element_id in overrides:
             item["source"]["replaced_by"] = overrides[element_id]["source"].get("stage")
@@ -388,7 +388,7 @@ def chunk_run(input_run: Path, config: dict, context: dict, selection: dict, cou
         for item in list(page_overrides.values()) + page_additions + list(page_annotations.values()):
             # 재인식 이후 페이지 JSON이 바뀌었다면 대상 블록의 원래 출력이 달라졌을 수 있어 적용하지 않는다.
             if item["page_json_sha256"] != file_hash(path):
-                raise ValueError(f"재인식·파생 보정 이후 페이지 JSON이 바뀌었습니다: {page_json}")
+                raise ValueError(f"재인식·보강 이후 페이지 JSON이 바뀌었습니다: {page_json}")
         applied_overrides.update(page_overrides)
         flags, flag_status = page_flags(record, rules, page_overrides)
         page_chunks, page_excluded, stats = build_page_chunks(record, config, counter, flags, parser,

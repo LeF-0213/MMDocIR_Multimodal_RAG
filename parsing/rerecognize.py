@@ -10,7 +10,7 @@
   summary.json  대상 규칙·상태별 수와 경과 시간
 
 대상 규칙(원인 조사: docs/parsing/log/2026-11-13_vl.md)
-- generation_limit(P-04·C-02): 출력이 생성 한도에 닿은 블록. 라벨별 (프롬프트, DPI) 시도 목록을 차례로 쓴다.
+- generation_limit(P-04·C-02): 출력이 최대 생성 길이에 닿은 블록. 라벨별 (프롬프트, DPI) 시도 목록을 차례로 쓴다.
   chart는 차트 프롬프트가 숫자를 이어 세며 한도에 닿으므로 다음 시도로 "OCR:"를 쓴다. 채택한 OCR 글자는 차트 값이 아니라
   라벨 글자이므로 프롬프트를 기록한다.
 - truncated_text_layer_word(P-06): 레이아웃 상자가 텍스트층 단어를 잘라 반쪽 글자가 입력된 블록. 잘린 단어까지 덮도록
@@ -24,9 +24,9 @@
   max_split_depth까지 4등분해 다시 인식한다. 같은 원인(한 입력에 글자가 너무 많음)을 한 단계 더 작게 나눠 다룬다.
   나눈 조각까지 모두 통과해야 채택한다.
 - arithmetic_sequence_rows(P-15): 값 라벨이 없는 차트에서 VLM이 같은 차로 늘어나는 수치표를 지어낸 블록. 설정한 라벨만 대상이고,
-  문자 OCR로 인쇄된 글자만 다시 읽는다. 등차 수치 신호가 사라져야 해소다.
-- 문자 OCR 시도(P-04·P-15): 시도 목록 항목에 prompt 대신 engine("text_ocr")을 쓰면 VLM 대신 문자 검출·인식 모델
-  (PP-OCRv6, Structure 파서와 같은 모델)로 읽고, 줄을 파생 보정과 같은 regroup(XY-cut 순서)으로 묶는다. 생성 모델이 아니라
+  PP-OCR로 인쇄된 글자만 다시 읽는다. 등차 수치 신호가 사라져야 해소다.
+- PP-OCR 시도(P-04·P-15): 시도 목록 항목에 prompt 대신 engine("text_ocr")을 쓰면 VLM 대신 문자 검출·인식 모델
+  (PP-OCRv6, Structure 파서와 같은 모델)로 읽고, 줄을 보강과 같은 regroup(XY-cut 순서)으로 묶는다. 생성 모델이 아니라
   반복·지어낸 값이 생기지 않는다. 대신 차트 값이 아니라 인쇄된 글자(축·범례·라벨)만 나오므로 accepted_engine으로 남긴다.
   근거: docs/planning/PARSING_REMAINING_ISSUES_PLAN.md 2.6절(슬라이드 p6·p15 시험).
 채택 판정: 한도 전에 끝나고 반복·길이 신호가 없어야 한다. 그리고 대상 신호마다 "해소(resolved)", "원래 출력보다 나쁘지 않음
@@ -66,7 +66,7 @@ from tokenizers import Tokenizer
 # 내부 모듈: common은 엄격한 JSON 읽기·배타적 저장·해시, pdf_source는 선정 목록 검증, result_store는 실행 폴더 규칙,
 # quality_checks는 원래 출력과 재인식 출력을 같은 반복·길이 규칙으로 판정하고 대상 신호를 만든다,
 # text_layer는 단어 토큰·한중일 문자·사각형 계산을 맡는다.
-# enrich의 regroup은 문자 OCR 줄을 파생 보정과 같은 규칙으로 문단·XY-cut 순서로 묶는다.
+# enrich의 regroup은 PP-OCR 줄을 보강과 같은 규칙으로 문단·XY-cut 순서로 묶는다.
 import common
 from common.files import digest, file_hash, read_json, write_json
 from .enrich import regroup
@@ -364,7 +364,7 @@ def load_model(config: dict, model_dir: Path):
 
 
 def load_text_ocr(config: dict):
-    """문자 검출·인식 파이프라인(PaddleOCR)을 불러온다. 문자 OCR 시도가 처음 필요할 때만 부른다.
+    """문자 검출·인식 파이프라인(PaddleOCR)을 불러온다. PP-OCR 시도가 처음 필요할 때만 부른다.
 
     모델 이름은 Structure 파서(structure_parser.py)와 같은 PP-OCRv6 medium이다. 문서 방향 분류·펴기는 끈다.
     재인식 영역은 이미 PDF에서 바로 렌더링한 것이라 회전·휨 보정이 필요 없고, 좌표 역변환도 하지 않는다.
@@ -381,7 +381,7 @@ def load_text_ocr(config: dict):
 
 
 def read_text_ocr(ocr, image_rgb: np.ndarray, settings: dict) -> str:
-    """영역 이미지를 문자 OCR로 읽고 줄을 regroup으로 묶어 줄바꿈으로 잇는다.
+    """영역 이미지를 PP-OCR로 읽고 줄을 regroup으로 묶어 줄바꿈으로 잇는다.
 
     PaddleOCR은 numpy 배열을 OpenCV 관례인 BGR로 받으므로 채널을 뒤집어 넣는다.
     """
@@ -506,7 +506,7 @@ def write_jsonl(path: Path, rows: list[dict]) -> None:
 class Runner:
     """대상 하나의 시도들을 실행하고 기록한다. 모델·측정기·출력 폴더를 묶는다.
 
-    문자 OCR은 필요한 시도가 있을 때 text_ocr_loader로 한 번만 불러온다.
+    PP-OCR은 필요한 시도가 있을 때 text_ocr_loader로 한 번만 불러온다.
     """
 
     def __init__(self, model, counter, config, output, factor, text_ocr_loader=None):
@@ -517,7 +517,7 @@ class Runner:
         """시도 하나. 건너뛸 조건이면 모델을 부르지 않고 사유만 남긴다."""
         image = render_region(pdf_path, target["page_index"], step["region_points"], step["dpi"])
         engine = step.get("engine")
-        # 문자 OCR은 VLM의 smart_resize를 거치지 않아 입력 크기·유효 해상도 비교를 하지 않는다.
+        # PP-OCR은 VLM의 smart_resize를 거치지 않아 입력 크기·유효 해상도 비교를 하지 않는다.
         size = None if engine else model_input_size(image.shape[0], image.shape[1], self.factor, self.config)
         region_width = step["region_points"][2] - step["region_points"][0]
         effective_dpi = size[0] / (region_width / POINTS_PER_INCH) if size and region_width > 0 else None
@@ -630,7 +630,7 @@ def rerecognize(input_run: Path, config: dict, context: dict, counter: TokenCoun
         "input_run": str(input_run), "input_run_json_sha256": file_hash(input_run / RUN_FILE),
         "model": {**config["model"], "resolved_model_dir": str(model_dir), "files": model_files(model_dir),
                   "resize_factor": factor},
-        # 문자 OCR 시도에 쓰는 모델 폴더의 파일 해시다. 실제로 불렀는지는 blocks.jsonl의 시도 기록(engine)으로 본다.
+        # PP-OCR 시도에 쓰는 모델 폴더의 파일 해시다. 실제로 불렀는지는 blocks.jsonl의 시도 기록(engine)으로 본다.
         "text_ocr": {name: model_files(context["paths"]["text_ocr_root"] / name)
                      for name in (config["text_ocr"]["text_detection_model_name"],
                                   config["text_ocr"]["text_recognition_model_name"],

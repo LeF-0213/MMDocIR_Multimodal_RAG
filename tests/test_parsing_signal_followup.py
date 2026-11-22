@@ -1,13 +1,13 @@
 """남은 신호 수정(docs/planning/PARSING_SIGNAL_FOLLOWUP_PLAN.md)의 경계 조건을 검증한다.
 
-텍스트층 단어 만들기(span 잇기·같은 span 칸), 그림 재현율의 글꼴 하한, 깨진 글 블록의 신호·교체, 반복 여백 제외를 본다.
+텍스트층 단어 만들기(span 잇기·같은 span 칸), 그림 재현율의 글꼴 하한, 깨진 글 블록의 신호·교체, 반복 머리말·꼬리말 제외를 본다.
 모델·파일 없이 테스트 안에서 만든 span과 블록만 쓴다. 실제 실행 결과를 정답처럼 고정하지 않는다.
 """
 
 # 표준 라이브러리: unittest는 테스트 실행이다.
 import unittest
 
-# 내부 모듈: text_layer·quality_checks·enrich는 검증 대상, margins는 청킹의 반복 여백 판정이다.
+# 내부 모듈: text_layer·quality_checks·enrich는 검증 대상, margins는 청킹의 반복 머리말·꼬리말 판정이다.
 # test_parsing_enrich의 block·record는 작은 페이지 기록을 만드는 테스트 도우미다.
 from chunking.margins import repeated_margin_blocks
 from parsing import enrich, text_layer
