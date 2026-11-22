@@ -33,7 +33,7 @@ PDF의 텍스트·표·수식·그림을 원본 위치와 연결하고, 검색 �
 | 청킹 | 레이아웃 블록 구조 기반 청킹. 2026-11-21 남은 파싱 이슈 수정 후처리 적용으로 VL 165개(신호 24, 규칙 0.5.0)·Structure 136개(신호 9, 규칙 0.6.0, 반복 머리말·꼬리말 9블록 제외) 청크, 미배정 블록 0, 512토큰 초과 0. 신호 수는 규칙 버전이 달라 이전 실행과 바로 비교하지 않음. 제목 단독 청크·캡션 오연결 0. 복구 못 한 반복 블록 0. 근거 보존은 미측정 ([청킹 README](docs/chunking/README.md)) |
 | 임베딩 | 텍스트 `qwen/qwen3-embedding-8b`(OpenRouter API)·이미지 `Qwen3-VL-Embedding-2B`(로컬 CPU). 이미지 채널 27페이지 → 2048차원 벡터 27개. 텍스트 채널은 API 키가 없어 미실행 ([임베딩 README](docs/embedding/README.md)) |
 | 인덱싱 | Qdrant 로컬 모드, 임베딩 실행 하나당 컬렉션 하나. 이미지 컬렉션 적재와 개수·왕복·자기 검색 확인. 로컬 모드라 ANN 비교는 미수행 ([인덱싱 README](docs/indexing/README.md)) |
-| 검색·평가 | 문서 범위 필터 → 채널별 검색 → 페이지 집계 → 결합(RRF·CombSUM·CombMNZ·DBSF 중 여러 설정) → Qwen3-VL-Reranker-2B(이미지·글·둘 다 입력, 여러 설정) 비교, 페이지 단위 Recall·Hit·MRR·nDCG와 질의별 실패 단계. 코드·단위 테스트만 작성, 질문·정답 파일이 없어 미실행 ([검색 README](docs/retrieval/README.md)) |
+| 검색·평가 | 문서 범위 필터 → 채널별 검색 → 페이지 집계 → 결합(RRF·CombSUM·CombMNZ·DBSF·Tri-CHEF 제곱합 중 여러 설정) → Qwen3-VL-Reranker-2B(이미지·글·둘 다 입력, 여러 설정) 비교, 페이지 단위 Recall·Hit·MRR·nDCG와 질의별 실패 단계. 코드·단위 테스트만 작성, 질문·정답 파일이 없어 미실행 ([검색 README](docs/retrieval/README.md)) |
 
 이전 PyMuPDF 실행은 8개 문서·24페이지 기록이다. 현재 27페이지나 새 모델 파이프라인의 검증 결과로 취급하지 않는다.
 선정 목록은 [configs/selection.json](configs/selection.json), 문서별 관찰은 [DATA_SPEC.md](docs/data/DATA_SPEC.md)에 기록했다.
@@ -172,7 +172,7 @@ PP-StructureV3 비교 경로를 다시 복구했다. 이전 27페이지 실패 �
 │  ├─ run.py               # 적재·라벨 없는 저장 확인 진입점
 │  └─ __init__.py
 ├─ retrieval/              # 질문 → 채널별 검색·결합·리랭킹 순위. retrieval → embedding·indexing·parsing → common
-│  ├─ fusion.py            # 청크 → 페이지 집계(max)·결합 방식(RRF·CombSUM·CombMNZ·DBSF)
+│  ├─ fusion.py            # 청크 → 페이지 집계(max)·결합 방식(RRF·CombSUM·CombMNZ·DBSF·Tri-CHEF 제곱합)
 │  ├─ rerank.py            # Qwen3-VL-Reranker 점수
 │  ├─ run.py               # 검색 실행 진입점. 정답 파일을 읽지 않음
 │  └─ __init__.py
@@ -216,7 +216,7 @@ PP-StructureV3 비교 경로를 다시 복구했다. 이전 27페이지 실패 �
 │  ├─ test_parsing_enrich.py # 보강·텍스트층 신호·열 방향 등차·청킹 재검사 검증
 │  ├─ test_parsing_table_text_layer.py # 텍스트층 표 텍스트층 표 채택·기호 칸·머리글·XY-cut·빠진 줄·표 분할·이어서 바꾸기 검증
 │  ├─ test_chunking.py       # 표 변환·제목 묶음·캡션·길이 분할·겹침·누락 보고·재인식 적용 검증
-│  └─ test_retrieval.py      # 정규화·포인트 ID·질문 파일·문서 필터·페이지 집계·결합 방식·리랭킹 설정·검색 지표·실패 단계 검증
+│  └─ test_retrieval.py      # 정규화·포인트 ID·질문 파일·문서 필터·페이지 집계·결합 방식·점수 채우기·리랭킹 설정·검색 지표·실패 단계 검증
 └─ outputs/
 ```
 

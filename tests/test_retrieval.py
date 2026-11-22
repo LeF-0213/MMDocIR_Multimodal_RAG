@@ -1,14 +1,16 @@
-"""임베딩 정규화·포인트 ID·질의 파일·문서 필터·페이지 집계·결합 방식·리랭킹 설정·검색 지표·실패 단계의 경계 조건을 검증한다.
+"""임베딩 정규화·포인트 ID·질의 파일·문서 필터·페이지 집계·결합 방식·점수 채우기·리랭킹 설정·검색 지표·실패 단계의
+경계 조건을 검증한다.
 
-모델·네트워크·Qdrant 없이 순수 함수만 검사한다. 입력은 테스트 안에서 만든 작은 예시이고 실제 결과와 무관하다.
+모델·네트워크·Qdrant 없이 검사한다(Qdrant 호출은 가짜 객체로 대신한다). 입력은 테스트 안에서 만든 작은 예시이고 실제 결과와 무관하다.
 """
 
-# 표준 라이브러리: json·tempfile·Path는 임시 질의·청크 파일, math는 nDCG 기대값 계산, unittest는 테스트 실행,
-# mock.patch는 리랭커 모델 대신 가짜 점수기를 넣는다.
+# 표준 라이브러리: json·tempfile·Path는 임시 질의·청크 파일, math는 nDCG·제곱합 기대값 계산, unittest는 테스트 실행,
+# mock.patch는 리랭커 모델 대신 가짜 점수기를 넣는다. SimpleNamespace는 가짜 Qdrant 응답(.points, .score)이다.
 import json
 import math
 from pathlib import Path
 import tempfile
+from types import SimpleNamespace
 import unittest
 from unittest import mock
 
@@ -20,8 +22,8 @@ from embedding.encoders import normalize_rows
 from evaluation.retrieval import failure_stage, final_pipeline, mrr_at, ndcg_at, recall_at
 from indexing.store import point_id, record_id
 from retrieval.fusion import TIED_SCORE, distribution_normalize, fuse, minmax, pages_by_max
-from retrieval.run import (DOCUMENT_FIELD, check_fusion_variants, check_rerank, document_filter, load_queries,
-                           page_texts, rerank_variants)
+from retrieval.run import (DOCUMENT_FIELD, PAGE_FIELD, check_fusion_variants, check_rerank, check_trichef_distance,
+                           complete_scores, document_filter, load_queries, page_texts, rerank_variants)
 
 
 class EmbeddingAndIndexTest(unittest.TestCase):
@@ -60,6 +62,10 @@ class QueryScopeTest(unittest.TestCase):
     def test_document_filter_matches_exact_document(self):
         condition = document_filter("doc-a").must[0]
         self.assertEqual((condition.key, condition.match.value), (DOCUMENT_FIELD, "doc-a"))
+        # 점수 채우기는 문서와 페이지 조건을 함께 건다.
+        document, page = document_filter("doc-a", ["p1", "p2"]).must
+        self.assertEqual((document.key, document.match.value, page.key, page.match.any),
+                         (DOCUMENT_FIELD, "doc-a", PAGE_FIELD, ["p1", "p2"]))
 
 
 def pages(*items):
@@ -70,6 +76,7 @@ RRF = {"name": "rrf", "method": "rrf", "k": 60, "weights": None}
 COMBSUM = {"name": "sum", "method": "combsum", "normalization": "minmax", "weights": None}
 COMBMNZ = {"name": "mnz", "method": "combmnz", "normalization": "minmax", "weights": None}
 DBSF = {"name": "dbsf", "method": "dbsf", "sigmas": 3, "weights": None}
+TRICHEF = {"name": "tri", "method": "trichef", "negative_scores": "keep", "weights": None}
 
 
 class FusionTest(unittest.TestCase):
@@ -119,6 +126,68 @@ class FusionTest(unittest.TestCase):
         fused = dict(fuse([pages(("a", 0.9)), pages(("b", 0.9))], weighted, ["x", "y"]))
         self.assertAlmostEqual(fused["b"], 2 * fused["a"])
 
+    def test_trichef_uses_completed_scores_and_weights(self):
+        # a는 x에만, b는 y에만 나왔다. a의 y 점수는 채워졌고, b는 x 채널에 레코드가 없다(None → 기여 0).
+        channels = [pages(("a", 0.6)), pages(("b", 0.5))]
+        completed = [{"b": None}, {"a": 0.8}]
+        fused = dict(fuse(channels, TRICHEF | {"weights": {"y": 0.5}}, ["x", "y"], completed))
+        self.assertAlmostEqual(fused["a"], math.sqrt(0.6 ** 2 + (0.5 * 0.8) ** 2))
+        self.assertAlmostEqual(fused["b"], 0.5 * 0.5)
+
+    def test_trichef_negative_scores_keep_or_clip(self):
+        channels = [pages(("b", 0.3), ("a", -0.8)), pages(("a", 0.1), ("b", 0.1))]
+        kept = dict(fuse(channels, TRICHEF, ["x", "y"], [{}, {}]))
+        clipped = dict(fuse(channels, TRICHEF | {"negative_scores": "clip"}, ["x", "y"], [{}, {}]))
+        # keep은 -0.8을 제곱해 +0.8처럼 기여하므로 a가 b보다 위다. clip은 음수를 0으로 바꿔 순서가 뒤집힌다.
+        self.assertGreater(kept["a"], kept["b"])
+        self.assertAlmostEqual(clipped["a"], 0.1)
+        self.assertGreater(clipped["b"], clipped["a"])
+
+    def test_trichef_refuses_uncomputed_scores(self):
+        channels = [pages(("a", 0.6)), pages(("b", 0.5))]
+        for completed in (None, [{}, {}], [{"b": 0.1}]):
+            with self.assertRaises(ValueError):
+                fuse(channels, TRICHEF, ["x", "y"], completed)
+
+
+class FakeQdrant:
+    """채널·페이지별 점수표로 query_points_groups를 흉내 낸다. 받은 호출을 기록한다."""
+
+    def __init__(self, table):
+        self.table, self.calls = table, []
+
+    def query_points_groups(self, collection, query, group_by, group_size, limit, query_filter, search_params,
+                            with_payload):
+        values = {c.key: c.match for c in query_filter.must}
+        pages_ = values[PAGE_FIELD].any
+        self.calls.append((collection, sorted(pages_), search_params.exact, group_by, group_size, limit))
+        groups = [SimpleNamespace(id=p, hits=[SimpleNamespace(score=self.table[(collection, p)])])
+                  for p in pages_ if (collection, p) in self.table]
+        return SimpleNamespace(groups=groups)
+
+
+class ScoreCompletionTest(unittest.TestCase):
+    def test_completes_missing_pages_in_one_grouped_exact_call(self):
+        queries = [{"query_id": "q", "document_name": "d", "question": "?"}]
+        per_channel = {"x": [pages(("a", 0.6), ("c", -0.2))], "y": [pages(("b", 0.5))]}
+        vectors = {"x": [np.zeros(2)], "y": [np.zeros(2)]}
+        client = FakeQdrant({("x", "b"): 0.4, ("y", "a"): 0.7})
+        completed, record = complete_scores(client, ["x", "y"], queries, vectors, per_channel)
+        # y 채널에 c의 레코드가 없으면 결과 그룹에 없고 None으로 남는다.
+        self.assertEqual(completed, {"x": [{"b": 0.4}], "y": [{"a": 0.7, "c": None}]})
+        # (질의, 채널)마다 한 번, 채널 목록에 없던 페이지만 묻는다. 전수 비교, 페이지마다 가장 높은 레코드 하나다.
+        self.assertEqual(client.calls, [("x", ["b"], True, PAGE_FIELD, 1, 1), ("y", ["a", "c"], True, PAGE_FIELD, 1, 2)])
+        self.assertEqual((record["qdrant_calls"], record["absent_channel_scores"], record["negative_channel_scores"]),
+                         (2, 1, 1))
+
+    def test_trichef_requires_cosine_collections(self):
+        config = {"fusion": {"variants": [TRICHEF]}}
+        check_trichef_distance(config, [{"collection": "x", "distance": "COSINE"}])
+        with self.assertRaises(ValueError):
+            check_trichef_distance(config, [{"collection": "x", "distance": "EUCLID"}])
+        # trichef가 없으면 거리 함수를 묻지 않는다.
+        check_trichef_distance({"fusion": {"variants": [RRF]}}, [{"collection": "x", "distance": "EUCLID"}])
+
 
 MODEL = {"repo_id": "r", "revision": "v", "device": "cpu", "dtype": "float32", "cpu_threads": 1, "instruction": "i"}
 
@@ -134,8 +203,10 @@ def variant(name, input_="image", fusion="rrf", k_rerank=2):
 
 class ConfigTest(unittest.TestCase):
     def test_fusion_variants_require_method_fields_and_known_collections(self):
-        self.assertEqual(check_fusion_variants([RRF, COMBSUM, COMBMNZ, DBSF], ["x"]), ["rrf", "sum", "mnz", "dbsf"])
+        self.assertEqual(check_fusion_variants([RRF, COMBSUM, COMBMNZ, DBSF, TRICHEF], ["x"]),
+                         ["rrf", "sum", "mnz", "dbsf", "tri"])
         for broken in ([RRF, RRF], [RRF | {"normalization": "minmax"}], [COMBSUM | {"normalization": "zscore"}],
+                       [TRICHEF | {"negative_scores": "abs"}], [{k: v for k, v in TRICHEF.items() if k != "negative_scores"}],
                        [RRF | {"weights": {"z": 1.0}}], [RRF | {"weights": {"x": 0}}], [DBSF | {"sigmas": 0}],
                        [RRF | {"weights": {"x": float("inf")}}], [DBSF | {"sigmas": float("nan")}]):
             with self.assertRaises(ValueError):

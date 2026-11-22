@@ -10,7 +10,9 @@
      상위 k_retrieve개를 검색한다(정확 검색 여부는 설정). 다른 문서의 페이지는 후보에 들어오지 않는다.
      모델을 하나씩 올리고 내린다. 16GB 환경에서 2B 모델 둘을 동시에 올리지 않기 위해서다.
   2. 청크 결과는 페이지별 최고 점수로 모은다. 페이지 결과는 그대로 쓴다.
-  3. 채널별 페이지 목록을 결합 설정(fusion.variants)마다 따로 합친다. 방식은 RRF·CombSUM·CombMNZ·DBSF다(fusion.py).
+  3. 채널별 페이지 목록을 결합 설정(fusion.variants)마다 따로 합친다. 방식은 RRF·CombSUM·CombMNZ·DBSF·Tri-CHEF 제곱합이다(fusion.py).
+     Tri-CHEF 제곱합(trichef)을 쓰면 먼저 후보 합집합(모든 채널의 상위 k_retrieve 페이지)에서 채널 목록에 없던 페이지의
+     채널 점수를 페이지 필터 정확 검색으로 계산한다. 다른 방식은 채널 목록만 쓰므로 이 계산을 하지 않는다.
   4. 리랭킹 설정(rerank.variants)마다, 지정한 결합 결과의 상위 k_rerank 페이지를 지정한 모델·입력(이미지·글·둘 다)으로
      다시 점수 매긴다. 나머지는 결합 순서대로 뒤에 붙인다. 같은 모델·입력·질의·페이지의 점수는 한 번만 계산해 나눠 쓴다.
   결합·리랭킹 설정을 여러 개 두면 같은 검색 결과로 방식끼리 비교할 수 있다. 평가(evaluation/retrieval.py)가 설정마다 점수를 낸다.
@@ -49,7 +51,7 @@ from indexing.store import connect
 from parsing.pdf_source import load_selection
 
 # 내부 검색 모듈: 페이지 집계·결합 방식, 리랭커.
-from .fusion import FUSION_METHODS, SCORE_NORMALIZATIONS, fuse, pages_by_max
+from .fusion import FUSION_METHODS, NEGATIVE_SCORE_POLICIES, SCORE_NORMALIZATIONS, candidate_pages, fuse, pages_by_max
 from .rerank import QwenVLReranker
 
 DEFAULT_CONFIG = Path(__file__).resolve().parents[1] / "configs" / "retrieval.json"
@@ -62,7 +64,8 @@ FUSION_FIELDS = frozenset({"variants"})
 FUSION_VARIANT_FIELDS = {"rrf": frozenset({"name", "method", "k", "weights"}),
                          "combsum": frozenset({"name", "method", "normalization", "weights"}),
                          "combmnz": frozenset({"name", "method", "normalization", "weights"}),
-                         "dbsf": frozenset({"name", "method", "sigmas", "weights"})}
+                         "dbsf": frozenset({"name", "method", "sigmas", "weights"}),
+                         "trichef": frozenset({"name", "method", "negative_scores", "weights"})}
 RERANK_FIELDS = frozenset({"enabled", "page_image_run", "page_text", "models", "variants"})
 RERANK_MODEL_FIELDS = frozenset({"repo_id", "revision", "device", "dtype", "cpu_threads", "instruction"})
 RERANK_VARIANT_FIELDS = frozenset({"name", "model", "input", "fusion", "k_rerank"})
@@ -74,6 +77,12 @@ CHUNKS_FILE = "chunks.jsonl"
 QUERY_FIELDS = frozenset({"query_id", "document_name", "question"})
 # 문서 필터가 보는 payload 필드. 임베딩 레코드(페이지·청크 모두)가 파싱 단계의 문서명을 이 이름으로 싣는다.
 DOCUMENT_FIELD = "document_name"
+# 페이지 집계와 점수 채우기가 보는 payload 필드. 페이지·청크 레코드 모두 파싱 단계의 페이지 ID를 싣는다.
+PAGE_FIELD = "page_id"
+# trichef가 받는 거리 함수. 식 (1)은 채널 코사인을 제곱해 더하므로, 점수가 거리(작을수록 가까움)인 컬렉션에 쓰면 순서가 뒤집힌다.
+TRICHEF_DISTANCES = frozenset({"COSINE"})
+# 점수 채우기의 검색 방식. 채널 검색 설정(search)과 따로 정해져 있어 실행 기록에 함께 남긴다.
+COMPLETION_SEARCH = {"api": "query_points_groups", "exact": True, "group_by": PAGE_FIELD, "group_size": 1}
 RUN_TIMESTAMP_FORMAT = "%Y%m%dT%H%M%S%fZ"
 RUN_FILE, RANKINGS_FILE, SUMMARY_FILE = "run.json", "rankings.jsonl", "summary.json"
 
@@ -132,6 +141,9 @@ def check_fusion_variants(variants, collections):
             positive_int(f"{variant['name']}.k", variant["k"])
         elif method == "dbsf":
             positive_number(f"{variant['name']}.sigmas", variant["sigmas"])
+        elif method == "trichef":
+            if variant["negative_scores"] not in NEGATIVE_SCORE_POLICIES:
+                raise ValueError(f"{variant['name']}: negative_scores는 {NEGATIVE_SCORE_POLICIES} 중 하나입니다.")
         elif variant["normalization"] not in SCORE_NORMALIZATIONS:
             raise ValueError(f"{variant['name']}: 정규화는 {SCORE_NORMALIZATIONS} 중 하나입니다.")
         weights = variant["weights"]
@@ -207,24 +219,39 @@ def channel_inputs(indexing_run, names):
             raise ValueError(f"인덱싱 이후 임베딩 요약이 바뀌었습니다: {embedding_run}")
         embedding_config = read_json(embedding_run / RUN_FILE)["config"]
         channels.append({"collection": name, "channel": item["channel"], "embedding_run": str(embedding_run),
+                         "distance": item["distance"],
                          "model": embedding_config[item["channel"]]["model"],
                          # 텍스트 채널이 임베딩한 청크 파일의 해시. 리랭킹 글 입력이 같은 청크인지 확인하는 데 쓴다.
                          "chunks_sha256": read_json(embedding_run / RUN_FILE).get("input", {}).get("chunks_sha256")})
     return channels, {"indexing_summary_sha256": file_hash(indexing_run / SUMMARY_FILE), "store": summary["store"]}
 
 
-def document_filter(document_name):
+def check_trichef_distance(config, channels):
+    """trichef 설정이 있으면 모든 채널이 코사인 컬렉션인지 확인한다. 인덱싱 요약에 적힌 거리 함수를 본다."""
+    if any(v["method"] == "trichef" for v in config["fusion"]["variants"]):
+        wrong = {c["collection"]: c["distance"] for c in channels if c["distance"] not in TRICHEF_DISTANCES}
+        if wrong:
+            raise ValueError(f"trichef는 거리 함수 {sorted(TRICHEF_DISTANCES)} 컬렉션에만 씁니다: {wrong}")
+
+
+def document_filter(document_name, page_ids=None):
     """한 문서의 레코드만 남기는 Qdrant 필터. must 안의 조건을 모두 만족하는 포인트만 검색 대상이 된다.
 
     MatchValue는 payload 값이 정확히 같은지 본다(부분 일치 아님). 필터는 유사도 계산 전에 후보를 줄이므로
     상위 k_retrieve개가 모두 그 문서에서 나온다. 검색 뒤에 거르면 다른 문서가 상위를 차지할 때 후보가 모자란다.
+    page_ids를 주면 그 페이지들의 레코드만 남긴다(점수 채우기). MatchAny는 값이 목록 중 하나와 같은지 본다.
     """
-    return models.Filter(must=[models.FieldCondition(key=DOCUMENT_FIELD,
-                                                     match=models.MatchValue(value=document_name))])
+    conditions = [models.FieldCondition(key=DOCUMENT_FIELD, match=models.MatchValue(value=document_name))]
+    if page_ids is not None:
+        conditions.append(models.FieldCondition(key=PAGE_FIELD, match=models.MatchAny(any=list(page_ids))))
+    return models.Filter(must=conditions)
 
 
 def search_channel(client, channel, queries, config):
-    """채널 하나의 질의를 인코딩·검색해 질의별 페이지 순위를 돌려준다. 끝나면 모델을 해제한다."""
+    """채널 하나의 질의를 인코딩·검색해 (질의별 페이지 순위, 기록, 질의 벡터)를 돌려준다. 끝나면 모델을 해제한다.
+
+    질의 벡터는 trichef의 점수 채우기에 다시 쓴다. 텍스트 채널은 원격 호출이라 다시 인코딩하면 과금이 한 번 더 생긴다.
+    """
     started = perf_counter()
     encoder = (OpenRouterTextEncoder if channel["channel"] == "text" else QwenVLEncoder)(channel["model"])
     vectors, _ = encoder.encode_queries([q["question"] for q in queries])
@@ -236,13 +263,49 @@ def search_channel(client, channel, queries, config):
         hits = client.query_points(channel["collection"], query=vector.tolist(), limit=config["k_retrieve"],
                                    query_filter=document_filter(query["document_name"]),
                                    search_params=params, with_payload=True).points
-        rankings.append(pages_by_max([(h.payload["page_id"], float(h.score),
-                                       h.payload.get("chunk_id") or h.payload["page_id"]) for h in hits]))
+        rankings.append(pages_by_max([(h.payload[PAGE_FIELD], float(h.score),
+                                       h.payload.get("chunk_id") or h.payload[PAGE_FIELD]) for h in hits]))
     record = encoder.record() | {"query_encode_seconds": encode_seconds,
                                  "search_seconds": perf_counter() - search_started}
     del encoder
     gc.collect()
-    return rankings, record
+    return rankings, record, vectors
+
+
+def complete_scores(client, collections, queries, vectors, per_channel):
+    """trichef용: 질의마다 후보 합집합에서 채널 목록에 없던 페이지의 채널 점수를 계산한다.
+
+    페이지 점수는 그 페이지 레코드 중 가장 높은 코사인이다(pages_by_max와 같은 정의). (질의, 채널)마다 한 번만 부른다.
+    문서 필터와 빠진 페이지 목록(MatchAny)으로 레코드를 줄이고, query_points_groups가 페이지(group_by)마다 가장 높은
+    레코드 하나(group_size 1)를 돌려준다. 로컬 모드는 호출마다 컬렉션 전체에 필터를 검사하므로 페이지마다 부르지 않는다.
+    exact=True(전수 비교)는 근사 탐색(HNSW)의 결과가 아니라 실제 최댓값을 채우기 위해서다. 채널 검색은 설정(search)대로라
+    한 실행 안에서 두 검색 방식이 섞일 수 있어, 채우기 방식(COMPLETION_SEARCH)을 기록에 남긴다.
+    결과에 없는 페이지는 그 채널에 레코드가 없다는 뜻이라(청크가 없는 페이지의 텍스트 채널) None이다.
+    반환: ({컬렉션: [질의별 {페이지 ID: 점수 또는 None}]}, 기록).
+    """
+    started = perf_counter()
+    exact = models.SearchParams(exact=COMPLETION_SEARCH["exact"])
+    completed = {name: [] for name in collections}
+    calls = absent = negative = 0
+    for i, query in enumerate(queries):
+        candidates = candidate_pages([per_channel[name][i] for name in collections])
+        for name in collections:
+            listed = {page["page_id"]: page["score"] for page in per_channel[name][i]}
+            missing = [page_id for page_id in candidates if page_id not in listed]
+            extra = dict.fromkeys(missing)
+            if missing:
+                groups = client.query_points_groups(
+                    name, query=vectors[name][i].tolist(), group_by=COMPLETION_SEARCH["group_by"],
+                    group_size=COMPLETION_SEARCH["group_size"], limit=len(missing),
+                    query_filter=document_filter(query["document_name"], missing),
+                    search_params=exact, with_payload=False).groups
+                calls += 1
+                extra.update({group.id: float(group.hits[0].score) for group in groups})
+            completed[name].append(extra)
+            absent += sum(score is None for score in extra.values())
+            negative += sum(score is not None and score < 0 for score in (listed | extra).values())
+    return completed, {"search": COMPLETION_SEARCH, "qdrant_calls": calls, "absent_channel_scores": absent,
+                       "negative_channel_scores": negative, "seconds": perf_counter() - started}
 
 
 def page_texts(chunking_run, max_chars):
@@ -320,6 +383,7 @@ def main(argv=None):
         queries = load_queries(paths["queries"], {d["document_name"] for d in selection["documents"]})
         queries_per_document = dict(Counter(q["document_name"] for q in queries))
         channels, indexing = channel_inputs(paths["indexing_run"], config["collections"])
+        check_trichef_distance(config, channels)
         if options.check:
             print(json.dumps({"status": "configuration_valid", "queries": len(queries),
                               "queries_per_document": queries_per_document,
@@ -339,19 +403,25 @@ def main(argv=None):
             "config": config, "config_path": context["path"], "config_sha256": context["sha256"],
             "queries_path": str(paths["queries"]), "queries_sha256": file_hash(paths["queries"]),
             "indexing_run": str(paths["indexing_run"]), **indexing,
-            "channels": [{k: c[k] for k in ("collection", "channel", "embedding_run")} for c in channels],
+            "channels": [{k: c[k] for k in ("collection", "channel", "embedding_run", "distance")} for c in channels],
             "code_sha256": {p.relative_to(root).as_posix(): file_hash(p) for p in code},
             "environment": environment()})
 
         client, _ = connect(config["qdrant"], paths["base"])
-        per_channel, channel_records = {}, {}
+        per_channel, channel_records, vectors = {}, {}, {}
         for channel in channels:
-            per_channel[channel["collection"]], channel_records[channel["collection"]] = search_channel(
+            name = channel["collection"]
+            per_channel[name], channel_records[name], vectors[name] = search_channel(
                 client, channel, queries, config)
+        names = [c["collection"] for c in channels]
+        # 채운 점수는 trichef만 쓴다. 다른 방식만 있으면 Qdrant 호출을 더 하지 않는다.
+        completed, completion_record = {name: [{} for _ in queries] for name in names}, None
+        if any(v["method"] == "trichef" for v in config["fusion"]["variants"]):
+            completed, completion_record = complete_scores(client, names, queries, vectors, per_channel)
         client.close()
 
-        names = [c["collection"] for c in channels]
-        fused = {variant["name"]: [fuse([per_channel[name][i] for name in names], variant, names)
+        fused = {variant["name"]: [fuse([per_channel[name][i] for name in names], variant, names,
+                                        [completed[name][i] for name in names])
                                    for i in range(len(queries))]
                  for variant in config["fusion"]["variants"]}
         reranked, rerank_record = {}, None
@@ -396,6 +466,8 @@ def main(argv=None):
                 row = {"query_id": query["query_id"], "document_name": query["document_name"],
                        "question": query["question"],
                        "channels": {name: rankings[i] for name, rankings in per_channel.items()},
+                       # 채널 목록 밖 후보의 채널 점수(trichef용). None은 그 채널에 그 페이지 레코드가 없다는 뜻이다.
+                       "completed_scores": {name: completed[name][i] for name in names},
                        "fused": {name: [{"page_id": p, "score": s} for p, s in rankings[i]]
                                  for name, rankings in fused.items()},
                        "reranked": {name: rankings[i] for name, rankings in reranked.items()}}
@@ -405,7 +477,7 @@ def main(argv=None):
                    "finished_at_utc": datetime.now(timezone.utc).isoformat(),
                    "elapsed_seconds": perf_counter() - started, "output_dir": str(output),
                    "rankings_sha256": file_hash(output / RANKINGS_FILE),
-                   "channels": channel_records, "rerank": rerank_record}
+                   "channels": channel_records, "score_completion": completion_record, "rerank": rerank_record}
         write_json(output / SUMMARY_FILE, summary)
         print(json.dumps({k: summary[k] for k in ("status", "queries", "output_dir", "elapsed_seconds")},
                          ensure_ascii=False, indent=2))
