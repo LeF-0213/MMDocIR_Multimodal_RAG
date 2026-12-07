@@ -1,0 +1,2443 @@
+{
+  "artifact_changes": [
+    {
+      "after": [
+        {
+          "identity": {
+            "page_id": "670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82:p4"
+          },
+          "kind": "page_image",
+          "path": "documents/670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82/page_00004.png",
+          "sha256": "ce99bf5ff9e4d01ab7b2edd1e9c23e62356a763153f6e540423000f4d0db6fb1"
+        },
+        {
+          "identity": {
+            "page_id": "670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82:p4"
+          },
+          "kind": "parsing_page",
+          "path": "documents/670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82/page_00004.json",
+          "sha256": "046dfe6b9b1250af8fcce6cfea9d384ec17bc2ed4f3330a71429a74d05f5243f"
+        },
+        {
+          "identity": {
+            "page_id": "670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82:p4"
+          },
+          "kind": "parsing_result_image",
+          "path": "documents/670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82/page_00004/imgs/img_in_image_box_107_29_1283_777.jpg",
+          "sha256": "89270bd1661018715117464facd1467558a75156026167926e86ab8bd8ea8cec"
+        },
+        {
+          "identity": {
+            "page_id": "670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82:p6"
+          },
+          "kind": "page_image",
+          "path": "documents/670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82/page_00006.png",
+          "sha256": "cdd44b2b96b8cbbb8e22b96e7f2114acf5579ec7950b1354af32e9d51288359b"
+        },
+        {
+          "identity": {
+            "page_id": "670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82:p6"
+          },
+          "kind": "parsing_page",
+          "path": "documents/670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82/page_00006.json",
+          "sha256": "014a1c1dfd2f9218c2cd6a45015297b41bf40c47c229e8fa8c99abda9fbebc85"
+        },
+        {
+          "identity": {
+            "page_id": "670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82:p6"
+          },
+          "kind": "parsing_result_image",
+          "path": "documents/670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82/page_00006/imgs/img_in_chart_box_240_21_1202_561.jpg",
+          "sha256": "bfa1f441f1eb121d9edbcfd62b3a8aafc09ff67cd33923bd8db5dc56c25a0c27"
+        },
+        {
+          "identity": {
+            "source_sha256": "13ff22623b747d1facbb405369001c6d3793322b24a56365bb8cef89db2f903e"
+          },
+          "kind": "source_pdf",
+          "path": "documents/670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82/source.pdf",
+          "sha256": "13ff22623b747d1facbb405369001c6d3793322b24a56365bb8cef89db2f903e"
+        }
+      ],
+      "before": [
+        {
+          "identity": {
+            "page_id": "670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82:p4"
+          },
+          "kind": "page_image",
+          "path": "documents/670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82/page_00004.png",
+          "sha256": "60bc7edea3cd897444f5ae2450060f6666de74d535e114597805c5f1ecdca4ab"
+        },
+        {
+          "identity": {
+            "page_id": "670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82:p4"
+          },
+          "kind": "parsing_page",
+          "path": "documents/670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82/page_00004.json",
+          "sha256": "1eeca64848f95ae41a67cd935cde71069fc6f903b6b22c4a6a233f48534344ae"
+        },
+        {
+          "identity": {
+            "page_id": "670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82:p4"
+          },
+          "kind": "parsing_result_image",
+          "path": "documents/670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82/page_00004/imgs/img_in_image_box_756_50_2150_1268.jpg",
+          "sha256": "55a252f6d8aecd732d5d40ae2e026212b6502a979212e1389f3c350bf21521e6"
+        },
+        {
+          "identity": {
+            "page_id": "670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82:p6"
+          },
+          "kind": "page_image",
+          "path": "documents/670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82/page_00006.png",
+          "sha256": "f4327a4031d78919d4a045a8e71168ee45669459ff5b431b0b6a1b60153d682a"
+        },
+        {
+          "identity": {
+            "page_id": "670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82:p6"
+          },
+          "kind": "parsing_page",
+          "path": "documents/670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82/page_00006.json",
+          "sha256": "7dad6b70349dcec8212002940f69e070a32df60fe7f4f9560d414c7e3af20c72"
+        },
+        {
+          "identity": {
+            "page_id": "670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82:p6"
+          },
+          "kind": "parsing_result_image",
+          "path": "documents/670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82/page_00006/imgs/img_in_chart_box_340_31_1704_793.jpg",
+          "sha256": "384cf75a8b6a897e7d3596f0fc44573bb4fe4b1ad722450d409187ddc4b35ff3"
+        },
+        {
+          "identity": {
+            "source_sha256": "13ff22623b747d1facbb405369001c6d3793322b24a56365bb8cef89db2f903e"
+          },
+          "kind": "source_pdf",
+          "path": "documents/670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82/source.pdf",
+          "sha256": "13ff22623b747d1facbb405369001c6d3793322b24a56365bb8cef89db2f903e"
+        }
+      ],
+      "kind": "changed",
+      "path": []
+    }
+  ],
+  "artifacts": {
+    "after": [
+      {
+        "artifact_id": "1c4451e0-6868-4394-be62-e69753adf04d",
+        "identity": {
+          "source_sha256": "13ff22623b747d1facbb405369001c6d3793322b24a56365bb8cef89db2f903e"
+        },
+        "kind": "source_pdf",
+        "parents": [],
+        "path": "documents/670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82/source.pdf",
+        "sha256": "13ff22623b747d1facbb405369001c6d3793322b24a56365bb8cef89db2f903e",
+        "stage_run_id": "ef0ae5d9-c281-47c7-b539-422175f016bb"
+      },
+      {
+        "artifact_id": "c71f13a1-402f-4184-a5f7-99c6dbd82f26",
+        "identity": {
+          "page_id": "670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82:p4"
+        },
+        "kind": "page_image",
+        "parents": [
+          "1c4451e0-6868-4394-be62-e69753adf04d"
+        ],
+        "path": "documents/670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82/page_00004.png",
+        "sha256": "ce99bf5ff9e4d01ab7b2edd1e9c23e62356a763153f6e540423000f4d0db6fb1",
+        "stage_run_id": "ef0ae5d9-c281-47c7-b539-422175f016bb"
+      },
+      {
+        "artifact_id": "590db9d3-722c-4905-8987-8c1e7e1ad1c8",
+        "identity": {
+          "page_id": "670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82:p4"
+        },
+        "kind": "parsing_result_image",
+        "parents": [
+          "c71f13a1-402f-4184-a5f7-99c6dbd82f26"
+        ],
+        "path": "documents/670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82/page_00004/imgs/img_in_image_box_107_29_1283_777.jpg",
+        "sha256": "89270bd1661018715117464facd1467558a75156026167926e86ab8bd8ea8cec",
+        "stage_run_id": "ef0ae5d9-c281-47c7-b539-422175f016bb"
+      },
+      {
+        "artifact_id": "ca29c664-a722-4a67-92b9-789f649dff49",
+        "identity": {
+          "page_id": "670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82:p4"
+        },
+        "kind": "parsing_page",
+        "parents": [
+          "1c4451e0-6868-4394-be62-e69753adf04d",
+          "c71f13a1-402f-4184-a5f7-99c6dbd82f26"
+        ],
+        "path": "documents/670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82/page_00004.json",
+        "sha256": "046dfe6b9b1250af8fcce6cfea9d384ec17bc2ed4f3330a71429a74d05f5243f",
+        "stage_run_id": "ef0ae5d9-c281-47c7-b539-422175f016bb"
+      },
+      {
+        "artifact_id": "b6a90c65-20bd-46cc-8a4a-4ddb3f5f8dd8",
+        "identity": {
+          "page_id": "670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82:p6"
+        },
+        "kind": "page_image",
+        "parents": [
+          "1c4451e0-6868-4394-be62-e69753adf04d"
+        ],
+        "path": "documents/670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82/page_00006.png",
+        "sha256": "cdd44b2b96b8cbbb8e22b96e7f2114acf5579ec7950b1354af32e9d51288359b",
+        "stage_run_id": "ef0ae5d9-c281-47c7-b539-422175f016bb"
+      },
+      {
+        "artifact_id": "6e8d4ae7-2994-4c72-9890-a5394f3bf8ea",
+        "identity": {
+          "page_id": "670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82:p6"
+        },
+        "kind": "parsing_result_image",
+        "parents": [
+          "b6a90c65-20bd-46cc-8a4a-4ddb3f5f8dd8"
+        ],
+        "path": "documents/670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82/page_00006/imgs/img_in_chart_box_240_21_1202_561.jpg",
+        "sha256": "bfa1f441f1eb121d9edbcfd62b3a8aafc09ff67cd33923bd8db5dc56c25a0c27",
+        "stage_run_id": "ef0ae5d9-c281-47c7-b539-422175f016bb"
+      },
+      {
+        "artifact_id": "7b7e20a0-d85f-475a-9596-261ade1455a3",
+        "identity": {
+          "page_id": "670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82:p6"
+        },
+        "kind": "parsing_page",
+        "parents": [
+          "1c4451e0-6868-4394-be62-e69753adf04d",
+          "b6a90c65-20bd-46cc-8a4a-4ddb3f5f8dd8"
+        ],
+        "path": "documents/670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82/page_00006.json",
+        "sha256": "014a1c1dfd2f9218c2cd6a45015297b41bf40c47c229e8fa8c99abda9fbebc85",
+        "stage_run_id": "ef0ae5d9-c281-47c7-b539-422175f016bb"
+      }
+    ],
+    "before": [
+      {
+        "artifact_id": "52a34d9b-2efe-4ccc-8d12-e0f116b85ce1",
+        "identity": {
+          "source_sha256": "13ff22623b747d1facbb405369001c6d3793322b24a56365bb8cef89db2f903e"
+        },
+        "kind": "source_pdf",
+        "parents": [],
+        "path": "documents/670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82/source.pdf",
+        "sha256": "13ff22623b747d1facbb405369001c6d3793322b24a56365bb8cef89db2f903e",
+        "stage_run_id": "c99d3a8d-0057-4bc2-954a-412ea584f8fd"
+      },
+      {
+        "artifact_id": "222449f6-4468-4aa9-aa40-1175ddfc98a2",
+        "identity": {
+          "page_id": "670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82:p4"
+        },
+        "kind": "page_image",
+        "parents": [
+          "52a34d9b-2efe-4ccc-8d12-e0f116b85ce1"
+        ],
+        "path": "documents/670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82/page_00004.png",
+        "sha256": "60bc7edea3cd897444f5ae2450060f6666de74d535e114597805c5f1ecdca4ab",
+        "stage_run_id": "c99d3a8d-0057-4bc2-954a-412ea584f8fd"
+      },
+      {
+        "artifact_id": "04050e80-d0b0-4d12-a430-70b92e8a0fc8",
+        "identity": {
+          "page_id": "670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82:p4"
+        },
+        "kind": "parsing_result_image",
+        "parents": [
+          "222449f6-4468-4aa9-aa40-1175ddfc98a2"
+        ],
+        "path": "documents/670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82/page_00004/imgs/img_in_image_box_756_50_2150_1268.jpg",
+        "sha256": "55a252f6d8aecd732d5d40ae2e026212b6502a979212e1389f3c350bf21521e6",
+        "stage_run_id": "c99d3a8d-0057-4bc2-954a-412ea584f8fd"
+      },
+      {
+        "artifact_id": "9fe7a180-0f7f-45cc-9828-0d7a14384b7a",
+        "identity": {
+          "page_id": "670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82:p4"
+        },
+        "kind": "parsing_page",
+        "parents": [
+          "52a34d9b-2efe-4ccc-8d12-e0f116b85ce1",
+          "222449f6-4468-4aa9-aa40-1175ddfc98a2"
+        ],
+        "path": "documents/670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82/page_00004.json",
+        "sha256": "1eeca64848f95ae41a67cd935cde71069fc6f903b6b22c4a6a233f48534344ae",
+        "stage_run_id": "c99d3a8d-0057-4bc2-954a-412ea584f8fd"
+      },
+      {
+        "artifact_id": "3bcb788a-6eaa-4754-b60c-7d491cff62e0",
+        "identity": {
+          "page_id": "670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82:p6"
+        },
+        "kind": "page_image",
+        "parents": [
+          "52a34d9b-2efe-4ccc-8d12-e0f116b85ce1"
+        ],
+        "path": "documents/670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82/page_00006.png",
+        "sha256": "f4327a4031d78919d4a045a8e71168ee45669459ff5b431b0b6a1b60153d682a",
+        "stage_run_id": "c99d3a8d-0057-4bc2-954a-412ea584f8fd"
+      },
+      {
+        "artifact_id": "37b3fb9f-cd53-42b0-b454-894c80779d50",
+        "identity": {
+          "page_id": "670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82:p6"
+        },
+        "kind": "parsing_result_image",
+        "parents": [
+          "3bcb788a-6eaa-4754-b60c-7d491cff62e0"
+        ],
+        "path": "documents/670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82/page_00006/imgs/img_in_chart_box_340_31_1704_793.jpg",
+        "sha256": "384cf75a8b6a897e7d3596f0fc44573bb4fe4b1ad722450d409187ddc4b35ff3",
+        "stage_run_id": "c99d3a8d-0057-4bc2-954a-412ea584f8fd"
+      },
+      {
+        "artifact_id": "55f65fba-ac7f-4856-889e-94e4c071a852",
+        "identity": {
+          "page_id": "670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82:p6"
+        },
+        "kind": "parsing_page",
+        "parents": [
+          "52a34d9b-2efe-4ccc-8d12-e0f116b85ce1",
+          "3bcb788a-6eaa-4754-b60c-7d491cff62e0"
+        ],
+        "path": "documents/670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82/page_00006.json",
+        "sha256": "7dad6b70349dcec8212002940f69e070a32df60fe7f4f9560d414c7e3af20c72",
+        "stage_run_id": "c99d3a8d-0057-4bc2-954a-412ea584f8fd"
+      }
+    ]
+  },
+  "baseline": "/home/yeeun-hwang/abs-sandbox/MMDocIR_Multimodal_RAG/outputs/parsing_structure_20261122T134337926235Z",
+  "candidate": "/home/yeeun-hwang/abs-sandbox/MMDocIR_Multimodal_RAG/outputs/parsing_structure_20261122T134951152541Z",
+  "checked_at_utc": "2026-11-22T14:00:13.990406+00:00",
+  "cost": {
+    "after": {
+      "elapsed_seconds": 622.6221872339956,
+      "model_prediction_calls": 2,
+      "page_elapsed_seconds": [
+        {
+          "page": [
+            "670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82",
+            4
+          ],
+          "seconds": 58.02119338803459
+        },
+        {
+          "page": [
+            "670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82",
+            6
+          ],
+          "seconds": 479.95478055800777
+        }
+      ],
+      "resources": {
+        "collection_errors": [],
+        "gpu_device": null,
+        "gpu_synchronized": false,
+        "include_children": true,
+        "interval_seconds": 0.1,
+        "main_observed_peak_rss_bytes": 9603248128,
+        "peak_kind": "sampled_maximum",
+        "rss_sum_is_unique_memory": false,
+        "scopes": [
+          {
+            "details": {},
+            "elapsed_seconds": 73.97135309211444,
+            "last_gpu": {
+              "status": "not_requested"
+            },
+            "name": "model_load",
+            "processes": {
+              "1209647:1795355390.8": {
+                "created": 1795355390.8,
+                "first_rss_bytes": 51105792,
+                "last_rss_bytes": 5895716864,
+                "observed_max_rss_bytes": 9603248128,
+                "pid": 1209647,
+                "sample_count": 54
+              }
+            },
+            "sample_count": 54,
+            "scope_id": "ef20570b-aa6d-40bb-9c25-aae99878dbe3",
+            "status": "completed",
+            "unavailable_samples": 0
+          },
+          {
+            "details": {},
+            "elapsed_seconds": 8.441427579964511,
+            "last_gpu": {
+              "status": "not_requested"
+            },
+            "name": "record_model_provenance",
+            "processes": {
+              "1209647:1795355390.8": {
+                "created": 1795355390.8,
+                "first_rss_bytes": 5895716864,
+                "last_rss_bytes": 5895716864,
+                "observed_max_rss_bytes": 5895716864,
+                "pid": 1209647,
+                "sample_count": 31
+              }
+            },
+            "sample_count": 31,
+            "scope_id": "afea1826-6025-4b00-a633-1acb7e532dd3",
+            "status": "completed",
+            "unavailable_samples": 0
+          },
+          {
+            "details": {
+              "document_id": "670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82"
+            },
+            "elapsed_seconds": 0.6846418139757589,
+            "last_gpu": {
+              "status": "not_requested"
+            },
+            "name": "pdf_read",
+            "processes": {
+              "1209647:1795355390.8": {
+                "created": 1795355390.8,
+                "first_rss_bytes": 5909581824,
+                "last_rss_bytes": 5909581824,
+                "observed_max_rss_bytes": 5909581824,
+                "pid": 1209647,
+                "sample_count": 3
+              }
+            },
+            "sample_count": 3,
+            "scope_id": "46d351d6-7f15-4a61-acc6-5888ee3c7904",
+            "status": "completed",
+            "unavailable_samples": 0
+          },
+          {
+            "details": {
+              "page_id": "670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82:p4"
+            },
+            "elapsed_seconds": 0.9155125189572573,
+            "last_gpu": {
+              "status": "not_requested"
+            },
+            "name": "page_prepare",
+            "processes": {
+              "1209647:1795355390.8": {
+                "created": 1795355390.8,
+                "first_rss_bytes": 5912182784,
+                "last_rss_bytes": 5914468352,
+                "observed_max_rss_bytes": 5914468352,
+                "pid": 1209647,
+                "sample_count": 3
+              }
+            },
+            "sample_count": 3,
+            "scope_id": "ac779609-0972-49d0-8613-d10df5dd63f9",
+            "status": "completed",
+            "unavailable_samples": 0
+          },
+          {
+            "details": {
+              "kind": "model_call",
+              "page_id": "670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82:p4"
+            },
+            "elapsed_seconds": 57.0921436130302,
+            "last_gpu": {
+              "status": "not_requested"
+            },
+            "name": "model_prediction",
+            "processes": {
+              "1209647:1795355390.8": {
+                "created": 1795355390.8,
+                "first_rss_bytes": 5914468352,
+                "last_rss_bytes": 6060355584,
+                "observed_max_rss_bytes": 6120423424,
+                "pid": 1209647,
+                "sample_count": 5
+              }
+            },
+            "sample_count": 5,
+            "scope_id": "d10d6b19-c9d4-4188-8a97-460f9cf1b9fe",
+            "status": "completed",
+            "unavailable_samples": 0
+          },
+          {
+            "details": {
+              "page_id": "670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82:p6"
+            },
+            "elapsed_seconds": 0.7997630480676889,
+            "last_gpu": {
+              "status": "not_requested"
+            },
+            "name": "page_prepare",
+            "processes": {
+              "1209647:1795355390.8": {
+                "created": 1795355390.8,
+                "first_rss_bytes": 6061256704,
+                "last_rss_bytes": 6061256704,
+                "observed_max_rss_bytes": 6061256704,
+                "pid": 1209647,
+                "sample_count": 3
+              }
+            },
+            "sample_count": 3,
+            "scope_id": "219431a7-c0ef-403a-bbe3-addd7d4af56c",
+            "status": "completed",
+            "unavailable_samples": 0
+          },
+          {
+            "details": {
+              "kind": "model_call",
+              "page_id": "670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82:p6"
+            },
+            "elapsed_seconds": 479.1214779090369,
+            "last_gpu": {
+              "status": "not_requested"
+            },
+            "name": "model_prediction",
+            "processes": {
+              "1209647:1795355390.8": {
+                "created": 1795355390.8,
+                "first_rss_bytes": 6061256704,
+                "last_rss_bytes": 6155526144,
+                "observed_max_rss_bytes": 8609394688,
+                "pid": 1209647,
+                "sample_count": 1336
+              }
+            },
+            "sample_count": 1336,
+            "scope_id": "a7ff837c-2d0a-4105-a974-3ce1c92ac87b",
+            "status": "completed",
+            "unavailable_samples": 0
+          },
+          {
+            "details": {
+              "document_name": "0e94b4197b10096b1f4c699701570fbf"
+            },
+            "elapsed_seconds": 539.4475772090955,
+            "last_gpu": {
+              "status": "not_requested"
+            },
+            "name": "document_processing",
+            "processes": {
+              "1209647:1795355390.8": {
+                "created": 1795355390.8,
+                "first_rss_bytes": 5895716864,
+                "last_rss_bytes": 6155780096,
+                "observed_max_rss_bytes": 8609394688,
+                "pid": 1209647,
+                "sample_count": 1358
+              }
+            },
+            "sample_count": 1358,
+            "scope_id": "9ba7cda5-78fc-4480-918c-94bafe2ac49f",
+            "status": "ok",
+            "unavailable_samples": 0
+          },
+          {
+            "details": {},
+            "elapsed_seconds": 622.6133330910234,
+            "last_gpu": {
+              "status": "not_requested"
+            },
+            "name": "entire_run",
+            "processes": {
+              "1209647:1795355390.8": {
+                "created": 1795355390.8,
+                "first_rss_bytes": 46354432,
+                "last_rss_bytes": 6155763712,
+                "observed_max_rss_bytes": 9603248128,
+                "pid": 1209647,
+                "sample_count": 1449
+              }
+            },
+            "sample_count": 1449,
+            "scope_id": "entire_run",
+            "status": "completed",
+            "unavailable_samples": 0
+          }
+        ]
+      },
+      "resumed": false
+    },
+    "before": {
+      "elapsed_seconds": 299.03287962893955,
+      "model_prediction_calls": 2,
+      "page_elapsed_seconds": [
+        {
+          "page": [
+            "670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82",
+            4
+          ],
+          "seconds": 78.71430047007743
+        },
+        {
+          "page": [
+            "670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82",
+            6
+          ],
+          "seconds": 136.0665251079481
+        }
+      ],
+      "resources": {
+        "collection_errors": [],
+        "gpu_device": null,
+        "gpu_synchronized": false,
+        "include_children": true,
+        "interval_seconds": 0.1,
+        "main_observed_peak_rss_bytes": 9620844544,
+        "peak_kind": "sampled_maximum",
+        "rss_sum_is_unique_memory": false,
+        "scopes": [
+          {
+            "details": {},
+            "elapsed_seconds": 74.089440994896,
+            "last_gpu": {
+              "status": "not_requested"
+            },
+            "name": "model_load",
+            "processes": {
+              "1196330:1795355017.58": {
+                "created": 1795355017.58,
+                "first_rss_bytes": 50769920,
+                "last_rss_bytes": 5893689344,
+                "observed_max_rss_bytes": 9620844544,
+                "pid": 1196330,
+                "sample_count": 55
+              }
+            },
+            "sample_count": 55,
+            "scope_id": "5cf58fca-659e-472f-880c-c4392398daef",
+            "status": "completed",
+            "unavailable_samples": 0
+          },
+          {
+            "details": {},
+            "elapsed_seconds": 7.956476252991706,
+            "last_gpu": {
+              "status": "not_requested"
+            },
+            "name": "record_model_provenance",
+            "processes": {
+              "1196330:1795355017.58": {
+                "created": 1795355017.58,
+                "first_rss_bytes": 5893689344,
+                "last_rss_bytes": 5893693440,
+                "observed_max_rss_bytes": 5893693440,
+                "pid": 1196330,
+                "sample_count": 32
+              }
+            },
+            "sample_count": 32,
+            "scope_id": "8592e4a8-bd6d-47ed-86f8-7672b116efeb",
+            "status": "completed",
+            "unavailable_samples": 0
+          },
+          {
+            "details": {
+              "document_id": "670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82"
+            },
+            "elapsed_seconds": 0.6504392169881612,
+            "last_gpu": {
+              "status": "not_requested"
+            },
+            "name": "pdf_read",
+            "processes": {
+              "1196330:1795355017.58": {
+                "created": 1795355017.58,
+                "first_rss_bytes": 5907103744,
+                "last_rss_bytes": 5907103744,
+                "observed_max_rss_bytes": 5907103744,
+                "pid": 1196330,
+                "sample_count": 3
+              }
+            },
+            "sample_count": 3,
+            "scope_id": "29eaeaf6-f0e6-44d6-95c2-590c8c8ae32c",
+            "status": "completed",
+            "unavailable_samples": 0
+          },
+          {
+            "details": {
+              "page_id": "670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82:p4"
+            },
+            "elapsed_seconds": 0.9342911740532145,
+            "last_gpu": {
+              "status": "not_requested"
+            },
+            "name": "page_prepare",
+            "processes": {
+              "1196330:1795355017.58": {
+                "created": 1795355017.58,
+                "first_rss_bytes": 5909643264,
+                "last_rss_bytes": 5911928832,
+                "observed_max_rss_bytes": 5911928832,
+                "pid": 1196330,
+                "sample_count": 3
+              }
+            },
+            "sample_count": 3,
+            "scope_id": "06715bce-eadd-4167-946f-f182c5c5fdae",
+            "status": "completed",
+            "unavailable_samples": 0
+          },
+          {
+            "details": {
+              "kind": "model_call",
+              "page_id": "670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82:p4"
+            },
+            "elapsed_seconds": 77.73540794698056,
+            "last_gpu": {
+              "status": "not_requested"
+            },
+            "name": "model_prediction",
+            "processes": {
+              "1196330:1795355017.58": {
+                "created": 1795355017.58,
+                "first_rss_bytes": 5911928832,
+                "last_rss_bytes": 6068027392,
+                "observed_max_rss_bytes": 6143721472,
+                "pid": 1196330,
+                "sample_count": 5
+              }
+            },
+            "sample_count": 5,
+            "scope_id": "c21c70d0-27c4-426b-88b1-425051289eb1",
+            "status": "completed",
+            "unavailable_samples": 0
+          },
+          {
+            "details": {
+              "page_id": "670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82:p6"
+            },
+            "elapsed_seconds": 0.9207004049094394,
+            "last_gpu": {
+              "status": "not_requested"
+            },
+            "name": "page_prepare",
+            "processes": {
+              "1196330:1795355017.58": {
+                "created": 1795355017.58,
+                "first_rss_bytes": 6068928512,
+                "last_rss_bytes": 6068928512,
+                "observed_max_rss_bytes": 6068928512,
+                "pid": 1196330,
+                "sample_count": 3
+              }
+            },
+            "sample_count": 3,
+            "scope_id": "5b9ef171-f67c-4433-a2ef-9b31fad759c4",
+            "status": "completed",
+            "unavailable_samples": 0
+          },
+          {
+            "details": {
+              "kind": "model_call",
+              "page_id": "670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82:p6"
+            },
+            "elapsed_seconds": 135.11405477800872,
+            "last_gpu": {
+              "status": "not_requested"
+            },
+            "name": "model_prediction",
+            "processes": {
+              "1196330:1795355017.58": {
+                "created": 1795355017.58,
+                "first_rss_bytes": 6068928512,
+                "last_rss_bytes": 6109401088,
+                "observed_max_rss_bytes": 8466153472,
+                "pid": 1196330,
+                "sample_count": 235
+              }
+            },
+            "sample_count": 235,
+            "scope_id": "0fe647f4-c271-4786-9393-16865296a7d3",
+            "status": "completed",
+            "unavailable_samples": 0
+          },
+          {
+            "details": {
+              "document_name": "0e94b4197b10096b1f4c699701570fbf"
+            },
+            "elapsed_seconds": 216.18097942101303,
+            "last_gpu": {
+              "status": "not_requested"
+            },
+            "name": "document_processing",
+            "processes": {
+              "1196330:1795355017.58": {
+                "created": 1795355017.58,
+                "first_rss_bytes": 5893693440,
+                "last_rss_bytes": 6109655040,
+                "observed_max_rss_bytes": 8466153472,
+                "pid": 1196330,
+                "sample_count": 257
+              }
+            },
+            "sample_count": 257,
+            "scope_id": "e7b8f776-6175-4f9a-b691-4cc0b22ea76c",
+            "status": "ok",
+            "unavailable_samples": 0
+          },
+          {
+            "details": {},
+            "elapsed_seconds": 299.02487076004036,
+            "last_gpu": {
+              "status": "not_requested"
+            },
+            "name": "entire_run",
+            "processes": {
+              "1196330:1795355017.58": {
+                "created": 1795355017.58,
+                "first_rss_bytes": 45764608,
+                "last_rss_bytes": 6109638656,
+                "observed_max_rss_bytes": 9620844544,
+                "pid": 1196330,
+                "sample_count": 350
+              }
+            },
+            "sample_count": 350,
+            "scope_id": "entire_run",
+            "status": "completed",
+            "unavailable_samples": 0
+          }
+        ]
+      },
+      "resumed": false
+    }
+  },
+  "cost_changes": {
+    "elapsed_seconds": {
+      "after": 622.6221872339956,
+      "before": 299.03287962893955,
+      "comparison_kind": "observed_not_causal",
+      "delta": 323.5893076050561
+    },
+    "main_observed_peak_rss_bytes": {
+      "after": 9603248128,
+      "before": 9620844544,
+      "comparison_kind": "observed_not_causal",
+      "delta": -17596416
+    },
+    "model_prediction_calls": {
+      "after": 2,
+      "before": 2,
+      "comparison_kind": "observed_not_causal",
+      "delta": 0
+    }
+  },
+  "environment_changes": [],
+  "evaluation_settings": null,
+  "execution_status": {
+    "after": "completed",
+    "before": "completed"
+  },
+  "input_comparison": [
+    {
+      "after_present": true,
+      "after_source_sha256": "13ff22623b747d1facbb405369001c6d3793322b24a56365bb8cef89db2f903e",
+      "before_present": true,
+      "before_source_sha256": "13ff22623b747d1facbb405369001c6d3793322b24a56365bb8cef89db2f903e",
+      "page": [
+        "670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82",
+        4
+      ],
+      "same_model_image": false,
+      "same_pdf": true
+    },
+    {
+      "after_present": true,
+      "after_source_sha256": "13ff22623b747d1facbb405369001c6d3793322b24a56365bb8cef89db2f903e",
+      "before_present": true,
+      "before_source_sha256": "13ff22623b747d1facbb405369001c6d3793322b24a56365bb8cef89db2f903e",
+      "page": [
+        "670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82",
+        6
+      ],
+      "same_model_image": false,
+      "same_pdf": true
+    }
+  ],
+  "input_files": {
+    "selection": {
+      "path": "/home/yeeun-hwang/abs-sandbox/MMDocIR_Multimodal_RAG/outputs/parsing_structure_20261122T134951152541Z/selection.json",
+      "sha256": "4f88345e4a778eca53a23e640674f576709603294bd69e5b2f44ea4c19ad4d83"
+    }
+  },
+  "input_problems": {
+    "after": [],
+    "before": []
+  },
+  "model_changes": [],
+  "operational_changes": [
+    {
+      "after": "/home/yeeun-hwang/abs-sandbox/MMDocIR_Multimodal_RAG/outputs/parsing_structure_20261122T134337926235Z",
+      "before": null,
+      "kind": "type_changed",
+      "path": [
+        "automatic_comparison",
+        "baseline"
+      ]
+    },
+    {
+      "after": {
+        "experiment.json": "f08c78b098f637b70398771fd8a75379486566a873090e104ac3b5a21fb83478",
+        "experiment_finished.json": "ae51fdfeaba91949dba967da000d47dcf02532b01c7f003ac189cfc760689e75",
+        "run.json": "745f6926d948908b88cacc28c2ff6fab6dd3275ddf9dde65473a3190a47dedd3",
+        "selection.json": "4f88345e4a778eca53a23e640674f576709603294bd69e5b2f44ea4c19ad4d83",
+        "summary.json": "e7413677a18b503700d22c6b3e86587e2fbd152b5c2255be3989d622dd38968b"
+      },
+      "kind": "added",
+      "path": [
+        "automatic_comparison",
+        "baseline_evidence"
+      ]
+    },
+    {
+      "after": "/home/yeeun-hwang/abs-sandbox/MMDocIR_Multimodal_RAG/outputs/parsing_structure_20261122T134951152541Z",
+      "before": "/home/yeeun-hwang/abs-sandbox/MMDocIR_Multimodal_RAG/outputs/parsing_structure_20261122T134337926235Z",
+      "kind": "changed",
+      "path": [
+        "automatic_comparison",
+        "candidate"
+      ]
+    },
+    {
+      "after": "/home/yeeun-hwang/abs-sandbox/MMDocIR_Multimodal_RAG/outputs/parsing_structure_20261122T134951152541Z_comparison",
+      "kind": "added",
+      "path": [
+        "automatic_comparison",
+        "output_dir"
+      ]
+    },
+    {
+      "before": "같은 파서·선정 범위의 종료 실행 없음",
+      "kind": "removed",
+      "path": [
+        "automatic_comparison",
+        "reason"
+      ]
+    },
+    {
+      "after": "pending",
+      "before": "skipped",
+      "kind": "changed",
+      "path": [
+        "automatic_comparison",
+        "status"
+      ]
+    },
+    {
+      "after": "/home/yeeun-hwang/abs-sandbox/MMDocIR_Multimodal_RAG/configs/experiment_evaluation.json",
+      "before": "experiment_evaluation.json",
+      "kind": "changed",
+      "path": [
+        "launch_config",
+        "config",
+        "comparison",
+        "evaluation_config"
+      ]
+    },
+    {
+      "after": 32,
+      "before": 4,
+      "kind": "changed",
+      "path": [
+        "launch_config",
+        "config",
+        "cpu_threads"
+      ]
+    },
+    {
+      "after": "/home/yeeun-hwang/abs-sandbox/MMDocIR_Multimodal_RAG/data/doc_pdfs",
+      "before": "../data/doc_pdfs",
+      "kind": "changed",
+      "path": [
+        "launch_config",
+        "config",
+        "input",
+        "pdf_directory"
+      ]
+    },
+    {
+      "after": "/home/yeeun-hwang/abs-sandbox/MMDocIR_Multimodal_RAG/outputs",
+      "before": "../outputs",
+      "kind": "changed",
+      "path": [
+        "launch_config",
+        "config",
+        "output_root"
+      ]
+    },
+    {
+      "after": "/home/yeeun-hwang/abs-sandbox/MMDocIR_Multimodal_RAG/configs/experiment_recording.json",
+      "before": "experiment_recording.json",
+      "kind": "changed",
+      "path": [
+        "launch_config",
+        "config",
+        "recording",
+        "config"
+      ]
+    },
+    {
+      "after": null,
+      "before": 300,
+      "kind": "type_changed",
+      "path": [
+        "launch_config",
+        "config",
+        "scan_max_render_dpi"
+      ]
+    },
+    {
+      "after": "/home/yeeun-hwang/abs-sandbox/MMDocIR_Multimodal_RAG/configs/selection_e2_scan.json",
+      "before": "selection_e2_scan.json",
+      "kind": "changed",
+      "path": [
+        "launch_config",
+        "config",
+        "selection"
+      ]
+    },
+    {
+      "after": "/tmp/claude-1000/-home-yeeun-hwang-abs-sandbox-MMDocIR-Multimodal-RAG/651b094e-a244-44ec-ae2c-34f6dd6169e4/scratchpad/e2_rule_off.json",
+      "before": "/home/yeeun-hwang/abs-sandbox/MMDocIR_Multimodal_RAG/configs/parsing_run_local_structure_e2.json",
+      "kind": "changed",
+      "path": [
+        "launch_config",
+        "path"
+      ]
+    },
+    {
+      "after": "/tmp/claude-1000/-home-yeeun-hwang-abs-sandbox-MMDocIR-Multimodal-RAG/651b094e-a244-44ec-ae2c-34f6dd6169e4/scratchpad",
+      "before": "/home/yeeun-hwang/abs-sandbox/MMDocIR_Multimodal_RAG/configs",
+      "kind": "changed",
+      "path": [
+        "launch_config",
+        "relative_path_base"
+      ]
+    },
+    {
+      "after": "824205fa88be1084ba60e13513cf3d29efe71e9e2e0f3327a03f97d19660e9d0",
+      "before": "ca53c59c257ffeca4d64705302938ed19a7c0fa4fcc6b0c629b63ecae04479de",
+      "kind": "changed",
+      "path": [
+        "launch_config",
+        "sha256"
+      ]
+    },
+    {
+      "after": "2026-11-22T13:49:51.276789+00:00",
+      "before": "2026-11-22T13:43:38.072432+00:00",
+      "kind": "changed",
+      "path": [
+        "started_at_utc"
+      ]
+    }
+  ],
+  "output_comparison": [
+    {
+      "after": {
+        "block_count": 1,
+        "content": [
+          {
+            "bbox_pdf_points": [
+              53.5,
+              14.5,
+              641.5,
+              388.5
+            ],
+            "content": "US SPACE TRAVEL \n\nA TIMELINE OF MANNED NASA FLIGHTS Space Shartle Columbin suploded on netry \nOn July 21, 2011, the last Space Shuttle flight landed, ending 50 years of manned NASA flights. The US space \n\nprogram began in 1961 and resulted in 166 nearly continuous missions, coating an estimated $7 billion per \n\nyear. Space travel continues through intermational partnerships and unmanned missions, but it remains to be seen \n\nApolo 17\nLast bime a person walked on \nMERCURY the moon \necury Redstone 3 (Freedom 7). May 5, 1961\n\nMercury Redetone 4 (Liberty Bal 2), July 24, 1961\n\nMencury Attlas. 6 (Friendship 2), February 20, 1980\n\nMercury Atas 7 (Aurora 7), May 24, 1962135th and last Shuttie mission \nMercury Atas 8 (Sigma 7), October 3. 1962\n\nMevoury Arlas B (Faah 7). May 15-18. 1983\n\nGEMINI \n\nGemini 3, March 23, 1965\n\nGemn 1V, June 3-7. 1965\n\nGemini V. Auguet 21–29, 1965\n\nGemins Vil Decamiber 4-18, 1965Apollo 13\n\nGonini VL. Decennar 15-16. 1085\"Houston, we've had a \n\nGemini VIIl Manch 16, 1906\n\nGemine IX. June 3-6, 1966\n\nGemini X. July 18-21, 1966\n\nGmmni X0, September 12-18, 1968\n\nAPOLLO \n\nApolio 7, October 11–22, 1968\n\nApolo 8. December 21-27, 1968\n\nApolio 9 Marcn-3-13. 1969\n\nApolo 10. May 18–26. 1969\n\nApollo 11. July 16-24, 1969Apolo 12. November 14-24, 1969Apolio 111961\nApollo 13. Apnil 11-17 1970Fast lianding on the \nApolilo 14, January 31-Febnuary 9, 1971\n\nApollo 15, July 26-Auguat 7, 1971\n\nApolo 17, December 7–19, 1972\n\nApolloill \nSKYLAB Fine broke out on the \nCibeed the Earth rom 19z3 to 1929launch pad \nSkylab 2, May 25-June 22, 1973The emply Skylab spacecraht \nSkylab 3, July28-Septomber 25, 1973retumed to Earth on July 11,1979\nSkylab 4, November 16. 1973-February 8, 1974 (at 84 days, 1 hour. 16 minutes, and 31scattening debris over the lndia \nseconds, Skylab 4 remans the longest US space.flight to date)Oceon and the spasely settied \nregion of Weatem Acsmalla \nAPOLLO/SOYUZ TEST PROJECT \n\nJule:18-24: 1925.The te \n\nSPACE SHUTTLE \n\nChallenger, Diocpvery, Adantls and Endeevour \n\n1981:STS-1,STS-2/1982:S1S-3,STS-4.STS-5/1983:STS-6,STS-2 STS-8,ST5-0/1984\n\nSTS-418.STS-41C.STS-41D,STS-410.S18-51A/1905:STS-51C.STS-51D.S18-518.\n\nSTSS988\n\nS1 36\n\nS15:4\n\nS9\n\nS \n\nS1S:69\n\n2081/08 51S 62-51S 82-518 22-115 02-91S 90-515S 62-518 2081/02-518 124515\n\n1Space Shuttle Challenger exploded \nSTS-100/2002:ST8-109,STS-110.STS-111.STS-112,STS-113/2003:STS-102/2005seconds alter ittolt \nSTS-114/2006:STS-121.STS-115,STS-116/2007:STS-117 STS-118,STS-120/2008\n\nSTS-122.S1S-123.STS-124,STS-126/2009:STS-119.STS-125 ST:1-122.STS-128\n\nSTS-129/2010: STS-130, STS-131.STS-132/2011: STS-133, STS-134, STS-135\n\nMercury Gemini Apollo Skylab Apolio/Soyuz Space \nTest Project Shuttle \n",
+            "label": "image",
+            "model_block_id": 0
+          }
+        ],
+        "observed_settings": {
+          "format_block_content": false,
+          "markdown_ignore_labels": [],
+          "use_chart_recognition": true,
+          "use_doc_preprocessor": true,
+          "use_formula_recognition": true,
+          "use_region_detection": true,
+          "use_seal_recognition": false,
+          "use_table_recognition": true
+        },
+        "page_execution": null,
+        "parser_status": "ok",
+        "rules": {
+          "limits": {
+            "arithmetic_row_min_values": 5,
+            "arithmetic_run_length": 50,
+            "cjk_min_latin_tokens": 20,
+            "cjk_minority_ratio": 0.05,
+            "coordinate_tolerance": 1e-05,
+            "dominant_token_ratio": 0.5,
+            "icon_token_max_chars": 2,
+            "icon_token_max_score": 0.5,
+            "long_sequence_length": 50,
+            "maximum_characters": 10000,
+            "maximum_grid_slots": 20000,
+            "maximum_sequence_digits": 9,
+            "minimum_tokens": 40,
+            "ocr_line_min_score": 0.5,
+            "repeated_trigram_ratio": 0.7,
+            "span_join_max_gap_em": 0.1,
+            "table_candidate_min_word_coverage": 0.9,
+            "table_cell_fix_min_edge_similarity": 0.3,
+            "table_cell_fix_min_match_tokens": 2,
+            "table_cell_gap": 6.0,
+            "table_row_y_tolerance": 3.0,
+            "table_structure_tokens": 500,
+            "table_text_layer_min_numbers": 5,
+            "text_block_min_tokens": 5,
+            "text_block_text_layer_recall": 0.5,
+            "truncated_word_max_overlap": 0.7,
+            "truncated_word_min_overlap": 0.1,
+            "uncovered_text_lines": 10,
+            "visual_text_layer_min_font_points": 4.0,
+            "visual_text_layer_min_words": 20,
+            "visual_text_layer_recall": 0.9,
+            "year_range": [
+              1900,
+              2100
+            ]
+          },
+          "result": {
+            "block_count": 1,
+            "findings": [
+              {
+                "element_id": "670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82:p4:structure:0",
+                "evidence": {
+                  "lines": [
+                    {
+                      "score": 0.491,
+                      "text": "S9"
+                    },
+                    {
+                      "score": 0.462,
+                      "text": "2081/08 51S 62-51S 82-518 22-115 02-91S 90-515S 62-518 2081/02-518 124515"
+                    }
+                  ]
+                },
+                "rule": "low_ocr_score",
+                "status": "suspected"
+              }
+            ],
+            "page_id": "670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82:p4",
+            "processing_status": "ok",
+            "review_status": "needs_review",
+            "tables": []
+          },
+          "status": "inspected",
+          "version": "0.7.0"
+        },
+        "status": "ok"
+      },
+      "before": {
+        "block_count": 11,
+        "content": [
+          {
+            "bbox_pdf_points": [
+              224.92562866210938,
+              14.876033782958984,
+              639.66943359375,
+              377.2561950683594
+            ],
+            "content": "exploded on entry Space Shuttle Columbia \n\nce \n\neen \n\nApollo 12\n\nLast time a person walked on \n\nthe moon \n\nSpace Shuttle Atiantm \n135th and last Shuttle mission \nApollo 18\n\n\"Houston, we vo had a \n\nproblem here.\"\n1961\n\nApollo 11\n\nFirst landing on the \n\nmoon: \"One giant \n\nleap for mankind\"\nApollo-1\n\nFire broke out on the \n\nlaunch pad \n\nThe empty Skylab spacecraft \nretumed to Earth on July 11. 1979\nscattening debns over the lisdian \nOcean and the spansely settled \nregion of Weatem Australia.\n\n90\n\nSpi \n\nCrineded \n\nseco lto \n\neu Éeini Apollo Skylab polyu Space \nes et Shuttle \n",
+            "label": "image",
+            "model_block_id": 0
+          },
+          {
+            "bbox_pdf_points": [
+              65.75206756591797,
+              23.504133224487305,
+              238.31405639648438,
+              65.15702819824219
+            ],
+            "content": "US SPACE TRAVEL A TIMELINE OF MANNED NASA FLIGHTS ",
+            "label": "paragraph_title",
+            "model_block_id": 1
+          },
+          {
+            "bbox_pdf_points": [
+              64.85950469970703,
+              80.92562103271484,
+              231.17355346679688,
+              97.28926086425781
+            ],
+            "content": "program began in 1961 and resulted in 166 nearly continuous missions, costing an estimated $7 billion per what is next for American space exploration.\n",
+            "label": "text",
+            "model_block_id": 2
+          },
+          {
+            "bbox_pdf_points": [
+              66.04959106445312,
+              107.40496063232422,
+              143.40496826171875,
+              137.4545440673828
+            ],
+            "content": "MERCURY \nMemury Redstone 3 (Freedom 7). May 5, 1961Mercury Redatone 4 (Liberty Ball 2), July 24, 1961Mercury Atlas, 6 (Friendship 2), February 20, 1962Mercury Atlas 7 (Aurora 7), May 24, 1962Meroury Atlas 8 (Sigma 7), Ootober 3, 1962Mercury Atias 9 (Fath 7), May 15-18, 1983",
+            "label": "text",
+            "model_block_id": 3
+          },
+          {
+            "bbox_pdf_points": [
+              66.94215393066406,
+              141.61984252929688,
+              80.0330581665039,
+              146.97520446777344
+            ],
+            "content": "GEMINI ",
+            "label": "paragraph_title",
+            "model_block_id": 4
+          },
+          {
+            "bbox_pdf_points": [
+              65.75206756591797,
+              147.86776733398438,
+              121.68595123291016,
+              188.03306579589844
+            ],
+            "content": "Gemini 3, March 23, 1965Gemini IV, June 3-7, 1885Gemini V. Auguat 21-29, 1965Gemini VII. December 4-18, 1965Gomini VI, Decamber 15-16, 1965Gemin: VIII, March 16, 1966Gemini IX June 3-6, 1966Gomini X. July 18-21, 1986Gemini XI, September 12-15; 1966Gemini XII, November 11-15, 1966",
+            "label": "text",
+            "model_block_id": 5
+          },
+          {
+            "bbox_pdf_points": [
+              65.45454406738281,
+              192.19834899902344,
+              124.66116333007812,
+              243.3719024658203
+            ],
+            "content": "APOLLO \nApollo 7, October 11-22, 1968Anolio 8. Decomber 21-27 1968Apolio 9. March:3-13. 1969Apollo 10, May 18-26, 1969Apollo 11. July 16-24, 1969Apollo 12. November 14-24, 1969Apollo 13, April 11-17, 1970Apollo 14, January 31-Febnuary 9, 1971Apollo 15, July 26-August 7, 1971Apollo 16. Apil 16-27, 1972Apollo 17, December 7-19, 1972",
+            "label": "text",
+            "model_block_id": 6
+          },
+          {
+            "bbox_pdf_points": [
+              66.34710693359375,
+              247.2396697998047,
+              197.55372619628906,
+              273.4214782714844
+            ],
+            "content": "SKYLAB \n\nOrbited the Earth from 1973 to 1979\n\nSkylab 2. May 25-June 22, 1973\n\nSkylab 3. July28-September 25, 1973\n\nSkylab 4, November 16, 1973-February 8, 1974 (at B4 days. 1 hour, 15 minutes, and 31\nseconds, Skylab 4 remains the longest US space flight to date)\n",
+            "label": "text",
+            "model_block_id": 7
+          },
+          {
+            "bbox_pdf_points": [
+              67.23966979980469,
+              278.4793395996094,
+              112.16529083251953,
+              283.834716796875
+            ],
+            "content": "APOLLO/SOYUZ TEST PROJECT ",
+            "label": "paragraph_title",
+            "model_block_id": 8
+          },
+          {
+            "bbox_pdf_points": [
+              66.94215393066406,
+              293.3553771972656,
+              92.23140716552734,
+              299.0082702636719
+            ],
+            "content": "SPACE SHUTTLE ",
+            "label": "paragraph_title",
+            "model_block_id": 9
+          },
+          {
+            "bbox_pdf_points": [
+              64.56198120117188,
+              301.9834899902344,
+              204.9917449951172,
+              368.9256286621094
+            ],
+            "content": "Shuttles Columbia, Ghallenger, Discovery, Atlantle and Endeavour 1981:STS-1 STS-2/1982 STS-3,STS-4.STS-5/1983:STS-6.STS-7 STS-8 STS-9/1984STS-41B.STS-41C STS-41D.ST8-41G.STS-51A/1985 STS-51C.STS-51D.S15-51B STS 51G.ST8-51F.STS-51L STS-51J STS-61A STS 61B/198B:STS-61C STS-51L/198B:STS-26 STS-27/1989: STS-29.STS-30,STS-28.STS-34 STS-33/1990:STS-32.STS-36:STS-31 STS-41,STS-38 STS-35/1991: STS-37,STS-39 STS-40.STS-43.STS-4B STS-44/1992:STS-42, STS-45, STS-49. STS-50, STS-46.STS-47. STS-52 STS-63/1993:STS-54.STS56,STS-55.STS 57.STS-51:STS-58:STS-61/1994:STS-60.STS-62.STS-59.STS-65,STS-64.STS-68.STS-66/1995:STS-63.STS-67.STS-71,STS70,STS-69STS-73. STS-74/1998:STS-72.STS-75,STS-76, STS-77,STS-78.STS-79, STS-80/1997:STS-81.STS-82.ST8 83,ST8-84 S1S-94.STS-85 STS-88,STS-87/1998:ST8-89S18-819905St11/106S111111208S128S135",
+            "label": "text",
+            "model_block_id": 10
+          }
+        ],
+        "observed_settings": {
+          "format_block_content": false,
+          "markdown_ignore_labels": [],
+          "use_chart_recognition": true,
+          "use_doc_preprocessor": true,
+          "use_formula_recognition": true,
+          "use_region_detection": true,
+          "use_seal_recognition": false,
+          "use_table_recognition": true
+        },
+        "page_execution": null,
+        "parser_status": "ok",
+        "rules": {
+          "limits": {
+            "arithmetic_row_min_values": 5,
+            "arithmetic_run_length": 50,
+            "cjk_min_latin_tokens": 20,
+            "cjk_minority_ratio": 0.05,
+            "coordinate_tolerance": 1e-05,
+            "dominant_token_ratio": 0.5,
+            "icon_token_max_chars": 2,
+            "icon_token_max_score": 0.5,
+            "long_sequence_length": 50,
+            "maximum_characters": 10000,
+            "maximum_grid_slots": 20000,
+            "maximum_sequence_digits": 9,
+            "minimum_tokens": 40,
+            "ocr_line_min_score": 0.5,
+            "repeated_trigram_ratio": 0.7,
+            "span_join_max_gap_em": 0.1,
+            "table_candidate_min_word_coverage": 0.9,
+            "table_cell_fix_min_edge_similarity": 0.3,
+            "table_cell_fix_min_match_tokens": 2,
+            "table_cell_gap": 6.0,
+            "table_row_y_tolerance": 3.0,
+            "table_structure_tokens": 500,
+            "table_text_layer_min_numbers": 5,
+            "text_block_min_tokens": 5,
+            "text_block_text_layer_recall": 0.5,
+            "truncated_word_max_overlap": 0.7,
+            "truncated_word_min_overlap": 0.1,
+            "uncovered_text_lines": 10,
+            "visual_text_layer_min_font_points": 4.0,
+            "visual_text_layer_min_words": 20,
+            "visual_text_layer_recall": 0.9,
+            "year_range": [
+              1900,
+              2100
+            ]
+          },
+          "result": {
+            "block_count": 11,
+            "findings": [
+              {
+                "element_id": "670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82:p4:structure:0",
+                "evidence": {
+                  "max_error": 1.1086463928222656e-05
+                },
+                "rule": "coordinate_mapping",
+                "status": "confirmed_error"
+              },
+              {
+                "element_id": "670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82:p4:structure:7",
+                "evidence": {
+                  "max_error": 1.4990568161010742e-05
+                },
+                "rule": "coordinate_mapping",
+                "status": "confirmed_error"
+              },
+              {
+                "element_id": "670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82:p4:structure:10",
+                "evidence": {
+                  "max_error": 1.2665987014770508e-05
+                },
+                "rule": "coordinate_mapping",
+                "status": "confirmed_error"
+              }
+            ],
+            "page_id": "670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82:p4",
+            "processing_status": "ok",
+            "review_status": "needs_review",
+            "tables": []
+          },
+          "status": "inspected",
+          "version": "0.7.0"
+        },
+        "status": "ok"
+      },
+      "observed_setting_changes": [],
+      "output_changes": [
+        {
+          "after": [
+            {
+              "bbox_pdf_points": [
+                53.5,
+                14.5,
+                641.5,
+                388.5
+              ],
+              "content": "US SPACE TRAVEL \n\nA TIMELINE OF MANNED NASA FLIGHTS Space Shartle Columbin suploded on netry \nOn July 21, 2011, the last Space Shuttle flight landed, ending 50 years of manned NASA flights. The US space \n\nprogram began in 1961 and resulted in 166 nearly continuous missions, coating an estimated $7 billion per \n\nyear. Space travel continues through intermational partnerships and unmanned missions, but it remains to be seen \n\nApolo 17\nLast bime a person walked on \nMERCURY the moon \necury Redstone 3 (Freedom 7). May 5, 1961\n\nMercury Redetone 4 (Liberty Bal 2), July 24, 1961\n\nMencury Attlas. 6 (Friendship 2), February 20, 1980\n\nMercury Atas 7 (Aurora 7), May 24, 1962135th and last Shuttie mission \nMercury Atas 8 (Sigma 7), October 3. 1962\n\nMevoury Arlas B (Faah 7). May 15-18. 1983\n\nGEMINI \n\nGemini 3, March 23, 1965\n\nGemn 1V, June 3-7. 1965\n\nGemini V. Auguet 21–29, 1965\n\nGemins Vil Decamiber 4-18, 1965Apollo 13\n\nGonini VL. Decennar 15-16. 1085\"Houston, we've had a \n\nGemini VIIl Manch 16, 1906\n\nGemine IX. June 3-6, 1966\n\nGemini X. July 18-21, 1966\n\nGmmni X0, September 12-18, 1968\n\nAPOLLO \n\nApolio 7, October 11–22, 1968\n\nApolo 8. December 21-27, 1968\n\nApolio 9 Marcn-3-13. 1969\n\nApolo 10. May 18–26. 1969\n\nApollo 11. July 16-24, 1969Apolo 12. November 14-24, 1969Apolio 111961\nApollo 13. Apnil 11-17 1970Fast lianding on the \nApolilo 14, January 31-Febnuary 9, 1971\n\nApollo 15, July 26-Auguat 7, 1971\n\nApolo 17, December 7–19, 1972\n\nApolloill \nSKYLAB Fine broke out on the \nCibeed the Earth rom 19z3 to 1929launch pad \nSkylab 2, May 25-June 22, 1973The emply Skylab spacecraht \nSkylab 3, July28-Septomber 25, 1973retumed to Earth on July 11,1979\nSkylab 4, November 16. 1973-February 8, 1974 (at 84 days, 1 hour. 16 minutes, and 31scattening debris over the lndia \nseconds, Skylab 4 remans the longest US space.flight to date)Oceon and the spasely settied \nregion of Weatem Acsmalla \nAPOLLO/SOYUZ TEST PROJECT \n\nJule:18-24: 1925.The te \n\nSPACE SHUTTLE \n\nChallenger, Diocpvery, Adantls and Endeevour \n\n1981:STS-1,STS-2/1982:S1S-3,STS-4.STS-5/1983:STS-6,STS-2 STS-8,ST5-0/1984\n\nSTS-418.STS-41C.STS-41D,STS-410.S18-51A/1905:STS-51C.STS-51D.S18-518.\n\nSTSS988\n\nS1 36\n\nS15:4\n\nS9\n\nS \n\nS1S:69\n\n2081/08 51S 62-51S 82-518 22-115 02-91S 90-515S 62-518 2081/02-518 124515\n\n1Space Shuttle Challenger exploded \nSTS-100/2002:ST8-109,STS-110.STS-111.STS-112,STS-113/2003:STS-102/2005seconds alter ittolt \nSTS-114/2006:STS-121.STS-115,STS-116/2007:STS-117 STS-118,STS-120/2008\n\nSTS-122.S1S-123.STS-124,STS-126/2009:STS-119.STS-125 ST:1-122.STS-128\n\nSTS-129/2010: STS-130, STS-131.STS-132/2011: STS-133, STS-134, STS-135\n\nMercury Gemini Apollo Skylab Apolio/Soyuz Space \nTest Project Shuttle \n",
+              "label": "image",
+              "model_block_id": 0
+            }
+          ],
+          "before": [
+            {
+              "bbox_pdf_points": [
+                224.92562866210938,
+                14.876033782958984,
+                639.66943359375,
+                377.2561950683594
+              ],
+              "content": "exploded on entry Space Shuttle Columbia \n\nce \n\neen \n\nApollo 12\n\nLast time a person walked on \n\nthe moon \n\nSpace Shuttle Atiantm \n135th and last Shuttle mission \nApollo 18\n\n\"Houston, we vo had a \n\nproblem here.\"\n1961\n\nApollo 11\n\nFirst landing on the \n\nmoon: \"One giant \n\nleap for mankind\"\nApollo-1\n\nFire broke out on the \n\nlaunch pad \n\nThe empty Skylab spacecraft \nretumed to Earth on July 11. 1979\nscattening debns over the lisdian \nOcean and the spansely settled \nregion of Weatem Australia.\n\n90\n\nSpi \n\nCrineded \n\nseco lto \n\neu Éeini Apollo Skylab polyu Space \nes et Shuttle \n",
+              "label": "image",
+              "model_block_id": 0
+            },
+            {
+              "bbox_pdf_points": [
+                65.75206756591797,
+                23.504133224487305,
+                238.31405639648438,
+                65.15702819824219
+              ],
+              "content": "US SPACE TRAVEL A TIMELINE OF MANNED NASA FLIGHTS ",
+              "label": "paragraph_title",
+              "model_block_id": 1
+            },
+            {
+              "bbox_pdf_points": [
+                64.85950469970703,
+                80.92562103271484,
+                231.17355346679688,
+                97.28926086425781
+              ],
+              "content": "program began in 1961 and resulted in 166 nearly continuous missions, costing an estimated $7 billion per what is next for American space exploration.\n",
+              "label": "text",
+              "model_block_id": 2
+            },
+            {
+              "bbox_pdf_points": [
+                66.04959106445312,
+                107.40496063232422,
+                143.40496826171875,
+                137.4545440673828
+              ],
+              "content": "MERCURY \nMemury Redstone 3 (Freedom 7). May 5, 1961Mercury Redatone 4 (Liberty Ball 2), July 24, 1961Mercury Atlas, 6 (Friendship 2), February 20, 1962Mercury Atlas 7 (Aurora 7), May 24, 1962Meroury Atlas 8 (Sigma 7), Ootober 3, 1962Mercury Atias 9 (Fath 7), May 15-18, 1983",
+              "label": "text",
+              "model_block_id": 3
+            },
+            {
+              "bbox_pdf_points": [
+                66.94215393066406,
+                141.61984252929688,
+                80.0330581665039,
+                146.97520446777344
+              ],
+              "content": "GEMINI ",
+              "label": "paragraph_title",
+              "model_block_id": 4
+            },
+            {
+              "bbox_pdf_points": [
+                65.75206756591797,
+                147.86776733398438,
+                121.68595123291016,
+                188.03306579589844
+              ],
+              "content": "Gemini 3, March 23, 1965Gemini IV, June 3-7, 1885Gemini V. Auguat 21-29, 1965Gemini VII. December 4-18, 1965Gomini VI, Decamber 15-16, 1965Gemin: VIII, March 16, 1966Gemini IX June 3-6, 1966Gomini X. July 18-21, 1986Gemini XI, September 12-15; 1966Gemini XII, November 11-15, 1966",
+              "label": "text",
+              "model_block_id": 5
+            },
+            {
+              "bbox_pdf_points": [
+                65.45454406738281,
+                192.19834899902344,
+                124.66116333007812,
+                243.3719024658203
+              ],
+              "content": "APOLLO \nApollo 7, October 11-22, 1968Anolio 8. Decomber 21-27 1968Apolio 9. March:3-13. 1969Apollo 10, May 18-26, 1969Apollo 11. July 16-24, 1969Apollo 12. November 14-24, 1969Apollo 13, April 11-17, 1970Apollo 14, January 31-Febnuary 9, 1971Apollo 15, July 26-August 7, 1971Apollo 16. Apil 16-27, 1972Apollo 17, December 7-19, 1972",
+              "label": "text",
+              "model_block_id": 6
+            },
+            {
+              "bbox_pdf_points": [
+                66.34710693359375,
+                247.2396697998047,
+                197.55372619628906,
+                273.4214782714844
+              ],
+              "content": "SKYLAB \n\nOrbited the Earth from 1973 to 1979\n\nSkylab 2. May 25-June 22, 1973\n\nSkylab 3. July28-September 25, 1973\n\nSkylab 4, November 16, 1973-February 8, 1974 (at B4 days. 1 hour, 15 minutes, and 31\nseconds, Skylab 4 remains the longest US space flight to date)\n",
+              "label": "text",
+              "model_block_id": 7
+            },
+            {
+              "bbox_pdf_points": [
+                67.23966979980469,
+                278.4793395996094,
+                112.16529083251953,
+                283.834716796875
+              ],
+              "content": "APOLLO/SOYUZ TEST PROJECT ",
+              "label": "paragraph_title",
+              "model_block_id": 8
+            },
+            {
+              "bbox_pdf_points": [
+                66.94215393066406,
+                293.3553771972656,
+                92.23140716552734,
+                299.0082702636719
+              ],
+              "content": "SPACE SHUTTLE ",
+              "label": "paragraph_title",
+              "model_block_id": 9
+            },
+            {
+              "bbox_pdf_points": [
+                64.56198120117188,
+                301.9834899902344,
+                204.9917449951172,
+                368.9256286621094
+              ],
+              "content": "Shuttles Columbia, Ghallenger, Discovery, Atlantle and Endeavour 1981:STS-1 STS-2/1982 STS-3,STS-4.STS-5/1983:STS-6.STS-7 STS-8 STS-9/1984STS-41B.STS-41C STS-41D.ST8-41G.STS-51A/1985 STS-51C.STS-51D.S15-51B STS 51G.ST8-51F.STS-51L STS-51J STS-61A STS 61B/198B:STS-61C STS-51L/198B:STS-26 STS-27/1989: STS-29.STS-30,STS-28.STS-34 STS-33/1990:STS-32.STS-36:STS-31 STS-41,STS-38 STS-35/1991: STS-37,STS-39 STS-40.STS-43.STS-4B STS-44/1992:STS-42, STS-45, STS-49. STS-50, STS-46.STS-47. STS-52 STS-63/1993:STS-54.STS56,STS-55.STS 57.STS-51:STS-58:STS-61/1994:STS-60.STS-62.STS-59.STS-65,STS-64.STS-68.STS-66/1995:STS-63.STS-67.STS-71,STS70,STS-69STS-73. STS-74/1998:STS-72.STS-75,STS-76, STS-77,STS-78.STS-79, STS-80/1997:STS-81.STS-82.ST8 83,ST8-84 S1S-94.STS-85 STS-88,STS-87/1998:ST8-89S18-819905St11/106S111111208S128S135",
+              "label": "text",
+              "model_block_id": 10
+            }
+          ],
+          "kind": "changed",
+          "path": []
+        }
+      ],
+      "page": [
+        "670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82",
+        4
+      ],
+      "same_source_for_quality": true
+    },
+    {
+      "after": {
+        "block_count": 7,
+        "content": [
+          {
+            "bbox_pdf_points": [
+              120.0,
+              10.5,
+              601.0,
+              280.5
+            ],
+            "content": "ID | Name | Year | Value\n1 | Lunar Roving Precision Landing | 58 | 1\n2 | Lunar Irrpect Run | 60 | 1\n3 | Lunar Flyby | 61 | 1\n4 | Lunar Orbit | 62 | 1\n5 | Lunar Vinyus | 63 | 1\n6 | Lunar Vinyus | 64 | 1\n7 | Lunar Vinyus | 65 | 1\n8 | Lunar Vinyus | 66 | 1\n9 | Space Station | 67 | 1\n10 | Lunar Vinyus | 68 | 1\n11 | Lunar Vinyus | 69 | 1\n12 | Lunar Vinyus | 70 | 1\n13 | Lunar Vinyus | 71 | 1\n14 | Lunar Vinyus | 72 | 1\n15 | Lunar Vinyus | 73 | 1\n16 | Lunar Vinyus | 74 | 1\n17 | Lunar Vinyus | 75 | 1\n18 | Lunar Vinyus | 76 | 1\n19 | Lunar Vinyus | 77 | 1\n20 | Lunar Vinyus | 78 | 1\n21 | Lunar Vinyus | 79 | 1\n22 | Lunar Vinyus | 80 | 1\n23 | Lunar Vinyus | 81 | 1\n24 | Lunar Vinyus | 82 | 1\n25 | Lunar Vinyus | 83 | 1\n26 | Lunar Vinyus | 84 | 1\n27 | Lunar Vinyus | 85 | 1\n28 | Lunar Vinyus | 86 | 1\n29 | Lunar Vinyus | 87 | 1\n30 | Lunar Vinyus | 88 | 1\n31 | Lunar Vinyus | 89 | 1\n32 | Lunar Vinyus | 90 | 1\n33 | Lunar Vinyus | 91 | 1\n34 | Lunar Vinyus | 92 | 1\n35 | Lunar Vinyus | 93 | 1\n36 | Lunar Vinyus | 94 | 1\n37 | Lunar Vinyus | 95 | 1\n38 | Lunar Vinyus | 96 | 1\n39 | Lunar Vinyus | 97 | 1\n40 | Lunar Vinyus | 98 | 1\n41 | Lunar Vinyus | 99 | 1\n42 | Lunar Vinyus | 100 | 1\n43 | Lunar Vinyus | 101 | 1\n44 | Lunar Vinyus | 102 | 1\n45 | Lunar Vinyus | 103 | 1\n46 | Lunar Vinyus | 104 | 1\n47 | Lunar Vinyus | 105 | 1\n48 | Lunar Vinyus | 106 | 1\n49 | Lunar Vinyus | 107 | 1\n50 | Lunar Vinyus | 108 | 1\n51 | Lunar Vinyus | 109 | 1\n52 | Lunar Vinyus | 110 | 1\n53 | Lunar Vinyus | 111 | 1\n54 | Lunar Vinyus | 112 | 1\n55 | Lunar Vinyus | 113 | 1\n56 | Lunar Vinyus | 114 | 1\n57 | Lunar Vinyus | 115 | 1\n58 | Lunar Vinyus | 116 | 1\n59 | Lunar Vinyus | 117 | 1\n60 | Lunar Vinyus | 118 | 1\n61 | Lunar Vinyus | 119 | 1\n62 | Lunar Vinyus | 120 | 1\n63 | Lunar Vinyus | 121 | 1\n",
+            "label": "chart",
+            "model_block_id": 0
+          },
+          {
+            "bbox_pdf_points": [
+              583.5,
+              293.5,
+              597.0,
+              381.0
+            ],
+            "content": "Atari markets Pong home console Sony markets Betamax ",
+            "label": "text",
+            "model_block_id": 1
+          },
+          {
+            "bbox_pdf_points": [
+              542.5,
+              293.5,
+              570.5,
+              393.0
+            ],
+            "content": "Ella Grasso elected as female governor Nixon resigns after Watergate Scandal India's first nuclear bomb test Solzhenitsyn exiled \n",
+            "label": "text",
+            "model_block_id": 2
+          },
+          {
+            "bbox_pdf_points": [
+              473.0,
+              293.0,
+              540.0,
+              393.0
+            ],
+            "content": "Billie Jean King beats Bobbie Riggs Tu-144 crashes at Paris Air Show Oil Crisis LBJ dies (heart failure)Munich Olympic Terrorism \nFischer beats Spassky in Chess Match SALT I marks beginning of DETENTE Nixon visits China and Russia HP-35, first scientific pocket calculator first microprocessor Khruschev dies Intel 4004(heart failure)",
+            "label": "text",
+            "model_block_id": 3
+          },
+          {
+            "bbox_pdf_points": [
+              363.0,
+              288.0,
+              396.0,
+              392.0
+            ],
+            "content": "Czech reform (stopped by Warsaw ntr.First Super Bowl \n",
+            "label": "text",
+            "model_block_id": 4
+          },
+          {
+            "bbox_pdf_points": [
+              262.5,
+              287.0,
+              296.0,
+              393.5
+            ],
+            "content": "S U.S. Civil Rights Act \nJFK Assassinated C (UN speech)JFK proposes cooperation on Apollo Test Ban signed by US, USSR & UK \nNuclear ",
+            "label": "text",
+            "model_block_id": 5
+          },
+          {
+            "bbox_pdf_points": [
+              120.0,
+              289.0,
+              143.5,
+              390.0
+            ],
+            "content": "(followed by US and UK)USSR unilateral nuke test moratorium (continuous until 1991)Conet  ert   es ",
+            "label": "text",
+            "model_block_id": 6
+          }
+        ],
+        "observed_settings": {
+          "format_block_content": false,
+          "markdown_ignore_labels": [],
+          "use_chart_recognition": true,
+          "use_doc_preprocessor": true,
+          "use_formula_recognition": true,
+          "use_region_detection": true,
+          "use_seal_recognition": false,
+          "use_table_recognition": true
+        },
+        "page_execution": null,
+        "parser_status": "ok",
+        "rules": {
+          "limits": {
+            "arithmetic_row_min_values": 5,
+            "arithmetic_run_length": 50,
+            "cjk_min_latin_tokens": 20,
+            "cjk_minority_ratio": 0.05,
+            "coordinate_tolerance": 1e-05,
+            "dominant_token_ratio": 0.5,
+            "icon_token_max_chars": 2,
+            "icon_token_max_score": 0.5,
+            "long_sequence_length": 50,
+            "maximum_characters": 10000,
+            "maximum_grid_slots": 20000,
+            "maximum_sequence_digits": 9,
+            "minimum_tokens": 40,
+            "ocr_line_min_score": 0.5,
+            "repeated_trigram_ratio": 0.7,
+            "span_join_max_gap_em": 0.1,
+            "table_candidate_min_word_coverage": 0.9,
+            "table_cell_fix_min_edge_similarity": 0.3,
+            "table_cell_fix_min_match_tokens": 2,
+            "table_cell_gap": 6.0,
+            "table_row_y_tolerance": 3.0,
+            "table_structure_tokens": 500,
+            "table_text_layer_min_numbers": 5,
+            "text_block_min_tokens": 5,
+            "text_block_text_layer_recall": 0.5,
+            "truncated_word_max_overlap": 0.7,
+            "truncated_word_min_overlap": 0.1,
+            "uncovered_text_lines": 10,
+            "visual_text_layer_min_font_points": 4.0,
+            "visual_text_layer_min_words": 20,
+            "visual_text_layer_recall": 0.9,
+            "year_range": [
+              1900,
+              2100
+            ]
+          },
+          "result": {
+            "block_count": 7,
+            "findings": [
+              {
+                "element_id": "670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82:p6:structure:0",
+                "evidence": {
+                  "length": 63
+                },
+                "rule": "long_number_sequence",
+                "status": "suspected"
+              },
+              {
+                "element_id": "670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82:p6:structure:0",
+                "evidence": {
+                  "lines": [
+                    {
+                      "score": 0.1,
+                      "text": "5"
+                    }
+                  ]
+                },
+                "rule": "low_ocr_score",
+                "status": "suspected"
+              }
+            ],
+            "page_id": "670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82:p6",
+            "processing_status": "ok",
+            "review_status": "needs_review",
+            "tables": []
+          },
+          "status": "inspected",
+          "version": "0.7.0"
+        },
+        "status": "ok"
+      },
+      "before": {
+        "block_count": 7,
+        "content": [
+          {
+            "bbox_pdf_points": [
+              120.0,
+              10.941176414489746,
+              601.4118041992188,
+              279.8823547363281
+            ],
+            "content": "Object | Year | Name | Count\nCIBM | 1957 |   | 18\nCIBM | 1957 |   | 18\nCIBM |   |   | 18\nCIBM |   |   | 18\nCIM |   |   | 18\nCIM |   |   | 18",
+            "label": "chart",
+            "model_block_id": 0
+          },
+          {
+            "bbox_pdf_points": [
+              583.4118041992188,
+              294.0,
+              597.176513671875,
+              381.1764831542969
+            ],
+            "content": "Atari markets Pong home console Sony markets Betamax ",
+            "label": "text",
+            "model_block_id": 1
+          },
+          {
+            "bbox_pdf_points": [
+              542.11767578125,
+              293.6470642089844,
+              570.3529663085938,
+              393.1764831542969
+            ],
+            "content": "Ella Grasso elected as female governor Nixon resigns after Watergate Scandal India's first nuclear bomb test Solzhenitsyn exiled \n",
+            "label": "text",
+            "model_block_id": 2
+          },
+          {
+            "bbox_pdf_points": [
+              473.29412841796875,
+              293.29412841796875,
+              540.3529663085938,
+              393.5294189453125
+            ],
+            "content": "Billie Jean King beats Bobbie Riggs Tu-144 crashes at Paris Air Show Oil Crisis LBJ dies (heart failure)Munich Olympic Terrorism \nFischer beats Spassky in Chess Match SALT I marks beginning of DETENTE Nixon visits China and Russia HP-35, first scientific pocket calculator first microprocessor Khruschev dies Intel 4004(heart failure)",
+            "label": "text",
+            "model_block_id": 3
+          },
+          {
+            "bbox_pdf_points": [
+              362.82354736328125,
+              288.3529357910156,
+              397.058837890625,
+              392.1176452636719
+            ],
+            "content": "u Pact invasion & occupation thru 1990)Czech reform (stopped by Warsaw 1Interracial marriage legalized for U.S.e Stalin's daughter defects to the U.S.First Super Bowl \n",
+            "label": "text",
+            "model_block_id": 4
+          },
+          {
+            "bbox_pdf_points": [
+              262.5882568359375,
+              287.6470642089844,
+              296.1176452636719,
+              393.8823547363281
+            ],
+            "content": "S U.S. Civil Rights Act \nJFK Assassinated (UN speech)JFK proposes cooperation on Apollo Test Ban signed by US, USSR & UK \nNuclear ",
+            "label": "text",
+            "model_block_id": 5
+          },
+          {
+            "bbox_pdf_points": [
+              120.0,
+              289.76470947265625,
+              144.7058868408203,
+              390.3529357910156
+            ],
+            "content": "(followed by US and UK Su (continuous until 199Context: ne  K s    est ",
+            "label": "text",
+            "model_block_id": 6
+          }
+        ],
+        "observed_settings": {
+          "format_block_content": false,
+          "markdown_ignore_labels": [],
+          "use_chart_recognition": true,
+          "use_doc_preprocessor": true,
+          "use_formula_recognition": true,
+          "use_region_detection": true,
+          "use_seal_recognition": false,
+          "use_table_recognition": true
+        },
+        "page_execution": null,
+        "parser_status": "ok",
+        "rules": {
+          "limits": {
+            "arithmetic_row_min_values": 5,
+            "arithmetic_run_length": 50,
+            "cjk_min_latin_tokens": 20,
+            "cjk_minority_ratio": 0.05,
+            "coordinate_tolerance": 1e-05,
+            "dominant_token_ratio": 0.5,
+            "icon_token_max_chars": 2,
+            "icon_token_max_score": 0.5,
+            "long_sequence_length": 50,
+            "maximum_characters": 10000,
+            "maximum_grid_slots": 20000,
+            "maximum_sequence_digits": 9,
+            "minimum_tokens": 40,
+            "ocr_line_min_score": 0.5,
+            "repeated_trigram_ratio": 0.7,
+            "span_join_max_gap_em": 0.1,
+            "table_candidate_min_word_coverage": 0.9,
+            "table_cell_fix_min_edge_similarity": 0.3,
+            "table_cell_fix_min_match_tokens": 2,
+            "table_cell_gap": 6.0,
+            "table_row_y_tolerance": 3.0,
+            "table_structure_tokens": 500,
+            "table_text_layer_min_numbers": 5,
+            "text_block_min_tokens": 5,
+            "text_block_text_layer_recall": 0.5,
+            "truncated_word_max_overlap": 0.7,
+            "truncated_word_min_overlap": 0.1,
+            "uncovered_text_lines": 10,
+            "visual_text_layer_min_font_points": 4.0,
+            "visual_text_layer_min_words": 20,
+            "visual_text_layer_recall": 0.9,
+            "year_range": [
+              1900,
+              2100
+            ]
+          },
+          "result": {
+            "block_count": 7,
+            "findings": [
+              {
+                "element_id": "670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82:p6:structure:0",
+                "evidence": {
+                  "max_error": 2.4557113647460938e-05
+                },
+                "rule": "coordinate_mapping",
+                "status": "confirmed_error"
+              },
+              {
+                "element_id": "670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82:p6:structure:1",
+                "evidence": {
+                  "max_error": 2.8252601623535156e-05
+                },
+                "rule": "coordinate_mapping",
+                "status": "confirmed_error"
+              },
+              {
+                "element_id": "670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82:p6:structure:2",
+                "evidence": {
+                  "max_error": 1.52587890625e-05
+                },
+                "rule": "coordinate_mapping",
+                "status": "confirmed_error"
+              },
+              {
+                "element_id": "670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82:p6:structure:3",
+                "evidence": {
+                  "max_error": 1.1712312698364258e-05
+                },
+                "rule": "coordinate_mapping",
+                "status": "confirmed_error"
+              },
+              {
+                "element_id": "670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82:p6:structure:4",
+                "evidence": {
+                  "max_error": 1.2546777725219727e-05
+                },
+                "rule": "coordinate_mapping",
+                "status": "confirmed_error"
+              },
+              {
+                "element_id": "670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82:p6:structure:5",
+                "evidence": {
+                  "max_error": 1.5020370483398438e-05
+                },
+                "rule": "coordinate_mapping",
+                "status": "confirmed_error"
+              },
+              {
+                "element_id": "670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82:p6:structure:6",
+                "evidence": {
+                  "max_error": 1.5079975128173828e-05
+                },
+                "rule": "coordinate_mapping",
+                "status": "confirmed_error"
+              },
+              {
+                "element_id": "670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82:p6:structure:6",
+                "evidence": {
+                  "lines": [
+                    {
+                      "score": 0.484,
+                      "text": " ne"
+                    }
+                  ]
+                },
+                "rule": "low_ocr_score",
+                "status": "suspected"
+              }
+            ],
+            "page_id": "670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82:p6",
+            "processing_status": "ok",
+            "review_status": "needs_review",
+            "tables": []
+          },
+          "status": "inspected",
+          "version": "0.7.0"
+        },
+        "status": "ok"
+      },
+      "observed_setting_changes": [],
+      "output_changes": [
+        {
+          "after": [
+            {
+              "bbox_pdf_points": [
+                120.0,
+                10.5,
+                601.0,
+                280.5
+              ],
+              "content": "ID | Name | Year | Value\n1 | Lunar Roving Precision Landing | 58 | 1\n2 | Lunar Irrpect Run | 60 | 1\n3 | Lunar Flyby | 61 | 1\n4 | Lunar Orbit | 62 | 1\n5 | Lunar Vinyus | 63 | 1\n6 | Lunar Vinyus | 64 | 1\n7 | Lunar Vinyus | 65 | 1\n8 | Lunar Vinyus | 66 | 1\n9 | Space Station | 67 | 1\n10 | Lunar Vinyus | 68 | 1\n11 | Lunar Vinyus | 69 | 1\n12 | Lunar Vinyus | 70 | 1\n13 | Lunar Vinyus | 71 | 1\n14 | Lunar Vinyus | 72 | 1\n15 | Lunar Vinyus | 73 | 1\n16 | Lunar Vinyus | 74 | 1\n17 | Lunar Vinyus | 75 | 1\n18 | Lunar Vinyus | 76 | 1\n19 | Lunar Vinyus | 77 | 1\n20 | Lunar Vinyus | 78 | 1\n21 | Lunar Vinyus | 79 | 1\n22 | Lunar Vinyus | 80 | 1\n23 | Lunar Vinyus | 81 | 1\n24 | Lunar Vinyus | 82 | 1\n25 | Lunar Vinyus | 83 | 1\n26 | Lunar Vinyus | 84 | 1\n27 | Lunar Vinyus | 85 | 1\n28 | Lunar Vinyus | 86 | 1\n29 | Lunar Vinyus | 87 | 1\n30 | Lunar Vinyus | 88 | 1\n31 | Lunar Vinyus | 89 | 1\n32 | Lunar Vinyus | 90 | 1\n33 | Lunar Vinyus | 91 | 1\n34 | Lunar Vinyus | 92 | 1\n35 | Lunar Vinyus | 93 | 1\n36 | Lunar Vinyus | 94 | 1\n37 | Lunar Vinyus | 95 | 1\n38 | Lunar Vinyus | 96 | 1\n39 | Lunar Vinyus | 97 | 1\n40 | Lunar Vinyus | 98 | 1\n41 | Lunar Vinyus | 99 | 1\n42 | Lunar Vinyus | 100 | 1\n43 | Lunar Vinyus | 101 | 1\n44 | Lunar Vinyus | 102 | 1\n45 | Lunar Vinyus | 103 | 1\n46 | Lunar Vinyus | 104 | 1\n47 | Lunar Vinyus | 105 | 1\n48 | Lunar Vinyus | 106 | 1\n49 | Lunar Vinyus | 107 | 1\n50 | Lunar Vinyus | 108 | 1\n51 | Lunar Vinyus | 109 | 1\n52 | Lunar Vinyus | 110 | 1\n53 | Lunar Vinyus | 111 | 1\n54 | Lunar Vinyus | 112 | 1\n55 | Lunar Vinyus | 113 | 1\n56 | Lunar Vinyus | 114 | 1\n57 | Lunar Vinyus | 115 | 1\n58 | Lunar Vinyus | 116 | 1\n59 | Lunar Vinyus | 117 | 1\n60 | Lunar Vinyus | 118 | 1\n61 | Lunar Vinyus | 119 | 1\n62 | Lunar Vinyus | 120 | 1\n63 | Lunar Vinyus | 121 | 1\n",
+              "label": "chart",
+              "model_block_id": 0
+            },
+            {
+              "bbox_pdf_points": [
+                583.5,
+                293.5,
+                597.0,
+                381.0
+              ],
+              "content": "Atari markets Pong home console Sony markets Betamax ",
+              "label": "text",
+              "model_block_id": 1
+            },
+            {
+              "bbox_pdf_points": [
+                542.5,
+                293.5,
+                570.5,
+                393.0
+              ],
+              "content": "Ella Grasso elected as female governor Nixon resigns after Watergate Scandal India's first nuclear bomb test Solzhenitsyn exiled \n",
+              "label": "text",
+              "model_block_id": 2
+            },
+            {
+              "bbox_pdf_points": [
+                473.0,
+                293.0,
+                540.0,
+                393.0
+              ],
+              "content": "Billie Jean King beats Bobbie Riggs Tu-144 crashes at Paris Air Show Oil Crisis LBJ dies (heart failure)Munich Olympic Terrorism \nFischer beats Spassky in Chess Match SALT I marks beginning of DETENTE Nixon visits China and Russia HP-35, first scientific pocket calculator first microprocessor Khruschev dies Intel 4004(heart failure)",
+              "label": "text",
+              "model_block_id": 3
+            },
+            {
+              "bbox_pdf_points": [
+                363.0,
+                288.0,
+                396.0,
+                392.0
+              ],
+              "content": "Czech reform (stopped by Warsaw ntr.First Super Bowl \n",
+              "label": "text",
+              "model_block_id": 4
+            },
+            {
+              "bbox_pdf_points": [
+                262.5,
+                287.0,
+                296.0,
+                393.5
+              ],
+              "content": "S U.S. Civil Rights Act \nJFK Assassinated C (UN speech)JFK proposes cooperation on Apollo Test Ban signed by US, USSR & UK \nNuclear ",
+              "label": "text",
+              "model_block_id": 5
+            },
+            {
+              "bbox_pdf_points": [
+                120.0,
+                289.0,
+                143.5,
+                390.0
+              ],
+              "content": "(followed by US and UK)USSR unilateral nuke test moratorium (continuous until 1991)Conet  ert   es ",
+              "label": "text",
+              "model_block_id": 6
+            }
+          ],
+          "before": [
+            {
+              "bbox_pdf_points": [
+                120.0,
+                10.941176414489746,
+                601.4118041992188,
+                279.8823547363281
+              ],
+              "content": "Object | Year | Name | Count\nCIBM | 1957 |   | 18\nCIBM | 1957 |   | 18\nCIBM |   |   | 18\nCIBM |   |   | 18\nCIM |   |   | 18\nCIM |   |   | 18",
+              "label": "chart",
+              "model_block_id": 0
+            },
+            {
+              "bbox_pdf_points": [
+                583.4118041992188,
+                294.0,
+                597.176513671875,
+                381.1764831542969
+              ],
+              "content": "Atari markets Pong home console Sony markets Betamax ",
+              "label": "text",
+              "model_block_id": 1
+            },
+            {
+              "bbox_pdf_points": [
+                542.11767578125,
+                293.6470642089844,
+                570.3529663085938,
+                393.1764831542969
+              ],
+              "content": "Ella Grasso elected as female governor Nixon resigns after Watergate Scandal India's first nuclear bomb test Solzhenitsyn exiled \n",
+              "label": "text",
+              "model_block_id": 2
+            },
+            {
+              "bbox_pdf_points": [
+                473.29412841796875,
+                293.29412841796875,
+                540.3529663085938,
+                393.5294189453125
+              ],
+              "content": "Billie Jean King beats Bobbie Riggs Tu-144 crashes at Paris Air Show Oil Crisis LBJ dies (heart failure)Munich Olympic Terrorism \nFischer beats Spassky in Chess Match SALT I marks beginning of DETENTE Nixon visits China and Russia HP-35, first scientific pocket calculator first microprocessor Khruschev dies Intel 4004(heart failure)",
+              "label": "text",
+              "model_block_id": 3
+            },
+            {
+              "bbox_pdf_points": [
+                362.82354736328125,
+                288.3529357910156,
+                397.058837890625,
+                392.1176452636719
+              ],
+              "content": "u Pact invasion & occupation thru 1990)Czech reform (stopped by Warsaw 1Interracial marriage legalized for U.S.e Stalin's daughter defects to the U.S.First Super Bowl \n",
+              "label": "text",
+              "model_block_id": 4
+            },
+            {
+              "bbox_pdf_points": [
+                262.5882568359375,
+                287.6470642089844,
+                296.1176452636719,
+                393.8823547363281
+              ],
+              "content": "S U.S. Civil Rights Act \nJFK Assassinated (UN speech)JFK proposes cooperation on Apollo Test Ban signed by US, USSR & UK \nNuclear ",
+              "label": "text",
+              "model_block_id": 5
+            },
+            {
+              "bbox_pdf_points": [
+                120.0,
+                289.76470947265625,
+                144.7058868408203,
+                390.3529357910156
+              ],
+              "content": "(followed by US and UK Su (continuous until 199Context: ne  K s    est ",
+              "label": "text",
+              "model_block_id": 6
+            }
+          ],
+          "kind": "changed",
+          "path": []
+        }
+      ],
+      "page": [
+        "670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82",
+        6
+      ],
+      "same_source_for_quality": true
+    }
+  ],
+  "quality": {
+    "reason": "원문 확인한 정답 파일이 전달되지 않음",
+    "status": "unmeasured"
+  },
+  "requested_setting_changes": [
+    {
+      "after": 32,
+      "before": 4,
+      "kind": "changed",
+      "path": [
+        "parser_options",
+        "cpu_threads"
+      ]
+    },
+    {
+      "after": null,
+      "before": 300,
+      "kind": "type_changed",
+      "path": [
+        "scan_max_render_dpi"
+      ]
+    }
+  ],
+  "resolved_setting_changes": [],
+  "reused_inputs": {
+    "after": [],
+    "before": []
+  },
+  "schema_version": "project.experiment_comparison.v1",
+  "source_comparison": {
+    "files": [
+      {
+        "kind": "unchanged",
+        "path": "common/__init__.py",
+        "status": "verified",
+        "unified_diff": ""
+      },
+      {
+        "kind": "unchanged",
+        "path": "common/files.py",
+        "status": "verified",
+        "unified_diff": ""
+      },
+      {
+        "kind": "unchanged",
+        "path": "common/redaction.py",
+        "status": "verified",
+        "unified_diff": ""
+      },
+      {
+        "kind": "unchanged",
+        "path": "configs/caption.json",
+        "status": "verified",
+        "unified_diff": ""
+      },
+      {
+        "kind": "unchanged",
+        "path": "configs/chunking.json",
+        "status": "verified",
+        "unified_diff": ""
+      },
+      {
+        "kind": "unchanged",
+        "path": "configs/embedding.json",
+        "status": "verified",
+        "unified_diff": ""
+      },
+      {
+        "kind": "unchanged",
+        "path": "configs/enrichment.json",
+        "status": "verified",
+        "unified_diff": ""
+      },
+      {
+        "kind": "unchanged",
+        "path": "configs/experiment_evaluation.json",
+        "status": "verified",
+        "unified_diff": ""
+      },
+      {
+        "kind": "unchanged",
+        "path": "configs/experiment_recording.json",
+        "status": "verified",
+        "unified_diff": ""
+      },
+      {
+        "kind": "unchanged",
+        "path": "configs/indexing.json",
+        "status": "verified",
+        "unified_diff": ""
+      },
+      {
+        "kind": "unchanged",
+        "path": "configs/ocr_agreement.json",
+        "status": "verified",
+        "unified_diff": ""
+      },
+      {
+        "kind": "unchanged",
+        "path": "configs/parsing_run.json",
+        "status": "verified",
+        "unified_diff": ""
+      },
+      {
+        "kind": "unchanged",
+        "path": "configs/parsing_run_local_structure.json",
+        "status": "verified",
+        "unified_diff": ""
+      },
+      {
+        "kind": "unchanged",
+        "path": "configs/parsing_run_local_structure_e2.json",
+        "status": "verified",
+        "unified_diff": ""
+      },
+      {
+        "kind": "unchanged",
+        "path": "configs/parsing_run_local_structure_full.json",
+        "status": "verified",
+        "unified_diff": ""
+      },
+      {
+        "kind": "unchanged",
+        "path": "configs/parsing_run_local_vl.json",
+        "status": "verified",
+        "unified_diff": ""
+      },
+      {
+        "kind": "unchanged",
+        "path": "configs/quality_checks.json",
+        "status": "verified",
+        "unified_diff": ""
+      },
+      {
+        "kind": "unchanged",
+        "path": "configs/questions.json",
+        "status": "verified",
+        "unified_diff": ""
+      },
+      {
+        "kind": "unchanged",
+        "path": "configs/render_check.json",
+        "status": "verified",
+        "unified_diff": ""
+      },
+      {
+        "kind": "unchanged",
+        "path": "configs/rerecognition.json",
+        "status": "verified",
+        "unified_diff": ""
+      },
+      {
+        "kind": "unchanged",
+        "path": "configs/selection.json",
+        "status": "verified",
+        "unified_diff": ""
+      },
+      {
+        "kind": "unchanged",
+        "path": "configs/selection_e2_scan.json",
+        "status": "verified",
+        "unified_diff": ""
+      },
+      {
+        "kind": "unchanged",
+        "path": "configs/selection_full.json",
+        "status": "verified",
+        "unified_diff": ""
+      },
+      {
+        "kind": "unchanged",
+        "path": "configs/table_resplit.json",
+        "status": "verified",
+        "unified_diff": ""
+      },
+      {
+        "kind": "unchanged",
+        "path": "experiments/__init__.py",
+        "status": "verified",
+        "unified_diff": ""
+      },
+      {
+        "kind": "unchanged",
+        "path": "experiments/automatic.py",
+        "status": "verified",
+        "unified_diff": ""
+      },
+      {
+        "kind": "unchanged",
+        "path": "experiments/compare.py",
+        "status": "verified",
+        "unified_diff": ""
+      },
+      {
+        "kind": "unchanged",
+        "path": "experiments/evaluate.py",
+        "status": "verified",
+        "unified_diff": ""
+      },
+      {
+        "kind": "unchanged",
+        "path": "experiments/parsing_stage.py",
+        "status": "verified",
+        "unified_diff": ""
+      },
+      {
+        "kind": "unchanged",
+        "path": "experiments/postprocess_gate.py",
+        "status": "verified",
+        "unified_diff": ""
+      },
+      {
+        "kind": "unchanged",
+        "path": "experiments/record.py",
+        "status": "verified",
+        "unified_diff": ""
+      },
+      {
+        "kind": "unchanged",
+        "path": "experiments/resources.py",
+        "status": "verified",
+        "unified_diff": ""
+      },
+      {
+        "kind": "unchanged",
+        "path": "experiments/resume_stage.py",
+        "status": "verified",
+        "unified_diff": ""
+      },
+      {
+        "kind": "unchanged",
+        "path": "experiments/schema.py",
+        "status": "verified",
+        "unified_diff": ""
+      },
+      {
+        "kind": "unchanged",
+        "path": "main.py",
+        "status": "verified",
+        "unified_diff": ""
+      },
+      {
+        "kind": "unchanged",
+        "path": "parsing/__init__.py",
+        "status": "verified",
+        "unified_diff": ""
+      },
+      {
+        "kind": "unchanged",
+        "path": "parsing/caption.py",
+        "status": "verified",
+        "unified_diff": ""
+      },
+      {
+        "kind": "unchanged",
+        "path": "parsing/enrich.py",
+        "status": "verified",
+        "unified_diff": ""
+      },
+      {
+        "kind": "unchanged",
+        "path": "parsing/model_result.py",
+        "status": "verified",
+        "unified_diff": ""
+      },
+      {
+        "kind": "unchanged",
+        "path": "parsing/ocr_agreement.py",
+        "status": "verified",
+        "unified_diff": ""
+      },
+      {
+        "kind": "unchanged",
+        "path": "parsing/pdf_parser.py",
+        "status": "verified",
+        "unified_diff": ""
+      },
+      {
+        "kind": "unchanged",
+        "path": "parsing/pdf_source.py",
+        "status": "verified",
+        "unified_diff": ""
+      },
+      {
+        "kind": "unchanged",
+        "path": "parsing/quality_checks.py",
+        "reason": "수집이 보류되거나 실패한 소스",
+        "status": "unavailable",
+        "unified_diff": null
+      },
+      {
+        "kind": "unchanged",
+        "path": "parsing/render_check.py",
+        "status": "verified",
+        "unified_diff": ""
+      },
+      {
+        "kind": "unchanged",
+        "path": "parsing/rerecognize.py",
+        "status": "verified",
+        "unified_diff": ""
+      },
+      {
+        "kind": "unchanged",
+        "path": "parsing/result_store.py",
+        "status": "verified",
+        "unified_diff": ""
+      },
+      {
+        "kind": "unchanged",
+        "path": "parsing/resume.py",
+        "status": "verified",
+        "unified_diff": ""
+      },
+      {
+        "kind": "unchanged",
+        "path": "parsing/review_pdf.py",
+        "status": "verified",
+        "unified_diff": ""
+      },
+      {
+        "kind": "unchanged",
+        "path": "parsing/run.py",
+        "status": "verified",
+        "unified_diff": ""
+      },
+      {
+        "kind": "unchanged",
+        "path": "parsing/structure_parser.py",
+        "status": "verified",
+        "unified_diff": ""
+      },
+      {
+        "kind": "unchanged",
+        "path": "parsing/table_resplit.py",
+        "status": "verified",
+        "unified_diff": ""
+      },
+      {
+        "kind": "unchanged",
+        "path": "parsing/table_text_layer.py",
+        "reason": "수집이 보류되거나 실패한 소스",
+        "status": "unavailable",
+        "unified_diff": null
+      },
+      {
+        "kind": "unchanged",
+        "path": "parsing/text_layer.py",
+        "reason": "수집이 보류되거나 실패한 소스",
+        "status": "unavailable",
+        "unified_diff": null
+      },
+      {
+        "kind": "unchanged",
+        "path": "parsing/validate_run.py",
+        "status": "verified",
+        "unified_diff": ""
+      },
+      {
+        "kind": "unchanged",
+        "path": "parsing/vector_graphics.py",
+        "status": "verified",
+        "unified_diff": ""
+      },
+      {
+        "kind": "unchanged",
+        "path": "parsing/vl_parser.py",
+        "status": "verified",
+        "unified_diff": ""
+      },
+      {
+        "kind": "unchanged",
+        "path": "requirements.txt",
+        "status": "verified",
+        "unified_diff": ""
+      }
+    ],
+    "status": "compared"
+  },
+  "stage": {
+    "after": "parsing",
+    "before": "parsing"
+  },
+  "summary": {
+    "after_problems": 0,
+    "before_problems": 0,
+    "common_pages": 2,
+    "different_pdf_pages": 0,
+    "model_comparison": "incomplete",
+    "page_count": 2,
+    "quality_status": "unmeasured",
+    "unconfirmed_pdf_pages": 0
+  }
+}

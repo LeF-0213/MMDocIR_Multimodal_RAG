@@ -3,7 +3,8 @@
 전체 위치: 파싱 결과(page_N.json) → 보강(enrich.py)의 table_text_layer 규칙과 규칙 검사(quality_checks.py)의
 행 정렬 신호가 부른다. 모델을 부르거나 파일을 쓰지 않는다.
 입력: 표 영역 안 텍스트층 단어([{"text", "bbox"}], PDF point), 모델 표 HTML, 설정(줄·칸 간격 기준).
-출력: 텍스트층으로 다시 만든 표(열 범위, 머리글 줄, 데이터 행)와 그 HTML, 모델 표와의 대조 값, 칸 단위로 고친 HTML.
+출력: 텍스트층으로 다시 만든 표(열 범위, 머리글 줄, 데이터 행)와 그 HTML, 모델 표와의 대조 값, 칸 단위로 고친 HTML,
+      후보 표의 채택 검사 값, 칸 글자 교정안(단어열 정렬).
 
 왜 필요한가(docs/planning/PARSING_REMAINING_ISSUES_PLAN.md 2.1·2.2절)
 - 모델은 표의 열 수를 처음에 정하고 그 틀대로 생성하거나(VL, P-10), 칸 상자가 어긋나 값을 다음 행 칸에 배정한다
@@ -14,13 +15,19 @@
 - 단어 좌표는 span 폭을 글자 수로 나눈 어림값이다(text_layer.py). 칸 간격 기준보다 좁게 붙은 열은 한 칸으로 합쳐진다.
 - 칸마다 여러 줄 글이 든 글 위주 표는 줄과 행을 구분할 근거가 부족하다. clean_grid 검사에서 탈락시켜 바꾸지 않는다.
 - 텍스트층이 없는 표(스캔 PDF)에는 쓸 수 없다.
+- 칸 글자 교정(cell_text_fixes, PARSING_PARTIAL_ISSUES_PLAN.md 2.5절)은 모델 표의 구조를 믿고 칸 안의 틀린 단어만 바꾼다.
+  양옆 일치 단어가 기준보다 적은 구간은 바꾸지 않으므로, 칸 전체가 틀린 칸은 고치지 못한다.
 """
 
 # 표준 라이브러리: html은 칸 글자 이스케이프·복원, itertools.count는 칸 번호 세기, re는 숫자 칸 판별과 태그 제거,
 # Counter는 숫자 다중집합, HTMLParser는 모델 표의 행·칸·병합 범위를 읽는다.
+# difflib.SequenceMatcher는 모델 칸 단어열과 텍스트층 단어열의 같은 구간·다른 구간을 찾고(단어열 정렬),
+# statistics는 표 영역 단어 높이의 중앙값(한 줄 높이)을 잰다.
+from difflib import SequenceMatcher
 import html
 from itertools import count
 import re
+import statistics
 from collections import Counter
 from html.parser import HTMLParser
 
@@ -257,15 +264,17 @@ def output_numbers(content: str) -> Counter:
     return Counter(text_layer.numbers(TAG.sub(" ", content)))
 
 
-def assess(content: str, model_columns: int | None, words: list[dict], settings: dict, year_range: list) -> dict:
+def assess(content: str, model_columns: int | None, words: list[dict], settings: dict, year_range: list,
+           min_word_coverage: float) -> dict:
     """모델 표를 텍스트층으로 다시 만든 표와 대조한다(계획 2.1절의 대상·채택 조건).
 
     반환: 텍스트층으로 다시 만든 표, 대조 값, 대상 사유(reasons), 그 표로 바꿀지(replace).
+    채택 검사(candidate_check)는 선 기준 후보(PARSING_PARTIAL_ISSUES_PLAN.md 2.4절)와 같다. 여기에 clean_grid 검사를 더한다.
     """
     grid = build_grid(words, settings, year_range)
     if grid is None:
         return {"grid": None, "reasons": [], "replace": False}
-    layer = Counter(n for w in words for n in text_layer.numbers(w["text"]))
+    layer = layer_numbers(words)
     missing = layer - output_numbers(content)
     aligned, total = row_alignment(content, grid)
     reasons = []
@@ -276,13 +285,53 @@ def assess(content: str, model_columns: int | None, words: list[dict], settings:
     if aligned < total:
         reasons.append("row_alignment")
     built = grid_html(grid)
-    grid_missing = layer - output_numbers(built)
-    grid_aligned, grid_total = row_alignment(built, grid)
-    acceptable = clean_grid(grid) and not grid_missing and grid_aligned == grid_total
+    check = candidate_check(built, words, grid, min_word_coverage)
+    acceptable = clean_grid(grid) and check["accepted"]
     return {"grid": grid, "grid_html": built, "reasons": reasons, "replace": bool(reasons) and acceptable,
             "evidence": {"text_layer_columns": len(grid["bands"]), "model_columns": model_columns,
                          "missing_numbers": sorted(missing.elements()), "row_alignment": [aligned, total],
-                         "grid_clean": clean_grid(grid), "grid_missing_numbers": sorted(grid_missing.elements())}}
+                         "grid_clean": clean_grid(grid), "grid_missing_numbers": check["missing_numbers"],
+                         "grid_word_coverage": check["word_coverage"]}}
+
+
+def layer_numbers(words: list[dict]) -> Counter:
+    return Counter(n for w in words for n in text_layer.numbers(w["text"]))
+
+
+def word_coverage(content: str, words: list[dict]) -> float:
+    """표 영역 텍스트층 단어 토큰(다중집합) 중 표 HTML에도 있는 비율이다. 단어가 없으면 1.
+
+    숫자 없는 열이 통째로 빠진 후보(Toyota p34 선 기준 후보의 오른쪽 열)는 숫자 검사로 못 잡아 이 비율로 본다.
+    """
+    layer = Counter(t for w in words for t in text_layer.word_tokens(w["text"]))
+    total = sum(layer.values())
+    return sum((layer & Counter(table_tokens(content))).values()) / total if total else 1.0
+
+
+def candidate_check(candidate: str, words: list[dict], grid: dict | None, min_word_coverage: float) -> dict:
+    """후보 표(HTML)의 채택 검사다(계획 2.4절 ②). 텍스트층 숫자가 모두 들어가고, 텍스트층으로 다시 만든 표의 숫자 행마다
+    그 숫자를 한 행에 모두 담은 후보 행이 있고, 표 영역 텍스트층 단어가 min_word_coverage 이상 들어가야 한다.
+
+    grid가 None(데이터 값 줄이 없는 표)이면 행 검사는 대상이 없어 통과로 본다.
+    """
+    missing = layer_numbers(words) - output_numbers(candidate)
+    aligned, total = row_alignment(candidate, grid) if grid is not None else (0, 0)
+    coverage = word_coverage(candidate, words)
+    return {"missing_numbers": sorted(missing.elements()), "row_alignment": [aligned, total],
+            "word_coverage": round(coverage, 3),
+            "accepted": not missing and aligned == total and coverage >= min_word_coverage}
+
+
+def rows_html(rows: list[list]) -> str:
+    """칸 글자 행 목록(병합으로 덮인 자리는 None)을 표 HTML로 쓴다. 선 기준 표 추출(PyMuPDF Table.extract) 결과를 받는다.
+
+    덮인 자리는 빈 칸으로 쓴다. 병합 범위를 추측하지 않기 위해서다. 칸 안 줄바꿈은 공백으로 잇는다.
+    """
+    def cell(value):
+        return html.escape(" ".join((value or "").split()), quote=False)
+
+    return ("<table><tbody>" + "".join("<tr>" + "".join(f"<td>{cell(v)}</td>" for v in row) + "</tr>" for row in rows)
+            + "</tbody></table>")
 
 
 def table_tokens(content: str) -> list[str]:
@@ -412,3 +461,106 @@ def header_fills(content: str, grid: dict, model_columns: int | None, year_range
         elif depth > 0:
             fills[index] = {"text": text, "column": low, "mode": "prepend"}
     return fills
+
+
+def word_key(text: str) -> str:
+    """단어열 정렬에서 같은 단어로 볼 열쇠다. 단어 토큰(NFKC·대소문자 접기)을 이어 붙여 구두점 차이(average: / average)를 무시한다.
+    단어 토큰이 없는 기호(✓, -)는 글자 그대로 쓴다."""
+    tokens = text_layer.word_tokens(text)
+    return "".join(tokens) if tokens else text.strip()
+
+
+def cell_layer_words(index: int, cell_boxes: list[list[float]], words: list[dict], line_height: float) -> list[dict]:
+    """칸 하나에 대응하는 텍스트층 단어다(계획 2.5절 1번).
+
+    가로는 칸 상자의 x 범위에 중심이 들고, 세로는 칸 상자를 위아래로 line_height만큼 넓힌 범위와 겹치는 단어다. 칸 상자가 조금 어긋나
+    첫 줄·끝 줄이 상자 밖에 걸친 경우를 놓치지 않기 위해서다. Toyota p34의 잘린 끝 줄(y 568~573)은 중심이 칸 상자 아래 끝(564)에서
+    한 줄 높이(약 5.9)보다 조금 더 떨어져 있어 중심이 아니라 겹침으로 본다. 넓힌 부분의 단어는 같은 x 범위의 다른 칸 상자가
+    세로로 더 가까우면 그 칸의 단어로 보고 뺀다(이웃 행 칸의 줄을 끌어오지 않기 위해서다).
+    """
+    def distance(cy, box):
+        return max(0.0, box[1] - cy, cy - box[3])
+
+    box = cell_boxes[index]
+    found = []
+    for word in words:
+        cx, cy = (word["bbox"][0] + word["bbox"][2]) / 2, (word["bbox"][1] + word["bbox"][3]) / 2
+        if not (box[0] <= cx <= box[2] and word["bbox"][3] > box[1] - line_height and word["bbox"][1] < box[3] + line_height):
+            continue
+        gap = distance(cy, box)
+        if gap > 0 and any(i != index and other[0] <= cx <= other[2] and distance(cy, other) < gap
+                           for i, other in enumerate(cell_boxes)):
+            continue
+        found.append(word)
+    return found
+
+
+def align_cell(model: list[str], layer: list[str], min_match: int, min_similarity: float) -> tuple[list[str], list[dict]]:
+    """모델 칸 단어열을 텍스트층 단어열과 정렬해 고친 단어열과 바꾼 구간 목록을 돌려준다(계획 2.5절 2~4번).
+
+    - 다른 구간(replace)은 한쪽 옆에 일치 단어가 min_match개 이상 있고, 다른 쪽도 min_match개 이상이거나 칸의 시작·끝일 때만 바꾼다.
+      칸의 시작·끝에 붙은 구간은 한쪽만 일치 단어로 고정되므로, 두 구간 글자의 비슷한 정도(difflib 비율, 대소문자 무시)도
+      min_similarity 이상이어야 한다. OCR이 잘못 읽은 글자는 원문 글자 일부를 남기지만(81en ↔ 18,917 yen), 칸 끝 넓힌 범위에서
+      이웃 구조의 줄을 끌어온 경우(Toyota p32 `in their` ↔ 다음 글머리 항목 전체)는 거의 겹치지 않는다.
+    - 모델에만 있는 단어(delete)는 지우지 않는다.
+    - 텍스트층에만 있는 단어(insert)는 양쪽에 일치 단어가 min_match개 이상 있을 때만 넣는다. 칸 끝에 덧붙이지 않는 것은
+      이웃 칸의 줄을 끌어올 위험 때문이다.
+    """
+    operations = SequenceMatcher(None, [word_key(w) for w in model], [word_key(w) for w in layer],
+                                 autojunk=False).get_opcodes()
+    fixed, changes = [], []
+    for position, (tag, i1, i2, j1, j2) in enumerate(operations):
+        if tag in ("equal", "delete"):
+            fixed += model[i1:i2]
+            continue
+        before = operations[position - 1] if position else None
+        after = operations[position + 1] if position + 1 < len(operations) else None
+        left = before[2] - before[1] if before and before[0] == "equal" else 0
+        right = after[2] - after[1] if after and after[0] == "equal" else 0
+        anchored = left >= min_match and right >= min_match
+        similarity = None
+        if tag == "replace" and not anchored:
+            similarity = SequenceMatcher(None, " ".join(model[i1:i2]).casefold(), " ".join(layer[j1:j2]).casefold(),
+                                         autojunk=False).ratio()
+            accepted = (((left >= min_match and i2 == len(model)) or (right >= min_match and i1 == 0))
+                        and similarity >= min_similarity)
+        else:
+            accepted = anchored
+        if accepted:
+            fixed += layer[j1:j2]
+            changes.append({"model": " ".join(model[i1:i2]), "text_layer": " ".join(layer[j1:j2]),
+                            "left_matches": left, "right_matches": right, "layer_span": [j1, j2],
+                            "similarity": None if similarity is None else round(similarity, 3)})
+        else:
+            fixed += model[i1:i2]
+    return fixed, changes
+
+
+def cell_text_fixes(content: str, cell_boxes: list[list[float]], words: list[dict], y_tolerance: float,
+                    min_match: int, min_similarity: float) -> dict[int, dict]:
+    """칸 상자와 HTML 칸 수가 같은 표에서, 칸 안의 틀린 단어를 텍스트층 단어로 바꾼 글자다(P-23, 계획 2.5절).
+
+    모델 표의 행·열·병합 구조는 그대로 둔다. 칸 안에 태그가 있는 칸(<img>, 줄바꿈 태그)은 글자 순서를 다시 쓰면 태그가
+    사라지므로 건드리지 않는다. 한 줄 높이는 표 영역 텍스트층 단어 높이의 중앙값이다.
+    반환: {칸 번호: {"model", "text", "changes": [바꾼 구간과 근거], "layer_words": [{"text", "bbox"}]}}.
+    """
+    inner = CELL.findall(content)
+    if len(inner) != len(cell_boxes) or not words:
+        return {}
+    line_height = statistics.median(w["bbox"][3] - w["bbox"][1] for w in words)
+    fixes = {}
+    for index, raw in enumerate(inner):
+        if TAG.search(raw):
+            continue
+        model = html.unescape(raw).split()
+        layer_words = [w for line in text_layer.group_rows(cell_layer_words(index, cell_boxes, words, line_height),
+                                                           y_tolerance) for w in line]
+        if not model or not layer_words:
+            continue
+        fixed, changes = align_cell(model, [w["text"] for w in layer_words], min_match, min_similarity)
+        if changes:
+            used = {i for c in changes for i in range(*c["layer_span"])}
+            fixes[index] = {"model": " ".join(model), "text": " ".join(fixed), "changes": changes,
+                            "layer_words": [{"text": layer_words[i]["text"], "bbox": layer_words[i]["bbox"]}
+                                            for i in sorted(used)]}
+    return fixes

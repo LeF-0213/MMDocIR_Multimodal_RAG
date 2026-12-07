@@ -1,0 +1,39 @@
+{
+  "schema_version": "project.ocr_agreement.v1",
+  "input_run": "../outputs/parsing_structure_20261122T234501237764Z",
+  "output_root": "../outputs",
+  "region_labels": [
+    "image",
+    "chart"
+  ],
+  "min_layout_score": 0.5,
+  "dpi": 288,
+  "max_dpi": 576,
+  "raster_min_coverage": 0.5,
+  "line_overlap_ratio": 0.6,
+  "readers": [
+    "text_ocr",
+    "vlm"
+  ],
+  "vlm": {
+    "repo_id": "Qwen/Qwen3-VL-2B-Instruct",
+    "revision": "89644892e4d85e24eaac8bacfd4f463576704203",
+    "device": "cpu",
+    "dtype": "float32",
+    "cpu_threads": 16,
+    "prompt": "Transcribe all text in this image exactly as written, one line per text line. Output only the text. If the image contains no text, output nothing.",
+    "max_new_tokens": 1024,
+    "min_pixels": 65536,
+    "max_pixels": 1003520
+  },
+  "text_ocr": {
+    "model_root": "~/.paddlex/official_models",
+    "device": "cpu",
+    "text_detection_model_name": "PP-OCRv6_medium_det",
+    "text_recognition_model_name": "PP-OCRv6_medium_rec",
+    "use_textline_orientation": true,
+    "textline_orientation_model_name": "PP-LCNet_x1_0_textline_ori",
+    "textline_orientation_rule": "recognition_score",
+    "cpu_threads": 8
+  }
+}

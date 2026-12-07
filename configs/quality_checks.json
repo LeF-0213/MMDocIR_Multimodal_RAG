@@ -26,6 +26,12 @@
     "arithmetic_run_length": 50,
     "span_join_max_gap_em": 0.1,
     "text_block_min_tokens": 5,
-    "text_block_text_layer_recall": 0.5
+    "text_block_text_layer_recall": 0.5,
+    "table_cell_fix_min_match_tokens": 2,
+    "table_cell_fix_min_edge_similarity": 0.3,
+    "table_candidate_min_word_coverage": 0.9,
+    "icon_token_max_chars": 2,
+    "icon_token_max_score": 0.5,
+    "ocr_line_min_score": 0.5
   }
 }

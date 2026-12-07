@@ -1,0 +1,1849 @@
+{
+  "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p21",
+  "id_origin": "project_generated",
+  "document_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2",
+  "document_name": "competitiveoutcomes-091006065143-phpapp01_95",
+  "page_number": 21,
+  "page_numbering": "pdf_viewer_1_based",
+  "page_index": 20,
+  "source_sha256": "964fc4748a7698dd5af398a714f97cf430ff93f8646b75021c43bfb392fae870",
+  "status": "ok",
+  "geometry": {
+    "coordinate_system": "pymupdf_unrotated_page_points",
+    "origin": "top_left_of_unrotated_page",
+    "unit": "point_1/72_inch",
+    "rotation_degrees": 0,
+    "mediabox": [
+      0.0,
+      0.0,
+      768.0,
+      576.0
+    ],
+    "cropbox": [
+      0.0,
+      0.0,
+      768.0,
+      576.0
+    ],
+    "rotated_page_rect": [
+      0.0,
+      0.0,
+      768.0,
+      576.0
+    ]
+  },
+  "native": {
+    "status": "empty",
+    "text": "",
+    "raw": {
+      "width": 768.0,
+      "height": 576.0,
+      "blocks": []
+    },
+    "extraction_flags": 195,
+    "sort": false
+  },
+  "images": {
+    "status": "ok",
+    "options": {
+      "hashes": true,
+      "xrefs": true
+    },
+    "digest_algorithm": "md5",
+    "digest_encoding": "hex",
+    "items": [
+      {
+        "number": 0,
+        "bbox": [
+          0.0,
+          0.0,
+          768.0,
+          576.0
+        ],
+        "transform": [
+          768.0,
+          0.0,
+          -0.0,
+          576.0,
+          0.0,
+          0.0
+        ],
+        "width": 1024,
+        "height": 768,
+        "colorspace": 3,
+        "cs-name": "DeviceRGB",
+        "xres": 96,
+        "yres": 96,
+        "bpc": 8,
+        "size": 96510,
+        "digest": "7f93d3eb75de7751a3dcf411c7d1ef1a",
+        "has-mask": false,
+        "xref": 64
+      }
+    ]
+  },
+  "render": {
+    "status": "ok",
+    "dpi": 144,
+    "dpi_rule": null,
+    "width": 1536,
+    "height": 1152,
+    "coordinate_system": "rendered_page_image_pixels",
+    "origin": "top_left",
+    "unit": "pixel",
+    "render_color_order": "RGB",
+    "input_color_order": "BGR",
+    "annotation_included": true,
+    "pixmap_origin_pixels": [
+      0,
+      0
+    ],
+    "pixel_to_pdf_matrix": [
+      0.5,
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      0.0
+    ]
+  },
+  "page_image": {
+    "path": "documents/ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2/page_00021.png",
+    "sha256": "760f2892b19e255958840698c3f477a3eda7c7c6aef099142a3bbe6af5006dd3"
+  },
+  "parsing": {
+    "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p21",
+    "source": "pp_structure_v3",
+    "status": "ok",
+    "raw": {
+      "res": {
+        "input_path": null,
+        "page_index": null,
+        "page_count": null,
+        "width": 1536,
+        "height": 1152,
+        "model_settings": {
+          "use_doc_preprocessor": true,
+          "use_seal_recognition": false,
+          "use_table_recognition": true,
+          "use_formula_recognition": true,
+          "use_chart_recognition": true,
+          "use_region_detection": true,
+          "format_block_content": false,
+          "markdown_ignore_labels": []
+        },
+        "parsing_res_list": [
+          {
+            "block_label": "doc_title",
+            "block_content": "Focus v. variety: Accumulated hours playing other sports ",
+            "block_bbox": [
+              60,
+              56,
+              1454,
+              236
+            ],
+            "block_id": 0,
+            "block_order": 1
+          },
+          {
+            "block_label": "chart",
+            "block_content": "Age group | Nationality | Practice | Playful activities | Match-play\nU-9 | **Nationality** | 150 | 100 | 50\nU-9 | **Local** | 250 | 200 | 100\nU-10 | **Nationality** | 200 | 250 | 150\nU-10 | **Local** | 300 | 350 | 200\nU-11 | **Nationality** | 300 | 400 | 200\nU-11 | **Local** | 400 | 500 | 250\nU-12 | **Nationality** | 400 | 550 | 300\nU-12 | **Local** | 500 | 650 | 350\nU-13 | **Nationality** | 500 | 700 | 400\nU-13 | **Local** | 600 | 800 | 450\nU-14 | **Nationality** | 600 | 800 | 500\nU-14 | **Local** | 700 | 900 | 550\nU-15 | **Nationality** | 700 | 900 | 600\nU-15 | **Local** | 800 | 1000 | 650\nU-17 | **Nationality** | 800 | 1000 | 700\nU-17 | **Local** | 900 | 1100 | 750\nU-18 | **Nationality** | 900 | 1100 | 800\nU-18 | **Local** | 1000 | 1200 | 850",
+            "block_bbox": [
+              21,
+              281,
+              1492,
+              924
+            ],
+            "block_id": 1,
+            "block_order": null
+          },
+          {
+            "block_label": "figure_title",
+            "block_content": "A study of soccer players in the UK age 9-18.",
+            "block_bbox": [
+              137,
+              952,
+              1364,
+              1016
+            ],
+            "block_id": 2,
+            "block_order": null
+          },
+          {
+            "block_label": "footer",
+            "block_content": "Ward, et al (2007) The road to excellence: deliberate practice and the development of expertise. High Ability Studies, 18, 119-153.\n",
+            "block_bbox": [
+              1,
+              1072,
+              1517,
+              1147
+            ],
+            "block_id": 3,
+            "block_order": 2
+          }
+        ],
+        "doc_preprocessor_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_orientation_classify": false,
+            "use_doc_unwarping": false
+          },
+          "angle": -1
+        },
+        "layout_det_res": {
+          "input_path": null,
+          "page_index": null,
+          "boxes": [
+            {
+              "cls_id": 6,
+              "label": "figure_title",
+              "score": 0.8103527426719666,
+              "coordinate": [
+                137.00799560546875,
+                952.6221923828125,
+                1364.505615234375,
+                1016.8399658203125
+              ]
+            },
+            {
+              "cls_id": 16,
+              "label": "chart",
+              "score": 0.6823219060897827,
+              "coordinate": [
+                21.21978759765625,
+                281.2294921875,
+                1492.02197265625,
+                924.9619140625
+              ]
+            },
+            {
+              "cls_id": 14,
+              "label": "footer",
+              "score": 0.5552951097488403,
+              "coordinate": [
+                1.98101806640625,
+                1072.2757568359375,
+                1517.058349609375,
+                1147.2332763671875
+              ]
+            },
+            {
+              "cls_id": 10,
+              "label": "doc_title",
+              "score": 0.5125048160552979,
+              "coordinate": [
+                60.020751953125,
+                56.600860595703125,
+                1454.396728515625,
+                236.46246337890625
+              ]
+            },
+            {
+              "cls_id": 0,
+              "label": "paragraph_title",
+              "score": 0.4356043040752411,
+              "coordinate": [
+                60.29803466796875,
+                156.2164306640625,
+                1452.472900390625,
+                235.09320068359375
+              ]
+            }
+          ]
+        },
+        "overall_ocr_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_preprocessor": false,
+            "use_textline_orientation": true
+          },
+          "dt_polys": [
+            [
+              [
+                481,
+                43
+              ],
+              [
+                1040,
+                56
+              ],
+              [
+                1038,
+                145
+              ],
+              [
+                479,
+                132
+              ]
+            ],
+            [
+              [
+                60,
+                153
+              ],
+              [
+                1464,
+                157
+              ],
+              [
+                1464,
+                240
+              ],
+              [
+                60,
+                236
+              ]
+            ],
+            [
+              [
+                88,
+                288
+              ],
+              [
+                721,
+                288
+              ],
+              [
+                721,
+                353
+              ],
+              [
+                88,
+                353
+              ]
+            ],
+            [
+              [
+                993,
+                285
+              ],
+              [
+                1358,
+                285
+              ],
+              [
+                1358,
+                357
+              ],
+              [
+                993,
+                357
+              ]
+            ],
+            [
+              [
+                864,
+                326
+              ],
+              [
+                888,
+                326
+              ],
+              [
+                888,
+                360
+              ],
+              [
+                864,
+                360
+              ]
+            ],
+            [
+              [
+                124,
+                354
+              ],
+              [
+                142,
+                354
+              ],
+              [
+                142,
+                376
+              ],
+              [
+                124,
+                376
+              ]
+            ],
+            [
+              [
+                57,
+                383
+              ],
+              [
+                121,
+                383
+              ],
+              [
+                121,
+                418
+              ],
+              [
+                57,
+                418
+              ]
+            ],
+            [
+              [
+                803,
+                377
+              ],
+              [
+                864,
+                377
+              ],
+              [
+                864,
+                411
+              ],
+              [
+                803,
+                411
+              ]
+            ],
+            [
+              [
+                202,
+                392
+              ],
+              [
+                283,
+                392
+              ],
+              [
+                283,
+                421
+              ],
+              [
+                202,
+                421
+              ]
+            ],
+            [
+              [
+                951,
+                387
+              ],
+              [
+                1025,
+                387
+              ],
+              [
+                1025,
+                416
+              ],
+              [
+                951,
+                416
+              ]
+            ],
+            [
+              [
+                177,
+                434
+              ],
+              [
+                357,
+                434
+              ],
+              [
+                357,
+                465
+              ],
+              [
+                177,
+                465
+              ]
+            ],
+            [
+              [
+                935,
+                429
+              ],
+              [
+                1093,
+                429
+              ],
+              [
+                1093,
+                460
+              ],
+              [
+                935,
+                460
+              ]
+            ],
+            [
+              [
+                57,
+                466
+              ],
+              [
+                121,
+                466
+              ],
+              [
+                121,
+                501
+              ],
+              [
+                57,
+                501
+              ]
+            ],
+            [
+              [
+                802,
+                459
+              ],
+              [
+                866,
+                459
+              ],
+              [
+                866,
+                497
+              ],
+              [
+                802,
+                497
+              ]
+            ],
+            [
+              [
+                162,
+                479
+              ],
+              [
+                310,
+                479
+              ],
+              [
+                310,
+                511
+              ],
+              [
+                162,
+                511
+              ]
+            ],
+            [
+              [
+                927,
+                474
+              ],
+              [
+                1051,
+                474
+              ],
+              [
+                1051,
+                505
+              ],
+              [
+                927,
+                505
+              ]
+            ],
+            [
+              [
+                807,
+                538
+              ],
+              [
+                868,
+                538
+              ],
+              [
+                868,
+                578
+              ],
+              [
+                807,
+                578
+              ]
+            ],
+            [
+              [
+                57,
+                549
+              ],
+              [
+                120,
+                549
+              ],
+              [
+                120,
+                584
+              ],
+              [
+                57,
+                584
+              ]
+            ],
+            [
+              [
+                57,
+                630
+              ],
+              [
+                121,
+                630
+              ],
+              [
+                121,
+                665
+              ],
+              [
+                57,
+                665
+              ]
+            ],
+            [
+              [
+                805,
+                626
+              ],
+              [
+                865,
+                626
+              ],
+              [
+                865,
+                662
+              ],
+              [
+                805,
+                662
+              ]
+            ],
+            [
+              [
+                68,
+                713
+              ],
+              [
+                122,
+                713
+              ],
+              [
+                122,
+                748
+              ],
+              [
+                68,
+                748
+              ]
+            ],
+            [
+              [
+                815,
+                710
+              ],
+              [
+                866,
+                710
+              ],
+              [
+                866,
+                746
+              ],
+              [
+                815,
+                746
+              ]
+            ],
+            [
+              [
+                840,
+                797
+              ],
+              [
+                865,
+                797
+              ],
+              [
+                865,
+                827
+              ],
+              [
+                840,
+                827
+              ]
+            ],
+            [
+              [
+                144,
+                839
+              ],
+              [
+                769,
+                839
+              ],
+              [
+                769,
+                873
+              ],
+              [
+                144,
+                873
+              ]
+            ],
+            [
+              [
+                887,
+                837
+              ],
+              [
+                1488,
+                837
+              ],
+              [
+                1488,
+                870
+              ],
+              [
+                887,
+                870
+              ]
+            ],
+            [
+              [
+                394,
+                895
+              ],
+              [
+                518,
+                895
+              ],
+              [
+                518,
+                926
+              ],
+              [
+                394,
+                926
+              ]
+            ],
+            [
+              [
+                1129,
+                892
+              ],
+              [
+                1246,
+                892
+              ],
+              [
+                1246,
+                928
+              ],
+              [
+                1129,
+                928
+              ]
+            ],
+            [
+              [
+                136,
+                950
+              ],
+              [
+                1372,
+                952
+              ],
+              [
+                1372,
+                1026
+              ],
+              [
+                136,
+                1024
+              ]
+            ],
+            [
+              [
+                10,
+                1072
+              ],
+              [
+                1514,
+                1073
+              ],
+              [
+                1514,
+                1110
+              ],
+              [
+                10,
+                1109
+              ]
+            ],
+            [
+              [
+                11,
+                1114
+              ],
+              [
+                306,
+                1114
+              ],
+              [
+                306,
+                1148
+              ],
+              [
+                11,
+                1148
+              ]
+            ]
+          ],
+          "text_det_params": {
+            "limit_side_len": 736,
+            "limit_type": "min",
+            "thresh": 0.3,
+            "max_side_limit": 4000,
+            "box_thresh": 0.6,
+            "unclip_ratio": 1.5
+          },
+          "text_type": "general",
+          "textline_orientation_angles": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "text_rec_score_thresh": 0.0,
+          "return_word_box": false,
+          "rec_texts": [
+            "Focus v. variety:",
+            "Accumulated hours playing other sports",
+            "Nationally competitive",
+            "Local players",
+            "b",
+            "a",
+            "2500",
+            "2500",
+            "-Practice",
+            "Practice",
+            "Playful activities",
+            "Playful activities",
+            "2000",
+            "2000",
+            "Match-play",
+            "Match-play",
+            "1500",
+            "1500",
+            "1000",
+            "1000",
+            "500",
+            "500",
+            "0",
+            "U-9 U-10 U-11 U-12 U-13 U-14 U-15 U-17 U-18",
+            "U-9 U-10 U-11 U-12 U-13 U-14 U-15 U-17 U-18",
+            "Age group",
+            "Age group",
+            "A study of soccer players in the UK age 9-18.",
+            "Ward, et al (2007) The road to excellence: deliberate practice and the development of expertise. High Ability",
+            "Studies, 18, 119-153."
+          ],
+          "rec_scores": [
+            0.9999692440032959,
+            0.999345600605011,
+            0.9996000528335571,
+            0.9999676942825317,
+            0.9995254278182983,
+            0.9998311996459961,
+            0.9999979734420776,
+            0.9999980926513672,
+            0.9970589876174927,
+            0.9997579455375671,
+            0.9987369179725647,
+            0.9994065165519714,
+            0.9999973773956299,
+            0.999992847442627,
+            0.9998475909233093,
+            0.9998468160629272,
+            0.9619169235229492,
+            0.9999977350234985,
+            0.9999936819076538,
+            0.9999879598617554,
+            0.999980628490448,
+            0.9999874234199524,
+            0.9989633560180664,
+            0.9837386608123779,
+            0.9942254424095154,
+            0.999217689037323,
+            0.9999573230743408,
+            0.9947227239608765,
+            0.9964874982833862,
+            0.999940037727356
+          ],
+          "rec_polys": [
+            [
+              [
+                481,
+                43
+              ],
+              [
+                1040,
+                56
+              ],
+              [
+                1038,
+                145
+              ],
+              [
+                479,
+                132
+              ]
+            ],
+            [
+              [
+                60,
+                153
+              ],
+              [
+                1464,
+                157
+              ],
+              [
+                1464,
+                240
+              ],
+              [
+                60,
+                236
+              ]
+            ],
+            [
+              [
+                88,
+                288
+              ],
+              [
+                721,
+                288
+              ],
+              [
+                721,
+                353
+              ],
+              [
+                88,
+                353
+              ]
+            ],
+            [
+              [
+                993,
+                285
+              ],
+              [
+                1358,
+                285
+              ],
+              [
+                1358,
+                357
+              ],
+              [
+                993,
+                357
+              ]
+            ],
+            [
+              [
+                864,
+                326
+              ],
+              [
+                888,
+                326
+              ],
+              [
+                888,
+                360
+              ],
+              [
+                864,
+                360
+              ]
+            ],
+            [
+              [
+                124,
+                354
+              ],
+              [
+                142,
+                354
+              ],
+              [
+                142,
+                376
+              ],
+              [
+                124,
+                376
+              ]
+            ],
+            [
+              [
+                57,
+                383
+              ],
+              [
+                121,
+                383
+              ],
+              [
+                121,
+                418
+              ],
+              [
+                57,
+                418
+              ]
+            ],
+            [
+              [
+                803,
+                377
+              ],
+              [
+                864,
+                377
+              ],
+              [
+                864,
+                411
+              ],
+              [
+                803,
+                411
+              ]
+            ],
+            [
+              [
+                202,
+                392
+              ],
+              [
+                283,
+                392
+              ],
+              [
+                283,
+                421
+              ],
+              [
+                202,
+                421
+              ]
+            ],
+            [
+              [
+                951,
+                387
+              ],
+              [
+                1025,
+                387
+              ],
+              [
+                1025,
+                416
+              ],
+              [
+                951,
+                416
+              ]
+            ],
+            [
+              [
+                177,
+                434
+              ],
+              [
+                357,
+                434
+              ],
+              [
+                357,
+                465
+              ],
+              [
+                177,
+                465
+              ]
+            ],
+            [
+              [
+                935,
+                429
+              ],
+              [
+                1093,
+                429
+              ],
+              [
+                1093,
+                460
+              ],
+              [
+                935,
+                460
+              ]
+            ],
+            [
+              [
+                57,
+                466
+              ],
+              [
+                121,
+                466
+              ],
+              [
+                121,
+                501
+              ],
+              [
+                57,
+                501
+              ]
+            ],
+            [
+              [
+                802,
+                459
+              ],
+              [
+                866,
+                459
+              ],
+              [
+                866,
+                497
+              ],
+              [
+                802,
+                497
+              ]
+            ],
+            [
+              [
+                162,
+                479
+              ],
+              [
+                310,
+                479
+              ],
+              [
+                310,
+                511
+              ],
+              [
+                162,
+                511
+              ]
+            ],
+            [
+              [
+                927,
+                474
+              ],
+              [
+                1051,
+                474
+              ],
+              [
+                1051,
+                505
+              ],
+              [
+                927,
+                505
+              ]
+            ],
+            [
+              [
+                807,
+                538
+              ],
+              [
+                868,
+                538
+              ],
+              [
+                868,
+                578
+              ],
+              [
+                807,
+                578
+              ]
+            ],
+            [
+              [
+                57,
+                549
+              ],
+              [
+                120,
+                549
+              ],
+              [
+                120,
+                584
+              ],
+              [
+                57,
+                584
+              ]
+            ],
+            [
+              [
+                57,
+                630
+              ],
+              [
+                121,
+                630
+              ],
+              [
+                121,
+                665
+              ],
+              [
+                57,
+                665
+              ]
+            ],
+            [
+              [
+                805,
+                626
+              ],
+              [
+                865,
+                626
+              ],
+              [
+                865,
+                662
+              ],
+              [
+                805,
+                662
+              ]
+            ],
+            [
+              [
+                68,
+                713
+              ],
+              [
+                122,
+                713
+              ],
+              [
+                122,
+                748
+              ],
+              [
+                68,
+                748
+              ]
+            ],
+            [
+              [
+                815,
+                710
+              ],
+              [
+                866,
+                710
+              ],
+              [
+                866,
+                746
+              ],
+              [
+                815,
+                746
+              ]
+            ],
+            [
+              [
+                840,
+                797
+              ],
+              [
+                865,
+                797
+              ],
+              [
+                865,
+                827
+              ],
+              [
+                840,
+                827
+              ]
+            ],
+            [
+              [
+                144,
+                839
+              ],
+              [
+                769,
+                839
+              ],
+              [
+                769,
+                873
+              ],
+              [
+                144,
+                873
+              ]
+            ],
+            [
+              [
+                887,
+                837
+              ],
+              [
+                1488,
+                837
+              ],
+              [
+                1488,
+                870
+              ],
+              [
+                887,
+                870
+              ]
+            ],
+            [
+              [
+                394,
+                895
+              ],
+              [
+                518,
+                895
+              ],
+              [
+                518,
+                926
+              ],
+              [
+                394,
+                926
+              ]
+            ],
+            [
+              [
+                1129,
+                892
+              ],
+              [
+                1246,
+                892
+              ],
+              [
+                1246,
+                928
+              ],
+              [
+                1129,
+                928
+              ]
+            ],
+            [
+              [
+                136,
+                950
+              ],
+              [
+                1372,
+                952
+              ],
+              [
+                1372,
+                1026
+              ],
+              [
+                136,
+                1024
+              ]
+            ],
+            [
+              [
+                10,
+                1072
+              ],
+              [
+                1514,
+                1073
+              ],
+              [
+                1514,
+                1110
+              ],
+              [
+                10,
+                1109
+              ]
+            ],
+            [
+              [
+                11,
+                1114
+              ],
+              [
+                306,
+                1114
+              ],
+              [
+                306,
+                1148
+              ],
+              [
+                11,
+                1148
+              ]
+            ]
+          ],
+          "rec_boxes": [
+            [
+              479,
+              43,
+              1040,
+              145
+            ],
+            [
+              60,
+              153,
+              1464,
+              240
+            ],
+            [
+              88,
+              288,
+              721,
+              353
+            ],
+            [
+              993,
+              285,
+              1358,
+              357
+            ],
+            [
+              864,
+              326,
+              888,
+              360
+            ],
+            [
+              124,
+              354,
+              142,
+              376
+            ],
+            [
+              57,
+              383,
+              121,
+              418
+            ],
+            [
+              803,
+              377,
+              864,
+              411
+            ],
+            [
+              202,
+              392,
+              283,
+              421
+            ],
+            [
+              951,
+              387,
+              1025,
+              416
+            ],
+            [
+              177,
+              434,
+              357,
+              465
+            ],
+            [
+              935,
+              429,
+              1093,
+              460
+            ],
+            [
+              57,
+              466,
+              121,
+              501
+            ],
+            [
+              802,
+              459,
+              866,
+              497
+            ],
+            [
+              162,
+              479,
+              310,
+              511
+            ],
+            [
+              927,
+              474,
+              1051,
+              505
+            ],
+            [
+              807,
+              538,
+              868,
+              578
+            ],
+            [
+              57,
+              549,
+              120,
+              584
+            ],
+            [
+              57,
+              630,
+              121,
+              665
+            ],
+            [
+              805,
+              626,
+              865,
+              662
+            ],
+            [
+              68,
+              713,
+              122,
+              748
+            ],
+            [
+              815,
+              710,
+              866,
+              746
+            ],
+            [
+              840,
+              797,
+              865,
+              827
+            ],
+            [
+              144,
+              839,
+              769,
+              873
+            ],
+            [
+              887,
+              837,
+              1488,
+              870
+            ],
+            [
+              394,
+              895,
+              518,
+              926
+            ],
+            [
+              1129,
+              892,
+              1246,
+              928
+            ],
+            [
+              136,
+              950,
+              1372,
+              1026
+            ],
+            [
+              10,
+              1072,
+              1514,
+              1110
+            ],
+            [
+              11,
+              1114,
+              306,
+              1148
+            ]
+          ]
+        }
+      }
+    },
+    "blocks": [
+      {
+        "element_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p21:structure:0",
+        "id_origin": "project_generated",
+        "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p21",
+        "source": "pp_structure_v3",
+        "source_list_index": 0,
+        "model_block_id": 0,
+        "model_block_order": 1,
+        "model_group_id": null,
+        "label": "doc_title",
+        "content": "Focus v. variety: Accumulated hours playing other sports ",
+        "bbox_image_pixels": [
+          60.0,
+          56.0,
+          1454.0,
+          236.0
+        ],
+        "polygon_pdf_points": [
+          [
+            30.0,
+            28.0
+          ],
+          [
+            727.0,
+            28.0
+          ],
+          [
+            727.0,
+            118.0
+          ],
+          [
+            30.0,
+            118.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          30.0,
+          28.0,
+          727.0,
+          118.0
+        ]
+      },
+      {
+        "element_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p21:structure:1",
+        "id_origin": "project_generated",
+        "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p21",
+        "source": "pp_structure_v3",
+        "source_list_index": 1,
+        "model_block_id": 1,
+        "model_block_order": null,
+        "model_group_id": null,
+        "label": "chart",
+        "content": "Age group | Nationality | Practice | Playful activities | Match-play\nU-9 | **Nationality** | 150 | 100 | 50\nU-9 | **Local** | 250 | 200 | 100\nU-10 | **Nationality** | 200 | 250 | 150\nU-10 | **Local** | 300 | 350 | 200\nU-11 | **Nationality** | 300 | 400 | 200\nU-11 | **Local** | 400 | 500 | 250\nU-12 | **Nationality** | 400 | 550 | 300\nU-12 | **Local** | 500 | 650 | 350\nU-13 | **Nationality** | 500 | 700 | 400\nU-13 | **Local** | 600 | 800 | 450\nU-14 | **Nationality** | 600 | 800 | 500\nU-14 | **Local** | 700 | 900 | 550\nU-15 | **Nationality** | 700 | 900 | 600\nU-15 | **Local** | 800 | 1000 | 650\nU-17 | **Nationality** | 800 | 1000 | 700\nU-17 | **Local** | 900 | 1100 | 750\nU-18 | **Nationality** | 900 | 1100 | 800\nU-18 | **Local** | 1000 | 1200 | 850",
+        "bbox_image_pixels": [
+          21.0,
+          281.0,
+          1492.0,
+          924.0
+        ],
+        "polygon_pdf_points": [
+          [
+            10.5,
+            140.5
+          ],
+          [
+            746.0,
+            140.5
+          ],
+          [
+            746.0,
+            462.0
+          ],
+          [
+            10.5,
+            462.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          10.5,
+          140.5,
+          746.0,
+          462.0
+        ]
+      },
+      {
+        "element_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p21:structure:2",
+        "id_origin": "project_generated",
+        "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p21",
+        "source": "pp_structure_v3",
+        "source_list_index": 2,
+        "model_block_id": 2,
+        "model_block_order": null,
+        "model_group_id": null,
+        "label": "figure_title",
+        "content": "A study of soccer players in the UK age 9-18.",
+        "bbox_image_pixels": [
+          137.0,
+          952.0,
+          1364.0,
+          1016.0
+        ],
+        "polygon_pdf_points": [
+          [
+            68.5,
+            476.0
+          ],
+          [
+            682.0,
+            476.0
+          ],
+          [
+            682.0,
+            508.0
+          ],
+          [
+            68.5,
+            508.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          68.5,
+          476.0,
+          682.0,
+          508.0
+        ]
+      },
+      {
+        "element_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p21:structure:3",
+        "id_origin": "project_generated",
+        "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p21",
+        "source": "pp_structure_v3",
+        "source_list_index": 3,
+        "model_block_id": 3,
+        "model_block_order": 2,
+        "model_group_id": null,
+        "label": "footer",
+        "content": "Ward, et al (2007) The road to excellence: deliberate practice and the development of expertise. High Ability Studies, 18, 119-153.\n",
+        "bbox_image_pixels": [
+          1.0,
+          1072.0,
+          1517.0,
+          1147.0
+        ],
+        "polygon_pdf_points": [
+          [
+            0.5,
+            536.0
+          ],
+          [
+            758.5,
+            536.0
+          ],
+          [
+            758.5,
+            573.5
+          ],
+          [
+            0.5,
+            573.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          0.5,
+          536.0,
+          758.5,
+          573.5
+        ]
+      }
+    ],
+    "block_count": 4,
+    "character_count": 987,
+    "input_image": {
+      "width": 1536,
+      "height": 1152,
+      "color_order": "BGR",
+      "coordinate_system": "rendered_page_image_pixels"
+    },
+    "result_images": {
+      "status": "ok",
+      "items": [
+        {
+          "reference": "imgs/img_in_chart_box_21_281_1492_924.jpg",
+          "path": "documents/ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2/page_00021/imgs/img_in_chart_box_21_281_1492_924.jpg",
+          "sha256": "08314ac0f6b71a846f0a0992fba3097ab97e3074087a65f4e66078eb9539190b"
+        }
+      ]
+    },
+    "elapsed_seconds": 192.95160170085728,
+    "project_textline_orientation": {
+      "classified_180": 0,
+      "kept_upright": 0,
+      "lines": []
+    },
+    "coordinate_status": "ok"
+  },
+  "review": {
+    "review_page_number": 21,
+    "status": "ok",
+    "drawn_count": 4,
+    "warnings": [],
+    "boundary_rounding": [],
+    "boundary_tolerance_points": 0.5,
+    "json_path": "documents/ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2/page_00021.json",
+    "path": "documents/ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2/review_structure.pdf"
+  },
+  "elapsed_seconds": 194.74902978003956,
+  "experiment": {
+    "run_id": "f7ec070b-d496-4b96-996a-84a707705dc7",
+    "stage_run_id": "cb53e22a-f4c5-4f9b-b29d-599536f42f54"
+  }
+}

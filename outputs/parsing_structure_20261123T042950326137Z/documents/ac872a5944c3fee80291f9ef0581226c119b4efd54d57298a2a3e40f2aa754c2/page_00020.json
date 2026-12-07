@@ -1,0 +1,757 @@
+{
+  "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p20",
+  "id_origin": "project_generated",
+  "document_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2",
+  "document_name": "competitiveoutcomes-091006065143-phpapp01_95",
+  "page_number": 20,
+  "page_numbering": "pdf_viewer_1_based",
+  "page_index": 19,
+  "source_sha256": "964fc4748a7698dd5af398a714f97cf430ff93f8646b75021c43bfb392fae870",
+  "status": "ok",
+  "geometry": {
+    "coordinate_system": "pymupdf_unrotated_page_points",
+    "origin": "top_left_of_unrotated_page",
+    "unit": "point_1/72_inch",
+    "rotation_degrees": 0,
+    "mediabox": [
+      0.0,
+      0.0,
+      768.0,
+      576.0
+    ],
+    "cropbox": [
+      0.0,
+      0.0,
+      768.0,
+      576.0
+    ],
+    "rotated_page_rect": [
+      0.0,
+      0.0,
+      768.0,
+      576.0
+    ]
+  },
+  "native": {
+    "status": "empty",
+    "text": "",
+    "raw": {
+      "width": 768.0,
+      "height": 576.0,
+      "blocks": []
+    },
+    "extraction_flags": 195,
+    "sort": false
+  },
+  "images": {
+    "status": "ok",
+    "options": {
+      "hashes": true,
+      "xrefs": true
+    },
+    "digest_algorithm": "md5",
+    "digest_encoding": "hex",
+    "items": [
+      {
+        "number": 0,
+        "bbox": [
+          0.0,
+          0.0,
+          768.0,
+          576.0
+        ],
+        "transform": [
+          768.0,
+          0.0,
+          -0.0,
+          576.0,
+          0.0,
+          0.0
+        ],
+        "width": 1024,
+        "height": 768,
+        "colorspace": 3,
+        "cs-name": "DeviceRGB",
+        "xres": 96,
+        "yres": 96,
+        "bpc": 8,
+        "size": 129398,
+        "digest": "d0bee593bb4f2ca4259b90e3ee5be1d4",
+        "has-mask": false,
+        "xref": 61
+      }
+    ]
+  },
+  "render": {
+    "status": "ok",
+    "dpi": 144,
+    "dpi_rule": null,
+    "width": 1536,
+    "height": 1152,
+    "coordinate_system": "rendered_page_image_pixels",
+    "origin": "top_left",
+    "unit": "pixel",
+    "render_color_order": "RGB",
+    "input_color_order": "BGR",
+    "annotation_included": true,
+    "pixmap_origin_pixels": [
+      0,
+      0
+    ],
+    "pixel_to_pdf_matrix": [
+      0.5,
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      0.0
+    ]
+  },
+  "page_image": {
+    "path": "documents/ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2/page_00020.png",
+    "sha256": "7bd482515d2cd11d244c316c4fecbd241d13998bd27f5f3b23cdff7ab0d5d21c"
+  },
+  "parsing": {
+    "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p20",
+    "source": "pp_structure_v3",
+    "status": "ok",
+    "raw": {
+      "res": {
+        "input_path": null,
+        "page_index": null,
+        "page_count": null,
+        "width": 1536,
+        "height": 1152,
+        "model_settings": {
+          "use_doc_preprocessor": true,
+          "use_seal_recognition": false,
+          "use_table_recognition": true,
+          "use_formula_recognition": true,
+          "use_chart_recognition": true,
+          "use_region_detection": true,
+          "format_block_content": false,
+          "markdown_ignore_labels": []
+        },
+        "parsing_res_list": [
+          {
+            "block_label": "text",
+            "block_content": "A study of soccer players in the UK age 9-18.",
+            "block_bbox": [
+              381,
+              14,
+              939,
+              281
+            ],
+            "block_id": 0,
+            "block_order": 1
+          },
+          {
+            "block_label": "text",
+            "block_content": "As compared with local-level youth players, did national-level youth players A) Accumulate more hours in other sports B) Accumulate fewer hours in other sports C) Accumulate the same number of hours in other sports \n",
+            "block_bbox": [
+              10,
+              615,
+              1524,
+              1150
+            ],
+            "block_id": 1,
+            "block_order": 2
+          }
+        ],
+        "doc_preprocessor_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_orientation_classify": false,
+            "use_doc_unwarping": false
+          },
+          "angle": -1
+        },
+        "layout_det_res": {
+          "input_path": null,
+          "page_index": null,
+          "boxes": [
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.6650980710983276,
+              "coordinate": [
+                10.81402587890625,
+                615.345947265625,
+                1524.70703125,
+                1150.39404296875
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.47742268443107605,
+              "coordinate": [
+                381.6617736816406,
+                14.72943115234375,
+                939.0318603515625,
+                281.9196472167969
+              ]
+            }
+          ]
+        },
+        "overall_ocr_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_preprocessor": false,
+            "use_textline_orientation": true
+          },
+          "dt_polys": [
+            [
+              [
+                380,
+                17
+              ],
+              [
+                938,
+                17
+              ],
+              [
+                938,
+                95
+              ],
+              [
+                380,
+                95
+              ]
+            ],
+            [
+              [
+                383,
+                112
+              ],
+              [
+                935,
+                108
+              ],
+              [
+                935,
+                187
+              ],
+              [
+                383,
+                191
+              ]
+            ],
+            [
+              [
+                509,
+                205
+              ],
+              [
+                805,
+                200
+              ],
+              [
+                806,
+                278
+              ],
+              [
+                510,
+                283
+              ]
+            ],
+            [
+              [
+                7,
+                619
+              ],
+              [
+                1528,
+                619
+              ],
+              [
+                1528,
+                696
+              ],
+              [
+                7,
+                696
+              ]
+            ],
+            [
+              [
+                6,
+                711
+              ],
+              [
+                908,
+                713
+              ],
+              [
+                908,
+                792
+              ],
+              [
+                6,
+                790
+              ]
+            ],
+            [
+              [
+                6,
+                800
+              ],
+              [
+                1357,
+                802
+              ],
+              [
+                1357,
+                883
+              ],
+              [
+                6,
+                881
+              ]
+            ],
+            [
+              [
+                7,
+                893
+              ],
+              [
+                1369,
+                897
+              ],
+              [
+                1369,
+                978
+              ],
+              [
+                7,
+                974
+              ]
+            ],
+            [
+              [
+                10,
+                987
+              ],
+              [
+                1416,
+                987
+              ],
+              [
+                1416,
+                1065
+              ],
+              [
+                10,
+                1065
+              ]
+            ],
+            [
+              [
+                87,
+                1080
+              ],
+              [
+                489,
+                1082
+              ],
+              [
+                489,
+                1152
+              ],
+              [
+                87,
+                1152
+              ]
+            ]
+          ],
+          "text_det_params": {
+            "limit_side_len": 736,
+            "limit_type": "min",
+            "thresh": 0.3,
+            "max_side_limit": 4000,
+            "box_thresh": 0.6,
+            "unclip_ratio": 1.5
+          },
+          "text_type": "general",
+          "textline_orientation_angles": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "text_rec_score_thresh": 0.0,
+          "return_word_box": false,
+          "rec_texts": [
+            "A study of soccer",
+            "players in the UK",
+            "age 9-18.",
+            "As compared with local-level youth players, did",
+            "national-level youth players",
+            "A) Accumulate more hours in other sports",
+            "B) Accumulate fewer hours in other sports",
+            "C) Accumulate the same number of hours in",
+            "other sports"
+          ],
+          "rec_scores": [
+            0.9855209589004517,
+            0.9999654293060303,
+            0.9805660247802734,
+            0.9999896287918091,
+            0.9999831318855286,
+            0.9956895112991333,
+            0.9999335408210754,
+            0.9988105297088623,
+            0.9992318153381348
+          ],
+          "rec_polys": [
+            [
+              [
+                380,
+                17
+              ],
+              [
+                938,
+                17
+              ],
+              [
+                938,
+                95
+              ],
+              [
+                380,
+                95
+              ]
+            ],
+            [
+              [
+                383,
+                112
+              ],
+              [
+                935,
+                108
+              ],
+              [
+                935,
+                187
+              ],
+              [
+                383,
+                191
+              ]
+            ],
+            [
+              [
+                509,
+                205
+              ],
+              [
+                805,
+                200
+              ],
+              [
+                806,
+                278
+              ],
+              [
+                510,
+                283
+              ]
+            ],
+            [
+              [
+                7,
+                619
+              ],
+              [
+                1528,
+                619
+              ],
+              [
+                1528,
+                696
+              ],
+              [
+                7,
+                696
+              ]
+            ],
+            [
+              [
+                6,
+                711
+              ],
+              [
+                908,
+                713
+              ],
+              [
+                908,
+                792
+              ],
+              [
+                6,
+                790
+              ]
+            ],
+            [
+              [
+                6,
+                800
+              ],
+              [
+                1357,
+                802
+              ],
+              [
+                1357,
+                883
+              ],
+              [
+                6,
+                881
+              ]
+            ],
+            [
+              [
+                7,
+                893
+              ],
+              [
+                1369,
+                897
+              ],
+              [
+                1369,
+                978
+              ],
+              [
+                7,
+                974
+              ]
+            ],
+            [
+              [
+                10,
+                987
+              ],
+              [
+                1416,
+                987
+              ],
+              [
+                1416,
+                1065
+              ],
+              [
+                10,
+                1065
+              ]
+            ],
+            [
+              [
+                87,
+                1080
+              ],
+              [
+                489,
+                1082
+              ],
+              [
+                489,
+                1152
+              ],
+              [
+                87,
+                1152
+              ]
+            ]
+          ],
+          "rec_boxes": [
+            [
+              380,
+              17,
+              938,
+              95
+            ],
+            [
+              383,
+              108,
+              935,
+              191
+            ],
+            [
+              509,
+              200,
+              806,
+              283
+            ],
+            [
+              7,
+              619,
+              1528,
+              696
+            ],
+            [
+              6,
+              711,
+              908,
+              792
+            ],
+            [
+              6,
+              800,
+              1357,
+              883
+            ],
+            [
+              7,
+              893,
+              1369,
+              978
+            ],
+            [
+              10,
+              987,
+              1416,
+              1065
+            ],
+            [
+              87,
+              1080,
+              489,
+              1152
+            ]
+          ]
+        }
+      }
+    },
+    "blocks": [
+      {
+        "element_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p20:structure:0",
+        "id_origin": "project_generated",
+        "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p20",
+        "source": "pp_structure_v3",
+        "source_list_index": 0,
+        "model_block_id": 0,
+        "model_block_order": 1,
+        "model_group_id": null,
+        "label": "text",
+        "content": "A study of soccer players in the UK age 9-18.",
+        "bbox_image_pixels": [
+          381.0,
+          14.0,
+          939.0,
+          281.0
+        ],
+        "polygon_pdf_points": [
+          [
+            190.5,
+            7.0
+          ],
+          [
+            469.5,
+            7.0
+          ],
+          [
+            469.5,
+            140.5
+          ],
+          [
+            190.5,
+            140.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          190.5,
+          7.0,
+          469.5,
+          140.5
+        ]
+      },
+      {
+        "element_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p20:structure:1",
+        "id_origin": "project_generated",
+        "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p20",
+        "source": "pp_structure_v3",
+        "source_list_index": 1,
+        "model_block_id": 1,
+        "model_block_order": 2,
+        "model_group_id": null,
+        "label": "text",
+        "content": "As compared with local-level youth players, did national-level youth players A) Accumulate more hours in other sports B) Accumulate fewer hours in other sports C) Accumulate the same number of hours in other sports \n",
+        "bbox_image_pixels": [
+          10.0,
+          615.0,
+          1524.0,
+          1150.0
+        ],
+        "polygon_pdf_points": [
+          [
+            5.0,
+            307.5
+          ],
+          [
+            762.0,
+            307.5
+          ],
+          [
+            762.0,
+            575.0
+          ],
+          [
+            5.0,
+            575.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          5.0,
+          307.5,
+          762.0,
+          575.0
+        ]
+      }
+    ],
+    "block_count": 2,
+    "character_count": 259,
+    "input_image": {
+      "width": 1536,
+      "height": 1152,
+      "color_order": "BGR",
+      "coordinate_system": "rendered_page_image_pixels"
+    },
+    "result_images": {
+      "status": "ok",
+      "items": []
+    },
+    "elapsed_seconds": 21.020067838020623,
+    "project_textline_orientation": {
+      "classified_180": 0,
+      "kept_upright": 0,
+      "lines": []
+    },
+    "coordinate_status": "ok"
+  },
+  "review": {
+    "review_page_number": 20,
+    "status": "ok",
+    "drawn_count": 2,
+    "warnings": [],
+    "boundary_rounding": [],
+    "boundary_tolerance_points": 0.5,
+    "json_path": "documents/ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2/page_00020.json",
+    "path": "documents/ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2/review_structure.pdf"
+  },
+  "elapsed_seconds": 22.931243483908474,
+  "experiment": {
+    "run_id": "f7ec070b-d496-4b96-996a-84a707705dc7",
+    "stage_run_id": "cb53e22a-f4c5-4f9b-b29d-599536f42f54"
+  }
+}

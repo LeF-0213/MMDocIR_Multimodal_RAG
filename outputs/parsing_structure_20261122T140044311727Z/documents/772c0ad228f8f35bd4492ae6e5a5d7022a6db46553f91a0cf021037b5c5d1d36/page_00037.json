@@ -1,0 +1,5797 @@
+{
+  "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p37",
+  "id_origin": "project_generated",
+  "document_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36",
+  "document_name": "3M_2018_10K",
+  "page_number": 37,
+  "page_numbering": "pdf_viewer_1_based",
+  "page_index": 36,
+  "source_sha256": "faf10c53fc6f1a8aa346ec3db79145e3ae6fbb3753c8064924e174d0a973934d",
+  "status": "ok",
+  "geometry": {
+    "coordinate_system": "pymupdf_unrotated_page_points",
+    "origin": "top_left_of_unrotated_page",
+    "unit": "point_1/72_inch",
+    "rotation_degrees": 0,
+    "mediabox": [
+      0.0,
+      0.0,
+      612.0,
+      792.0
+    ],
+    "cropbox": [
+      0.0,
+      0.0,
+      612.0,
+      792.0
+    ],
+    "rotated_page_rect": [
+      0.0,
+      0.0,
+      612.0,
+      792.0
+    ]
+  },
+  "native": {
+    "status": "ok",
+    "text": "Table of Contents \nYear 2018 results: \n \nSales in Electronics and Energy totaled $5.5 billion, down 0.5 percent in U.S. dollars. Organic local-currency sales increased 3.3 percent, divestitures\nreduced sales by 4.2 percent, and foreign currency translation increased sales by 0.4 percent.\n \nTotal sales within the electronics-related and energy-related businesses increased 3 percent and decreased 10 percent, respectively. Total sales increased 4\npercent in Asia Pacific.\n \nOn an organic local-currency sales basis:\n·\nSales increased 3 percent in 3M’s electronics-related businesses, driven by increases in electronics materials solutions. Sales were flat in display\nmaterials and systems due to softness in consumer electronics.\n·\nSales increased 5 percent in 3M’s energy-related businesses, driven by electrical markets.\n·\nSales increased 4 percent in Asia Pacific, where 3M’s electronics business is concentrated.\n \nDivestitures:\n·\nIn the fourth quarter of 2017, 3M sold the assets of its electrical marking/labeling business.\n·\nIn June 2018, 3M completed the sale of substantially all of its Communication Markets Division and recorded a pre-tax gain of approximately\n$494 million. In December 2018, the Company completed the sale of the remaining telecommunications system integration services portion of\nthe business based in Germany and recorded a pre-tax gain of $15 million. Refer to Note 3 for additional details.\n \nOperating income:\n·\nOperating income margins increased 12.6 percentage points, primarily driven by the Communication Markets Division divestiture gain.\n \nYear 2017 results: \n \nSales in Electronics and Energy totaled $5.5 billion, up 11.7 percent in U.S. dollars. Organic local-currency sales increased 11.6 percent, divestitures\nreduced sales by 0.2 percent, and foreign currency translation increased sales by 0.3 percent.\n \nTotal sales within the electronics-related businesses were up 17 percent while energy-related businesses were up 2 percent.\n \nOn an organic local-currency sales basis:\n·\nSales increased 17 percent in 3M’s electronics-related businesses, with increases in both display materials and systems and electronics materials\nsolutions, as the businesses drove increased penetration on OEM platforms in addition to strengthened end-market demand in consumer\nelectronics.\n·\nSales increased 1 percent in 3M’s energy-related businesses, as sales growth in electrical markets was partially offset by declines in\ntelecommunications.\n \nDivestitures:\n·\nIn the fourth quarter of 2017, 3M sold the assets of its electrical marking/labeling business.\n·\nIn December 2016, 3M sold the assets of its cathode battery technology out-licensing business.\n \nOperating income:\n·\nOperating income margins increased 1.8 percentage points, as benefits from higher organic volume were partially offset by 2017 footprint and\nportfolio actions and year-on-year divestiture impacts. These actions resulted in a year-on-year operating income margin reduction of 2.2\npercentage points.\n \n37\n ",
+    "raw": {
+      "width": 612.0,
+      "height": 792.0,
+      "blocks": [
+        {
+          "type": 0,
+          "number": 0,
+          "flags": 0,
+          "bbox": [
+            56.70000076293945,
+            19.74853515625,
+            114.43440246582031,
+            28.386425018310547
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 353217,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Table of Contents ",
+                  "origin": [
+                    56.70000076293945,
+                    26.69921875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    19.74853515625,
+                    114.43440246582031,
+                    28.386425018310547
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                19.74853515625,
+                114.43440246582031,
+                28.386425018310547
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 1,
+          "flags": 0,
+          "bbox": [
+            56.70000076293945,
+            52.74853515625,
+            536.9688110351562,
+            133.3864288330078
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 22,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "TimesNewRomanPS-BoldItalicMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Year 2018 results: ",
+                  "origin": [
+                    56.70000076293945,
+                    59.69921875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    52.74853515625,
+                    117.08753204345703,
+                    61.38642501831055
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                52.74853515625,
+                117.08753204345703,
+                61.38642501831055
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    68.69921875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    61.74853515625,
+                    58.6343994140625,
+                    70.38642883300781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                61.74853515625,
+                58.6343994140625,
+                70.38642883300781
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Sales in Electronics and Energy totaled $5.5 billion, down 0.5 percent in U.S. dollars. Organic local-currency sales increased 3.3 percent, divestitures",
+                  "origin": [
+                    56.70000076293945,
+                    77.69921875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    70.74853515625,
+                    522.5827026367188,
+                    79.38642883300781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                70.74853515625,
+                522.5827026367188,
+                79.38642883300781
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "reduced sales by 4.2 percent, and foreign currency translation increased sales by 0.4 percent.",
+                  "origin": [
+                    56.70000076293945,
+                    86.69921875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    79.74853515625,
+                    345.25628662109375,
+                    88.38642883300781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                79.74853515625,
+                345.25628662109375,
+                88.38642883300781
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    95.69921875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    88.74853515625,
+                    58.6343994140625,
+                    97.38642883300781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                88.74853515625,
+                58.6343994140625,
+                97.38642883300781
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Total sales within the electronics-related and energy-related businesses increased 3 percent and decreased 10 percent, respectively. Total sales increased 4",
+                  "origin": [
+                    56.70000076293945,
+                    104.69921875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    97.74853515625,
+                    536.9688110351562,
+                    106.38642883300781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                97.74853515625,
+                536.9688110351562,
+                106.38642883300781
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "percent in Asia Pacific.",
+                  "origin": [
+                    56.70000076293945,
+                    113.69921875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    106.74853515625,
+                    129.40628051757812,
+                    115.38642883300781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                106.74853515625,
+                129.40628051757812,
+                115.38642883300781
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    122.69921875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    115.74853515625,
+                    58.6343994140625,
+                    124.38642883300781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                115.74853515625,
+                58.6343994140625,
+                124.38642883300781
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "On an organic local-currency sales basis:",
+                  "origin": [
+                    56.70000076293945,
+                    131.69921875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    124.74853515625,
+                    184.6090545654297,
+                    133.3864288330078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                124.74853515625,
+                184.6090545654297,
+                133.3864288330078
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 2,
+          "flags": 0,
+          "bbox": [
+            56.70000076293945,
+            133.74853515625,
+            535.046875,
+            187.3864288330078
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "·",
+                  "origin": [
+                    71.10000610351562,
+                    140.69921875
+                  ],
+                  "bbox": [
+                    71.10000610351562,
+                    133.74853515625,
+                    73.67400360107422,
+                    142.3864288330078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                71.10000610351562,
+                133.74853515625,
+                73.67400360107422,
+                142.3864288330078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Sales increased 3 percent in 3M’s electronics-related businesses, driven by increases in electronics materials solutions. Sales were flat in display",
+                  "origin": [
+                    84.9000015258789,
+                    140.69921875
+                  ],
+                  "bbox": [
+                    84.9000015258789,
+                    133.74853515625,
+                    535.046875,
+                    142.3864288330078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                84.9000015258789,
+                133.74853515625,
+                535.046875,
+                142.3864288330078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "materials and systems due to softness in consumer electronics.",
+                  "origin": [
+                    84.9000015258789,
+                    149.69921875
+                  ],
+                  "bbox": [
+                    84.9000015258789,
+                    142.74853515625,
+                    279.5000305175781,
+                    151.3864288330078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                84.9000015258789,
+                142.74853515625,
+                279.5000305175781,
+                151.3864288330078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "·",
+                  "origin": [
+                    71.10000610351562,
+                    158.69921875
+                  ],
+                  "bbox": [
+                    71.10000610351562,
+                    151.74853515625,
+                    73.67400360107422,
+                    160.3864288330078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                71.10000610351562,
+                151.74853515625,
+                73.67400360107422,
+                160.3864288330078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Sales increased 5 percent in 3M’s energy-related businesses, driven by electrical markets.",
+                  "origin": [
+                    84.9000015258789,
+                    158.69921875
+                  ],
+                  "bbox": [
+                    84.9000015258789,
+                    151.74853515625,
+                    364.33441162109375,
+                    160.3864288330078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                84.9000015258789,
+                151.74853515625,
+                364.33441162109375,
+                160.3864288330078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "·",
+                  "origin": [
+                    71.10000610351562,
+                    167.69921875
+                  ],
+                  "bbox": [
+                    71.10000610351562,
+                    160.74853515625,
+                    73.67400360107422,
+                    169.3864288330078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                71.10000610351562,
+                160.74853515625,
+                73.67400360107422,
+                169.3864288330078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Sales increased 4 percent in Asia Pacific, where 3M’s electronics business is concentrated.",
+                  "origin": [
+                    84.9000015258789,
+                    167.69921875
+                  ],
+                  "bbox": [
+                    84.9000015258789,
+                    160.74853515625,
+                    367.55938720703125,
+                    169.3864288330078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                84.9000015258789,
+                160.74853515625,
+                367.55938720703125,
+                169.3864288330078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    176.69921875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    169.74853515625,
+                    58.6343994140625,
+                    178.3864288330078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                169.74853515625,
+                58.6343994140625,
+                178.3864288330078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Divestitures:",
+                  "origin": [
+                    56.70000076293945,
+                    185.69921875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    178.74853515625,
+                    96.51217651367188,
+                    187.3864288330078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                178.74853515625,
+                96.51217651367188,
+                187.3864288330078
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 3,
+          "flags": 0,
+          "bbox": [
+            56.70000076293945,
+            187.74853515625,
+            529.870849609375,
+            241.3864288330078
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "·",
+                  "origin": [
+                    71.10000610351562,
+                    194.69921875
+                  ],
+                  "bbox": [
+                    71.10000610351562,
+                    187.74853515625,
+                    73.67400360107422,
+                    196.3864288330078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                71.10000610351562,
+                187.74853515625,
+                73.67400360107422,
+                196.3864288330078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "In the fourth quarter of 2017, 3M sold the assets of its electrical marking/labeling business.",
+                  "origin": [
+                    84.9000015258789,
+                    194.69921875
+                  ],
+                  "bbox": [
+                    84.9000015258789,
+                    187.74853515625,
+                    368.9468994140625,
+                    196.3864288330078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                84.9000015258789,
+                187.74853515625,
+                368.9468994140625,
+                196.3864288330078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "·",
+                  "origin": [
+                    71.10000610351562,
+                    203.69921875
+                  ],
+                  "bbox": [
+                    71.10000610351562,
+                    196.74853515625,
+                    73.67400360107422,
+                    205.3864288330078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                71.10000610351562,
+                196.74853515625,
+                73.67400360107422,
+                205.3864288330078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "In June 2018, 3M completed the sale of substantially all of its Communication Markets Division and recorded a pre-tax gain of approximately",
+                  "origin": [
+                    84.9000015258789,
+                    203.69921875
+                  ],
+                  "bbox": [
+                    84.9000015258789,
+                    196.74853515625,
+                    528.296875,
+                    205.3864288330078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                84.9000015258789,
+                196.74853515625,
+                528.296875,
+                205.3864288330078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "$494 million. In December 2018, the Company completed the sale of the remaining telecommunications system integration services portion of",
+                  "origin": [
+                    84.9000015258789,
+                    212.69921875
+                  ],
+                  "bbox": [
+                    84.9000015258789,
+                    205.74853515625,
+                    529.870849609375,
+                    214.3864288330078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                84.9000015258789,
+                205.74853515625,
+                529.870849609375,
+                214.3864288330078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "the business based in Germany and recorded a pre-tax gain of $15 million. Refer to Note 3 for additional details.",
+                  "origin": [
+                    84.9000015258789,
+                    221.69921875
+                  ],
+                  "bbox": [
+                    84.9000015258789,
+                    214.74853515625,
+                    435.72503662109375,
+                    223.3864288330078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                84.9000015258789,
+                214.74853515625,
+                435.72503662109375,
+                223.3864288330078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    230.69921875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    223.74853515625,
+                    58.6343994140625,
+                    232.3864288330078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                223.74853515625,
+                58.6343994140625,
+                232.3864288330078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Operating income:",
+                  "origin": [
+                    56.70000076293945,
+                    239.69921875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    232.74853515625,
+                    114.9246826171875,
+                    241.3864288330078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                232.74853515625,
+                114.9246826171875,
+                241.3864288330078
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 4,
+          "flags": 0,
+          "bbox": [
+            56.70000076293945,
+            241.74853515625,
+            520.8577270507812,
+            331.38641357421875
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "·",
+                  "origin": [
+                    71.10000610351562,
+                    248.69921875
+                  ],
+                  "bbox": [
+                    71.10000610351562,
+                    241.74853515625,
+                    73.67400360107422,
+                    250.3864288330078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                71.10000610351562,
+                241.74853515625,
+                73.67400360107422,
+                250.3864288330078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Operating income margins increased 12.6 percentage points, primarily driven by the Communication Markets Division divestiture gain.",
+                  "origin": [
+                    84.9000015258789,
+                    248.69921875
+                  ],
+                  "bbox": [
+                    84.9000015258789,
+                    241.74853515625,
+                    508.3906555175781,
+                    250.3864288330078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                84.9000015258789,
+                241.74853515625,
+                508.3906555175781,
+                250.3864288330078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    257.69921875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    250.74853515625,
+                    58.6343994140625,
+                    259.38641357421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                250.74853515625,
+                58.6343994140625,
+                259.38641357421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 22,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "TimesNewRomanPS-BoldItalicMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Year 2017 results: ",
+                  "origin": [
+                    56.70000076293945,
+                    266.69921875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    259.74853515625,
+                    117.08753204345703,
+                    268.38641357421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                259.74853515625,
+                117.08753204345703,
+                268.38641357421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    275.69921875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    268.74853515625,
+                    58.6343994140625,
+                    277.38641357421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                268.74853515625,
+                58.6343994140625,
+                277.38641357421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Sales in Electronics and Energy totaled $5.5 billion, up 11.7 percent in U.S. dollars. Organic local-currency sales increased 11.6 percent, divestitures",
+                  "origin": [
+                    56.70000076293945,
+                    284.69921875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    277.74853515625,
+                    520.8577270507812,
+                    286.38641357421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                277.74853515625,
+                520.8577270507812,
+                286.38641357421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "reduced sales by 0.2 percent, and foreign currency translation increased sales by 0.3 percent.",
+                  "origin": [
+                    56.70000076293945,
+                    293.69921875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    286.74853515625,
+                    345.25628662109375,
+                    295.38641357421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                286.74853515625,
+                345.25628662109375,
+                295.38641357421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    302.69921875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    295.74853515625,
+                    58.6343994140625,
+                    304.38641357421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                295.74853515625,
+                58.6343994140625,
+                304.38641357421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Total sales within the electronics-related businesses were up 17 percent while energy-related businesses were up 2 percent.",
+                  "origin": [
+                    56.70000076293945,
+                    311.69921875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    304.74853515625,
+                    440.0281677246094,
+                    313.38641357421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                304.74853515625,
+                440.0281677246094,
+                313.38641357421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    320.69921875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    313.74853515625,
+                    58.6343994140625,
+                    322.38641357421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                313.74853515625,
+                58.6343994140625,
+                322.38641357421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "On an organic local-currency sales basis:",
+                  "origin": [
+                    56.70000076293945,
+                    329.69921875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    322.74853515625,
+                    184.6090545654297,
+                    331.38641357421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                322.74853515625,
+                184.6090545654297,
+                331.38641357421875
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 5,
+          "flags": 0,
+          "bbox": [
+            56.70000076293945,
+            331.74853515625,
+            534.4701538085938,
+            394.38641357421875
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "·",
+                  "origin": [
+                    71.10000610351562,
+                    338.69921875
+                  ],
+                  "bbox": [
+                    71.10000610351562,
+                    331.74853515625,
+                    73.67400360107422,
+                    340.38641357421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                71.10000610351562,
+                331.74853515625,
+                73.67400360107422,
+                340.38641357421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Sales increased 17 percent in 3M’s electronics-related businesses, with increases in both display materials and systems and electronics materials",
+                  "origin": [
+                    84.9000015258789,
+                    338.69921875
+                  ],
+                  "bbox": [
+                    84.9000015258789,
+                    331.74853515625,
+                    534.4701538085938,
+                    340.38641357421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                84.9000015258789,
+                331.74853515625,
+                534.4701538085938,
+                340.38641357421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "solutions, as the businesses drove increased penetration on OEM platforms in addition to strengthened end-market demand in consumer",
+                  "origin": [
+                    84.9000015258789,
+                    347.69921875
+                  ],
+                  "bbox": [
+                    84.9000015258789,
+                    340.74853515625,
+                    508.3740234375,
+                    349.38641357421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                84.9000015258789,
+                340.74853515625,
+                508.3740234375,
+                349.38641357421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "electronics.",
+                  "origin": [
+                    84.9000015258789,
+                    356.69921875
+                  ],
+                  "bbox": [
+                    84.9000015258789,
+                    349.74853515625,
+                    120.59378051757812,
+                    358.38641357421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                84.9000015258789,
+                349.74853515625,
+                120.59378051757812,
+                358.38641357421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "·",
+                  "origin": [
+                    71.10000610351562,
+                    365.69921875
+                  ],
+                  "bbox": [
+                    71.10000610351562,
+                    358.74853515625,
+                    73.67400360107422,
+                    367.38641357421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                71.10000610351562,
+                358.74853515625,
+                73.67400360107422,
+                367.38641357421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Sales increased 1 percent in 3M’s energy-related businesses, as sales growth in electrical markets was partially offset by declines in",
+                  "origin": [
+                    84.9000015258789,
+                    365.69921875
+                  ],
+                  "bbox": [
+                    84.9000015258789,
+                    358.74853515625,
+                    495.2688293457031,
+                    367.38641357421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                84.9000015258789,
+                358.74853515625,
+                495.2688293457031,
+                367.38641357421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "telecommunications.",
+                  "origin": [
+                    84.9000015258789,
+                    374.69921875
+                  ],
+                  "bbox": [
+                    84.9000015258789,
+                    367.74853515625,
+                    149.61878967285156,
+                    376.38641357421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                84.9000015258789,
+                367.74853515625,
+                149.61878967285156,
+                376.38641357421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    383.69921875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    376.74853515625,
+                    58.6343994140625,
+                    385.38641357421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                376.74853515625,
+                58.6343994140625,
+                385.38641357421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Divestitures:",
+                  "origin": [
+                    56.70000076293945,
+                    392.69921875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    385.74853515625,
+                    96.51217651367188,
+                    394.38641357421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                385.74853515625,
+                96.51217651367188,
+                394.38641357421875
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 6,
+          "flags": 0,
+          "bbox": [
+            56.70000076293945,
+            394.74853515625,
+            381.2843933105469,
+            430.38641357421875
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "·",
+                  "origin": [
+                    71.10000610351562,
+                    401.69921875
+                  ],
+                  "bbox": [
+                    71.10000610351562,
+                    394.74853515625,
+                    73.67400360107422,
+                    403.38641357421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                71.10000610351562,
+                394.74853515625,
+                73.67400360107422,
+                403.38641357421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "In the fourth quarter of 2017, 3M sold the assets of its electrical marking/labeling business.",
+                  "origin": [
+                    84.9000015258789,
+                    401.69921875
+                  ],
+                  "bbox": [
+                    84.9000015258789,
+                    394.74853515625,
+                    368.9468994140625,
+                    403.38641357421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                84.9000015258789,
+                394.74853515625,
+                368.9468994140625,
+                403.38641357421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "·",
+                  "origin": [
+                    71.10000610351562,
+                    410.69921875
+                  ],
+                  "bbox": [
+                    71.10000610351562,
+                    403.74853515625,
+                    73.67400360107422,
+                    412.38641357421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                71.10000610351562,
+                403.74853515625,
+                73.67400360107422,
+                412.38641357421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "In December 2016, 3M sold the assets of its cathode battery technology out-licensing business.",
+                  "origin": [
+                    84.9000015258789,
+                    410.69921875
+                  ],
+                  "bbox": [
+                    84.9000015258789,
+                    403.74853515625,
+                    381.2843933105469,
+                    412.38641357421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                84.9000015258789,
+                403.74853515625,
+                381.2843933105469,
+                412.38641357421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    419.69921875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    412.74853515625,
+                    58.6343994140625,
+                    421.38641357421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                412.74853515625,
+                58.6343994140625,
+                421.38641357421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Operating income:",
+                  "origin": [
+                    56.70000076293945,
+                    428.69921875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    421.74853515625,
+                    114.9246826171875,
+                    430.38641357421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                421.74853515625,
+                114.9246826171875,
+                430.38641357421875
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 7,
+          "flags": 0,
+          "bbox": [
+            71.10000610351562,
+            430.74853515625,
+            528.9344482421875,
+            457.38641357421875
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "·",
+                  "origin": [
+                    71.10000610351562,
+                    437.69921875
+                  ],
+                  "bbox": [
+                    71.10000610351562,
+                    430.74853515625,
+                    73.67400360107422,
+                    439.38641357421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                71.10000610351562,
+                430.74853515625,
+                73.67400360107422,
+                439.38641357421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Operating income margins increased 1.8 percentage points, as benefits from higher organic volume were partially offset by 2017 footprint and",
+                  "origin": [
+                    84.9000015258789,
+                    437.69921875
+                  ],
+                  "bbox": [
+                    84.9000015258789,
+                    430.74853515625,
+                    528.9344482421875,
+                    439.38641357421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                84.9000015258789,
+                430.74853515625,
+                528.9344482421875,
+                439.38641357421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "portfolio actions and year-on-year divestiture impacts. These actions resulted in a year-on-year operating income margin reduction of 2.2",
+                  "origin": [
+                    84.9000015258789,
+                    446.69921875
+                  ],
+                  "bbox": [
+                    84.9000015258789,
+                    439.74853515625,
+                    512.4625854492188,
+                    448.38641357421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                84.9000015258789,
+                439.74853515625,
+                512.4625854492188,
+                448.38641357421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "percentage points.",
+                  "origin": [
+                    84.9000015258789,
+                    455.69921875
+                  ],
+                  "bbox": [
+                    84.9000015258789,
+                    448.74853515625,
+                    141.60316467285156,
+                    457.38641357421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                84.9000015258789,
+                448.74853515625,
+                141.60316467285156,
+                457.38641357421875
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 8,
+          "flags": 0,
+          "bbox": [
+            299.4000244140625,
+            457.74853515625,
+            301.33441162109375,
+            466.38641357421875
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    299.4000244140625,
+                    464.69921875
+                  ],
+                  "bbox": [
+                    299.4000244140625,
+                    457.74853515625,
+                    301.33441162109375,
+                    466.38641357421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                299.4000244140625,
+                457.74853515625,
+                301.33441162109375,
+                466.38641357421875
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 9,
+          "flags": 0,
+          "bbox": [
+            293.70001220703125,
+            485.94970703125,
+            301.46881103515625,
+            494.58758544921875
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "37",
+                  "origin": [
+                    293.70001220703125,
+                    492.900390625
+                  ],
+                  "bbox": [
+                    293.70001220703125,
+                    485.94970703125,
+                    301.46881103515625,
+                    494.58758544921875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                293.70001220703125,
+                485.94970703125,
+                301.46881103515625,
+                494.58758544921875
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 10,
+          "flags": 0,
+          "bbox": [
+            56.70000076293945,
+            510.74609375,
+            59.08080291748047,
+            521.3773193359375
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 9.600000381469727,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    519.30078125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    510.74609375,
+                    59.08080291748047,
+                    521.3773193359375
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                510.74609375,
+                59.08080291748047,
+                521.3773193359375
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "extraction_flags": 195,
+    "sort": false
+  },
+  "images": {
+    "status": "ok",
+    "options": {
+      "hashes": true,
+      "xrefs": true
+    },
+    "digest_algorithm": "md5",
+    "digest_encoding": "hex",
+    "items": []
+  },
+  "render": {
+    "status": "ok",
+    "dpi": 144,
+    "dpi_rule": null,
+    "width": 1224,
+    "height": 1584,
+    "coordinate_system": "rendered_page_image_pixels",
+    "origin": "top_left",
+    "unit": "pixel",
+    "render_color_order": "RGB",
+    "input_color_order": "BGR",
+    "annotation_included": true,
+    "pixmap_origin_pixels": [
+      0,
+      0
+    ],
+    "pixel_to_pdf_matrix": [
+      0.5,
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      0.0
+    ]
+  },
+  "page_image": {
+    "path": "documents/772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36/page_00037.png",
+    "sha256": "fb54154b3bb6df051f4443960d8a179c8141b59cc3f06bd04354dda3829d1e33"
+  },
+  "parsing": {
+    "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p37",
+    "source": "pp_structure_v3",
+    "status": "ok",
+    "raw": {
+      "res": {
+        "input_path": null,
+        "page_index": null,
+        "page_count": null,
+        "width": 1224,
+        "height": 1584,
+        "model_settings": {
+          "use_doc_preprocessor": true,
+          "use_seal_recognition": false,
+          "use_table_recognition": true,
+          "use_formula_recognition": true,
+          "use_chart_recognition": true,
+          "use_region_detection": true,
+          "format_block_content": false,
+          "markdown_ignore_labels": []
+        },
+        "parsing_res_list": [
+          {
+            "block_label": "header",
+            "block_content": "Table of Contents ",
+            "block_bbox": [
+              110,
+              39,
+              223,
+              53
+            ],
+            "block_id": 0,
+            "block_order": 1
+          },
+          {
+            "block_label": "paragraph_title",
+            "block_content": "Year 2018 results:",
+            "block_bbox": [
+              111,
+              105,
+              229,
+              118
+            ],
+            "block_id": 1,
+            "block_order": 2
+          },
+          {
+            "block_label": "text",
+            "block_content": "Sales in Electronics and Energy totaled $5.5 billion, down 0.5 percent in U.S. dollars. Organic local-currency sales increased 3.3 percent, divestitures reduced sales by 4.2 percent, and foreign currency translation increased sales by 0.4 percent.\n",
+            "block_bbox": [
+              107,
+              140,
+              1044,
+              174
+            ],
+            "block_id": 2,
+            "block_order": 3
+          },
+          {
+            "block_label": "text",
+            "block_content": "Total sales within the electronics-related and energy-related businesses increased 3 percent and decreased 10 percent, respectively. Total sales increased 4percent in Asia Pacific.\n",
+            "block_bbox": [
+              107,
+              195,
+              1072,
+              228
+            ],
+            "block_id": 3,
+            "block_order": 4
+          },
+          {
+            "block_label": "paragraph_title",
+            "block_content": "On an organic local-currency sales basis:",
+            "block_bbox": [
+              109,
+              249,
+              370,
+              263
+            ],
+            "block_id": 4,
+            "block_order": 5
+          },
+          {
+            "block_label": "text",
+            "block_content": "Sales increased 3 percent in 3M's electronics-related businesses, driven by increases in electronics materials solutions. Sales were flat in display materials and systems due to softness in consumer electronics.\n",
+            "block_bbox": [
+              136,
+              267,
+              1069,
+              299
+            ],
+            "block_id": 5,
+            "block_order": 6
+          },
+          {
+            "block_label": "text",
+            "block_content": "Sales increased 5 percent in 3M's energy-related businesses, driven by electrical markets.",
+            "block_bbox": [
+              139,
+              303,
+              729,
+              317
+            ],
+            "block_id": 6,
+            "block_order": 7
+          },
+          {
+            "block_label": "text",
+            "block_content": "Sales increased 4 percent in Asia Pacific, where 3M's electronics business is concentrated.",
+            "block_bbox": [
+              139,
+              321,
+              734,
+              335
+            ],
+            "block_id": 7,
+            "block_order": 8
+          },
+          {
+            "block_label": "paragraph_title",
+            "block_content": "Divestitures:",
+            "block_bbox": [
+              110,
+              357,
+              193,
+              370
+            ],
+            "block_id": 8,
+            "block_order": 9
+          },
+          {
+            "block_label": "text",
+            "block_content": "In the fourth quarter of 2017, 3M sold the assets of its electrical marking/labeling business.",
+            "block_bbox": [
+              139,
+              374,
+              738,
+              390
+            ],
+            "block_id": 9,
+            "block_order": 10
+          },
+          {
+            "block_label": "text",
+            "block_content": "In June 2018, 3M completed the sale of substantially all of its Communication Markets Division and recorded a pre-tax gain of approximately $494 million. In December 2018, the Company completed the sale of the remaining telecommunications system integration services portion of the business based in Germany and recorded a pre-tax gain of $15 million. Refer to Note 3 for additional details.",
+            "block_bbox": [
+              140,
+              393,
+              1060,
+              444
+            ],
+            "block_id": 10,
+            "block_order": 11
+          },
+          {
+            "block_label": "paragraph_title",
+            "block_content": "Operating income:",
+            "block_bbox": [
+              109,
+              465,
+              230,
+              479
+            ],
+            "block_id": 11,
+            "block_order": 12
+          },
+          {
+            "block_label": "text",
+            "block_content": "Operating income margins increased 12.6 percentage points, primarily driven by the Communication Markets Division divestiture gain.",
+            "block_bbox": [
+              137,
+              483,
+              1015,
+              499
+            ],
+            "block_id": 12,
+            "block_order": 13
+          },
+          {
+            "block_label": "paragraph_title",
+            "block_content": "Year 2017 results:",
+            "block_bbox": [
+              111,
+              519,
+              229,
+              532
+            ],
+            "block_id": 13,
+            "block_order": 14
+          },
+          {
+            "block_label": "text",
+            "block_content": "Sales in Electronics and Energy totaled $5.5 billion, up 11.7 percent in U.S. dollars. Organic local-currency sales increased 11.6 percent, divestitures reduced sales by 0.2 percent, and foreign currency translation increased sales by 0.3 percent.\n",
+            "block_bbox": [
+              108,
+              555,
+              1040,
+              588
+            ],
+            "block_id": 14,
+            "block_order": 15
+          },
+          {
+            "block_label": "text",
+            "block_content": "Total sales within the electronics-related businesses were up 17 percent while energy-related businesses were up 2 percent.",
+            "block_bbox": [
+              108,
+              608,
+              879,
+              624
+            ],
+            "block_id": 15,
+            "block_order": 16
+          },
+          {
+            "block_label": "paragraph_title",
+            "block_content": "On an organic local-currency sales basis:",
+            "block_bbox": [
+              109,
+              645,
+              371,
+              659
+            ],
+            "block_id": 16,
+            "block_order": 17
+          },
+          {
+            "block_label": "text",
+            "block_content": "Sales increased 17 percent in 3M's electronics-related businesses, with increases in both display materials and systems and electronics materials solutions, as the businesses drove increased penetration on OEM platforms in addition to strengthened end-market demand in consumer electronics.\n",
+            "block_bbox": [
+              137,
+              662,
+              1067,
+              712
+            ],
+            "block_id": 17,
+            "block_order": 18
+          },
+          {
+            "block_label": "text",
+            "block_content": "Sales increased 1 percent in 3M's energy-related businesses, as sales growth in electrical markets was partially offset by declines in telecommunications.\n",
+            "block_bbox": [
+              138,
+              717,
+              989,
+              749
+            ],
+            "block_id": 18,
+            "block_order": 19
+          },
+          {
+            "block_label": "paragraph_title",
+            "block_content": "Divestitures:",
+            "block_bbox": [
+              110,
+              771,
+              193,
+              784
+            ],
+            "block_id": 19,
+            "block_order": 20
+          },
+          {
+            "block_label": "text",
+            "block_content": "In the fourth quarter of 2017, 3M sold the assets of its electrical marking/labeling business.",
+            "block_bbox": [
+              139,
+              789,
+              738,
+              803
+            ],
+            "block_id": 20,
+            "block_order": 21
+          },
+          {
+            "block_label": "text",
+            "block_content": "In December 2016, 3M sold the assets of its cathode battery technology out-licensing business.",
+            "block_bbox": [
+              139,
+              807,
+              761,
+              822
+            ],
+            "block_id": 21,
+            "block_order": 22
+          },
+          {
+            "block_label": "paragraph_title",
+            "block_content": "Operating income:",
+            "block_bbox": [
+              109,
+              843,
+              230,
+              857
+            ],
+            "block_id": 22,
+            "block_order": 23
+          },
+          {
+            "block_label": "text",
+            "block_content": "Operating income margins increased 1.8 percentage points, as benefits from higher organic volume were partially offset by 2017 footprint and portfolio actions and year-on-year divestiture impacts. These actions resulted in a year-on-year operating income margin reduction of 2.2percentage points.\n",
+            "block_bbox": [
+              138,
+              860,
+              1056,
+              913
+            ],
+            "block_id": 23,
+            "block_order": 24
+          },
+          {
+            "block_label": "number",
+            "block_content": "37",
+            "block_bbox": [
+              585,
+              973,
+              601,
+              984
+            ],
+            "block_id": 24,
+            "block_order": 25
+          }
+        ],
+        "doc_preprocessor_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_orientation_classify": false,
+            "use_doc_unwarping": false
+          },
+          "angle": -1
+        },
+        "layout_det_res": {
+          "input_path": null,
+          "page_index": null,
+          "boxes": [
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9701753854751587,
+              "coordinate": [
+                108.20944213867188,
+                555.1097412109375,
+                1040.921875,
+                588.6422119140625
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.969423770904541,
+              "coordinate": [
+                137.4320068359375,
+                662.9454956054688,
+                1067.2711181640625,
+                712.3084106445312
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9690031409263611,
+              "coordinate": [
+                107.7169189453125,
+                195.15667724609375,
+                1072.6571044921875,
+                228.20849609375
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9685910940170288,
+              "coordinate": [
+                107.89578247070312,
+                140.89505004882812,
+                1044.15087890625,
+                174.8529052734375
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9683127999305725,
+              "coordinate": [
+                140.03244018554688,
+                393.02862548828125,
+                1060.1982421875,
+                444.2158203125
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9676896929740906,
+              "coordinate": [
+                138.93258666992188,
+                860.7860107421875,
+                1056.9791259765625,
+                913.0162353515625
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9547291994094849,
+              "coordinate": [
+                138.4769287109375,
+                717.4014892578125,
+                989.789794921875,
+                749.0426025390625
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9509482383728027,
+              "coordinate": [
+                136.3548583984375,
+                267.04156494140625,
+                1069.10107421875,
+                299.33721923828125
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.939176619052887,
+              "coordinate": [
+                108.61410522460938,
+                608.797119140625,
+                879.821533203125,
+                624.58447265625
+              ]
+            },
+            {
+              "cls_id": 0,
+              "label": "paragraph_title",
+              "score": 0.9373396635055542,
+              "coordinate": [
+                111.29840087890625,
+                519.3848876953125,
+                229.30307006835938,
+                532.5240478515625
+              ]
+            },
+            {
+              "cls_id": 0,
+              "label": "paragraph_title",
+              "score": 0.9301822781562805,
+              "coordinate": [
+                111.08364868164062,
+                105.48338317871094,
+                229.06033325195312,
+                118.37977600097656
+              ]
+            },
+            {
+              "cls_id": 0,
+              "label": "paragraph_title",
+              "score": 0.9224997758865356,
+              "coordinate": [
+                109.9834213256836,
+                843.5306396484375,
+                230.12789916992188,
+                857.9544677734375
+              ]
+            },
+            {
+              "cls_id": 0,
+              "label": "paragraph_title",
+              "score": 0.9201951026916504,
+              "coordinate": [
+                109.65875244140625,
+                465.66790771484375,
+                230.0821533203125,
+                479.71185302734375
+              ]
+            },
+            {
+              "cls_id": 0,
+              "label": "paragraph_title",
+              "score": 0.9177584052085876,
+              "coordinate": [
+                110.1892318725586,
+                771.872314453125,
+                193.52066040039062,
+                784.972900390625
+              ]
+            },
+            {
+              "cls_id": 12,
+              "label": "header",
+              "score": 0.9147632122039795,
+              "coordinate": [
+                110.66004180908203,
+                39.524322509765625,
+                223.0640869140625,
+                53.023521423339844
+              ]
+            },
+            {
+              "cls_id": 0,
+              "label": "paragraph_title",
+              "score": 0.91269451379776,
+              "coordinate": [
+                110.12167358398438,
+                357.85150146484375,
+                193.28924560546875,
+                370.73785400390625
+              ]
+            },
+            {
+              "cls_id": 0,
+              "label": "paragraph_title",
+              "score": 0.9114741086959839,
+              "coordinate": [
+                109.3531494140625,
+                645.5505981445312,
+                371.04925537109375,
+                659.4351196289062
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9085368514060974,
+              "coordinate": [
+                139.04397583007812,
+                374.9598388671875,
+                738.446044921875,
+                390.02099609375
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9072973132133484,
+              "coordinate": [
+                137.8936767578125,
+                483.02923583984375,
+                1015.8135986328125,
+                499.0482177734375
+              ]
+            },
+            {
+              "cls_id": 0,
+              "label": "paragraph_title",
+              "score": 0.8929319381713867,
+              "coordinate": [
+                109.1964111328125,
+                249.40963745117188,
+                370.87225341796875,
+                263.3852233886719
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.8791231513023376,
+              "coordinate": [
+                139.21847534179688,
+                321.3475341796875,
+                734.5274658203125,
+                335.57763671875
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.8734471201896667,
+              "coordinate": [
+                139.62417602539062,
+                303.44207763671875,
+                729.5633544921875,
+                317.88214111328125
+              ]
+            },
+            {
+              "cls_id": 3,
+              "label": "number",
+              "score": 0.8707910776138306,
+              "coordinate": [
+                585.11328125,
+                973.4691162109375,
+                601.64208984375,
+                984.6693115234375
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.8380873203277588,
+              "coordinate": [
+                139.27651977539062,
+                789.1116943359375,
+                738.02490234375,
+                803.9613037109375
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.8114692568778992,
+              "coordinate": [
+                139.42291259765625,
+                807.4481811523438,
+                761.322265625,
+                822.4304809570312
+              ]
+            }
+          ]
+        },
+        "overall_ocr_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_preprocessor": false,
+            "use_textline_orientation": true
+          },
+          "dt_polys": [
+            [
+              [
+                111,
+                40
+              ],
+              [
+                226,
+                40
+              ],
+              [
+                226,
+                56
+              ],
+              [
+                111,
+                56
+              ]
+            ],
+            [
+              [
+                113,
+                105
+              ],
+              [
+                231,
+                105
+              ],
+              [
+                231,
+                122
+              ],
+              [
+                113,
+                122
+              ]
+            ],
+            [
+              [
+                113,
+                143
+              ],
+              [
+                1045,
+                143
+              ],
+              [
+                1045,
+                156
+              ],
+              [
+                113,
+                156
+              ]
+            ],
+            [
+              [
+                113,
+                161
+              ],
+              [
+                690,
+                161
+              ],
+              [
+                690,
+                175
+              ],
+              [
+                113,
+                175
+              ]
+            ],
+            [
+              [
+                113,
+                197
+              ],
+              [
+                1073,
+                197
+              ],
+              [
+                1073,
+                211
+              ],
+              [
+                113,
+                211
+              ]
+            ],
+            [
+              [
+                110,
+                214
+              ],
+              [
+                259,
+                213
+              ],
+              [
+                259,
+                230
+              ],
+              [
+                110,
+                231
+              ]
+            ],
+            [
+              [
+                112,
+                249
+              ],
+              [
+                370,
+                249
+              ],
+              [
+                370,
+                266
+              ],
+              [
+                112,
+                266
+              ]
+            ],
+            [
+              [
+                169,
+                268
+              ],
+              [
+                1067,
+                268
+              ],
+              [
+                1067,
+                282
+              ],
+              [
+                169,
+                282
+              ]
+            ],
+            [
+              [
+                169,
+                287
+              ],
+              [
+                558,
+                287
+              ],
+              [
+                558,
+                301
+              ],
+              [
+                169,
+                301
+              ]
+            ],
+            [
+              [
+                169,
+                305
+              ],
+              [
+                728,
+                305
+              ],
+              [
+                728,
+                319
+              ],
+              [
+                169,
+                319
+              ]
+            ],
+            [
+              [
+                169,
+                323
+              ],
+              [
+                734,
+                323
+              ],
+              [
+                734,
+                337
+              ],
+              [
+                169,
+                337
+              ]
+            ],
+            [
+              [
+                111,
+                357
+              ],
+              [
+                194,
+                357
+              ],
+              [
+                194,
+                374
+              ],
+              [
+                111,
+                374
+              ]
+            ],
+            [
+              [
+                166,
+                374
+              ],
+              [
+                738,
+                375
+              ],
+              [
+                738,
+                392
+              ],
+              [
+                166,
+                391
+              ]
+            ],
+            [
+              [
+                169,
+                395
+              ],
+              [
+                1056,
+                395
+              ],
+              [
+                1056,
+                409
+              ],
+              [
+                169,
+                409
+              ]
+            ],
+            [
+              [
+                169,
+                413
+              ],
+              [
+                1061,
+                413
+              ],
+              [
+                1061,
+                427
+              ],
+              [
+                169,
+                427
+              ]
+            ],
+            [
+              [
+                169,
+                431
+              ],
+              [
+                870,
+                431
+              ],
+              [
+                870,
+                445
+              ],
+              [
+                169,
+                445
+              ]
+            ],
+            [
+              [
+                114,
+                467
+              ],
+              [
+                230,
+                467
+              ],
+              [
+                230,
+                481
+              ],
+              [
+                114,
+                481
+              ]
+            ],
+            [
+              [
+                169,
+                485
+              ],
+              [
+                1015,
+                485
+              ],
+              [
+                1015,
+                499
+              ],
+              [
+                169,
+                499
+              ]
+            ],
+            [
+              [
+                113,
+                519
+              ],
+              [
+                231,
+                519
+              ],
+              [
+                231,
+                536
+              ],
+              [
+                113,
+                536
+              ]
+            ],
+            [
+              [
+                111,
+                554
+              ],
+              [
+                1042,
+                555
+              ],
+              [
+                1042,
+                572
+              ],
+              [
+                111,
+                571
+              ]
+            ],
+            [
+              [
+                113,
+                575
+              ],
+              [
+                690,
+                575
+              ],
+              [
+                690,
+                589
+              ],
+              [
+                113,
+                589
+              ]
+            ],
+            [
+              [
+                111,
+                609
+              ],
+              [
+                880,
+                610
+              ],
+              [
+                880,
+                627
+              ],
+              [
+                111,
+                626
+              ]
+            ],
+            [
+              [
+                114,
+                645
+              ],
+              [
+                368,
+                645
+              ],
+              [
+                368,
+                659
+              ],
+              [
+                114,
+                659
+              ]
+            ],
+            [
+              [
+                169,
+                664
+              ],
+              [
+                1067,
+                664
+              ],
+              [
+                1067,
+                678
+              ],
+              [
+                169,
+                678
+              ]
+            ],
+            [
+              [
+                168,
+                683
+              ],
+              [
+                1017,
+                683
+              ],
+              [
+                1017,
+                697
+              ],
+              [
+                168,
+                697
+              ]
+            ],
+            [
+              [
+                168,
+                701
+              ],
+              [
+                241,
+                701
+              ],
+              [
+                241,
+                715
+              ],
+              [
+                168,
+                715
+              ]
+            ],
+            [
+              [
+                168,
+                719
+              ],
+              [
+                990,
+                719
+              ],
+              [
+                990,
+                733
+              ],
+              [
+                168,
+                733
+              ]
+            ],
+            [
+              [
+                169,
+                737
+              ],
+              [
+                298,
+                737
+              ],
+              [
+                298,
+                750
+              ],
+              [
+                169,
+                750
+              ]
+            ],
+            [
+              [
+                112,
+                771
+              ],
+              [
+                193,
+                771
+              ],
+              [
+                193,
+                788
+              ],
+              [
+                112,
+                788
+              ]
+            ],
+            [
+              [
+                169,
+                791
+              ],
+              [
+                737,
+                791
+              ],
+              [
+                737,
+                805
+              ],
+              [
+                169,
+                805
+              ]
+            ],
+            [
+              [
+                168,
+                809
+              ],
+              [
+                761,
+                809
+              ],
+              [
+                761,
+                823
+              ],
+              [
+                168,
+                823
+              ]
+            ],
+            [
+              [
+                113,
+                843
+              ],
+              [
+                231,
+                843
+              ],
+              [
+                231,
+                860
+              ],
+              [
+                113,
+                860
+              ]
+            ],
+            [
+              [
+                168,
+                863
+              ],
+              [
+                1057,
+                863
+              ],
+              [
+                1057,
+                877
+              ],
+              [
+                168,
+                877
+              ]
+            ],
+            [
+              [
+                169,
+                881
+              ],
+              [
+                1025,
+                881
+              ],
+              [
+                1025,
+                895
+              ],
+              [
+                169,
+                895
+              ]
+            ],
+            [
+              [
+                168,
+                900
+              ],
+              [
+                282,
+                900
+              ],
+              [
+                282,
+                914
+              ],
+              [
+                168,
+                914
+              ]
+            ],
+            [
+              [
+                584,
+                971
+              ],
+              [
+                605,
+                971
+              ],
+              [
+                605,
+                989
+              ],
+              [
+                584,
+                989
+              ]
+            ]
+          ],
+          "text_det_params": {
+            "limit_side_len": 736,
+            "limit_type": "min",
+            "thresh": 0.3,
+            "max_side_limit": 4000,
+            "box_thresh": 0.6,
+            "unclip_ratio": 1.5
+          },
+          "text_type": "general",
+          "textline_orientation_angles": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "text_rec_score_thresh": 0.0,
+          "return_word_box": false,
+          "rec_texts": [
+            "Table of Contents",
+            "Year 2018 results:",
+            "Sales in Electronics and Energy totaled $5.5 billion, down 0.5 percent in U.S. dollars. Organic local-currency sales increased 3.3 percent, divestitures",
+            "reduced sales by 4.2 percent, and foreign currency translation increased sales by 0.4 percent.",
+            "Total sales within the electronics-related and energy-related businesses increased 3 percent and decreased 10 percent, respectively. Total sales increased 4",
+            "percent in Asia Pacific.",
+            "On an organic local-currency sales basis:",
+            "Sales increased 3 percent in 3M's electronics-related businesses, driven by increases in electronics materials solutions. Sales were flat in display",
+            "materials and systems due to softness in consumer electronics.",
+            "Sales increased 5 percent in 3M's energy-related businesses, driven by electrical markets.",
+            "Sales increased 4 percent in Asia Pacific, where 3M's electronics business is concentrated.",
+            "Divestitures:",
+            "In the fourth quarter of 2017, 3M sold the assets of its electrical marking/labeling business.",
+            "In June 2018, 3M completed the sale of substantially all of its Communication Markets Division and recorded a pre-tax gain of approximately",
+            "$494 million. In December 2018, the Company completed the sale of the remaining telecommunications system integration services portion of",
+            "the business based in Germany and recorded a pre-tax gain of $15 million. Refer to Note 3 for additional details.",
+            "Operating income:",
+            "Operating income margins increased 12.6 percentage points, primarily driven by the Communication Markets Division divestiture gain.",
+            "Year 2017 results:",
+            "Sales in Electronics and Energy totaled $5.5 billion, up 11.7 percent in U.S. dollars. Organic local-currency sales increased 11.6 percent, divestitures",
+            "reduced sales by 0.2 percent, and foreign currency translation increased sales by 0.3 percent.",
+            "Total sales within the electronics-related businesses were up 17 percent while energy-related businesses were up 2 percent.",
+            "On an organic local-currency sales basis:",
+            "Sales increased 17 percent in 3M's electronics-related businesses, with increases in both display materials and systems and electronics materials",
+            "solutions, as the businesses drove increased penetration on OEM platforms in addition to strengthened end-market demand in consumer",
+            "electronics.",
+            "Sales increased 1 percent in 3M's energy-related businesses, as sales growth in electrical markets was partially offset by declines in",
+            "telecommunications.",
+            "Divestitures:",
+            "In the fourth quarter of 2017, 3M sold the assets of its electrical marking/labeling business.",
+            "In December 2016, 3M sold the assets of its cathode battery technology out-licensing business.",
+            "Operating income:",
+            "Operating income margins increased 1.8 percentage points, as benefits from higher organic volume were partially offset by 2017 footprint and",
+            "portfolio actions and year-on-year divestiture impacts. These actions resulted in a year-on-year operating income margin reduction of 2.2",
+            "percentage points.",
+            "37"
+          ],
+          "rec_scores": [
+            0.9999920129776001,
+            0.998630940914154,
+            0.9985458254814148,
+            0.9999297857284546,
+            0.9959973096847534,
+            0.9999504089355469,
+            0.9999794363975525,
+            0.9989781975746155,
+            0.9967554807662964,
+            0.9998325705528259,
+            0.999957263469696,
+            0.9999844431877136,
+            0.9999889731407166,
+            0.9925925731658936,
+            0.9997930526733398,
+            0.9998307824134827,
+            0.9998172521591187,
+            0.9944669008255005,
+            0.9990634918212891,
+            0.9999100565910339,
+            0.9996222853660583,
+            0.9995671510696411,
+            0.9952747821807861,
+            0.9977965354919434,
+            0.9999755620956421,
+            0.9999420046806335,
+            0.9935142397880554,
+            0.9996483325958252,
+            0.9999889135360718,
+            0.9953036308288574,
+            0.9999602437019348,
+            0.9999894499778748,
+            0.9885322451591492,
+            0.9986940026283264,
+            0.9993723630905151,
+            0.9999974370002747
+          ],
+          "rec_polys": [
+            [
+              [
+                111,
+                40
+              ],
+              [
+                226,
+                40
+              ],
+              [
+                226,
+                56
+              ],
+              [
+                111,
+                56
+              ]
+            ],
+            [
+              [
+                113,
+                105
+              ],
+              [
+                231,
+                105
+              ],
+              [
+                231,
+                122
+              ],
+              [
+                113,
+                122
+              ]
+            ],
+            [
+              [
+                113,
+                143
+              ],
+              [
+                1045,
+                143
+              ],
+              [
+                1045,
+                156
+              ],
+              [
+                113,
+                156
+              ]
+            ],
+            [
+              [
+                113,
+                161
+              ],
+              [
+                690,
+                161
+              ],
+              [
+                690,
+                175
+              ],
+              [
+                113,
+                175
+              ]
+            ],
+            [
+              [
+                113,
+                197
+              ],
+              [
+                1073,
+                197
+              ],
+              [
+                1073,
+                211
+              ],
+              [
+                113,
+                211
+              ]
+            ],
+            [
+              [
+                110,
+                214
+              ],
+              [
+                259,
+                213
+              ],
+              [
+                259,
+                230
+              ],
+              [
+                110,
+                231
+              ]
+            ],
+            [
+              [
+                112,
+                249
+              ],
+              [
+                370,
+                249
+              ],
+              [
+                370,
+                266
+              ],
+              [
+                112,
+                266
+              ]
+            ],
+            [
+              [
+                169,
+                268
+              ],
+              [
+                1067,
+                268
+              ],
+              [
+                1067,
+                282
+              ],
+              [
+                169,
+                282
+              ]
+            ],
+            [
+              [
+                169,
+                287
+              ],
+              [
+                558,
+                287
+              ],
+              [
+                558,
+                301
+              ],
+              [
+                169,
+                301
+              ]
+            ],
+            [
+              [
+                169,
+                305
+              ],
+              [
+                728,
+                305
+              ],
+              [
+                728,
+                319
+              ],
+              [
+                169,
+                319
+              ]
+            ],
+            [
+              [
+                169,
+                323
+              ],
+              [
+                734,
+                323
+              ],
+              [
+                734,
+                337
+              ],
+              [
+                169,
+                337
+              ]
+            ],
+            [
+              [
+                111,
+                357
+              ],
+              [
+                194,
+                357
+              ],
+              [
+                194,
+                374
+              ],
+              [
+                111,
+                374
+              ]
+            ],
+            [
+              [
+                166,
+                374
+              ],
+              [
+                738,
+                375
+              ],
+              [
+                738,
+                392
+              ],
+              [
+                166,
+                391
+              ]
+            ],
+            [
+              [
+                169,
+                395
+              ],
+              [
+                1056,
+                395
+              ],
+              [
+                1056,
+                409
+              ],
+              [
+                169,
+                409
+              ]
+            ],
+            [
+              [
+                169,
+                413
+              ],
+              [
+                1061,
+                413
+              ],
+              [
+                1061,
+                427
+              ],
+              [
+                169,
+                427
+              ]
+            ],
+            [
+              [
+                169,
+                431
+              ],
+              [
+                870,
+                431
+              ],
+              [
+                870,
+                445
+              ],
+              [
+                169,
+                445
+              ]
+            ],
+            [
+              [
+                114,
+                467
+              ],
+              [
+                230,
+                467
+              ],
+              [
+                230,
+                481
+              ],
+              [
+                114,
+                481
+              ]
+            ],
+            [
+              [
+                169,
+                485
+              ],
+              [
+                1015,
+                485
+              ],
+              [
+                1015,
+                499
+              ],
+              [
+                169,
+                499
+              ]
+            ],
+            [
+              [
+                113,
+                519
+              ],
+              [
+                231,
+                519
+              ],
+              [
+                231,
+                536
+              ],
+              [
+                113,
+                536
+              ]
+            ],
+            [
+              [
+                111,
+                554
+              ],
+              [
+                1042,
+                555
+              ],
+              [
+                1042,
+                572
+              ],
+              [
+                111,
+                571
+              ]
+            ],
+            [
+              [
+                113,
+                575
+              ],
+              [
+                690,
+                575
+              ],
+              [
+                690,
+                589
+              ],
+              [
+                113,
+                589
+              ]
+            ],
+            [
+              [
+                111,
+                609
+              ],
+              [
+                880,
+                610
+              ],
+              [
+                880,
+                627
+              ],
+              [
+                111,
+                626
+              ]
+            ],
+            [
+              [
+                114,
+                645
+              ],
+              [
+                368,
+                645
+              ],
+              [
+                368,
+                659
+              ],
+              [
+                114,
+                659
+              ]
+            ],
+            [
+              [
+                169,
+                664
+              ],
+              [
+                1067,
+                664
+              ],
+              [
+                1067,
+                678
+              ],
+              [
+                169,
+                678
+              ]
+            ],
+            [
+              [
+                168,
+                683
+              ],
+              [
+                1017,
+                683
+              ],
+              [
+                1017,
+                697
+              ],
+              [
+                168,
+                697
+              ]
+            ],
+            [
+              [
+                168,
+                701
+              ],
+              [
+                241,
+                701
+              ],
+              [
+                241,
+                715
+              ],
+              [
+                168,
+                715
+              ]
+            ],
+            [
+              [
+                168,
+                719
+              ],
+              [
+                990,
+                719
+              ],
+              [
+                990,
+                733
+              ],
+              [
+                168,
+                733
+              ]
+            ],
+            [
+              [
+                169,
+                737
+              ],
+              [
+                298,
+                737
+              ],
+              [
+                298,
+                750
+              ],
+              [
+                169,
+                750
+              ]
+            ],
+            [
+              [
+                112,
+                771
+              ],
+              [
+                193,
+                771
+              ],
+              [
+                193,
+                788
+              ],
+              [
+                112,
+                788
+              ]
+            ],
+            [
+              [
+                169,
+                791
+              ],
+              [
+                737,
+                791
+              ],
+              [
+                737,
+                805
+              ],
+              [
+                169,
+                805
+              ]
+            ],
+            [
+              [
+                168,
+                809
+              ],
+              [
+                761,
+                809
+              ],
+              [
+                761,
+                823
+              ],
+              [
+                168,
+                823
+              ]
+            ],
+            [
+              [
+                113,
+                843
+              ],
+              [
+                231,
+                843
+              ],
+              [
+                231,
+                860
+              ],
+              [
+                113,
+                860
+              ]
+            ],
+            [
+              [
+                168,
+                863
+              ],
+              [
+                1057,
+                863
+              ],
+              [
+                1057,
+                877
+              ],
+              [
+                168,
+                877
+              ]
+            ],
+            [
+              [
+                169,
+                881
+              ],
+              [
+                1025,
+                881
+              ],
+              [
+                1025,
+                895
+              ],
+              [
+                169,
+                895
+              ]
+            ],
+            [
+              [
+                168,
+                900
+              ],
+              [
+                282,
+                900
+              ],
+              [
+                282,
+                914
+              ],
+              [
+                168,
+                914
+              ]
+            ],
+            [
+              [
+                584,
+                971
+              ],
+              [
+                605,
+                971
+              ],
+              [
+                605,
+                989
+              ],
+              [
+                584,
+                989
+              ]
+            ]
+          ],
+          "rec_boxes": [
+            [
+              111,
+              40,
+              226,
+              56
+            ],
+            [
+              113,
+              105,
+              231,
+              122
+            ],
+            [
+              113,
+              143,
+              1045,
+              156
+            ],
+            [
+              113,
+              161,
+              690,
+              175
+            ],
+            [
+              113,
+              197,
+              1073,
+              211
+            ],
+            [
+              110,
+              213,
+              259,
+              231
+            ],
+            [
+              112,
+              249,
+              370,
+              266
+            ],
+            [
+              169,
+              268,
+              1067,
+              282
+            ],
+            [
+              169,
+              287,
+              558,
+              301
+            ],
+            [
+              169,
+              305,
+              728,
+              319
+            ],
+            [
+              169,
+              323,
+              734,
+              337
+            ],
+            [
+              111,
+              357,
+              194,
+              374
+            ],
+            [
+              166,
+              374,
+              738,
+              392
+            ],
+            [
+              169,
+              395,
+              1056,
+              409
+            ],
+            [
+              169,
+              413,
+              1061,
+              427
+            ],
+            [
+              169,
+              431,
+              870,
+              445
+            ],
+            [
+              114,
+              467,
+              230,
+              481
+            ],
+            [
+              169,
+              485,
+              1015,
+              499
+            ],
+            [
+              113,
+              519,
+              231,
+              536
+            ],
+            [
+              111,
+              554,
+              1042,
+              572
+            ],
+            [
+              113,
+              575,
+              690,
+              589
+            ],
+            [
+              111,
+              609,
+              880,
+              627
+            ],
+            [
+              114,
+              645,
+              368,
+              659
+            ],
+            [
+              169,
+              664,
+              1067,
+              678
+            ],
+            [
+              168,
+              683,
+              1017,
+              697
+            ],
+            [
+              168,
+              701,
+              241,
+              715
+            ],
+            [
+              168,
+              719,
+              990,
+              733
+            ],
+            [
+              169,
+              737,
+              298,
+              750
+            ],
+            [
+              112,
+              771,
+              193,
+              788
+            ],
+            [
+              169,
+              791,
+              737,
+              805
+            ],
+            [
+              168,
+              809,
+              761,
+              823
+            ],
+            [
+              113,
+              843,
+              231,
+              860
+            ],
+            [
+              168,
+              863,
+              1057,
+              877
+            ],
+            [
+              169,
+              881,
+              1025,
+              895
+            ],
+            [
+              168,
+              900,
+              282,
+              914
+            ],
+            [
+              584,
+              971,
+              605,
+              989
+            ]
+          ]
+        }
+      }
+    },
+    "blocks": [
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p37:structure:0",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p37",
+        "source": "pp_structure_v3",
+        "source_list_index": 0,
+        "model_block_id": 0,
+        "model_block_order": 1,
+        "model_group_id": null,
+        "label": "header",
+        "content": "Table of Contents ",
+        "bbox_image_pixels": [
+          110.0,
+          39.0,
+          223.0,
+          53.0
+        ],
+        "polygon_pdf_points": [
+          [
+            55.0,
+            19.5
+          ],
+          [
+            111.5,
+            19.5
+          ],
+          [
+            111.5,
+            26.5
+          ],
+          [
+            55.0,
+            26.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          55.0,
+          19.5,
+          111.5,
+          26.5
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p37:structure:1",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p37",
+        "source": "pp_structure_v3",
+        "source_list_index": 1,
+        "model_block_id": 1,
+        "model_block_order": 2,
+        "model_group_id": null,
+        "label": "paragraph_title",
+        "content": "Year 2018 results:",
+        "bbox_image_pixels": [
+          111.0,
+          105.0,
+          229.0,
+          118.0
+        ],
+        "polygon_pdf_points": [
+          [
+            55.5,
+            52.5
+          ],
+          [
+            114.5,
+            52.5
+          ],
+          [
+            114.5,
+            59.0
+          ],
+          [
+            55.5,
+            59.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          55.5,
+          52.5,
+          114.5,
+          59.0
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p37:structure:2",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p37",
+        "source": "pp_structure_v3",
+        "source_list_index": 2,
+        "model_block_id": 2,
+        "model_block_order": 3,
+        "model_group_id": null,
+        "label": "text",
+        "content": "Sales in Electronics and Energy totaled $5.5 billion, down 0.5 percent in U.S. dollars. Organic local-currency sales increased 3.3 percent, divestitures reduced sales by 4.2 percent, and foreign currency translation increased sales by 0.4 percent.\n",
+        "bbox_image_pixels": [
+          107.0,
+          140.0,
+          1044.0,
+          174.0
+        ],
+        "polygon_pdf_points": [
+          [
+            53.5,
+            70.0
+          ],
+          [
+            522.0,
+            70.0
+          ],
+          [
+            522.0,
+            87.0
+          ],
+          [
+            53.5,
+            87.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          53.5,
+          70.0,
+          522.0,
+          87.0
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p37:structure:3",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p37",
+        "source": "pp_structure_v3",
+        "source_list_index": 3,
+        "model_block_id": 3,
+        "model_block_order": 4,
+        "model_group_id": null,
+        "label": "text",
+        "content": "Total sales within the electronics-related and energy-related businesses increased 3 percent and decreased 10 percent, respectively. Total sales increased 4percent in Asia Pacific.\n",
+        "bbox_image_pixels": [
+          107.0,
+          195.0,
+          1072.0,
+          228.0
+        ],
+        "polygon_pdf_points": [
+          [
+            53.5,
+            97.5
+          ],
+          [
+            536.0,
+            97.5
+          ],
+          [
+            536.0,
+            114.0
+          ],
+          [
+            53.5,
+            114.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          53.5,
+          97.5,
+          536.0,
+          114.0
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p37:structure:4",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p37",
+        "source": "pp_structure_v3",
+        "source_list_index": 4,
+        "model_block_id": 4,
+        "model_block_order": 5,
+        "model_group_id": null,
+        "label": "paragraph_title",
+        "content": "On an organic local-currency sales basis:",
+        "bbox_image_pixels": [
+          109.0,
+          249.0,
+          370.0,
+          263.0
+        ],
+        "polygon_pdf_points": [
+          [
+            54.5,
+            124.5
+          ],
+          [
+            185.0,
+            124.5
+          ],
+          [
+            185.0,
+            131.5
+          ],
+          [
+            54.5,
+            131.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          54.5,
+          124.5,
+          185.0,
+          131.5
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p37:structure:5",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p37",
+        "source": "pp_structure_v3",
+        "source_list_index": 5,
+        "model_block_id": 5,
+        "model_block_order": 6,
+        "model_group_id": null,
+        "label": "text",
+        "content": "Sales increased 3 percent in 3M's electronics-related businesses, driven by increases in electronics materials solutions. Sales were flat in display materials and systems due to softness in consumer electronics.\n",
+        "bbox_image_pixels": [
+          136.0,
+          267.0,
+          1069.0,
+          299.0
+        ],
+        "polygon_pdf_points": [
+          [
+            68.0,
+            133.5
+          ],
+          [
+            534.5,
+            133.5
+          ],
+          [
+            534.5,
+            149.5
+          ],
+          [
+            68.0,
+            149.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          68.0,
+          133.5,
+          534.5,
+          149.5
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p37:structure:6",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p37",
+        "source": "pp_structure_v3",
+        "source_list_index": 6,
+        "model_block_id": 6,
+        "model_block_order": 7,
+        "model_group_id": null,
+        "label": "text",
+        "content": "Sales increased 5 percent in 3M's energy-related businesses, driven by electrical markets.",
+        "bbox_image_pixels": [
+          139.0,
+          303.0,
+          729.0,
+          317.0
+        ],
+        "polygon_pdf_points": [
+          [
+            69.5,
+            151.5
+          ],
+          [
+            364.5,
+            151.5
+          ],
+          [
+            364.5,
+            158.5
+          ],
+          [
+            69.5,
+            158.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          69.5,
+          151.5,
+          364.5,
+          158.5
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p37:structure:7",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p37",
+        "source": "pp_structure_v3",
+        "source_list_index": 7,
+        "model_block_id": 7,
+        "model_block_order": 8,
+        "model_group_id": null,
+        "label": "text",
+        "content": "Sales increased 4 percent in Asia Pacific, where 3M's electronics business is concentrated.",
+        "bbox_image_pixels": [
+          139.0,
+          321.0,
+          734.0,
+          335.0
+        ],
+        "polygon_pdf_points": [
+          [
+            69.5,
+            160.5
+          ],
+          [
+            367.0,
+            160.5
+          ],
+          [
+            367.0,
+            167.5
+          ],
+          [
+            69.5,
+            167.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          69.5,
+          160.5,
+          367.0,
+          167.5
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p37:structure:8",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p37",
+        "source": "pp_structure_v3",
+        "source_list_index": 8,
+        "model_block_id": 8,
+        "model_block_order": 9,
+        "model_group_id": null,
+        "label": "paragraph_title",
+        "content": "Divestitures:",
+        "bbox_image_pixels": [
+          110.0,
+          357.0,
+          193.0,
+          370.0
+        ],
+        "polygon_pdf_points": [
+          [
+            55.0,
+            178.5
+          ],
+          [
+            96.5,
+            178.5
+          ],
+          [
+            96.5,
+            185.0
+          ],
+          [
+            55.0,
+            185.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          55.0,
+          178.5,
+          96.5,
+          185.0
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p37:structure:9",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p37",
+        "source": "pp_structure_v3",
+        "source_list_index": 9,
+        "model_block_id": 9,
+        "model_block_order": 10,
+        "model_group_id": null,
+        "label": "text",
+        "content": "In the fourth quarter of 2017, 3M sold the assets of its electrical marking/labeling business.",
+        "bbox_image_pixels": [
+          139.0,
+          374.0,
+          738.0,
+          390.0
+        ],
+        "polygon_pdf_points": [
+          [
+            69.5,
+            187.0
+          ],
+          [
+            369.0,
+            187.0
+          ],
+          [
+            369.0,
+            195.0
+          ],
+          [
+            69.5,
+            195.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          69.5,
+          187.0,
+          369.0,
+          195.0
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p37:structure:10",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p37",
+        "source": "pp_structure_v3",
+        "source_list_index": 10,
+        "model_block_id": 10,
+        "model_block_order": 11,
+        "model_group_id": null,
+        "label": "text",
+        "content": "In June 2018, 3M completed the sale of substantially all of its Communication Markets Division and recorded a pre-tax gain of approximately $494 million. In December 2018, the Company completed the sale of the remaining telecommunications system integration services portion of the business based in Germany and recorded a pre-tax gain of $15 million. Refer to Note 3 for additional details.",
+        "bbox_image_pixels": [
+          140.0,
+          393.0,
+          1060.0,
+          444.0
+        ],
+        "polygon_pdf_points": [
+          [
+            70.0,
+            196.5
+          ],
+          [
+            530.0,
+            196.5
+          ],
+          [
+            530.0,
+            222.0
+          ],
+          [
+            70.0,
+            222.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          70.0,
+          196.5,
+          530.0,
+          222.0
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p37:structure:11",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p37",
+        "source": "pp_structure_v3",
+        "source_list_index": 11,
+        "model_block_id": 11,
+        "model_block_order": 12,
+        "model_group_id": null,
+        "label": "paragraph_title",
+        "content": "Operating income:",
+        "bbox_image_pixels": [
+          109.0,
+          465.0,
+          230.0,
+          479.0
+        ],
+        "polygon_pdf_points": [
+          [
+            54.5,
+            232.5
+          ],
+          [
+            115.0,
+            232.5
+          ],
+          [
+            115.0,
+            239.5
+          ],
+          [
+            54.5,
+            239.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          54.5,
+          232.5,
+          115.0,
+          239.5
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p37:structure:12",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p37",
+        "source": "pp_structure_v3",
+        "source_list_index": 12,
+        "model_block_id": 12,
+        "model_block_order": 13,
+        "model_group_id": null,
+        "label": "text",
+        "content": "Operating income margins increased 12.6 percentage points, primarily driven by the Communication Markets Division divestiture gain.",
+        "bbox_image_pixels": [
+          137.0,
+          483.0,
+          1015.0,
+          499.0
+        ],
+        "polygon_pdf_points": [
+          [
+            68.5,
+            241.5
+          ],
+          [
+            507.5,
+            241.5
+          ],
+          [
+            507.5,
+            249.5
+          ],
+          [
+            68.5,
+            249.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          68.5,
+          241.5,
+          507.5,
+          249.5
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p37:structure:13",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p37",
+        "source": "pp_structure_v3",
+        "source_list_index": 13,
+        "model_block_id": 13,
+        "model_block_order": 14,
+        "model_group_id": null,
+        "label": "paragraph_title",
+        "content": "Year 2017 results:",
+        "bbox_image_pixels": [
+          111.0,
+          519.0,
+          229.0,
+          532.0
+        ],
+        "polygon_pdf_points": [
+          [
+            55.5,
+            259.5
+          ],
+          [
+            114.5,
+            259.5
+          ],
+          [
+            114.5,
+            266.0
+          ],
+          [
+            55.5,
+            266.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          55.5,
+          259.5,
+          114.5,
+          266.0
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p37:structure:14",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p37",
+        "source": "pp_structure_v3",
+        "source_list_index": 14,
+        "model_block_id": 14,
+        "model_block_order": 15,
+        "model_group_id": null,
+        "label": "text",
+        "content": "Sales in Electronics and Energy totaled $5.5 billion, up 11.7 percent in U.S. dollars. Organic local-currency sales increased 11.6 percent, divestitures reduced sales by 0.2 percent, and foreign currency translation increased sales by 0.3 percent.\n",
+        "bbox_image_pixels": [
+          108.0,
+          555.0,
+          1040.0,
+          588.0
+        ],
+        "polygon_pdf_points": [
+          [
+            54.0,
+            277.5
+          ],
+          [
+            520.0,
+            277.5
+          ],
+          [
+            520.0,
+            294.0
+          ],
+          [
+            54.0,
+            294.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          54.0,
+          277.5,
+          520.0,
+          294.0
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p37:structure:15",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p37",
+        "source": "pp_structure_v3",
+        "source_list_index": 15,
+        "model_block_id": 15,
+        "model_block_order": 16,
+        "model_group_id": null,
+        "label": "text",
+        "content": "Total sales within the electronics-related businesses were up 17 percent while energy-related businesses were up 2 percent.",
+        "bbox_image_pixels": [
+          108.0,
+          608.0,
+          879.0,
+          624.0
+        ],
+        "polygon_pdf_points": [
+          [
+            54.0,
+            304.0
+          ],
+          [
+            439.5,
+            304.0
+          ],
+          [
+            439.5,
+            312.0
+          ],
+          [
+            54.0,
+            312.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          54.0,
+          304.0,
+          439.5,
+          312.0
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p37:structure:16",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p37",
+        "source": "pp_structure_v3",
+        "source_list_index": 16,
+        "model_block_id": 16,
+        "model_block_order": 17,
+        "model_group_id": null,
+        "label": "paragraph_title",
+        "content": "On an organic local-currency sales basis:",
+        "bbox_image_pixels": [
+          109.0,
+          645.0,
+          371.0,
+          659.0
+        ],
+        "polygon_pdf_points": [
+          [
+            54.5,
+            322.5
+          ],
+          [
+            185.5,
+            322.5
+          ],
+          [
+            185.5,
+            329.5
+          ],
+          [
+            54.5,
+            329.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          54.5,
+          322.5,
+          185.5,
+          329.5
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p37:structure:17",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p37",
+        "source": "pp_structure_v3",
+        "source_list_index": 17,
+        "model_block_id": 17,
+        "model_block_order": 18,
+        "model_group_id": null,
+        "label": "text",
+        "content": "Sales increased 17 percent in 3M's electronics-related businesses, with increases in both display materials and systems and electronics materials solutions, as the businesses drove increased penetration on OEM platforms in addition to strengthened end-market demand in consumer electronics.\n",
+        "bbox_image_pixels": [
+          137.0,
+          662.0,
+          1067.0,
+          712.0
+        ],
+        "polygon_pdf_points": [
+          [
+            68.5,
+            331.0
+          ],
+          [
+            533.5,
+            331.0
+          ],
+          [
+            533.5,
+            356.0
+          ],
+          [
+            68.5,
+            356.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          68.5,
+          331.0,
+          533.5,
+          356.0
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p37:structure:18",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p37",
+        "source": "pp_structure_v3",
+        "source_list_index": 18,
+        "model_block_id": 18,
+        "model_block_order": 19,
+        "model_group_id": null,
+        "label": "text",
+        "content": "Sales increased 1 percent in 3M's energy-related businesses, as sales growth in electrical markets was partially offset by declines in telecommunications.\n",
+        "bbox_image_pixels": [
+          138.0,
+          717.0,
+          989.0,
+          749.0
+        ],
+        "polygon_pdf_points": [
+          [
+            69.0,
+            358.5
+          ],
+          [
+            494.5,
+            358.5
+          ],
+          [
+            494.5,
+            374.5
+          ],
+          [
+            69.0,
+            374.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          69.0,
+          358.5,
+          494.5,
+          374.5
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p37:structure:19",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p37",
+        "source": "pp_structure_v3",
+        "source_list_index": 19,
+        "model_block_id": 19,
+        "model_block_order": 20,
+        "model_group_id": null,
+        "label": "paragraph_title",
+        "content": "Divestitures:",
+        "bbox_image_pixels": [
+          110.0,
+          771.0,
+          193.0,
+          784.0
+        ],
+        "polygon_pdf_points": [
+          [
+            55.0,
+            385.5
+          ],
+          [
+            96.5,
+            385.5
+          ],
+          [
+            96.5,
+            392.0
+          ],
+          [
+            55.0,
+            392.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          55.0,
+          385.5,
+          96.5,
+          392.0
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p37:structure:20",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p37",
+        "source": "pp_structure_v3",
+        "source_list_index": 20,
+        "model_block_id": 20,
+        "model_block_order": 21,
+        "model_group_id": null,
+        "label": "text",
+        "content": "In the fourth quarter of 2017, 3M sold the assets of its electrical marking/labeling business.",
+        "bbox_image_pixels": [
+          139.0,
+          789.0,
+          738.0,
+          803.0
+        ],
+        "polygon_pdf_points": [
+          [
+            69.5,
+            394.5
+          ],
+          [
+            369.0,
+            394.5
+          ],
+          [
+            369.0,
+            401.5
+          ],
+          [
+            69.5,
+            401.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          69.5,
+          394.5,
+          369.0,
+          401.5
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p37:structure:21",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p37",
+        "source": "pp_structure_v3",
+        "source_list_index": 21,
+        "model_block_id": 21,
+        "model_block_order": 22,
+        "model_group_id": null,
+        "label": "text",
+        "content": "In December 2016, 3M sold the assets of its cathode battery technology out-licensing business.",
+        "bbox_image_pixels": [
+          139.0,
+          807.0,
+          761.0,
+          822.0
+        ],
+        "polygon_pdf_points": [
+          [
+            69.5,
+            403.5
+          ],
+          [
+            380.5,
+            403.5
+          ],
+          [
+            380.5,
+            411.0
+          ],
+          [
+            69.5,
+            411.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          69.5,
+          403.5,
+          380.5,
+          411.0
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p37:structure:22",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p37",
+        "source": "pp_structure_v3",
+        "source_list_index": 22,
+        "model_block_id": 22,
+        "model_block_order": 23,
+        "model_group_id": null,
+        "label": "paragraph_title",
+        "content": "Operating income:",
+        "bbox_image_pixels": [
+          109.0,
+          843.0,
+          230.0,
+          857.0
+        ],
+        "polygon_pdf_points": [
+          [
+            54.5,
+            421.5
+          ],
+          [
+            115.0,
+            421.5
+          ],
+          [
+            115.0,
+            428.5
+          ],
+          [
+            54.5,
+            428.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          54.5,
+          421.5,
+          115.0,
+          428.5
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p37:structure:23",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p37",
+        "source": "pp_structure_v3",
+        "source_list_index": 23,
+        "model_block_id": 23,
+        "model_block_order": 24,
+        "model_group_id": null,
+        "label": "text",
+        "content": "Operating income margins increased 1.8 percentage points, as benefits from higher organic volume were partially offset by 2017 footprint and portfolio actions and year-on-year divestiture impacts. These actions resulted in a year-on-year operating income margin reduction of 2.2percentage points.\n",
+        "bbox_image_pixels": [
+          138.0,
+          860.0,
+          1056.0,
+          913.0
+        ],
+        "polygon_pdf_points": [
+          [
+            69.0,
+            430.0
+          ],
+          [
+            528.0,
+            430.0
+          ],
+          [
+            528.0,
+            456.5
+          ],
+          [
+            69.0,
+            456.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          69.0,
+          430.0,
+          528.0,
+          456.5
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p37:structure:24",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p37",
+        "source": "pp_structure_v3",
+        "source_list_index": 24,
+        "model_block_id": 24,
+        "model_block_order": 25,
+        "model_group_id": null,
+        "label": "number",
+        "content": "37",
+        "bbox_image_pixels": [
+          585.0,
+          973.0,
+          601.0,
+          984.0
+        ],
+        "polygon_pdf_points": [
+          [
+            292.5,
+            486.5
+          ],
+          [
+            300.5,
+            486.5
+          ],
+          [
+            300.5,
+            492.0
+          ],
+          [
+            292.5,
+            492.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          292.5,
+          486.5,
+          300.5,
+          492.0
+        ]
+      }
+    ],
+    "block_count": 25,
+    "character_count": 2930,
+    "input_image": {
+      "width": 1224,
+      "height": 1584,
+      "color_order": "BGR",
+      "coordinate_system": "rendered_page_image_pixels"
+    },
+    "result_images": {
+      "status": "ok",
+      "items": []
+    },
+    "elapsed_seconds": 66.90050347009674,
+    "coordinate_status": "ok"
+  },
+  "review": {
+    "review_page_number": 37,
+    "status": "ok",
+    "drawn_count": 25,
+    "warnings": [],
+    "boundary_rounding": [],
+    "boundary_tolerance_points": 0.5,
+    "json_path": "documents/772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36/page_00037.json",
+    "path": "documents/772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36/review_structure.pdf"
+  },
+  "elapsed_seconds": 68.48446145397611,
+  "experiment": {
+    "run_id": "12963a77-bf50-4f4a-a1e6-2fb731d0c919",
+    "stage_run_id": "abe2140c-99ec-4850-90c9-d036d7fe6957"
+  }
+}

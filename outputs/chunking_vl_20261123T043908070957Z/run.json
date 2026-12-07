@@ -1,0 +1,216 @@
+{
+  "code_sha256": {
+    "chunking/__init__.py": "b10674192a52ffadc3bd8e18e95526cddbdbeb7b8cacae00b34704ca466439d8",
+    "chunking/margins.py": "754c25b565506d32953307030e94d80d65bc96a8964f067779af1a7ddc27e4a8",
+    "chunking/run.py": "400a810f0771b4355e1dbb3462b129d9318f8369225709a4a79de054debd451f",
+    "chunking/structure.py": "30bbaae93b08f60247a9f3f573531f2a72e9ac174293f1f84d793fa70cb4a367",
+    "chunking/tables.py": "799e4136f7ce17136c500d4f8b8e76ae6c7c8affa686008c0953ee3ccff3615b",
+    "chunking/tokens.py": "0a6a9a047646b3d988b0fd5b68d98a2c2365e55c4cd278a8f2cf91ff201cdd6d",
+    "common/__init__.py": "c2c9f12cc6310f7d84a98fa585b2943a51efed69bb708260526d65f2f413635a",
+    "common/files.py": "298c1f68e948e8ee41f895788014e83dcd1374642132c3e30625992a48a07a99",
+    "common/redaction.py": "b155c293493e1643807eb8aaf696ba89202c431d6a67c09653effccc29831c93",
+    "parsing/pdf_source.py": "bf8f763de977872dd5a3b70e5e7b26891a1e1aef8c2d345e65302f14014e55e6",
+    "parsing/quality_checks.py": "4b2e9c6605d37576f79af2c8c931c468632d810699d850776ba89881022a2628",
+    "parsing/table_text_layer.py": "75d4580dccc78d46840b502450970b64da7a889fb941e5c699b6dd74ccb52447",
+    "parsing/text_layer.py": "98be65c93a7ca279f867a92c286e076c36bc616e4b43e182fcbcda210f756008"
+  },
+  "config": {
+    "caption_max_gap_points": 72,
+    "caption_min_horizontal_overlap": 0.5,
+    "enrichment_runs": [
+      "../outputs/enrichment_vl_20261121T032228271060Z",
+      "../outputs/enrichment_structure_20261123T043906356699Z",
+      "../outputs/table_resplit_structure_20261123T030700222108Z"
+    ],
+    "flag_rules": [
+      "dominant_token",
+      "repeated_trigrams",
+      "long_number_sequence",
+      "output_length",
+      "merged_content_scope",
+      "table_grid",
+      "table_structure_limit",
+      "long_arithmetic_run",
+      "cjk_in_latin_block",
+      "arithmetic_sequence_rows",
+      "truncated_text_layer_word",
+      "table_number_mismatch",
+      "table_column_mismatch",
+      "table_row_misalignment",
+      "visual_text_layer_recall",
+      "visual_text_layer_missing_lines",
+      "text_block_text_layer_recall",
+      "low_ocr_score"
+    ],
+    "input_runs": [
+      "../outputs/parsing_vl_20261115T235327333287Z",
+      "../outputs/parsing_structure_20261123T004101886702Z"
+    ],
+    "kind_markers": {
+      "caption": "Caption:",
+      "chart": "[Chart]",
+      "table": "[Table]",
+      "visual": "[Figure]"
+    },
+    "labels": {
+      "caption": [
+        "figure_title"
+      ],
+      "chart": [
+        "chart"
+      ],
+      "excluded": [
+        "header",
+        "footer",
+        "number",
+        "formula_number",
+        "header_image"
+      ],
+      "table": [
+        "table"
+      ],
+      "text": [
+        "text",
+        "aside_text",
+        "vertical_text",
+        "footnote",
+        "vision_footnote",
+        "display_formula",
+        "formula"
+      ],
+      "title_levels": [
+        [
+          "doc_title"
+        ],
+        [
+          "paragraph_title"
+        ]
+      ],
+      "visual": [
+        "image"
+      ]
+    },
+    "max_tokens": 512,
+    "output_root": "../outputs",
+    "overlap_tokens": 0,
+    "repeated_margin": {
+      "margin_ratio": 0.05,
+      "min_line_share": 0.5,
+      "min_pages": 1
+    },
+    "rerecognition_runs": [
+      "../outputs/rerecognition_vl_20261121T012133440656Z"
+    ],
+    "schema_version": "project.chunking.v1",
+    "selection": "selection.json",
+    "table_header_rows_without_th": 1,
+    "table_header_rules": [
+      "rowspan",
+      "empty_header",
+      "year_row"
+    ],
+    "title_rules": {
+      "column_overlap_ratio": 0.5,
+      "reanchor": true,
+      "stack_unused_same_level": true,
+      "vertical_margin_points": 2
+    },
+    "tokenizer": {
+      "add_special_tokens": true,
+      "model_config_file": "config.json",
+      "repo_id": "Qwen/Qwen3-Embedding-8B",
+      "revision": "1d8ad4ca9b3dd8059ad90a75d4983776a23d44af",
+      "tokenizer_file": "tokenizer.json"
+    }
+  },
+  "config_path": "/home/yeeun-hwang/abs-sandbox/MMDocIR_Multimodal_RAG/configs/chunking.json",
+  "config_sha256": "3d0376e5c53be0b4371042af174e046514342f79ec03fdac62245bd9c374004f",
+  "enrichment": {
+    "add": 10,
+    "annotate": 1,
+    "replace": 2,
+    "runs": [
+      {
+        "blocks_jsonl_sha256": "60102e32b5df12658c54ce8779fa4270bb8d50556e5344b4b039468cacb259cf",
+        "path": "/home/yeeun-hwang/abs-sandbox/MMDocIR_Multimodal_RAG/outputs/enrichment_vl_20261121T032228271060Z",
+        "run_json_sha256": "852d26bb47b5fcf2cc8a6f5064f938e2acdac5535fe782d75fd2f83b3b6b6fbc"
+      }
+    ]
+  },
+  "environment": {
+    "packages": {
+      "huggingface_hub": "2.4.0",
+      "tokenizers": "0.23.3"
+    },
+    "platform": "Linux-6.8.0-147-generic-x86_64-with-glibc2.39",
+    "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]"
+  },
+  "input_parser": "vl",
+  "input_run": "/home/yeeun-hwang/abs-sandbox/MMDocIR_Multimodal_RAG/outputs/parsing_vl_20261115T235327333287Z",
+  "input_run_json_sha256": "e36cb88b8772b2d8c3c1ea9bfbceec11c3838fcf78da2cbd0f508d8b1a56e68c",
+  "quality_checks": {
+    "limits": {
+      "arithmetic_row_min_values": 5,
+      "arithmetic_run_length": 50,
+      "cjk_min_latin_tokens": 20,
+      "cjk_minority_ratio": 0.05,
+      "coordinate_tolerance": 1e-05,
+      "dominant_token_ratio": 0.5,
+      "icon_token_max_chars": 2,
+      "icon_token_max_score": 0.5,
+      "long_sequence_length": 50,
+      "maximum_characters": 10000,
+      "maximum_grid_slots": 20000,
+      "maximum_sequence_digits": 9,
+      "minimum_tokens": 40,
+      "ocr_line_min_score": 0.5,
+      "repeated_trigram_ratio": 0.7,
+      "span_join_max_gap_em": 0.1,
+      "table_candidate_min_word_coverage": 0.9,
+      "table_cell_fix_min_edge_similarity": 0.3,
+      "table_cell_fix_min_match_tokens": 2,
+      "table_cell_gap": 6.0,
+      "table_row_y_tolerance": 3.0,
+      "table_structure_tokens": 500,
+      "table_text_layer_min_numbers": 5,
+      "text_block_min_tokens": 5,
+      "text_block_text_layer_recall": 0.5,
+      "truncated_word_max_overlap": 0.7,
+      "truncated_word_min_overlap": 0.1,
+      "uncovered_text_lines": 10,
+      "visual_text_layer_min_font_points": 4.0,
+      "visual_text_layer_min_words": 20,
+      "visual_text_layer_recall": 0.9,
+      "year_range": [
+        1900,
+        2100
+      ]
+    },
+    "path": "/home/yeeun-hwang/abs-sandbox/MMDocIR_Multimodal_RAG/configs/quality_checks.json",
+    "sha256": "194e53523ad1cbfd517792f0cd16542c327e7d2de639a2159088c5d3057cad17"
+  },
+  "quality_rule_version": "0.7.0",
+  "rerecognition": {
+    "blocks": 9,
+    "blocks_jsonl_sha256": "18e4efad3916d5a695abf066573f75ccac27560e11c4250d3dc07668939f5b49",
+    "path": "/home/yeeun-hwang/abs-sandbox/MMDocIR_Multimodal_RAG/outputs/rerecognition_vl_20261121T012133440656Z",
+    "run_json_sha256": "0b9c515e96c6bcf534d525991e60556c8d19b461d370fcc85f54b9963ffef987"
+  },
+  "schema_version": "project.chunking.v1",
+  "selection_path": "/home/yeeun-hwang/abs-sandbox/MMDocIR_Multimodal_RAG/configs/selection.json",
+  "selection_sha256": "b24291db394bae2500e1382b9d8647716a6a6187e750f7b7bfe9e76052c2c261",
+  "started_at_utc": "2026-11-23T04:39:08.071168+00:00",
+  "strategy": "layout_structure",
+  "tokenizer": {
+    "add_special_tokens": true,
+    "model_config_file": "config.json",
+    "model_config_sha256": "dcccf7c7890c8debc4af8dace8d6acd8dd50bd56d50d4d8b60529381ba3de3d7",
+    "model_position_limit": 40960,
+    "repo_id": "Qwen/Qwen3-Embedding-8B",
+    "revision": "1d8ad4ca9b3dd8059ad90a75d4983776a23d44af",
+    "special_tokens_per_input": 1,
+    "tokenizer_file": "tokenizer.json",
+    "tokenizer_sha256": "83cdf8c3a34f68862319cb1810ee7b1e2c0a44e0864ae930194ddb76bb7feb8d",
+    "weights_downloaded": false
+  }
+}

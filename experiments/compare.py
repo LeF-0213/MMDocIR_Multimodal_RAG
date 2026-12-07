@@ -34,8 +34,11 @@ REPORT_JSON = "comparison.json"
 REPORT_MARKDOWN = "comparison.md"
 # 결과에 영향을 주도록 요청한 실행 조건이다. 시각·경로·비교 계획 같은 운영 정보와 구분해 보여준다.
 # 환경·코드는 별도 항목으로 비교하고, 입력 PDF는 input_comparison에서 해시로 비교한다.
-SETTING_KEYS = ("parser", "parser_options", "predict_options", "dpi", "all_pages")
+SETTING_KEYS = ("parser", "parser_options", "predict_options", "dpi", "scan_max_render_dpi", "all_pages")
 SEPARATELY_COMPARED_KEYS = ("environment",)
+# 나중에 더한 설정 키가 옛 기록에 없을 때 그 실행이 실제로 쓴 값이다. 키 없음과 이 값을 같은 설정으로 본다.
+# scan_max_render_dpi(2026-11-22): 이전 실행은 모든 페이지를 dpi로 렌더링했으므로 null(규칙 없음)과 같다.
+SETTING_DEFAULTS = {"scan_max_render_dpi": None}
 
 
 def differences(before, after, path=()):
@@ -57,8 +60,8 @@ def differences(before, after, path=()):
 
 
 def setting_view(requested):
-    """요청 기록을 실행 설정과 운영 정보로 나눈다. 없는 키를 만들지 않는다."""
-    requested = requested or {}
+    """요청 기록을 실행 설정과 운영 정보로 나눈다. 없는 키는 SETTING_DEFAULTS에 있는 키만 그 값으로 채우고 나머지는 만들지 않는다."""
+    requested = {**SETTING_DEFAULTS, **(requested or {})}
     settings = {key: requested[key] for key in SETTING_KEYS if key in requested}
     operations = {key: value for key, value in requested.items()
                   if key not in SETTING_KEYS and key not in SEPARATELY_COMPARED_KEYS}
@@ -185,7 +188,7 @@ def load_run(root, selection=None):
     requested = (manifest or {}).get("requested")
     if requested is None:
         requested = {k: (legacy or {}).get(k) for k in (
-            "parser", "parser_options", "predict_options", "dpi", "all_pages", "environment")}
+            "parser", "parser_options", "predict_options", "dpi", "scan_max_render_dpi", "all_pages", "environment")}
     return {"root": root, "legacy": legacy, "manifest": manifest, "finished": finished,
             "summary": summary, "pages": pages, "expected": expected, "problems": problems,
             "requested": clean(requested),

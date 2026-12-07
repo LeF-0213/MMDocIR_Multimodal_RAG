@@ -1,0 +1,1005 @@
+{
+  "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p39",
+  "id_origin": "project_generated",
+  "document_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2",
+  "document_name": "competitiveoutcomes-091006065143-phpapp01_95",
+  "page_number": 39,
+  "page_numbering": "pdf_viewer_1_based",
+  "page_index": 38,
+  "source_sha256": "964fc4748a7698dd5af398a714f97cf430ff93f8646b75021c43bfb392fae870",
+  "status": "ok",
+  "geometry": {
+    "coordinate_system": "pymupdf_unrotated_page_points",
+    "origin": "top_left_of_unrotated_page",
+    "unit": "point_1/72_inch",
+    "rotation_degrees": 0,
+    "mediabox": [
+      0.0,
+      0.0,
+      768.0,
+      576.0
+    ],
+    "cropbox": [
+      0.0,
+      0.0,
+      768.0,
+      576.0
+    ],
+    "rotated_page_rect": [
+      0.0,
+      0.0,
+      768.0,
+      576.0
+    ]
+  },
+  "native": {
+    "status": "empty",
+    "text": "",
+    "raw": {
+      "width": 768.0,
+      "height": 576.0,
+      "blocks": []
+    },
+    "extraction_flags": 195,
+    "sort": false
+  },
+  "images": {
+    "status": "ok",
+    "options": {
+      "hashes": true,
+      "xrefs": true
+    },
+    "digest_algorithm": "md5",
+    "digest_encoding": "hex",
+    "items": [
+      {
+        "number": 0,
+        "bbox": [
+          0.0,
+          0.0,
+          768.0,
+          576.0
+        ],
+        "transform": [
+          768.0,
+          0.0,
+          -0.0,
+          576.0,
+          0.0,
+          0.0
+        ],
+        "width": 1024,
+        "height": 768,
+        "colorspace": 3,
+        "cs-name": "DeviceRGB",
+        "xres": 96,
+        "yres": 96,
+        "bpc": 8,
+        "size": 122922,
+        "digest": "436171722d55efe1165c6918155db2bf",
+        "has-mask": false,
+        "xref": 118
+      }
+    ]
+  },
+  "render": {
+    "status": "ok",
+    "dpi": 144,
+    "dpi_rule": null,
+    "width": 1536,
+    "height": 1152,
+    "coordinate_system": "rendered_page_image_pixels",
+    "origin": "top_left",
+    "unit": "pixel",
+    "render_color_order": "RGB",
+    "input_color_order": "BGR",
+    "annotation_included": true,
+    "pixmap_origin_pixels": [
+      0,
+      0
+    ],
+    "pixel_to_pdf_matrix": [
+      0.5,
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      0.0
+    ]
+  },
+  "page_image": {
+    "path": "documents/ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2/page_00039.png",
+    "sha256": "bc11ae1c3f7febbe10c6050d31a4a067a56b1af032a048649cc3c3cdf9d5b11a"
+  },
+  "parsing": {
+    "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p39",
+    "source": "pp_structure_v3",
+    "status": "ok",
+    "raw": {
+      "res": {
+        "input_path": null,
+        "page_index": null,
+        "page_count": null,
+        "width": 1536,
+        "height": 1152,
+        "model_settings": {
+          "use_doc_preprocessor": true,
+          "use_seal_recognition": false,
+          "use_table_recognition": true,
+          "use_formula_recognition": true,
+          "use_chart_recognition": true,
+          "use_region_detection": true,
+          "format_block_content": false,
+          "markdown_ignore_labels": []
+        },
+        "parsing_res_list": [
+          {
+            "block_label": "paragraph_title",
+            "block_content": "Talent v. 10,000 hours ",
+            "block_bbox": [
+              84,
+              102,
+              920,
+              182
+            ],
+            "block_id": 0,
+            "block_order": 1
+          },
+          {
+            "block_label": "text",
+            "block_content": "Research suggests that mastery requires about 10 years or 10,000hours of practice with appropriate feedback in \nmusic, mathematics, chess, compo sing, tennis, swimming, running, so ccer, and for \nwriters, poets, scientists, etc.",
+            "block_bbox": [
+              80,
+              286,
+              1061,
+              923
+            ],
+            "block_id": 1,
+            "block_order": 2
+          },
+          {
+            "block_label": "image",
+            "block_content": "",
+            "block_bbox": [
+              1072,
+              36,
+              1535,
+              1044
+            ],
+            "block_id": 2,
+            "block_order": null
+          },
+          {
+            "block_label": "footer",
+            "block_content": "Ericsson (U. Colorado), Krampe, Tesche-Romer (Max Plank Institute, Berlin), 1993, The role of deliberate practice in the acquisition of expert performance, Psychological Review, 100, p. 363-406",
+            "block_bbox": [
+              9,
+              1063,
+              1456,
+              1139
+            ],
+            "block_id": 3,
+            "block_order": 3
+          }
+        ],
+        "doc_preprocessor_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_orientation_classify": false,
+            "use_doc_unwarping": false
+          },
+          "angle": -1
+        },
+        "layout_det_res": {
+          "input_path": null,
+          "page_index": null,
+          "boxes": [
+            {
+              "cls_id": 1,
+              "label": "image",
+              "score": 0.7733346223831177,
+              "coordinate": [
+                1072.6328125,
+                36.40673828125,
+                1535.204345703125,
+                1044.4462890625
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.7710567116737366,
+              "coordinate": [
+                80.4393310546875,
+                286.7635803222656,
+                1061.3546142578125,
+                923.4044189453125
+              ]
+            },
+            {
+              "cls_id": 0,
+              "label": "paragraph_title",
+              "score": 0.6925888061523438,
+              "coordinate": [
+                84.40411376953125,
+                102.29801940917969,
+                920.87109375,
+                182.2211151123047
+              ]
+            },
+            {
+              "cls_id": 14,
+              "label": "footer",
+              "score": 0.637485921382904,
+              "coordinate": [
+                9.6923828125,
+                1063.830078125,
+                1456.592041015625,
+                1139.527099609375
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.5407474637031555,
+              "coordinate": [
+                82.2056884765625,
+                288.32568359375,
+                1036.3223876953125,
+                590.6009521484375
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.4712422490119934,
+              "coordinate": [
+                80.72055053710938,
+                616.6051025390625,
+                1063.58935546875,
+                923.0220947265625
+              ]
+            }
+          ]
+        },
+        "overall_ocr_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_preprocessor": false,
+            "use_textline_orientation": true
+          },
+          "dt_polys": [
+            [
+              [
+                82,
+                100
+              ],
+              [
+                929,
+                98
+              ],
+              [
+                929,
+                190
+              ],
+              [
+                82,
+                192
+              ]
+            ],
+            [
+              [
+                85,
+                283
+              ],
+              [
+                970,
+                287
+              ],
+              [
+                970,
+                362
+              ],
+              [
+                85,
+                358
+              ]
+            ],
+            [
+              [
+                85,
+                369
+              ],
+              [
+                1030,
+                366
+              ],
+              [
+                1030,
+                438
+              ],
+              [
+                85,
+                441
+              ]
+            ],
+            [
+              [
+                86,
+                448
+              ],
+              [
+                1043,
+                453
+              ],
+              [
+                1043,
+                522
+              ],
+              [
+                86,
+                517
+              ]
+            ],
+            [
+              [
+                86,
+                530
+              ],
+              [
+                413,
+                532
+              ],
+              [
+                413,
+                595
+              ],
+              [
+                86,
+                593
+              ]
+            ],
+            [
+              [
+                86,
+                613
+              ],
+              [
+                1058,
+                616
+              ],
+              [
+                1058,
+                684
+              ],
+              [
+                86,
+                681
+              ]
+            ],
+            [
+              [
+                86,
+                696
+              ],
+              [
+                1070,
+                699
+              ],
+              [
+                1070,
+                767
+              ],
+              [
+                86,
+                764
+              ]
+            ],
+            [
+              [
+                86,
+                779
+              ],
+              [
+                438,
+                777
+              ],
+              [
+                438,
+                843
+              ],
+              [
+                86,
+                845
+              ]
+            ],
+            [
+              [
+                87,
+                863
+              ],
+              [
+                896,
+                863
+              ],
+              [
+                896,
+                927
+              ],
+              [
+                87,
+                927
+              ]
+            ],
+            [
+              [
+                12,
+                1064
+              ],
+              [
+                1456,
+                1064
+              ],
+              [
+                1456,
+                1098
+              ],
+              [
+                12,
+                1098
+              ]
+            ],
+            [
+              [
+                9,
+                1105
+              ],
+              [
+                1241,
+                1103
+              ],
+              [
+                1241,
+                1140
+              ],
+              [
+                9,
+                1142
+              ]
+            ]
+          ],
+          "text_det_params": {
+            "limit_side_len": 736,
+            "limit_type": "min",
+            "thresh": 0.3,
+            "max_side_limit": 4000,
+            "box_thresh": 0.6,
+            "unclip_ratio": 1.5
+          },
+          "text_type": "general",
+          "textline_orientation_angles": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "text_rec_score_thresh": 0.0,
+          "return_word_box": false,
+          "rec_texts": [
+            "Talent v. 10,000 hours",
+            "Research suggests that mastery",
+            "requires about 10 years or 10,000",
+            "hours of practice with appropriate",
+            "feedback in",
+            "music, mathematics, chess, compo",
+            "sing, tennis, swimming, running, so",
+            "ccer, and for",
+            "writers, poets, scientists, etc.",
+            "Ericsson (U. Colorado), Krampe, Tesche-Romer (Max Plank Institute, Berlin), 1993, The role of deliberate",
+            "practice in the acquisition of expert performance, Psychological Review, 100, p. 363-406"
+          ],
+          "rec_scores": [
+            0.9932171106338501,
+            0.9999935030937195,
+            0.9996682405471802,
+            0.9999814033508301,
+            0.9976680278778076,
+            0.999945342540741,
+            0.984723687171936,
+            0.999884843826294,
+            0.9997048377990723,
+            0.9945989847183228,
+            0.9936994910240173
+          ],
+          "rec_polys": [
+            [
+              [
+                82,
+                100
+              ],
+              [
+                929,
+                98
+              ],
+              [
+                929,
+                190
+              ],
+              [
+                82,
+                192
+              ]
+            ],
+            [
+              [
+                85,
+                283
+              ],
+              [
+                970,
+                287
+              ],
+              [
+                970,
+                362
+              ],
+              [
+                85,
+                358
+              ]
+            ],
+            [
+              [
+                85,
+                369
+              ],
+              [
+                1030,
+                366
+              ],
+              [
+                1030,
+                438
+              ],
+              [
+                85,
+                441
+              ]
+            ],
+            [
+              [
+                86,
+                448
+              ],
+              [
+                1043,
+                453
+              ],
+              [
+                1043,
+                522
+              ],
+              [
+                86,
+                517
+              ]
+            ],
+            [
+              [
+                86,
+                530
+              ],
+              [
+                413,
+                532
+              ],
+              [
+                413,
+                595
+              ],
+              [
+                86,
+                593
+              ]
+            ],
+            [
+              [
+                86,
+                613
+              ],
+              [
+                1058,
+                616
+              ],
+              [
+                1058,
+                684
+              ],
+              [
+                86,
+                681
+              ]
+            ],
+            [
+              [
+                86,
+                696
+              ],
+              [
+                1070,
+                699
+              ],
+              [
+                1070,
+                767
+              ],
+              [
+                86,
+                764
+              ]
+            ],
+            [
+              [
+                86,
+                779
+              ],
+              [
+                438,
+                777
+              ],
+              [
+                438,
+                843
+              ],
+              [
+                86,
+                845
+              ]
+            ],
+            [
+              [
+                87,
+                863
+              ],
+              [
+                896,
+                863
+              ],
+              [
+                896,
+                927
+              ],
+              [
+                87,
+                927
+              ]
+            ],
+            [
+              [
+                12,
+                1064
+              ],
+              [
+                1456,
+                1064
+              ],
+              [
+                1456,
+                1098
+              ],
+              [
+                12,
+                1098
+              ]
+            ],
+            [
+              [
+                9,
+                1105
+              ],
+              [
+                1241,
+                1103
+              ],
+              [
+                1241,
+                1140
+              ],
+              [
+                9,
+                1142
+              ]
+            ]
+          ],
+          "rec_boxes": [
+            [
+              82,
+              98,
+              929,
+              192
+            ],
+            [
+              85,
+              283,
+              970,
+              362
+            ],
+            [
+              85,
+              366,
+              1030,
+              441
+            ],
+            [
+              86,
+              448,
+              1043,
+              522
+            ],
+            [
+              86,
+              530,
+              413,
+              595
+            ],
+            [
+              86,
+              613,
+              1058,
+              684
+            ],
+            [
+              86,
+              696,
+              1070,
+              767
+            ],
+            [
+              86,
+              777,
+              438,
+              845
+            ],
+            [
+              87,
+              863,
+              896,
+              927
+            ],
+            [
+              12,
+              1064,
+              1456,
+              1098
+            ],
+            [
+              9,
+              1103,
+              1241,
+              1142
+            ]
+          ]
+        }
+      }
+    },
+    "blocks": [
+      {
+        "element_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p39:structure:0",
+        "id_origin": "project_generated",
+        "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p39",
+        "source": "pp_structure_v3",
+        "source_list_index": 0,
+        "model_block_id": 0,
+        "model_block_order": 1,
+        "model_group_id": null,
+        "label": "paragraph_title",
+        "content": "Talent v. 10,000 hours ",
+        "bbox_image_pixels": [
+          84.0,
+          102.0,
+          920.0,
+          182.0
+        ],
+        "polygon_pdf_points": [
+          [
+            42.0,
+            51.0
+          ],
+          [
+            460.0,
+            51.0
+          ],
+          [
+            460.0,
+            91.0
+          ],
+          [
+            42.0,
+            91.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          42.0,
+          51.0,
+          460.0,
+          91.0
+        ]
+      },
+      {
+        "element_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p39:structure:1",
+        "id_origin": "project_generated",
+        "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p39",
+        "source": "pp_structure_v3",
+        "source_list_index": 1,
+        "model_block_id": 1,
+        "model_block_order": 2,
+        "model_group_id": null,
+        "label": "text",
+        "content": "Research suggests that mastery requires about 10 years or 10,000hours of practice with appropriate feedback in \nmusic, mathematics, chess, compo sing, tennis, swimming, running, so ccer, and for \nwriters, poets, scientists, etc.",
+        "bbox_image_pixels": [
+          80.0,
+          286.0,
+          1061.0,
+          923.0
+        ],
+        "polygon_pdf_points": [
+          [
+            40.0,
+            143.0
+          ],
+          [
+            530.5,
+            143.0
+          ],
+          [
+            530.5,
+            461.5
+          ],
+          [
+            40.0,
+            461.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          40.0,
+          143.0,
+          530.5,
+          461.5
+        ]
+      },
+      {
+        "element_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p39:structure:2",
+        "id_origin": "project_generated",
+        "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p39",
+        "source": "pp_structure_v3",
+        "source_list_index": 2,
+        "model_block_id": 2,
+        "model_block_order": null,
+        "model_group_id": null,
+        "label": "image",
+        "content": "",
+        "bbox_image_pixels": [
+          1072.0,
+          36.0,
+          1535.0,
+          1044.0
+        ],
+        "polygon_pdf_points": [
+          [
+            536.0,
+            18.0
+          ],
+          [
+            767.5,
+            18.0
+          ],
+          [
+            767.5,
+            522.0
+          ],
+          [
+            536.0,
+            522.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          536.0,
+          18.0,
+          767.5,
+          522.0
+        ]
+      },
+      {
+        "element_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p39:structure:3",
+        "id_origin": "project_generated",
+        "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p39",
+        "source": "pp_structure_v3",
+        "source_list_index": 3,
+        "model_block_id": 3,
+        "model_block_order": 3,
+        "model_group_id": null,
+        "label": "footer",
+        "content": "Ericsson (U. Colorado), Krampe, Tesche-Romer (Max Plank Institute, Berlin), 1993, The role of deliberate practice in the acquisition of expert performance, Psychological Review, 100, p. 363-406",
+        "bbox_image_pixels": [
+          9.0,
+          1063.0,
+          1456.0,
+          1139.0
+        ],
+        "polygon_pdf_points": [
+          [
+            4.5,
+            531.5
+          ],
+          [
+            728.0,
+            531.5
+          ],
+          [
+            728.0,
+            569.5
+          ],
+          [
+            4.5,
+            569.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          4.5,
+          531.5,
+          728.0,
+          569.5
+        ]
+      }
+    ],
+    "block_count": 4,
+    "character_count": 443,
+    "input_image": {
+      "width": 1536,
+      "height": 1152,
+      "color_order": "BGR",
+      "coordinate_system": "rendered_page_image_pixels"
+    },
+    "result_images": {
+      "status": "ok",
+      "items": [
+        {
+          "reference": "imgs/img_in_image_box_1072_36_1535_1044.jpg",
+          "path": "documents/ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2/page_00039/imgs/img_in_image_box_1072_36_1535_1044.jpg",
+          "sha256": "32785f9879cc9cd65697534cc9e417c99753fd6640fc25ec0a0a052ed0eb245d"
+        }
+      ]
+    },
+    "elapsed_seconds": 23.49222897202708,
+    "project_textline_orientation": {
+      "classified_180": 0,
+      "kept_upright": 0,
+      "lines": []
+    },
+    "coordinate_status": "ok"
+  },
+  "review": {
+    "review_page_number": 39,
+    "status": "ok",
+    "drawn_count": 4,
+    "warnings": [],
+    "boundary_rounding": [],
+    "boundary_tolerance_points": 0.5,
+    "json_path": "documents/ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2/page_00039.json",
+    "path": "documents/ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2/review_structure.pdf"
+  },
+  "elapsed_seconds": 25.312245656037703,
+  "experiment": {
+    "run_id": "f7ec070b-d496-4b96-996a-84a707705dc7",
+    "stage_run_id": "cb53e22a-f4c5-4f9b-b29d-599536f42f54"
+  }
+}

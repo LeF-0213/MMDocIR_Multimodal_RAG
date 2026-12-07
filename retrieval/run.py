@@ -20,6 +20,11 @@
   run.json         설정·입력 해시·코드·환경
   rankings.jsonl   질의마다 채널별·결합·리랭킹 순위와 점수
   summary.json     시간·호출 비용·모델 기록
+  progress/        끝나는 즉시 남기는 중간 결과. channels.jsonl(채널마다 한 줄: 질의별 페이지 순위·기록)과 <컬렉션>.npy
+                   (질의 벡터, 점수 채우기에 다시 씀), rerank_scores.jsonl(점수 매긴 (모델, 입력, 질의, 페이지) 쌍마다 한 줄)
+  resumes.jsonl    --resume으로 이어 한 시각·끝난 채널·쌍 수·코드 해시(이어 했을 때만, common/resume.py)
+--resume <출력 폴더>는 도중에 멈춘 실행에서 끝난 채널 검색과 점수 매긴 쌍을 다시 계산하지 않는다(텍스트 채널 재호출 과금도 없다).
+점수 채우기·결합은 Qdrant 조회와 계산만이라 다시 한다. 리랭커는 점수가 없는 쌍이 남았을 때만 올린다.
 실행 부작용: 텍스트 채널은 질의 수만큼 원격 호출과 과금, 이미지 채널·리랭커는 로컬 모델 로딩과 큰 메모리.
 --check는 설정·입력 파일만 확인하고 모델을 부르지 않는다.
 """
@@ -35,13 +40,16 @@ import json
 from pathlib import Path
 from time import perf_counter
 
+# NumPy: 질의 벡터를 progress/<컬렉션>.npy로 남기고 이어 할 때 다시 읽는다(float32 그대로라 값이 바뀌지 않는다).
+import numpy as np
 # qdrant-client 모델: 검색 파라미터(정확 검색 여부·HNSW 탐색량)와 payload 필터(문서 범위 제한).
 from qdrant_client import models
 # Pillow: 리랭커에 넘길 페이지 이미지를 연다.
 from PIL import Image
 
-# 내부 공통 모듈: 엄격한 JSON·배타적 저장·해시.
+# 내부 공통 모듈: 엄격한 JSON·배타적 저장·해시, 멈춘 실행 이어 하기(common.resume).
 from common.files import file_hash, read_json, write_json
+from common.resume import announce_output, append_row, check_resume, read_rows, record_resume
 # 내부 임베딩 모듈: 질의 인코더(문서를 인코딩한 것과 같은 어댑터), 환경 기록, 페이지 이미지 경로 확인.
 from embedding.encoders import OpenRouterTextEncoder, QwenVLEncoder
 from embedding.run import environment, page_image_inputs
@@ -85,6 +93,7 @@ TRICHEF_DISTANCES = frozenset({"COSINE"})
 COMPLETION_SEARCH = {"api": "query_points_groups", "exact": True, "group_by": PAGE_FIELD, "group_size": 1}
 RUN_TIMESTAMP_FORMAT = "%Y%m%dT%H%M%S%fZ"
 RUN_FILE, RANKINGS_FILE, SUMMARY_FILE = "run.json", "rankings.jsonl", "summary.json"
+PROGRESS_DIR, CHANNELS_PROGRESS_FILE, RERANK_SCORES_FILE = "progress", "channels.jsonl", "rerank_scores.jsonl"
 
 
 def load_config(path):
@@ -331,42 +340,67 @@ def page_texts(chunking_run, max_chars):
                    "max_chars": max_chars, "truncated_pages": truncated}
 
 
-def rerank_variants(config, queries, fused, documents):
+def rerank_variants(config, queries, fused, documents, scores_path=None):
     """리랭킹 설정마다 순위를 만든다. 모델마다 한 번만 올리고, (모델, 입력, 질의, 페이지) 점수는 한 번만 계산한다.
 
     documents(input, page_id): 리랭커에 넘길 페이지 문서를 돌려주는 함수. 이미지 파일은 필요할 때만 연다.
       None을 돌려주면 그 페이지는 그 입력으로 판정할 수 없다는 뜻이다(글 입력인데 페이지 글이 없음).
+    scores_path: 점수 매긴 쌍을 한 줄씩 바로 덧붙일 JSONL(이어 하기). 이미 있는 쌍은 다시 계산하지 않고, 점수가 없는 쌍이
+      남은 모델만 올린다. None이면 남기지 않는다.
     반환: ({설정 이름: 질의별 순위}, 기록). 순위 원소는 {"page_id", "rerank_score", "fused_rank"}다.
     판정할 수 없는 창 안 페이지는 점수 None으로 점수 받은 페이지 뒤에 결합 순서대로 놓고, 창 밖 페이지는 그 뒤에 붙는다.
     """
     rerank = config["rerank"]
     results = {v["name"]: [None] * len(queries) for v in rerank["variants"]}
-    records, cache = {}, {}
-    for model_name in sorted({v["model"] for v in rerank["variants"]}):
-        reranker = QwenVLReranker(rerank["models"][model_name])
-        for variant in [v for v in rerank["variants"] if v["model"] == model_name]:
-            for i, query in enumerate(queries):
-                ranking = fused[variant["fusion"]][i]
-                window = [page for page, _ in ranking[:variant["k_rerank"]]]
-                key = lambda page: (model_name, variant["input"], query["query_id"], page)
-                missing = [p for p in window if key(p) not in cache]
-                prepared = [(p, documents(variant["input"], p)) for p in missing]
-                for p, _ in prepared:
-                    cache[key(p)] = None
-                scorable = [(p, d) for p, d in prepared if d is not None]
-                for (page, _), value in zip(scorable, reranker.score(query["question"], [d for _, d in scorable])):
-                    cache[key(page)] = value
-                ranked = [(p, cache[key(p)], r) for r, p in enumerate(window, start=1)]
-                order = (sorted((x for x in ranked if x[1] is not None), key=lambda x: (-x[1], x[2]))
-                         + [x for x in ranked if x[1] is None])
-                results[variant["name"]][i] = (
-                    [{"page_id": p, "rerank_score": s, "fused_rank": r} for p, s, r in order]
-                    + [{"page_id": p, "rerank_score": None, "fused_rank": r}
-                       for r, (p, _) in enumerate(ranking, start=1) if r > len(window)])
-            print(json.dumps({"rerank_variant": variant["name"], "queries": len(queries)}, ensure_ascii=False), flush=True)
-        records[model_name] = reranker.record()
-        del reranker
-        gc.collect()
+    stored = read_rows(scores_path) if scores_path is not None else []
+    cache = {(r["model"], r["input"], r["query_id"], r["page_id"]): r["score"] for r in stored}
+    seconds = {}
+    for row in stored:
+        seconds.setdefault(row["model"], []).append(row["seconds"])
+    records = {}
+    stream = scores_path.open("a", encoding="utf-8") if scores_path is not None else None
+    try:
+        for model_name in sorted({v["model"] for v in rerank["variants"]}):
+            reranker = None
+            for variant in [v for v in rerank["variants"] if v["model"] == model_name]:
+                for i, query in enumerate(queries):
+                    ranking = fused[variant["fusion"]][i]
+                    window = [page for page, _ in ranking[:variant["k_rerank"]]]
+                    key = lambda page: (model_name, variant["input"], query["query_id"], page)
+                    missing = [p for p in window if key(p) not in cache]
+                    prepared = [(p, documents(variant["input"], p)) for p in missing]
+                    for p, _ in prepared:
+                        cache[key(p)] = None
+                    scorable = [(p, d) for p, d in prepared if d is not None]
+                    if scorable and reranker is None:
+                        reranker = QwenVLReranker(rerank["models"][model_name])
+                    # 쌍마다 따로 불러 점수와 시간을 바로 남긴다(리랭커도 안에서 한 쌍씩 실행하므로 계산은 같다).
+                    for page, document in scorable:
+                        began = perf_counter()
+                        value = reranker.score(query["question"], [document])[0]
+                        pair_seconds = perf_counter() - began
+                        cache[key(page)] = value
+                        seconds.setdefault(model_name, []).append(pair_seconds)
+                        if stream is not None:
+                            append_row(stream, {"model": model_name, "input": variant["input"], "query_id": query["query_id"],
+                                                "page_id": page, "score": value, "seconds": pair_seconds})
+                    ranked = [(p, cache[key(p)], r) for r, p in enumerate(window, start=1)]
+                    order = (sorted((x for x in ranked if x[1] is not None), key=lambda x: (-x[1], x[2]))
+                             + [x for x in ranked if x[1] is None])
+                    results[variant["name"]][i] = (
+                        [{"page_id": p, "rerank_score": s, "fused_rank": r} for p, s, r in order]
+                        + [{"page_id": p, "rerank_score": None, "fused_rank": r}
+                           for r, (p, _) in enumerate(ranking, start=1) if r > len(window)])
+                print(json.dumps({"rerank_variant": variant["name"], "queries": len(queries)}, ensure_ascii=False), flush=True)
+            # 쌍 수·시간은 이어 하기 전 실행에서 남긴 쌍까지 합친다. 이번 실행에서 모델을 올리지 않았으면 로딩 기록은 없다.
+            loaded = reranker.record() if reranker is not None else {"loaded_this_run": False}
+            records[model_name] = {**loaded, "pairs": len(seconds.get(model_name, [])),
+                                   "pair_seconds_total": sum(seconds.get(model_name, []))}
+            del reranker
+            gc.collect()
+    finally:
+        if stream is not None:
+            stream.close()
     return results, {"models": records, "pairs_scored": sum(v is not None for v in cache.values()),
                      "pairs_unscorable": sum(v is None for v in cache.values())}
 
@@ -375,6 +409,7 @@ def main(argv=None):
     cli = argparse.ArgumentParser(description="채널별 검색·여러 결합 방식·여러 리랭킹 방식")
     cli.add_argument("--config", type=Path, default=DEFAULT_CONFIG, help="검색 설정 JSON")
     cli.add_argument("--check", action="store_true", help="설정·입력 확인만. 모델 호출 없음")
+    cli.add_argument("--resume", type=Path, help="도중에 멈춘 검색 실행 폴더. 끝난 채널 검색·리랭킹 쌍은 다시 계산하지 않는다")
     options = cli.parse_args(argv)
     try:
         config, context = load_config(options.config)
@@ -393,26 +428,47 @@ def main(argv=None):
                              ensure_ascii=False, indent=2))
             return 0
         started = perf_counter()
-        stamp = datetime.now(timezone.utc).strftime(RUN_TIMESTAMP_FORMAT)
-        output = paths["output_root"] / f"retrieval_{stamp}"
-        output.mkdir(parents=True, exist_ok=False)
         root = Path(__file__).resolve().parents[1]
         code = [p for folder in ("retrieval", "embedding", "indexing", "common") for p in sorted((root / folder).glob("*.py"))]
-        write_json(output / RUN_FILE, {
-            "schema_version": CONFIG_SCHEMA, "started_at_utc": datetime.now(timezone.utc).isoformat(),
-            "config": config, "config_path": context["path"], "config_sha256": context["sha256"],
-            "queries_path": str(paths["queries"]), "queries_sha256": file_hash(paths["queries"]),
-            "indexing_run": str(paths["indexing_run"]), **indexing,
-            "channels": [{k: c[k] for k in ("collection", "channel", "embedding_run", "distance")} for c in channels],
-            "code_sha256": {p.relative_to(root).as_posix(): file_hash(p) for p in code},
-            "environment": environment()})
+        code_sha256 = {p.relative_to(root).as_posix(): file_hash(p) for p in code}
+        # 이어 할 때 처음 실행과 같아야 하는 필드다. 질의·인덱스·채널이 같아야 남은 결과를 그대로 쓸 수 있다.
+        expected = {"config": config, "queries_sha256": file_hash(paths["queries"]),
+                    "indexing_run": str(paths["indexing_run"]), **indexing,
+                    "channels": [{k: c[k] for k in ("collection", "channel", "embedding_run", "distance")} for c in channels]}
+        if options.resume is None:
+            stamp = datetime.now(timezone.utc).strftime(RUN_TIMESTAMP_FORMAT)
+            output = paths["output_root"] / f"retrieval_{stamp}"
+            output.mkdir(parents=True, exist_ok=False)
+            write_json(output / RUN_FILE, {
+                "schema_version": CONFIG_SCHEMA, "started_at_utc": datetime.now(timezone.utc).isoformat(),
+                "config_path": context["path"], "config_sha256": context["sha256"],
+                "queries_path": str(paths["queries"]), "code_sha256": code_sha256, "environment": environment(), **expected})
+            (output / PROGRESS_DIR).mkdir()
+        else:
+            output = options.resume.resolve()
+            check_resume(output, RUN_FILE, expected, [RANKINGS_FILE, SUMMARY_FILE], required=(PROGRESS_DIR,))
+            files = [f"{PROGRESS_DIR}/{CHANNELS_PROGRESS_FILE}", f"{PROGRESS_DIR}/{RERANK_SCORES_FILE}"]
+            record_resume(output, files, lambda: {"channels": len(read_rows(output / files[0])),
+                                                  "rerank_pairs": len(read_rows(output / files[1]))}, code_sha256)
+        announce_output(output)
+        progress = output / PROGRESS_DIR
 
         client, _ = connect(config["qdrant"], paths["base"])
         per_channel, channel_records, vectors = {}, {}, {}
-        for channel in channels:
-            name = channel["collection"]
-            per_channel[name], channel_records[name], vectors[name] = search_channel(
-                client, channel, queries, config)
+        searched = {row["collection"]: row for row in read_rows(progress / CHANNELS_PROGRESS_FILE)}
+        with (progress / CHANNELS_PROGRESS_FILE).open("a", encoding="utf-8") as stream:
+            for channel in channels:
+                name = channel["collection"]
+                if name in searched:
+                    vectors[name] = np.load(progress / f"{name}.npy", allow_pickle=False)
+                else:
+                    rankings, record, vectors[name] = search_channel(client, channel, queries, config)
+                    # 벡터 파일을 먼저 쓰고 줄을 나중에 쓴다. 줄이 있으면 벡터 파일도 있다.
+                    with (progress / f"{name}.npy").open("wb") as vector_file:
+                        np.save(vector_file, np.asarray(vectors[name], dtype=np.float32), allow_pickle=False)
+                    searched[name] = {"collection": name, "rankings": rankings, "record": record}
+                    append_row(stream, searched[name])
+                per_channel[name], channel_records[name] = searched[name]["rankings"], searched[name]["record"]
         names = [c["collection"] for c in channels]
         # 채운 점수는 trichef만 쓴다. 다른 방식만 있으면 Qdrant 호출을 더 하지 않는다.
         completed, completion_record = {name: [{} for _ in queries] for name in names}, None
@@ -457,7 +513,7 @@ def main(argv=None):
                     return picture
                 return {"text": texts[page], "image": picture}
 
-            reranked, rerank_record = rerank_variants(config, queries, fused, documents)
+            reranked, rerank_record = rerank_variants(config, queries, fused, documents, progress / RERANK_SCORES_FILE)
             rerank_record["page_text"] = text_record
             rerank_record["pages_without_text"] = sorted(textless)
 
@@ -472,7 +528,9 @@ def main(argv=None):
                                  for name, rankings in fused.items()},
                        "reranked": {name: rankings[i] for name, rankings in reranked.items()}}
                 stream.write(json.dumps(row, ensure_ascii=False, allow_nan=False) + "\n")
-        summary = {"schema_version": CONFIG_SCHEMA, "status": "completed", "queries": len(queries),
+        # 이어 한 실행의 elapsed_seconds는 마지막 실행 시간만이다. 채널·리랭커 시간은 기록(channels·rerank)에 있다.
+        summary = {"schema_version": CONFIG_SCHEMA, "status": "completed", "resumed": options.resume is not None,
+                   "queries": len(queries),
                    "queries_per_document": queries_per_document, "search_scope": f"payload {DOCUMENT_FIELD} = 질문의 문서",
                    "finished_at_utc": datetime.now(timezone.utc).isoformat(),
                    "elapsed_seconds": perf_counter() - started, "output_dir": str(output),

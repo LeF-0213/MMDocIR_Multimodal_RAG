@@ -1,0 +1,4641 @@
+{
+  "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p11",
+  "id_origin": "project_generated",
+  "document_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36",
+  "document_name": "3M_2018_10K",
+  "page_number": 11,
+  "page_numbering": "pdf_viewer_1_based",
+  "page_index": 10,
+  "source_sha256": "faf10c53fc6f1a8aa346ec3db79145e3ae6fbb3753c8064924e174d0a973934d",
+  "status": "ok",
+  "geometry": {
+    "coordinate_system": "pymupdf_unrotated_page_points",
+    "origin": "top_left_of_unrotated_page",
+    "unit": "point_1/72_inch",
+    "rotation_degrees": 0,
+    "mediabox": [
+      0.0,
+      0.0,
+      612.0,
+      792.0
+    ],
+    "cropbox": [
+      0.0,
+      0.0,
+      612.0,
+      792.0
+    ],
+    "rotated_page_rect": [
+      0.0,
+      0.0,
+      612.0,
+      792.0
+    ]
+  },
+  "native": {
+    "status": "ok",
+    "text": "Table of Contents \n* The Company’s growth objectives are largely dependent on the timing and market acceptance of its new product offerings, including its ability to\ncontinually renew its pipeline of new products and to bring those products to market. This ability may be adversely affected by difficulties or delays in\nproduct development, such as the inability to identify viable new products, obtain adequate intellectual property protection, or gain market acceptance of\nnew products. There are no guarantees that new products will prove to be commercially successful.\n \n* The Company’s future results are subject to fluctuations in the costs and availability of purchased components, compounds, raw materials and energy,\nincluding oil and natural gas and their derivatives, due to shortages, increased demand, supply interruptions, currency exchange risks, natural disasters\nand other factors. The Company depends on various components, compounds, raw materials, and energy (including oil and natural gas and their\nderivatives) supplied by others for the manufacturing of its products. It is possible that any of its supplier relationships could be interrupted due to natural\nand other disasters and other events, or be terminated in the future. Any sustained interruption in the Company’s receipt of adequate supplies could have a\nmaterial adverse effect on the Company. In addition, while the Company has a process to minimize volatility in component and material pricing, no\nassurance can be given that the Company will be able to successfully manage price fluctuations or that future price fluctuations or shortages will not have a\nmaterial adverse effect on the Company.\n \n* Acquisitions, strategic alliances, divestitures, and other unusual events resulting from portfolio management actions and other evolving business\nstrategies, and possible organizational restructuring could affect future results. The Company monitors its business portfolio and organizational structure\nand has made and may continue to make acquisitions, strategic alliances, divestitures and changes to its organizational structure. With respect to\nacquisitions, future results will be affected by the Company’s ability to integrate acquired businesses quickly and obtain the anticipated synergies.\n \n* The Company’s future results may be affected if the Company generates fewer productivity improvements than estimated. The Company utilizes various\ntools, such as Lean Six Sigma, and engages in ongoing global business transformation. Business transformation is defined as changes in processes and\ninternal/external service delivery across 3M to move to more efficient business models to improve operational efficiency and productivity, while allowing\n3M to serve customers with greater speed and efficiency. This is enabled by the ongoing multi-year phased implementation of an enterprise resource\nplanning (ERP) system on a worldwide basis. There can be no assurance that all of the projected productivity improvements will be realized.\n \n* The Company employs information technology systems to support its business, including ongoing phased implementation of an ERP system as part of\nbusiness transformation on a worldwide basis over the next several years. Security breaches and other disruptions to the Company’s information\ntechnology infrastructure could interfere with the Company’s operations, compromise information belonging to the Company or its customers, suppliers,\nand employees, exposing the Company to liability which could adversely impact the Company’s business and reputation. In the ordinary course of business,\nthe Company relies on centralized and local information technology networks and systems, some of which are managed by third parties, to process,\ntransmit and store electronic information, and to manage or support a variety of businesses. Additionally, the Company collects and stores certain data,\nincluding proprietary business information, and may have access to confidential or personal information in certain of our businesses that is subject to\nprivacy and security laws, regulations and customer-imposed controls. Despite our cybersecurity measures (including employee and third-party training,\nmonitoring of networks and systems, patching, maintenance, and backup of systems and data), the Company’s information technology networks and\ninfrastructure may still be vulnerable to damage, disruptions or shutdowns due to attacks by hackers, breaches, employee error or malfeasance, power\noutages, computer viruses, ransomware, telecommunication or utility failures, systems failures, service or cloud provider breaches, natural disasters or other\ncatastrophic events. It is possible for such vulnerabilities to remain undetected for an extended period, up to and including several years. While we have\nexperienced, and expect to continue to experience, these types of vulnerabilities to the Company’s information technology networks and infrastructure,\nnone of them to date has had a material impact to the Company. There may be other challenges and risks as the Company upgrades and standardizes its\nERP system on a worldwide basis. Any such events could result in legal claims or proceedings, liability or penalties under privacy laws, disruptions or\nshutdowns, and damage to the Company’s reputation, which could adversely affect the Company’s business. Although the Company maintains insurance\ncoverage for various cybersecurity and business continuity risks, there can be no guarantee that all costs or losses incurred will be fully insured.\n \n* The Company's defined benefit pension and postretirement plans are subject to financial market risks that could adversely impact our results. The\nperformance of financial markets and discount rates impact the Company's funding obligations under its defined benefit plans. Significant changes in\nmarket interest rates, decreases in the fair value of plan assets and investment losses on plan\n11\n ",
+    "raw": {
+      "width": 612.0,
+      "height": 792.0,
+      "blocks": [
+        {
+          "type": 0,
+          "number": 0,
+          "flags": 0,
+          "bbox": [
+            56.70000076293945,
+            19.74951171875,
+            114.43440246582031,
+            28.387401580810547
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 353217,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Table of Contents ",
+                  "origin": [
+                    56.70000076293945,
+                    26.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    19.74951171875,
+                    114.43440246582031,
+                    28.387401580810547
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                19.74951171875,
+                114.43440246582031,
+                28.387401580810547
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 1,
+          "flags": 0,
+          "bbox": [
+            56.70000076293945,
+            52.74951171875,
+            543.7739868164062,
+            466.38739013671875
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 6,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPS-ItalicMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "* The Company’s growth objectives are largely dependent on the timing and market acceptance of its new product offerings, including its ability to",
+                  "origin": [
+                    56.70000076293945,
+                    59.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    52.74951171875,
+                    516.765625,
+                    61.38740158081055
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                52.74951171875,
+                516.765625,
+                61.38740158081055
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 6,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPS-ItalicMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "continually renew its pipeline of new products and to bring those products to market.",
+                  "origin": [
+                    56.70000076293945,
+                    68.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    61.74951171875,
+                    322.5781555175781,
+                    70.38740539550781
+                  ]
+                },
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " This ability may be adversely affected by difficulties or delays in",
+                  "origin": [
+                    322.5,
+                    68.7001953125
+                  ],
+                  "bbox": [
+                    322.5,
+                    61.74951171875,
+                    527.4906616210938,
+                    70.38740539550781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                61.74951171875,
+                527.4906616210938,
+                70.38740539550781
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "product development, such as the inability to identify viable new products, obtain adequate intellectual property protection, or gain market acceptance of",
+                  "origin": [
+                    56.70000076293945,
+                    77.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    70.74951171875,
+                    533.2177734375,
+                    79.38740539550781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                70.74951171875,
+                533.2177734375,
+                79.38740539550781
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "new products. There are no guarantees that new products will prove to be commercially successful.",
+                  "origin": [
+                    56.70000076293945,
+                    86.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    79.74951171875,
+                    366.25628662109375,
+                    88.38740539550781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                79.74951171875,
+                366.25628662109375,
+                88.38740539550781
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    95.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    88.74951171875,
+                    58.6343994140625,
+                    97.38740539550781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                88.74951171875,
+                58.6343994140625,
+                97.38740539550781
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 6,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPS-ItalicMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "* The Company’s future results are subject to fluctuations in the costs and availability of purchased components, compounds, raw materials and energy,",
+                  "origin": [
+                    56.70000076293945,
+                    104.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    97.74951171875,
+                    533.4594116210938,
+                    106.38740539550781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                97.74951171875,
+                533.4594116210938,
+                106.38740539550781
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 6,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPS-ItalicMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "including oil and natural gas and their derivatives, due to shortages, increased demand, supply interruptions, currency exchange risks, natural disasters",
+                  "origin": [
+                    56.70000076293945,
+                    113.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    106.74951171875,
+                    533.4483032226562,
+                    115.38740539550781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                106.74951171875,
+                533.4483032226562,
+                115.38740539550781
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 6,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPS-ItalicMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "and other factors.",
+                  "origin": [
+                    56.70000076293945,
+                    122.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    115.74951171875,
+                    112.33440399169922,
+                    124.38740539550781
+                  ]
+                },
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " The Company depends on various components, compounds, raw materials, and energy (including oil and natural gas and their",
+                  "origin": [
+                    112.5,
+                    122.7001953125
+                  ],
+                  "bbox": [
+                    112.5,
+                    115.74951171875,
+                    507.64276123046875,
+                    124.38740539550781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                115.74951171875,
+                507.64276123046875,
+                124.38740539550781
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "derivatives) supplied by others for the manufacturing of its products. It is possible that any of its supplier relationships could be interrupted due to natural",
+                  "origin": [
+                    56.70000076293945,
+                    131.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    124.74951171875,
+                    535.4215698242188,
+                    133.3874053955078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                124.74951171875,
+                535.4215698242188,
+                133.3874053955078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "and other disasters and other events, or be terminated in the future. Any sustained interruption in the Company’s receipt of adequate supplies could have a",
+                  "origin": [
+                    56.70000076293945,
+                    140.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    133.74951171875,
+                    537.3195190429688,
+                    142.3874053955078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                133.74951171875,
+                537.3195190429688,
+                142.3874053955078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "material adverse effect on the Company. In addition, while the Company has a process to minimize volatility in component and material pricing, no",
+                  "origin": [
+                    56.70000076293945,
+                    149.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    142.74951171875,
+                    517.6375732421875,
+                    151.3874053955078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                142.74951171875,
+                517.6375732421875,
+                151.3874053955078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "assurance can be given that the Company will be able to successfully manage price fluctuations or that future price fluctuations or shortages will not have a",
+                  "origin": [
+                    56.70000076293945,
+                    158.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    151.74951171875,
+                    541.3976440429688,
+                    160.3874053955078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                151.74951171875,
+                541.3976440429688,
+                160.3874053955078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "material adverse effect on the Company.",
+                  "origin": [
+                    56.70000076293945,
+                    167.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    160.74951171875,
+                    183.1062774658203,
+                    169.3874053955078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                160.74951171875,
+                183.1062774658203,
+                169.3874053955078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    176.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    169.74951171875,
+                    58.6343994140625,
+                    178.3874053955078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                169.74951171875,
+                58.6343994140625,
+                178.3874053955078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 6,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPS-ItalicMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "* Acquisitions, strategic alliances, divestitures, and other unusual events resulting from portfolio management actions and other evolving business",
+                  "origin": [
+                    56.70000076293945,
+                    185.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    178.74951171875,
+                    514.8295288085938,
+                    187.3874053955078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                178.74951171875,
+                514.8295288085938,
+                187.3874053955078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 6,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPS-ItalicMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "strategies, and possible organizational restructuring could affect future results. ",
+                  "origin": [
+                    56.70000076293945,
+                    194.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    187.74951171875,
+                    306.76251220703125,
+                    196.3874053955078
+                  ]
+                },
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "The Company monitors its business portfolio and organizational structure",
+                  "origin": [
+                    306.9000244140625,
+                    194.7001953125
+                  ],
+                  "bbox": [
+                    306.9000244140625,
+                    187.74951171875,
+                    536.8226318359375,
+                    196.3874053955078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                187.74951171875,
+                536.8226318359375,
+                196.3874053955078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "and has made and may continue to make acquisitions, strategic alliances, divestitures and changes to its organizational structure. With respect to",
+                  "origin": [
+                    56.70000076293945,
+                    203.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    196.74951171875,
+                    506.7532043457031,
+                    205.3874053955078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                196.74951171875,
+                506.7532043457031,
+                205.3874053955078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "acquisitions, future results will be affected by the Company’s ability to integrate acquired businesses quickly and obtain the anticipated synergies.",
+                  "origin": [
+                    56.70000076293945,
+                    212.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    205.74951171875,
+                    511.9812927246094,
+                    214.3874053955078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                205.74951171875,
+                511.9812927246094,
+                214.3874053955078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    221.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    214.74951171875,
+                    58.6343994140625,
+                    223.3874053955078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                214.74951171875,
+                58.6343994140625,
+                223.3874053955078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 6,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPS-ItalicMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "* The Company’s future results may be affected if the Company generates fewer productivity improvements than estimated.",
+                  "origin": [
+                    56.70000076293945,
+                    230.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    223.74951171875,
+                    441.8000183105469,
+                    232.3874053955078
+                  ]
+                },
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " The Company utilizes various",
+                  "origin": [
+                    440.1000061035156,
+                    230.7001953125
+                  ],
+                  "bbox": [
+                    440.1000061035156,
+                    223.74951171875,
+                    535.78271484375,
+                    232.3874053955078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                223.74951171875,
+                535.78271484375,
+                232.3874053955078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "tools, such as Lean Six Sigma, and engages in ongoing global business transformation. Business transformation is defined as changes in processes and",
+                  "origin": [
+                    56.70000076293945,
+                    239.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    232.74951171875,
+                    526.0562744140625,
+                    241.3874053955078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                232.74951171875,
+                526.0562744140625,
+                241.3874053955078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "internal/external service delivery across 3M to move to more efficient business models to improve operational efficiency and productivity, while allowing",
+                  "origin": [
+                    56.70000076293945,
+                    248.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    241.74951171875,
+                    537.3062744140625,
+                    250.3874053955078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                241.74951171875,
+                537.3062744140625,
+                250.3874053955078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "3M to serve customers with greater speed and efficiency. This is enabled by the ongoing multi-year phased implementation of an enterprise resource",
+                  "origin": [
+                    56.70000076293945,
+                    257.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    250.74951171875,
+                    520.406982421875,
+                    259.38739013671875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                250.74951171875,
+                520.406982421875,
+                259.38739013671875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "planning (ERP) system on a worldwide basis. There can be no assurance that all of the projected productivity improvements will be realized.",
+                  "origin": [
+                    56.70000076293945,
+                    266.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    259.74951171875,
+                    495.95941162109375,
+                    268.38739013671875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                259.74951171875,
+                495.95941162109375,
+                268.38739013671875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    275.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    268.74951171875,
+                    58.6343994140625,
+                    277.38739013671875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                268.74951171875,
+                58.6343994140625,
+                277.38739013671875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 6,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPS-ItalicMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "* The Company employs information technology systems to support its business, including ongoing phased implementation of an ERP system as part of",
+                  "origin": [
+                    56.70000076293945,
+                    284.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    277.74951171875,
+                    529.5808715820312,
+                    286.38739013671875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                277.74951171875,
+                529.5808715820312,
+                286.38739013671875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 6,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPS-ItalicMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "business transformation on a worldwide basis over the next several years. Security breaches and other disruptions to the Company’s information",
+                  "origin": [
+                    56.70000076293945,
+                    293.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    286.74951171875,
+                    510.02508544921875,
+                    295.38739013671875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                286.74951171875,
+                510.02508544921875,
+                295.38739013671875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 6,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPS-ItalicMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "technology infrastructure could interfere with the Company’s operations, compromise information belonging to the Company or its customers, suppliers,",
+                  "origin": [
+                    56.70000076293945,
+                    302.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    295.74951171875,
+                    535.1656494140625,
+                    304.38739013671875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                295.74951171875,
+                535.1656494140625,
+                304.38739013671875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 6,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPS-ItalicMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "and employees, exposing the Company to liability which could adversely impact the Company’s business and reputation. ",
+                  "origin": [
+                    56.70000076293945,
+                    311.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    304.74951171875,
+                    436.0156555175781,
+                    313.38739013671875
+                  ]
+                },
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "In the ordinary course of business,",
+                  "origin": [
+                    435.9000244140625,
+                    311.7001953125
+                  ],
+                  "bbox": [
+                    435.9000244140625,
+                    304.74951171875,
+                    543.2750244140625,
+                    313.38739013671875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                304.74951171875,
+                543.2750244140625,
+                313.38739013671875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "the Company relies on centralized and local information technology networks and systems, some of which are managed by third parties, to process,",
+                  "origin": [
+                    56.70000076293945,
+                    320.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    313.74951171875,
+                    516.9781494140625,
+                    322.38739013671875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                313.74951171875,
+                516.9781494140625,
+                322.38739013671875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "transmit and store electronic information, and to manage or support a variety of businesses. Additionally, the Company collects and stores certain data,",
+                  "origin": [
+                    56.70000076293945,
+                    329.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    322.74951171875,
+                    527.5812377929688,
+                    331.38739013671875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                322.74951171875,
+                527.5812377929688,
+                331.38739013671875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "including proprietary business information, and may have access to confidential or personal information in certain of our businesses that is subject to",
+                  "origin": [
+                    56.70000076293945,
+                    338.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    331.74951171875,
+                    521.3031616210938,
+                    340.38739013671875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                331.74951171875,
+                521.3031616210938,
+                340.38739013671875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "privacy and security laws, regulations and customer-imposed controls. Despite our cybersecurity measures (including employee and third-party training,",
+                  "origin": [
+                    56.70000076293945,
+                    347.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    340.74951171875,
+                    532.3438110351562,
+                    349.38739013671875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                340.74951171875,
+                532.3438110351562,
+                349.38739013671875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "monitoring of networks and systems, patching, maintenance, and backup of systems and data), the Company’s information technology networks and",
+                  "origin": [
+                    56.70000076293945,
+                    356.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    349.74951171875,
+                    520.0375366210938,
+                    358.38739013671875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                349.74951171875,
+                520.0375366210938,
+                358.38739013671875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "infrastructure may still be vulnerable to damage, disruptions or shutdowns due to attacks by hackers, breaches, employee error or malfeasance, power",
+                  "origin": [
+                    56.70000076293945,
+                    365.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    358.74951171875,
+                    523.4302368164062,
+                    367.38739013671875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                358.74951171875,
+                523.4302368164062,
+                367.38739013671875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "outages, computer viruses, ransomware, telecommunication or utility failures, systems failures, service or cloud provider breaches, natural disasters or other",
+                  "origin": [
+                    56.70000076293945,
+                    374.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    367.74951171875,
+                    543.7739868164062,
+                    376.38739013671875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                367.74951171875,
+                543.7739868164062,
+                376.38739013671875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "catastrophic events. It is possible for such vulnerabilities to remain undetected for an extended period, up to and including several years. While we have",
+                  "origin": [
+                    56.70000076293945,
+                    383.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    376.74951171875,
+                    530.3726806640625,
+                    385.38739013671875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                376.74951171875,
+                530.3726806640625,
+                385.38739013671875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "experienced, and expect to continue to experience, these types of vulnerabilities to the Company’s information technology networks and infrastructure,",
+                  "origin": [
+                    56.70000076293945,
+                    392.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    385.74951171875,
+                    528.0219116210938,
+                    394.38739013671875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                385.74951171875,
+                528.0219116210938,
+                394.38739013671875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "none of them to date has had a material impact to the Company. There may be other challenges and risks as the Company upgrades and standardizes its",
+                  "origin": [
+                    56.70000076293945,
+                    401.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    394.74951171875,
+                    528.8733520507812,
+                    403.38739013671875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                394.74951171875,
+                528.8733520507812,
+                403.38739013671875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "ERP system on a worldwide basis. Any such events could result in legal claims or proceedings, liability or penalties under privacy laws, disruptions or",
+                  "origin": [
+                    56.70000076293945,
+                    410.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    403.74951171875,
+                    526.495849609375,
+                    412.38739013671875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                403.74951171875,
+                526.495849609375,
+                412.38739013671875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "shutdowns, and damage to the Company’s reputation, which could adversely affect the Company’s business. Although the Company maintains insurance",
+                  "origin": [
+                    56.70000076293945,
+                    419.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    412.74951171875,
+                    534.95703125,
+                    421.38739013671875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                412.74951171875,
+                534.95703125,
+                421.38739013671875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "coverage for various cybersecurity and business continuity risks, there can be no guarantee that all costs or losses incurred will be fully insured.",
+                  "origin": [
+                    56.70000076293945,
+                    428.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    421.74951171875,
+                    504.8281555175781,
+                    430.38739013671875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                421.74951171875,
+                504.8281555175781,
+                430.38739013671875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    437.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    430.74951171875,
+                    58.6343994140625,
+                    439.38739013671875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                430.74951171875,
+                58.6343994140625,
+                439.38739013671875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 6,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPS-ItalicMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "* The Company's defined benefit pension and postretirement plans are subject to financial market risks that could adversely impact our results.",
+                  "origin": [
+                    56.70000076293945,
+                    446.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    439.74951171875,
+                    504.9875183105469,
+                    448.38739013671875
+                  ]
+                },
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " The",
+                  "origin": [
+                    501.9000244140625,
+                    446.7001953125
+                  ],
+                  "bbox": [
+                    501.9000244140625,
+                    439.74951171875,
+                    515.9445190429688,
+                    448.38739013671875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                439.74951171875,
+                515.9445190429688,
+                448.38739013671875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "performance of financial markets and discount rates impact the Company's funding obligations under its defined benefit plans. Significant changes in",
+                  "origin": [
+                    56.70000076293945,
+                    455.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    448.74951171875,
+                    522.268798828125,
+                    457.38739013671875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                448.74951171875,
+                522.268798828125,
+                457.38739013671875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "market interest rates, decreases in the fair value of plan assets and investment losses on plan",
+                  "origin": [
+                    56.70000076293945,
+                    464.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    457.74951171875,
+                    343.70318603515625,
+                    466.38739013671875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                457.74951171875,
+                343.70318603515625,
+                466.38739013671875
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 2,
+          "flags": 0,
+          "bbox": [
+            293.70001220703125,
+            485.94970703125,
+            301.46881103515625,
+            494.58758544921875
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "11",
+                  "origin": [
+                    293.70001220703125,
+                    492.900390625
+                  ],
+                  "bbox": [
+                    293.70001220703125,
+                    485.94970703125,
+                    301.46881103515625,
+                    494.58758544921875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                293.70001220703125,
+                485.94970703125,
+                301.46881103515625,
+                494.58758544921875
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 3,
+          "flags": 0,
+          "bbox": [
+            56.70000076293945,
+            510.74560546875,
+            59.08080291748047,
+            521.3768310546875
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 9.600000381469727,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    519.30029296875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    510.74560546875,
+                    59.08080291748047,
+                    521.3768310546875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                510.74560546875,
+                59.08080291748047,
+                521.3768310546875
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "extraction_flags": 195,
+    "sort": false
+  },
+  "images": {
+    "status": "ok",
+    "options": {
+      "hashes": true,
+      "xrefs": true
+    },
+    "digest_algorithm": "md5",
+    "digest_encoding": "hex",
+    "items": []
+  },
+  "render": {
+    "status": "ok",
+    "dpi": 144,
+    "dpi_rule": null,
+    "width": 1224,
+    "height": 1584,
+    "coordinate_system": "rendered_page_image_pixels",
+    "origin": "top_left",
+    "unit": "pixel",
+    "render_color_order": "RGB",
+    "input_color_order": "BGR",
+    "annotation_included": true,
+    "pixmap_origin_pixels": [
+      0,
+      0
+    ],
+    "pixel_to_pdf_matrix": [
+      0.5,
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      0.0
+    ]
+  },
+  "page_image": {
+    "path": "documents/772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36/page_00011.png",
+    "sha256": "ce3b9aab8dbd0273a7b69b809565625a917d8e7502154cb64b52d7bc10b44a56"
+  },
+  "parsing": {
+    "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p11",
+    "source": "pp_structure_v3",
+    "status": "ok",
+    "raw": {
+      "res": {
+        "input_path": null,
+        "page_index": null,
+        "page_count": null,
+        "width": 1224,
+        "height": 1584,
+        "model_settings": {
+          "use_doc_preprocessor": true,
+          "use_seal_recognition": false,
+          "use_table_recognition": true,
+          "use_formula_recognition": true,
+          "use_chart_recognition": true,
+          "use_region_detection": true,
+          "format_block_content": false,
+          "markdown_ignore_labels": []
+        },
+        "parsing_res_list": [
+          {
+            "block_label": "header",
+            "block_content": "Table of Contents ",
+            "block_bbox": [
+              110,
+              39,
+              223,
+              53
+            ],
+            "block_id": 0,
+            "block_order": 1
+          },
+          {
+            "block_label": "text",
+            "block_content": "* The Company's growth objectives are largely dependent on the timing and market acceptance of its new product offerings, including its ability to continually renew its pipeline of new products and to bring those products to market. This ability may be adversely affected by difficulties or delays in product development, such as the inability to identify viable new products, obtain adequate intellectual property protection, or gain market acceptance of new products. There are no guarantees that new products will prove to be commercially successful.\n",
+            "block_bbox": [
+              108,
+              105,
+              1069,
+              175
+            ],
+            "block_id": 1,
+            "block_order": 2
+          },
+          {
+            "block_label": "text",
+            "block_content": "* The Company's future results are subject to fluctuations in the costs and availability of purchased components, compounds, raw materials and energy,including oil and natural gas and their derivatives, due to shortages, increased demand, supply interruptions, currency exchange risks, natural disasters and other factors. The Company depends on various components, compounds, raw materials, and energy (including oil and natural gas and their derivatives) supplied by others for the manufacturing of its products. It is possible that any of its supplier relationships could be interrupted due to natural and other disasters and other events, or be terminated in the future. Any sustained interruption in the Company's receipt of adequate supplies could have a material adverse effect on the Company. In addition, while the Company has a process to minimize volatility in component and material pricing, no assurance can be given that the Company will be able to successfully manage price fluctuations or that future price fluctuations or shortages will not have a material adverse effect on the Company \n",
+            "block_bbox": [
+              108,
+              195,
+              1080,
+              336
+            ],
+            "block_id": 2,
+            "block_order": 3
+          },
+          {
+            "block_label": "text",
+            "block_content": "* Acquisitions, strategic alliances, divestitures, and other unusual events resulting from portfolio management actions and other evolving business strategies, and possible organizational restructuring could affect future results. The Company monitors its business portfolio and organizational structure and has made and may continue to make acquisitions, strategic alliances, divestitures and changes to its organizational structure. With respect to acquisitions, future results will be affected by the Company's ability to integrate acquired businesses quickly and obtain the anticipated synergies.",
+            "block_bbox": [
+              108,
+              357,
+              1074,
+              427
+            ],
+            "block_id": 3,
+            "block_order": 4
+          },
+          {
+            "block_label": "text",
+            "block_content": "* The Company's future results may be affected if the Company generates fewer productivity improvements than estimated.The Company utilizes various tools, such as Lean Six Sigma, and engages in ongoing global business transformation. Business transformation is defined as changes in processes and internal/external service delivery across 3M to move to more efficient business models to improve operational efficiency and productivity, while allowing 3M to serve customers with greater speed and efficiency. This is enabled by the ongoing multi-year phased implementation of an enterprise resource planning (ERP) system on a worldwide basis. There can be no assurance that all of the projected productivity improvements will be realized.",
+            "block_bbox": [
+              108,
+              447,
+              1075,
+              535
+            ],
+            "block_id": 4,
+            "block_order": 5
+          },
+          {
+            "block_label": "text",
+            "block_content": "* The Company employs information technology systems to support its business, including ongoing phased implementation of an ERP system as part of business transformation on a worldwide basis over the next several years. Security breaches and other disruptions to the Company's information technology infrastructure could interfere with the Company's operations, compromise information belonging to the Company or its customers, suppliers,and employees, exposing the Company to liability which could adversely impact the Company's business and reputation. In the ordinary course of business,the Company relies on centralized and local information technology networks and systems, some of which are managed by third parties, to process,transmit and store electronic information, and to manage or support a variety of businesses. Additionally, the Company collects and stores certain data.including proprietary business information, and may have access to confidential or personal information in certain of our businesses that is subject to privacy and security laws, regulations and customer-imposed controls. Despite our cybersecurity measures (including employee and third-party training,monitoring of networks and systems, patching, maintenance, and backup of systems and data), the Company's information technology networks and infrastructure may still be vulnerable to damage, disruptions or shutdowns due to attacks by hackers, breaches, employee error or malfeasance, power outages, computer viruses, ransomware, telecommunication or utility failures, systems failures, service or cloud provider breaches, natural disasters or other catastrophic events. It is possible for such vulnerabilities to remain undetected for an extended period, up to and including several years. While we have experienced, and expect to continue to experience, these types of vulnerabilities to the Company's information technology networks and infrastructure,none of them to date has had a material impact to the Company. There may be other challenges and risks as the Company upgrades and standardizes its ERP system on a worldwide basis. Any such events could result in legal claims or proceedings, liability or penalties under privacy laws, disruptions or shutdowns, and damage to the Company's reputation, which could adversely affect the Company's business. Although the Company maintains insurance coverage for various cybersecurity and business continuity risks, there can be no guarantee that all costs or losses incurred will be fully insured.",
+            "block_bbox": [
+              108,
+              555,
+              1087,
+              860
+            ],
+            "block_id": 5,
+            "block_order": 6
+          },
+          {
+            "block_label": "text",
+            "block_content": "* The Company's defined benefit pension and postretirement plans are subject to financial market risks that could adversely impact our results.The performance of financial markets and discount rates impact the Company's funding obligations under its defined benefit plans. Significant changes in market interest rates, decreases in the fair value of plan assets and investment losses on plan ",
+            "block_bbox": [
+              108,
+              879,
+              1044,
+              931
+            ],
+            "block_id": 6,
+            "block_order": 7
+          },
+          {
+            "block_label": "number",
+            "block_content": "11",
+            "block_bbox": [
+              586,
+              974,
+              600,
+              985
+            ],
+            "block_id": 7,
+            "block_order": 8
+          }
+        ],
+        "doc_preprocessor_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_orientation_classify": false,
+            "use_doc_unwarping": false
+          },
+          "angle": -1
+        },
+        "layout_det_res": {
+          "input_path": null,
+          "page_index": null,
+          "boxes": [
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9863264560699463,
+              "coordinate": [
+                108.10708618164062,
+                555.70703125,
+                1087.0994873046875,
+                860.0411376953125
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9832592010498047,
+              "coordinate": [
+                108.33749389648438,
+                195.35169982910156,
+                1080.08056640625,
+                336.4229736328125
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.976869523525238,
+              "coordinate": [
+                108.6070556640625,
+                447.32293701171875,
+                1075.517822265625,
+                535.1168823242188
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9748757481575012,
+              "coordinate": [
+                108.29931640625,
+                105.31657409667969,
+                1069.0958251953125,
+                175.28489685058594
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9743529558181763,
+              "coordinate": [
+                108.579345703125,
+                357.7607727050781,
+                1074.150146484375,
+                427.0262145996094
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9629596471786499,
+              "coordinate": [
+                108.66928100585938,
+                879.2575073242188,
+                1044.4908447265625,
+                931.4932250976562
+              ]
+            },
+            {
+              "cls_id": 12,
+              "label": "header",
+              "score": 0.8744584918022156,
+              "coordinate": [
+                110.46742248535156,
+                39.321044921875,
+                223.2658233642578,
+                53.39214324951172
+              ]
+            },
+            {
+              "cls_id": 3,
+              "label": "number",
+              "score": 0.8303130865097046,
+              "coordinate": [
+                586.670166015625,
+                974.1787109375,
+                600.5244140625,
+                985.5240478515625
+              ]
+            }
+          ]
+        },
+        "overall_ocr_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_preprocessor": false,
+            "use_textline_orientation": true
+          },
+          "dt_polys": [
+            [
+              [
+                111,
+                40
+              ],
+              [
+                226,
+                40
+              ],
+              [
+                226,
+                56
+              ],
+              [
+                111,
+                56
+              ]
+            ],
+            [
+              [
+                113,
+                105
+              ],
+              [
+                1034,
+                106
+              ],
+              [
+                1034,
+                123
+              ],
+              [
+                113,
+                122
+              ]
+            ],
+            [
+              [
+                113,
+                126
+              ],
+              [
+                1055,
+                126
+              ],
+              [
+                1055,
+                140
+              ],
+              [
+                113,
+                140
+              ]
+            ],
+            [
+              [
+                113,
+                144
+              ],
+              [
+                1067,
+                144
+              ],
+              [
+                1067,
+                157
+              ],
+              [
+                113,
+                157
+              ]
+            ],
+            [
+              [
+                113,
+                161
+              ],
+              [
+                732,
+                161
+              ],
+              [
+                732,
+                175
+              ],
+              [
+                113,
+                175
+              ]
+            ],
+            [
+              [
+                112,
+                195
+              ],
+              [
+                1066,
+                196
+              ],
+              [
+                1066,
+                213
+              ],
+              [
+                112,
+                212
+              ]
+            ],
+            [
+              [
+                113,
+                216
+              ],
+              [
+                1067,
+                216
+              ],
+              [
+                1067,
+                230
+              ],
+              [
+                113,
+                230
+              ]
+            ],
+            [
+              [
+                113,
+                234
+              ],
+              [
+                1015,
+                234
+              ],
+              [
+                1015,
+                248
+              ],
+              [
+                113,
+                248
+              ]
+            ],
+            [
+              [
+                114,
+                251
+              ],
+              [
+                1070,
+                251
+              ],
+              [
+                1070,
+                265
+              ],
+              [
+                114,
+                265
+              ]
+            ],
+            [
+              [
+                113,
+                269
+              ],
+              [
+                1074,
+                269
+              ],
+              [
+                1074,
+                283
+              ],
+              [
+                113,
+                283
+              ]
+            ],
+            [
+              [
+                111,
+                285
+              ],
+              [
+                1036,
+                286
+              ],
+              [
+                1036,
+                303
+              ],
+              [
+                111,
+                302
+              ]
+            ],
+            [
+              [
+                113,
+                306
+              ],
+              [
+                1082,
+                306
+              ],
+              [
+                1082,
+                320
+              ],
+              [
+                113,
+                320
+              ]
+            ],
+            [
+              [
+                113,
+                323
+              ],
+              [
+                364,
+                323
+              ],
+              [
+                364,
+                337
+              ],
+              [
+                113,
+                337
+              ]
+            ],
+            [
+              [
+                114,
+                359
+              ],
+              [
+                1030,
+                359
+              ],
+              [
+                1030,
+                373
+              ],
+              [
+                114,
+                373
+              ]
+            ],
+            [
+              [
+                113,
+                378
+              ],
+              [
+                1073,
+                378
+              ],
+              [
+                1073,
+                392
+              ],
+              [
+                113,
+                392
+              ]
+            ],
+            [
+              [
+                113,
+                396
+              ],
+              [
+                1014,
+                396
+              ],
+              [
+                1014,
+                410
+              ],
+              [
+                113,
+                410
+              ]
+            ],
+            [
+              [
+                113,
+                414
+              ],
+              [
+                1023,
+                414
+              ],
+              [
+                1023,
+                428
+              ],
+              [
+                113,
+                428
+              ]
+            ],
+            [
+              [
+                114,
+                449
+              ],
+              [
+                1071,
+                449
+              ],
+              [
+                1071,
+                463
+              ],
+              [
+                114,
+                463
+              ]
+            ],
+            [
+              [
+                113,
+                467
+              ],
+              [
+                1052,
+                467
+              ],
+              [
+                1052,
+                481
+              ],
+              [
+                113,
+                481
+              ]
+            ],
+            [
+              [
+                111,
+                483
+              ],
+              [
+                1075,
+                484
+              ],
+              [
+                1075,
+                501
+              ],
+              [
+                111,
+                500
+              ]
+            ],
+            [
+              [
+                113,
+                504
+              ],
+              [
+                1041,
+                504
+              ],
+              [
+                1041,
+                518
+              ],
+              [
+                113,
+                518
+              ]
+            ],
+            [
+              [
+                113,
+                522
+              ],
+              [
+                990,
+                522
+              ],
+              [
+                990,
+                536
+              ],
+              [
+                113,
+                536
+              ]
+            ],
+            [
+              [
+                114,
+                556
+              ],
+              [
+                1059,
+                556
+              ],
+              [
+                1059,
+                570
+              ],
+              [
+                114,
+                570
+              ]
+            ],
+            [
+              [
+                113,
+                575
+              ],
+              [
+                1021,
+                575
+              ],
+              [
+                1021,
+                589
+              ],
+              [
+                113,
+                589
+              ]
+            ],
+            [
+              [
+                113,
+                594
+              ],
+              [
+                1069,
+                594
+              ],
+              [
+                1069,
+                608
+              ],
+              [
+                113,
+                608
+              ]
+            ],
+            [
+              [
+                113,
+                612
+              ],
+              [
+                1085,
+                612
+              ],
+              [
+                1085,
+                626
+              ],
+              [
+                113,
+                626
+              ]
+            ],
+            [
+              [
+                111,
+                628
+              ],
+              [
+                1034,
+                629
+              ],
+              [
+                1034,
+                645
+              ],
+              [
+                111,
+                644
+              ]
+            ],
+            [
+              [
+                113,
+                646
+              ],
+              [
+                1053,
+                646
+              ],
+              [
+                1053,
+                660
+              ],
+              [
+                113,
+                660
+              ]
+            ],
+            [
+              [
+                113,
+                665
+              ],
+              [
+                1042,
+                665
+              ],
+              [
+                1042,
+                679
+              ],
+              [
+                113,
+                679
+              ]
+            ],
+            [
+              [
+                113,
+                684
+              ],
+              [
+                1063,
+                684
+              ],
+              [
+                1063,
+                698
+              ],
+              [
+                113,
+                698
+              ]
+            ],
+            [
+              [
+                113,
+                702
+              ],
+              [
+                1040,
+                702
+              ],
+              [
+                1040,
+                716
+              ],
+              [
+                113,
+                716
+              ]
+            ],
+            [
+              [
+                113,
+                720
+              ],
+              [
+                1047,
+                720
+              ],
+              [
+                1047,
+                734
+              ],
+              [
+                113,
+                734
+              ]
+            ],
+            [
+              [
+                111,
+                737
+              ],
+              [
+                1088,
+                736
+              ],
+              [
+                1088,
+                752
+              ],
+              [
+                111,
+                753
+              ]
+            ],
+            [
+              [
+                113,
+                755
+              ],
+              [
+                1060,
+                755
+              ],
+              [
+                1060,
+                769
+              ],
+              [
+                113,
+                769
+              ]
+            ],
+            [
+              [
+                113,
+                774
+              ],
+              [
+                1057,
+                774
+              ],
+              [
+                1057,
+                788
+              ],
+              [
+                113,
+                788
+              ]
+            ],
+            [
+              [
+                112,
+                792
+              ],
+              [
+                1058,
+                792
+              ],
+              [
+                1058,
+                806
+              ],
+              [
+                112,
+                806
+              ]
+            ],
+            [
+              [
+                113,
+                810
+              ],
+              [
+                1054,
+                810
+              ],
+              [
+                1054,
+                824
+              ],
+              [
+                113,
+                824
+              ]
+            ],
+            [
+              [
+                113,
+                828
+              ],
+              [
+                1069,
+                828
+              ],
+              [
+                1069,
+                842
+              ],
+              [
+                113,
+                842
+              ]
+            ],
+            [
+              [
+                113,
+                845
+              ],
+              [
+                1008,
+                845
+              ],
+              [
+                1008,
+                859
+              ],
+              [
+                113,
+                859
+              ]
+            ],
+            [
+              [
+                113,
+                880
+              ],
+              [
+                1033,
+                880
+              ],
+              [
+                1033,
+                897
+              ],
+              [
+                113,
+                897
+              ]
+            ],
+            [
+              [
+                113,
+                900
+              ],
+              [
+                1043,
+                900
+              ],
+              [
+                1043,
+                914
+              ],
+              [
+                113,
+                914
+              ]
+            ],
+            [
+              [
+                113,
+                918
+              ],
+              [
+                686,
+                918
+              ],
+              [
+                686,
+                932
+              ],
+              [
+                113,
+                932
+              ]
+            ],
+            [
+              [
+                584,
+                971
+              ],
+              [
+                605,
+                971
+              ],
+              [
+                605,
+                990
+              ],
+              [
+                584,
+                990
+              ]
+            ]
+          ],
+          "text_det_params": {
+            "limit_side_len": 736,
+            "limit_type": "min",
+            "thresh": 0.3,
+            "max_side_limit": 4000,
+            "box_thresh": 0.6,
+            "unclip_ratio": 1.5
+          },
+          "text_type": "general",
+          "textline_orientation_angles": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "text_rec_score_thresh": 0.0,
+          "return_word_box": false,
+          "rec_texts": [
+            "Table of Contents",
+            "* The Company's growth objectives are largely dependent on the timing and market acceptance of its new product offerings, including its ability to",
+            "continually renew its pipeline of new products and to bring those products to market. This ability may be adversely affected by difficulties or delays in",
+            "product development, such as the inability to identify viable new products, obtain adequate intellectual property protection, or gain market acceptance of",
+            "new products. There are no guarantees that new products will prove to be commercially successful.",
+            "* The Company's future results are subject to fluctuations in the costs and availability of purchased components, compounds, raw materials and energy,",
+            "including oil and natural gas and their derivatives, due to shortages, increased demand, supply interruptions, currency exchange risks, natural disasters",
+            "and other factors. The Company depends on various components, compounds, raw materials, and energy (including oil and natural gas and their",
+            "derivatives) supplied by others for the manufacturing of its products. It is possible that any of its supplier relationships could be interrupted due to natural",
+            "and other disasters and other events, or be terminated in the future. Any sustained interruption in the Company's receipt of adequate supplies could have a",
+            "material adverse effect on the Company. In addition, while the Company has a process to minimize volatility in component and material pricing, no",
+            "assurance can be given that the Company will be able to successfully manage price fluctuations or that future price fluctuations or shortages will not have a",
+            "material adverse effect on the Company",
+            "* Acquisitions, strategic alliances, divestitures, and other unusual events resulting from portfolio management actions and other evolving business",
+            "strategies, and possible organizational restructuring could affect future results. The Company monitors its business portfolio and organizational structure",
+            "and has made and may continue to make acquisitions, strategic alliances, divestitures and changes to its organizational structure. With respect to",
+            "acquisitions, future results will be affected by the Company's ability to integrate acquired businesses quickly and obtain the anticipated synergies.",
+            "* The Company's future results may be affected if the Company generates fewer productivity improvements than estimated.The Company utilizes various",
+            "tools, such as Lean Six Sigma, and engages in ongoing global business transformation. Business transformation is defined as changes in processes and",
+            "internal/external service delivery across 3M to move to more efficient business models to improve operational efficiency and productivity, while allowing",
+            "3M to serve customers with greater speed and efficiency. This is enabled by the ongoing multi-year phased implementation of an enterprise resource",
+            "planning (ERP) system on a worldwide basis. There can be no assurance that all of the projected productivity improvements will be realized.",
+            "* The Company employs information technology systems to support its business, including ongoing phased implementation of an ERP system as part of",
+            "business transformation on a worldwide basis over the next several years. Security breaches and other disruptions to the Company's information",
+            "technology infrastructure could interfere with the Company's operations, compromise information belonging to the Company or its customers, suppliers,",
+            "and employees, exposing the Company to liability which could adversely impact the Company's business and reputation. In the ordinary course of business,",
+            "the Company relies on centralized and local information technology networks and systems, some of which are managed by third parties, to process,",
+            "transmit and store electronic information, and to manage or support a variety of businesses. Additionally, the Company collects and stores certain data.",
+            "including proprietary business information, and may have access to confidential or personal information in certain of our businesses that is subject to",
+            "privacy and security laws, regulations and customer-imposed controls. Despite our cybersecurity measures (including employee and third-party training,",
+            "monitoring of networks and systems, patching, maintenance, and backup of systems and data), the Company's information technology networks and",
+            "infrastructure may still be vulnerable to damage, disruptions or shutdowns due to attacks by hackers, breaches, employee error or malfeasance, power",
+            "outages, computer viruses, ransomware, telecommunication or utility failures, systems failures, service or cloud provider breaches, natural disasters or other",
+            "catastrophic events. It is possible for such vulnerabilities to remain undetected for an extended period, up to and including several years. While we have",
+            "experienced, and expect to continue to experience, these types of vulnerabilities to the Company's information technology networks and infrastructure,",
+            "none of them to date has had a material impact to the Company. There may be other challenges and risks as the Company upgrades and standardizes its",
+            "ERP system on a worldwide basis. Any such events could result in legal claims or proceedings, liability or penalties under privacy laws, disruptions or",
+            "shutdowns, and damage to the Company's reputation, which could adversely affect the Company's business. Although the Company maintains insurance",
+            "coverage for various cybersecurity and business continuity risks, there can be no guarantee that all costs or losses incurred will be fully insured.",
+            "* The Company's defined benefit pension and postretirement plans are subject to financial market risks that could adversely impact our results.The",
+            "performance of financial markets and discount rates impact the Company's funding obligations under its defined benefit plans. Significant changes in",
+            "market interest rates, decreases in the fair value of plan assets and investment losses on plan",
+            "11"
+          ],
+          "rec_scores": [
+            0.9914950132369995,
+            0.9977015852928162,
+            0.9997079968452454,
+            0.9957000017166138,
+            0.9955202341079712,
+            0.996619462966919,
+            0.9961842894554138,
+            0.9999693632125854,
+            0.9966901540756226,
+            0.99738609790802,
+            0.9879798889160156,
+            0.9996159076690674,
+            0.9999646544456482,
+            0.9968757629394531,
+            0.9995983242988586,
+            0.9905263781547546,
+            0.9987523555755615,
+            0.9981573224067688,
+            0.9981790781021118,
+            0.9968231916427612,
+            0.9987049698829651,
+            0.994598925113678,
+            0.9961869716644287,
+            0.9999353289604187,
+            0.995027482509613,
+            0.9941985607147217,
+            0.9949045181274414,
+            0.9990156292915344,
+            0.9943187832832336,
+            0.9970512986183167,
+            0.995979905128479,
+            0.9971451759338379,
+            0.9999579787254333,
+            0.9955016374588013,
+            0.9930532574653625,
+            0.9988483190536499,
+            0.9995884895324707,
+            0.9983269572257996,
+            0.998340904712677,
+            0.9989762902259827,
+            0.9990205764770508,
+            0.9966065287590027,
+            0.9994751214981079
+          ],
+          "rec_polys": [
+            [
+              [
+                111,
+                40
+              ],
+              [
+                226,
+                40
+              ],
+              [
+                226,
+                56
+              ],
+              [
+                111,
+                56
+              ]
+            ],
+            [
+              [
+                113,
+                105
+              ],
+              [
+                1034,
+                106
+              ],
+              [
+                1034,
+                123
+              ],
+              [
+                113,
+                122
+              ]
+            ],
+            [
+              [
+                113,
+                126
+              ],
+              [
+                1055,
+                126
+              ],
+              [
+                1055,
+                140
+              ],
+              [
+                113,
+                140
+              ]
+            ],
+            [
+              [
+                113,
+                144
+              ],
+              [
+                1067,
+                144
+              ],
+              [
+                1067,
+                157
+              ],
+              [
+                113,
+                157
+              ]
+            ],
+            [
+              [
+                113,
+                161
+              ],
+              [
+                732,
+                161
+              ],
+              [
+                732,
+                175
+              ],
+              [
+                113,
+                175
+              ]
+            ],
+            [
+              [
+                112,
+                195
+              ],
+              [
+                1066,
+                196
+              ],
+              [
+                1066,
+                213
+              ],
+              [
+                112,
+                212
+              ]
+            ],
+            [
+              [
+                113,
+                216
+              ],
+              [
+                1067,
+                216
+              ],
+              [
+                1067,
+                230
+              ],
+              [
+                113,
+                230
+              ]
+            ],
+            [
+              [
+                113,
+                234
+              ],
+              [
+                1015,
+                234
+              ],
+              [
+                1015,
+                248
+              ],
+              [
+                113,
+                248
+              ]
+            ],
+            [
+              [
+                114,
+                251
+              ],
+              [
+                1070,
+                251
+              ],
+              [
+                1070,
+                265
+              ],
+              [
+                114,
+                265
+              ]
+            ],
+            [
+              [
+                113,
+                269
+              ],
+              [
+                1074,
+                269
+              ],
+              [
+                1074,
+                283
+              ],
+              [
+                113,
+                283
+              ]
+            ],
+            [
+              [
+                111,
+                285
+              ],
+              [
+                1036,
+                286
+              ],
+              [
+                1036,
+                303
+              ],
+              [
+                111,
+                302
+              ]
+            ],
+            [
+              [
+                113,
+                306
+              ],
+              [
+                1082,
+                306
+              ],
+              [
+                1082,
+                320
+              ],
+              [
+                113,
+                320
+              ]
+            ],
+            [
+              [
+                113,
+                323
+              ],
+              [
+                364,
+                323
+              ],
+              [
+                364,
+                337
+              ],
+              [
+                113,
+                337
+              ]
+            ],
+            [
+              [
+                114,
+                359
+              ],
+              [
+                1030,
+                359
+              ],
+              [
+                1030,
+                373
+              ],
+              [
+                114,
+                373
+              ]
+            ],
+            [
+              [
+                113,
+                378
+              ],
+              [
+                1073,
+                378
+              ],
+              [
+                1073,
+                392
+              ],
+              [
+                113,
+                392
+              ]
+            ],
+            [
+              [
+                113,
+                396
+              ],
+              [
+                1014,
+                396
+              ],
+              [
+                1014,
+                410
+              ],
+              [
+                113,
+                410
+              ]
+            ],
+            [
+              [
+                113,
+                414
+              ],
+              [
+                1023,
+                414
+              ],
+              [
+                1023,
+                428
+              ],
+              [
+                113,
+                428
+              ]
+            ],
+            [
+              [
+                114,
+                449
+              ],
+              [
+                1071,
+                449
+              ],
+              [
+                1071,
+                463
+              ],
+              [
+                114,
+                463
+              ]
+            ],
+            [
+              [
+                113,
+                467
+              ],
+              [
+                1052,
+                467
+              ],
+              [
+                1052,
+                481
+              ],
+              [
+                113,
+                481
+              ]
+            ],
+            [
+              [
+                111,
+                483
+              ],
+              [
+                1075,
+                484
+              ],
+              [
+                1075,
+                501
+              ],
+              [
+                111,
+                500
+              ]
+            ],
+            [
+              [
+                113,
+                504
+              ],
+              [
+                1041,
+                504
+              ],
+              [
+                1041,
+                518
+              ],
+              [
+                113,
+                518
+              ]
+            ],
+            [
+              [
+                113,
+                522
+              ],
+              [
+                990,
+                522
+              ],
+              [
+                990,
+                536
+              ],
+              [
+                113,
+                536
+              ]
+            ],
+            [
+              [
+                114,
+                556
+              ],
+              [
+                1059,
+                556
+              ],
+              [
+                1059,
+                570
+              ],
+              [
+                114,
+                570
+              ]
+            ],
+            [
+              [
+                113,
+                575
+              ],
+              [
+                1021,
+                575
+              ],
+              [
+                1021,
+                589
+              ],
+              [
+                113,
+                589
+              ]
+            ],
+            [
+              [
+                113,
+                594
+              ],
+              [
+                1069,
+                594
+              ],
+              [
+                1069,
+                608
+              ],
+              [
+                113,
+                608
+              ]
+            ],
+            [
+              [
+                113,
+                612
+              ],
+              [
+                1085,
+                612
+              ],
+              [
+                1085,
+                626
+              ],
+              [
+                113,
+                626
+              ]
+            ],
+            [
+              [
+                111,
+                628
+              ],
+              [
+                1034,
+                629
+              ],
+              [
+                1034,
+                645
+              ],
+              [
+                111,
+                644
+              ]
+            ],
+            [
+              [
+                113,
+                646
+              ],
+              [
+                1053,
+                646
+              ],
+              [
+                1053,
+                660
+              ],
+              [
+                113,
+                660
+              ]
+            ],
+            [
+              [
+                113,
+                665
+              ],
+              [
+                1042,
+                665
+              ],
+              [
+                1042,
+                679
+              ],
+              [
+                113,
+                679
+              ]
+            ],
+            [
+              [
+                113,
+                684
+              ],
+              [
+                1063,
+                684
+              ],
+              [
+                1063,
+                698
+              ],
+              [
+                113,
+                698
+              ]
+            ],
+            [
+              [
+                113,
+                702
+              ],
+              [
+                1040,
+                702
+              ],
+              [
+                1040,
+                716
+              ],
+              [
+                113,
+                716
+              ]
+            ],
+            [
+              [
+                113,
+                720
+              ],
+              [
+                1047,
+                720
+              ],
+              [
+                1047,
+                734
+              ],
+              [
+                113,
+                734
+              ]
+            ],
+            [
+              [
+                111,
+                737
+              ],
+              [
+                1088,
+                736
+              ],
+              [
+                1088,
+                752
+              ],
+              [
+                111,
+                753
+              ]
+            ],
+            [
+              [
+                113,
+                755
+              ],
+              [
+                1060,
+                755
+              ],
+              [
+                1060,
+                769
+              ],
+              [
+                113,
+                769
+              ]
+            ],
+            [
+              [
+                113,
+                774
+              ],
+              [
+                1057,
+                774
+              ],
+              [
+                1057,
+                788
+              ],
+              [
+                113,
+                788
+              ]
+            ],
+            [
+              [
+                112,
+                792
+              ],
+              [
+                1058,
+                792
+              ],
+              [
+                1058,
+                806
+              ],
+              [
+                112,
+                806
+              ]
+            ],
+            [
+              [
+                113,
+                810
+              ],
+              [
+                1054,
+                810
+              ],
+              [
+                1054,
+                824
+              ],
+              [
+                113,
+                824
+              ]
+            ],
+            [
+              [
+                113,
+                828
+              ],
+              [
+                1069,
+                828
+              ],
+              [
+                1069,
+                842
+              ],
+              [
+                113,
+                842
+              ]
+            ],
+            [
+              [
+                113,
+                845
+              ],
+              [
+                1008,
+                845
+              ],
+              [
+                1008,
+                859
+              ],
+              [
+                113,
+                859
+              ]
+            ],
+            [
+              [
+                113,
+                880
+              ],
+              [
+                1033,
+                880
+              ],
+              [
+                1033,
+                897
+              ],
+              [
+                113,
+                897
+              ]
+            ],
+            [
+              [
+                113,
+                900
+              ],
+              [
+                1043,
+                900
+              ],
+              [
+                1043,
+                914
+              ],
+              [
+                113,
+                914
+              ]
+            ],
+            [
+              [
+                113,
+                918
+              ],
+              [
+                686,
+                918
+              ],
+              [
+                686,
+                932
+              ],
+              [
+                113,
+                932
+              ]
+            ],
+            [
+              [
+                584,
+                971
+              ],
+              [
+                605,
+                971
+              ],
+              [
+                605,
+                990
+              ],
+              [
+                584,
+                990
+              ]
+            ]
+          ],
+          "rec_boxes": [
+            [
+              111,
+              40,
+              226,
+              56
+            ],
+            [
+              113,
+              105,
+              1034,
+              123
+            ],
+            [
+              113,
+              126,
+              1055,
+              140
+            ],
+            [
+              113,
+              144,
+              1067,
+              157
+            ],
+            [
+              113,
+              161,
+              732,
+              175
+            ],
+            [
+              112,
+              195,
+              1066,
+              213
+            ],
+            [
+              113,
+              216,
+              1067,
+              230
+            ],
+            [
+              113,
+              234,
+              1015,
+              248
+            ],
+            [
+              114,
+              251,
+              1070,
+              265
+            ],
+            [
+              113,
+              269,
+              1074,
+              283
+            ],
+            [
+              111,
+              285,
+              1036,
+              303
+            ],
+            [
+              113,
+              306,
+              1082,
+              320
+            ],
+            [
+              113,
+              323,
+              364,
+              337
+            ],
+            [
+              114,
+              359,
+              1030,
+              373
+            ],
+            [
+              113,
+              378,
+              1073,
+              392
+            ],
+            [
+              113,
+              396,
+              1014,
+              410
+            ],
+            [
+              113,
+              414,
+              1023,
+              428
+            ],
+            [
+              114,
+              449,
+              1071,
+              463
+            ],
+            [
+              113,
+              467,
+              1052,
+              481
+            ],
+            [
+              111,
+              483,
+              1075,
+              501
+            ],
+            [
+              113,
+              504,
+              1041,
+              518
+            ],
+            [
+              113,
+              522,
+              990,
+              536
+            ],
+            [
+              114,
+              556,
+              1059,
+              570
+            ],
+            [
+              113,
+              575,
+              1021,
+              589
+            ],
+            [
+              113,
+              594,
+              1069,
+              608
+            ],
+            [
+              113,
+              612,
+              1085,
+              626
+            ],
+            [
+              111,
+              628,
+              1034,
+              645
+            ],
+            [
+              113,
+              646,
+              1053,
+              660
+            ],
+            [
+              113,
+              665,
+              1042,
+              679
+            ],
+            [
+              113,
+              684,
+              1063,
+              698
+            ],
+            [
+              113,
+              702,
+              1040,
+              716
+            ],
+            [
+              113,
+              720,
+              1047,
+              734
+            ],
+            [
+              111,
+              736,
+              1088,
+              753
+            ],
+            [
+              113,
+              755,
+              1060,
+              769
+            ],
+            [
+              113,
+              774,
+              1057,
+              788
+            ],
+            [
+              112,
+              792,
+              1058,
+              806
+            ],
+            [
+              113,
+              810,
+              1054,
+              824
+            ],
+            [
+              113,
+              828,
+              1069,
+              842
+            ],
+            [
+              113,
+              845,
+              1008,
+              859
+            ],
+            [
+              113,
+              880,
+              1033,
+              897
+            ],
+            [
+              113,
+              900,
+              1043,
+              914
+            ],
+            [
+              113,
+              918,
+              686,
+              932
+            ],
+            [
+              584,
+              971,
+              605,
+              990
+            ]
+          ]
+        }
+      }
+    },
+    "blocks": [
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p11:structure:0",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p11",
+        "source": "pp_structure_v3",
+        "source_list_index": 0,
+        "model_block_id": 0,
+        "model_block_order": 1,
+        "model_group_id": null,
+        "label": "header",
+        "content": "Table of Contents ",
+        "bbox_image_pixels": [
+          110.0,
+          39.0,
+          223.0,
+          53.0
+        ],
+        "polygon_pdf_points": [
+          [
+            55.0,
+            19.5
+          ],
+          [
+            111.5,
+            19.5
+          ],
+          [
+            111.5,
+            26.5
+          ],
+          [
+            55.0,
+            26.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          55.0,
+          19.5,
+          111.5,
+          26.5
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p11:structure:1",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p11",
+        "source": "pp_structure_v3",
+        "source_list_index": 1,
+        "model_block_id": 1,
+        "model_block_order": 2,
+        "model_group_id": null,
+        "label": "text",
+        "content": "* The Company's growth objectives are largely dependent on the timing and market acceptance of its new product offerings, including its ability to continually renew its pipeline of new products and to bring those products to market. This ability may be adversely affected by difficulties or delays in product development, such as the inability to identify viable new products, obtain adequate intellectual property protection, or gain market acceptance of new products. There are no guarantees that new products will prove to be commercially successful.\n",
+        "bbox_image_pixels": [
+          108.0,
+          105.0,
+          1069.0,
+          175.0
+        ],
+        "polygon_pdf_points": [
+          [
+            54.0,
+            52.5
+          ],
+          [
+            534.5,
+            52.5
+          ],
+          [
+            534.5,
+            87.5
+          ],
+          [
+            54.0,
+            87.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          54.0,
+          52.5,
+          534.5,
+          87.5
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p11:structure:2",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p11",
+        "source": "pp_structure_v3",
+        "source_list_index": 2,
+        "model_block_id": 2,
+        "model_block_order": 3,
+        "model_group_id": null,
+        "label": "text",
+        "content": "* The Company's future results are subject to fluctuations in the costs and availability of purchased components, compounds, raw materials and energy,including oil and natural gas and their derivatives, due to shortages, increased demand, supply interruptions, currency exchange risks, natural disasters and other factors. The Company depends on various components, compounds, raw materials, and energy (including oil and natural gas and their derivatives) supplied by others for the manufacturing of its products. It is possible that any of its supplier relationships could be interrupted due to natural and other disasters and other events, or be terminated in the future. Any sustained interruption in the Company's receipt of adequate supplies could have a material adverse effect on the Company. In addition, while the Company has a process to minimize volatility in component and material pricing, no assurance can be given that the Company will be able to successfully manage price fluctuations or that future price fluctuations or shortages will not have a material adverse effect on the Company \n",
+        "bbox_image_pixels": [
+          108.0,
+          195.0,
+          1080.0,
+          336.0
+        ],
+        "polygon_pdf_points": [
+          [
+            54.0,
+            97.5
+          ],
+          [
+            540.0,
+            97.5
+          ],
+          [
+            540.0,
+            168.0
+          ],
+          [
+            54.0,
+            168.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          54.0,
+          97.5,
+          540.0,
+          168.0
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p11:structure:3",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p11",
+        "source": "pp_structure_v3",
+        "source_list_index": 3,
+        "model_block_id": 3,
+        "model_block_order": 4,
+        "model_group_id": null,
+        "label": "text",
+        "content": "* Acquisitions, strategic alliances, divestitures, and other unusual events resulting from portfolio management actions and other evolving business strategies, and possible organizational restructuring could affect future results. The Company monitors its business portfolio and organizational structure and has made and may continue to make acquisitions, strategic alliances, divestitures and changes to its organizational structure. With respect to acquisitions, future results will be affected by the Company's ability to integrate acquired businesses quickly and obtain the anticipated synergies.",
+        "bbox_image_pixels": [
+          108.0,
+          357.0,
+          1074.0,
+          427.0
+        ],
+        "polygon_pdf_points": [
+          [
+            54.0,
+            178.5
+          ],
+          [
+            537.0,
+            178.5
+          ],
+          [
+            537.0,
+            213.5
+          ],
+          [
+            54.0,
+            213.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          54.0,
+          178.5,
+          537.0,
+          213.5
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p11:structure:4",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p11",
+        "source": "pp_structure_v3",
+        "source_list_index": 4,
+        "model_block_id": 4,
+        "model_block_order": 5,
+        "model_group_id": null,
+        "label": "text",
+        "content": "* The Company's future results may be affected if the Company generates fewer productivity improvements than estimated.The Company utilizes various tools, such as Lean Six Sigma, and engages in ongoing global business transformation. Business transformation is defined as changes in processes and internal/external service delivery across 3M to move to more efficient business models to improve operational efficiency and productivity, while allowing 3M to serve customers with greater speed and efficiency. This is enabled by the ongoing multi-year phased implementation of an enterprise resource planning (ERP) system on a worldwide basis. There can be no assurance that all of the projected productivity improvements will be realized.",
+        "bbox_image_pixels": [
+          108.0,
+          447.0,
+          1075.0,
+          535.0
+        ],
+        "polygon_pdf_points": [
+          [
+            54.0,
+            223.5
+          ],
+          [
+            537.5,
+            223.5
+          ],
+          [
+            537.5,
+            267.5
+          ],
+          [
+            54.0,
+            267.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          54.0,
+          223.5,
+          537.5,
+          267.5
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p11:structure:5",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p11",
+        "source": "pp_structure_v3",
+        "source_list_index": 5,
+        "model_block_id": 5,
+        "model_block_order": 6,
+        "model_group_id": null,
+        "label": "text",
+        "content": "* The Company employs information technology systems to support its business, including ongoing phased implementation of an ERP system as part of business transformation on a worldwide basis over the next several years. Security breaches and other disruptions to the Company's information technology infrastructure could interfere with the Company's operations, compromise information belonging to the Company or its customers, suppliers,and employees, exposing the Company to liability which could adversely impact the Company's business and reputation. In the ordinary course of business,the Company relies on centralized and local information technology networks and systems, some of which are managed by third parties, to process,transmit and store electronic information, and to manage or support a variety of businesses. Additionally, the Company collects and stores certain data.including proprietary business information, and may have access to confidential or personal information in certain of our businesses that is subject to privacy and security laws, regulations and customer-imposed controls. Despite our cybersecurity measures (including employee and third-party training,monitoring of networks and systems, patching, maintenance, and backup of systems and data), the Company's information technology networks and infrastructure may still be vulnerable to damage, disruptions or shutdowns due to attacks by hackers, breaches, employee error or malfeasance, power outages, computer viruses, ransomware, telecommunication or utility failures, systems failures, service or cloud provider breaches, natural disasters or other catastrophic events. It is possible for such vulnerabilities to remain undetected for an extended period, up to and including several years. While we have experienced, and expect to continue to experience, these types of vulnerabilities to the Company's information technology networks and infrastructure,none of them to date has had a material impact to the Company. There may be other challenges and risks as the Company upgrades and standardizes its ERP system on a worldwide basis. Any such events could result in legal claims or proceedings, liability or penalties under privacy laws, disruptions or shutdowns, and damage to the Company's reputation, which could adversely affect the Company's business. Although the Company maintains insurance coverage for various cybersecurity and business continuity risks, there can be no guarantee that all costs or losses incurred will be fully insured.",
+        "bbox_image_pixels": [
+          108.0,
+          555.0,
+          1087.0,
+          860.0
+        ],
+        "polygon_pdf_points": [
+          [
+            54.0,
+            277.5
+          ],
+          [
+            543.5,
+            277.5
+          ],
+          [
+            543.5,
+            430.0
+          ],
+          [
+            54.0,
+            430.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          54.0,
+          277.5,
+          543.5,
+          430.0
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p11:structure:6",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p11",
+        "source": "pp_structure_v3",
+        "source_list_index": 6,
+        "model_block_id": 6,
+        "model_block_order": 7,
+        "model_group_id": null,
+        "label": "text",
+        "content": "* The Company's defined benefit pension and postretirement plans are subject to financial market risks that could adversely impact our results.The performance of financial markets and discount rates impact the Company's funding obligations under its defined benefit plans. Significant changes in market interest rates, decreases in the fair value of plan assets and investment losses on plan ",
+        "bbox_image_pixels": [
+          108.0,
+          879.0,
+          1044.0,
+          931.0
+        ],
+        "polygon_pdf_points": [
+          [
+            54.0,
+            439.5
+          ],
+          [
+            522.0,
+            439.5
+          ],
+          [
+            522.0,
+            465.5
+          ],
+          [
+            54.0,
+            465.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          54.0,
+          439.5,
+          522.0,
+          465.5
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p11:structure:7",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p11",
+        "source": "pp_structure_v3",
+        "source_list_index": 7,
+        "model_block_id": 7,
+        "model_block_order": 8,
+        "model_group_id": null,
+        "label": "number",
+        "content": "11",
+        "bbox_image_pixels": [
+          586.0,
+          974.0,
+          600.0,
+          985.0
+        ],
+        "polygon_pdf_points": [
+          [
+            293.0,
+            487.0
+          ],
+          [
+            300.0,
+            487.0
+          ],
+          [
+            300.0,
+            492.5
+          ],
+          [
+            293.0,
+            492.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          293.0,
+          487.0,
+          300.0,
+          492.5
+        ]
+      }
+    ],
+    "block_count": 8,
+    "character_count": 5939,
+    "input_image": {
+      "width": 1224,
+      "height": 1584,
+      "color_order": "BGR",
+      "coordinate_system": "rendered_page_image_pixels"
+    },
+    "result_images": {
+      "status": "ok",
+      "items": []
+    },
+    "elapsed_seconds": 108.5218043209752,
+    "coordinate_status": "ok"
+  },
+  "review": {
+    "review_page_number": 11,
+    "status": "ok",
+    "drawn_count": 8,
+    "warnings": [],
+    "boundary_rounding": [],
+    "boundary_tolerance_points": 0.5,
+    "json_path": "documents/772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36/page_00011.json",
+    "path": "documents/772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36/review_structure.pdf"
+  },
+  "elapsed_seconds": 109.91229117603507,
+  "experiment": {
+    "run_id": "12963a77-bf50-4f4a-a1e6-2fb731d0c919",
+    "stage_run_id": "abe2140c-99ec-4850-90c9-d036d7fe6957"
+  }
+}

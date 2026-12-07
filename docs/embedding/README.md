@@ -65,7 +65,10 @@ python -m embedding.run --channel text     # 원격 호출과 과금이 생긴�
 python -m embedding.run --channel image    # 처음 실행 때 가중치를 HF 캐시에 내려받는다
 ```
 
-새 실행 폴더를 만들고 기존 폴더는 덮어쓰지 않는다. 의존성은 [requirements.txt](../../requirements.txt)의
+새 실행 폴더를 만들고 기존 폴더는 덮어쓰지 않는다. 시작하면 출력 폴더 경로를 `{"output_dir": ...}` 한 줄로 알린다
+(야간 실행 도구 `tools/night_run.py`가 이 경로로 다음 시간대에 이어 한다). 도중에 멈춘 폴더 하나(채널·입력 하나)는
+`--resume <출력 폴더>`로 이어 한다. 처리 단위(텍스트는 API 배치, 이미지는 페이지 한 장)가 끝날 때마다 `partial/`에 벡터와
+`batches.jsonl` 한 줄을 남기고, 이어 할 때는 줄이 없는 단위만 다시 인코딩한다. 설정·채널·입력이 처음 실행과 다르면 거부한다. 의존성은 [requirements.txt](../../requirements.txt)의
 PyTorch CPU·transformers·sentence-transformers 묶음이다.
 
 ## 5. 출력 형식
@@ -78,6 +81,8 @@ PyTorch CPU·transformers·sentence-transformers 묶음이다.
 | `records.jsonl` | 행마다 `vector_index`(프로젝트 생성)와 입력 메타데이터. 텍스트는 `chunk_id`·`kind`·`document_id`·`document_name`·`page_id`·`page_number`·`token_count`·`heading`·`flags`(청킹이 만든 필드), 이미지는 `page_id`·`document_id`·`document_name`·`page_number`·`page_image`·`page_image_sha256`·`dpi`·`width`·`height`·`encode_seconds` |
 | `run.json` | 설정, 입력 실행·해시, 코드 해시, 패키지 버전 |
 | `summary.json` | 상태, 벡터 수·차원, `vectors.npy`·`records.jsonl` 해시, 노름 통계, 모델 기록(호출 수·토큰·비용·시간) |
+| `partial/` | 처리 단위마다 `<번호>.npy`(정규화한 벡터)와 `batches.jsonl` 한 줄(번호·노름·호출 기록·시간). 이어 하기에 쓴다 |
+| `resumes.jsonl` | `--resume`으로 이어 한 시각·끝난 단위 수·코드 해시(이어 했을 때만) |
 
 ## 6. 알려진 한계
 

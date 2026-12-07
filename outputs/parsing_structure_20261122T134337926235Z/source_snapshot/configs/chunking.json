@@ -1,0 +1,76 @@
+{
+  "schema_version": "project.chunking.v1",
+  "input_runs": [
+    "../outputs/parsing_vl_20261115T235327333287Z",
+    "../outputs/parsing_structure_20261115T230635858744Z"
+  ],
+  "rerecognition_runs": [
+    "../outputs/rerecognition_vl_20261121T012133440656Z"
+  ],
+  "enrichment_runs": [
+    "../outputs/enrichment_vl_20261121T032228271060Z",
+    "../outputs/enrichment_structure_20261121T044428022876Z",
+    "../outputs/table_resplit_structure_20261121T043703131126Z"
+  ],
+  "selection": "selection.json",
+  "output_root": "../outputs",
+  "tokenizer": {
+    "repo_id": "Qwen/Qwen3-Embedding-8B",
+    "revision": "1d8ad4ca9b3dd8059ad90a75d4983776a23d44af",
+    "tokenizer_file": "tokenizer.json",
+    "model_config_file": "config.json",
+    "add_special_tokens": true
+  },
+  "max_tokens": 512,
+  "overlap_tokens": 0,
+  "caption_max_gap_points": 72,
+  "caption_min_horizontal_overlap": 0.5,
+  "title_rules": {
+    "stack_unused_same_level": true,
+    "reanchor": true,
+    "column_overlap_ratio": 0.5,
+    "vertical_margin_points": 2
+  },
+  "table_header_rows_without_th": 1,
+  "table_header_rules": ["rowspan", "empty_header", "year_row"],
+  "kind_markers": {
+    "table": "[Table]",
+    "chart": "[Chart]",
+    "visual": "[Figure]",
+    "caption": "Caption:"
+  },
+  "labels": {
+    "title_levels": [["doc_title"], ["paragraph_title"]],
+    "text": ["text", "aside_text", "vertical_text", "footnote", "vision_footnote", "display_formula", "formula"],
+    "table": ["table"],
+    "chart": ["chart"],
+    "visual": ["image"],
+    "caption": ["figure_title"],
+    "excluded": ["header", "footer", "number", "formula_number", "header_image"]
+  },
+  "flag_rules": [
+    "dominant_token",
+    "repeated_trigrams",
+    "long_number_sequence",
+    "output_length",
+    "merged_content_scope",
+    "table_grid",
+    "table_structure_limit",
+    "long_arithmetic_run",
+    "cjk_in_latin_block",
+    "arithmetic_sequence_rows",
+    "truncated_text_layer_word",
+    "table_number_mismatch",
+    "table_column_mismatch",
+    "table_row_misalignment",
+    "visual_text_layer_recall",
+    "visual_text_layer_missing_lines",
+    "text_block_text_layer_recall",
+    "low_ocr_score"
+  ],
+  "repeated_margin": {
+    "margin_ratio": 0.05,
+    "min_pages": 1,
+    "min_line_share": 0.5
+  }
+}

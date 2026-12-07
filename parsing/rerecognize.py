@@ -67,11 +67,13 @@ from tokenizers import Tokenizer
 # quality_checks는 원래 출력과 재인식 출력을 같은 반복·길이 규칙으로 판정하고 대상 신호를 만든다,
 # text_layer는 단어 토큰·한중일 문자·사각형 계산을 맡는다.
 # enrich의 regroup은 PP-OCR 줄을 보강과 같은 규칙으로 문단·XY-cut 순서로 묶는다.
+# structure_parser의 apply_textline_orientation은 PP-OCR 줄 방향 판정을 Structure 파서와 같은 규칙으로 바꾼다.
 import common
 from common.files import digest, file_hash, read_json, write_json
 from .enrich import regroup
 from .pdf_source import load_selection
 from .result_store import SELECTION_FILE, SOURCE_PDF_FILE, document_id, document_path, page_stem
+from .structure_parser import apply_textline_orientation
 from .quality_checks import (LIMITS, LIMITS_RECORD, RULE_VERSION, arithmetic_columns, arithmetic_rows, content_findings, inspect_page,
                              table_output_numbers)
 from . import text_layer
@@ -88,7 +90,8 @@ TARGETS = ("generation_limit", "truncated_text_layer_word", "cjk_in_latin_block"
 TABLE_NUMBER_RECALL_FIELDS = frozenset({"min_recall"})
 ARITHMETIC_FIELDS = frozenset({"labels", "attempts"})
 TEXT_OCR_FIELDS = frozenset({"model_root", "text_detection_model_name", "text_recognition_model_name",
-                             "use_textline_orientation", "textline_orientation_model_name", "cpu_threads", "regroup"})
+                             "use_textline_orientation", "textline_orientation_model_name", "textline_orientation_rule",
+                             "cpu_threads", "regroup"})
 # 시도 목록 항목에 쓸 수 있는 VLM 밖 인식기다. text_ocr은 문자 검출·인식 모델이다.
 ENGINES = ("text_ocr",)
 RESOLVED, NOT_WORSE, WORSE = "resolved", "not_worse", "worse"
@@ -372,12 +375,15 @@ def load_text_ocr(config: dict):
     """
     from paddleocr import PaddleOCR
     settings = config["text_ocr"]
-    return PaddleOCR(text_detection_model_name=settings["text_detection_model_name"],
-                     text_recognition_model_name=settings["text_recognition_model_name"],
-                     textline_orientation_model_name=settings["textline_orientation_model_name"],
-                     use_doc_orientation_classify=False, use_doc_unwarping=False,
-                     use_textline_orientation=settings["use_textline_orientation"], enable_mkldnn=False,
-                     device=config["model"]["device"], cpu_threads=settings["cpu_threads"])
+    ocr = PaddleOCR(text_detection_model_name=settings["text_detection_model_name"],
+                    text_recognition_model_name=settings["text_recognition_model_name"],
+                    textline_orientation_model_name=settings["textline_orientation_model_name"],
+                    use_doc_orientation_classify=False, use_doc_unwarping=False,
+                    use_textline_orientation=settings["use_textline_orientation"], enable_mkldnn=False,
+                    device=config["model"]["device"], cpu_threads=settings["cpu_threads"])
+    # 줄 방향 판정 규칙은 Structure 파서와 같은 함수로 건다(textline_orientation_rule, structure_parser.TEXTLINE_ORIENTATION_MODES).
+    apply_textline_orientation(ocr.paddlex_pipeline, settings["textline_orientation_rule"])
+    return ocr
 
 
 def read_text_ocr(ocr, image_rgb: np.ndarray, settings: dict) -> str:

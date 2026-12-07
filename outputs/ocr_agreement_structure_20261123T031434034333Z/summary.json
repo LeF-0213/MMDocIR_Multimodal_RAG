@@ -1,0 +1,17 @@
+{
+  "elapsed_seconds": 2842.9716663769213,
+  "finished_at_utc": "2026-11-23T04:01:57.005834+00:00",
+  "input_run": "/home/yeeun-hwang/abs-sandbox/MMDocIR_Multimodal_RAG/outputs/parsing_structure_20261123T004101886702Z",
+  "lines": 730,
+  "lines_jsonl_sha256": "b25e8b51d24efbc8a8b734872eceb7b303cde0f7b8f808f3583ac357aa37de9c",
+  "output_dir": "/home/yeeun-hwang/abs-sandbox/MMDocIR_Multimodal_RAG/outputs/ocr_agreement_structure_20261123T031434034333Z",
+  "pages": 20,
+  "reader_seconds": {
+    "text_ocr": 530.9814824030036,
+    "vlm": 2307.4709146624664
+  },
+  "regions": 32,
+  "schema_version": "project.ocr_agreement.v1",
+  "status": "completed",
+  "text_layer_lines": 215
+}

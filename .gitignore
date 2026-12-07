@@ -18,3 +18,6 @@ data/qdrant/
 
 # API 키 같은 비밀 값을 담는 로컬 환경 변수 파일. 저장소에 올리지 않는다.
 .env
+
+# 야간 실행 도구(tools/night_run.py)의 로그. 실행 결과는 outputs/의 각 단계 폴더에 있고, 로그는 진행 확인용이다.
+logs/

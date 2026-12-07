@@ -95,7 +95,8 @@ class Fixture:
             "arithmetic_sequence_rows": {"labels": ["chart"], "attempts": [{"engine": "text_ocr", "dpi": 72}]},
             "text_ocr": {"model_root": str(root / "ocr_models"), "text_detection_model_name": "fixture-det",
                          "text_recognition_model_name": "fixture-rec", "use_textline_orientation": False,
-                         "textline_orientation_model_name": "fixture-ori", "cpu_threads": 1,
+                         "textline_orientation_model_name": "fixture-ori", "textline_orientation_rule": "library_default",
+                         "cpu_threads": 1,
                          "regroup": {"line_overlap_ratio": 0.6, "same_line_gap_ratio": 1.5,
                                      "paragraph_gap_ratio": 0.8, "xycut_gap_ratio": 1.0}}})
 

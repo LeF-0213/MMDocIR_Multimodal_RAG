@@ -1,0 +1,4280 @@
+{
+  "page_id": "d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a:p10",
+  "id_origin": "project_generated",
+  "document_id": "d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a",
+  "document_name": "NUS-Business-School-BBA-Brochure-2024",
+  "page_number": 10,
+  "page_numbering": "pdf_viewer_1_based",
+  "page_index": 9,
+  "source_sha256": "482a559e9e2cae5a831c11565786ac274d67e0f5b1096927e7fdf1c25152358e",
+  "status": "ok",
+  "geometry": {
+    "coordinate_system": "pymupdf_unrotated_page_points",
+    "origin": "top_left_of_unrotated_page",
+    "unit": "point_1/72_inch",
+    "rotation_degrees": 0,
+    "mediabox": [
+      0.0,
+      0.0,
+      496.06298828125,
+      666.1420288085938
+    ],
+    "cropbox": [
+      0.0,
+      0.0,
+      496.06298828125,
+      666.1420288085938
+    ],
+    "rotated_page_rect": [
+      0.0,
+      0.0,
+      496.06298828125,
+      666.1420288085938
+    ]
+  },
+  "native": {
+    "status": "ok",
+    "text": "\tBusiness Analytics\n\tCommunications & New Media\n\tComputer Science\n\tEconomics\n\tEngineering\n\tInformation Systems\n\tLaw\n\tNUS – PKU Extended Exchange\n\tOthers*\nAre you a highly motivated student with an interest in two complementing disciplines? You may \nconsider the Double Degree programme (DDP). Choose from the following options:\n* Students may apply to pursue self-initiated DDP combinations after the first year of study.\nDOUBLE DEGREE PROGRAMME\nhttps://bba.nus.edu.sg/academic-programmes/dcdp/ddp/ad-hoc-double-degrees/\nCONCURRENT DEGREE PROGRAMME\nBACHELOR & MASTERS DEGREE\n\tMaster in Public Policy (with Lee Kuan Yew School of Public Policy)\n\tMaster of Science in Management\nThe Concurrent Degree programme (CDP) is similar to the Double Degree programme in duration. \nIn a DDP, the student is awarded two Bachelor degrees upon graduation. However, for a CDP, the \nstudent is awarded a Bachelor and a Master’s degree upon completion. A student may choose \nfrom the following options:\nhttps://bba.nus.edu.sg/academic-programmes/dcdp/cdp/mpp/\nFOR MORE INFORMATION \nON CURRICULUM, PLEASE \nSCAN HERE!\n8",
+    "raw": {
+      "width": 496.06298828125,
+      "height": 666.1420288085938,
+      "blocks": [
+        {
+          "type": 0,
+          "number": 0,
+          "flags": 0,
+          "bbox": [
+            36.53889846801758,
+            109.54364776611328,
+            174.01341247558594,
+            166.80111694335938
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 9.5,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "FrutigerLTStd-Roman",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9350000023841858,
+                  "descender": -0.25,
+                  "text": "\tBusiness Analytics",
+                  "origin": [
+                    36.53889846801758,
+                    118.4261474609375
+                  ],
+                  "bbox": [
+                    36.53889846801758,
+                    109.54364776611328,
+                    116.71891021728516,
+                    120.8011474609375
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                36.53889846801758,
+                109.54364776611328,
+                116.71891021728516,
+                120.8011474609375
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 9.5,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "FrutigerLTStd-Roman",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9350000023841858,
+                  "descender": -0.25,
+                  "text": "\tCommunications & New Media",
+                  "origin": [
+                    36.53889846801758,
+                    129.9261474609375
+                  ],
+                  "bbox": [
+                    36.53889846801758,
+                    121.04364776611328,
+                    174.01341247558594,
+                    132.3011474609375
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                36.53889846801758,
+                121.04364776611328,
+                174.01341247558594,
+                132.3011474609375
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 9.5,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "FrutigerLTStd-Roman",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9350000023841858,
+                  "descender": -0.25,
+                  "text": "\tComputer Science",
+                  "origin": [
+                    36.53889846801758,
+                    141.4261474609375
+                  ],
+                  "bbox": [
+                    36.53889846801758,
+                    132.54364013671875,
+                    117.43141174316406,
+                    143.8011474609375
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                36.53889846801758,
+                132.54364013671875,
+                117.43141174316406,
+                143.8011474609375
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 9.5,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "FrutigerLTStd-Roman",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9350000023841858,
+                  "descender": -0.25,
+                  "text": "\tEconomics",
+                  "origin": [
+                    36.53889846801758,
+                    152.9261474609375
+                  ],
+                  "bbox": [
+                    36.53889846801758,
+                    144.04364013671875,
+                    84.83690643310547,
+                    155.3011474609375
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                36.53889846801758,
+                144.04364013671875,
+                84.83690643310547,
+                155.3011474609375
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 9.5,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "FrutigerLTStd-Roman",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9350000023841858,
+                  "descender": -0.25,
+                  "text": "\tEngineering",
+                  "origin": [
+                    36.53889846801758,
+                    164.42611694335938
+                  ],
+                  "bbox": [
+                    36.53889846801758,
+                    155.54360961914062,
+                    92.57940673828125,
+                    166.80111694335938
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                36.53889846801758,
+                155.54360961914062,
+                92.57940673828125,
+                166.80111694335938
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 1,
+          "flags": 0,
+          "bbox": [
+            256.5545959472656,
+            109.54364776611328,
+            393.4211730957031,
+            155.3011474609375
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 9.5,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "FrutigerLTStd-Roman",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9350000023841858,
+                  "descender": -0.25,
+                  "text": "\tInformation Systems",
+                  "origin": [
+                    256.5545959472656,
+                    118.4261474609375
+                  ],
+                  "bbox": [
+                    256.5545959472656,
+                    109.54364776611328,
+                    348.258056640625,
+                    120.8011474609375
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                256.5545959472656,
+                109.54364776611328,
+                348.258056640625,
+                120.8011474609375
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 9.5,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "FrutigerLTStd-Roman",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9350000023841858,
+                  "descender": -0.25,
+                  "text": "\tLaw",
+                  "origin": [
+                    256.5545959472656,
+                    129.9261474609375
+                  ],
+                  "bbox": [
+                    256.5545959472656,
+                    121.04364776611328,
+                    277.4546203613281,
+                    132.3011474609375
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                256.5545959472656,
+                121.04364776611328,
+                277.4546203613281,
+                132.3011474609375
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 9.5,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "FrutigerLTStd-Roman",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9350000023841858,
+                  "descender": -0.25,
+                  "text": "\tNUS – PKU Extended Exchange",
+                  "origin": [
+                    256.5545959472656,
+                    141.4261474609375
+                  ],
+                  "bbox": [
+                    256.5545959472656,
+                    132.54364013671875,
+                    393.4211730957031,
+                    143.8011474609375
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                256.5545959472656,
+                132.54364013671875,
+                393.4211730957031,
+                143.8011474609375
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 9.5,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "FrutigerLTStd-Roman",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9350000023841858,
+                  "descender": -0.25,
+                  "text": "\tOthers",
+                  "origin": [
+                    256.5545959472656,
+                    152.9261474609375
+                  ],
+                  "bbox": [
+                    256.5545959472656,
+                    144.04364013671875,
+                    288.7880859375,
+                    155.3011474609375
+                  ]
+                },
+                {
+                  "size": 5.53849983215332,
+                  "flags": 5,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "FrutigerLTStd-Roman",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9350000023841858,
+                  "descender": -0.25,
+                  "text": "*",
+                  "origin": [
+                    288.6944885253906,
+                    149.76251220703125
+                  ],
+                  "bbox": [
+                    288.6944885253906,
+                    144.58401489257812,
+                    291.7738952636719,
+                    151.1471405029297
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                256.5545959472656,
+                144.04364013671875,
+                291.7738952636719,
+                155.3011474609375
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 2,
+          "flags": 0,
+          "bbox": [
+            34.01570129394531,
+            81.19361114501953,
+            454.5710754394531,
+            103.95562744140625
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 9.5,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "FrutigerLTStd-Roman",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9350000023841858,
+                  "descender": -0.25,
+                  "text": "Are you a highly motivated student with an interest in two complementing disciplines? You may ",
+                  "origin": [
+                    34.01570129394531,
+                    90.07611083984375
+                  ],
+                  "bbox": [
+                    34.01570129394531,
+                    81.19361114501953,
+                    454.5710754394531,
+                    92.45111083984375
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                34.01570129394531,
+                81.19361114501953,
+                454.5710754394531,
+                92.45111083984375
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 9.5,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "FrutigerLTStd-Roman",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9350000023841858,
+                  "descender": -0.25,
+                  "text": "consider the Double Degree programme (DDP). Choose from the following options:",
+                  "origin": [
+                    34.01570129394531,
+                    101.58062744140625
+                  ],
+                  "bbox": [
+                    34.01570129394531,
+                    92.69812774658203,
+                    396.72564697265625,
+                    103.95562744140625
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                34.01570129394531,
+                92.69812774658203,
+                396.72564697265625,
+                103.95562744140625
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 3,
+          "flags": 0,
+          "bbox": [
+            34.01570129394531,
+            171.3296356201172,
+            326.6509094238281,
+            179.58963012695312
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 7.0,
+                  "flags": 6,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "FrutigerLTStd-Italic",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9300000071525574,
+                  "descender": -0.25,
+                  "text": "* Students may apply to pursue self-initiated DDP combinations after the first year of study.",
+                  "origin": [
+                    34.01570129394531,
+                    177.83963012695312
+                  ],
+                  "bbox": [
+                    34.01570129394531,
+                    171.3296356201172,
+                    326.6509094238281,
+                    179.58963012695312
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                34.01570129394531,
+                171.3296356201172,
+                326.6509094238281,
+                179.58963012695312
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 4,
+          "flags": 0,
+          "bbox": [
+            40.185001373291016,
+            52.11464309692383,
+            210.13499450683594,
+            65.358642578125
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.0,
+                  "flags": 20,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "FrutigerLTStd-Black",
+                  "color": 16777215,
+                  "alpha": 255,
+                  "ascender": 0.9539999961853027,
+                  "descender": -0.25,
+                  "text": "DOUBLE DEGREE PROGRAMME",
+                  "origin": [
+                    40.185001373291016,
+                    62.608642578125
+                  ],
+                  "bbox": [
+                    40.185001373291016,
+                    52.11464309692383,
+                    210.13499450683594,
+                    65.358642578125
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                40.185001373291016,
+                52.11464309692383,
+                210.13499450683594,
+                65.358642578125
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 5,
+          "flags": 0,
+          "bbox": [
+            53.949798583984375,
+            200.7265167236328,
+            320.47198486328125,
+            209.02151489257812
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 7.0,
+                  "flags": 20,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "FrutigerLTStd-Bold",
+                  "color": 2176104,
+                  "alpha": 255,
+                  "ascender": 0.9350000023841858,
+                  "descender": -0.25,
+                  "text": "https://bba.nus.edu.sg/academic-programmes/dcdp/ddp/ad-hoc-double-degrees/",
+                  "origin": [
+                    53.949798583984375,
+                    207.27151489257812
+                  ],
+                  "bbox": [
+                    53.949798583984375,
+                    200.7265167236328,
+                    320.47198486328125,
+                    209.02151489257812
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                53.949798583984375,
+                200.7265167236328,
+                320.47198486328125,
+                209.02151489257812
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 6,
+          "flags": 0,
+          "bbox": [
+            40.185001373291016,
+            232.34291076660156,
+            240.2639923095703,
+            245.5869140625
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.0,
+                  "flags": 20,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "FrutigerLTStd-Black",
+                  "color": 16777215,
+                  "alpha": 255,
+                  "ascender": 0.9539999961853027,
+                  "descender": -0.25,
+                  "text": "CONCURRENT DEGREE PROGRAMME",
+                  "origin": [
+                    40.185001373291016,
+                    242.8369140625
+                  ],
+                  "bbox": [
+                    40.185001373291016,
+                    232.34291076660156,
+                    240.2639923095703,
+                    245.5869140625
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                40.185001373291016,
+                232.34291076660156,
+                240.2639923095703,
+                245.5869140625
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 7,
+          "flags": 0,
+          "bbox": [
+            34.01570129394531,
+            314.2050476074219,
+            184.03973388671875,
+            325.6430358886719
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 9.5,
+                  "flags": 20,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "FrutigerLTStd-Black",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9539999961853027,
+                  "descender": -0.25,
+                  "text": "BACHELOR & MASTERS DEGREE",
+                  "origin": [
+                    34.01570129394531,
+                    323.2680358886719
+                  ],
+                  "bbox": [
+                    34.01570129394531,
+                    314.2050476074219,
+                    184.03973388671875,
+                    325.6430358886719
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                34.01570129394531,
+                314.2050476074219,
+                184.03973388671875,
+                325.6430358886719
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 8,
+          "flags": 0,
+          "bbox": [
+            36.53889846801758,
+            325.8855285644531,
+            327.25787353515625,
+            348.6430358886719
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 9.5,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "FrutigerLTStd-Roman",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9350000023841858,
+                  "descender": -0.25,
+                  "text": "\tMaster in Public Policy (with Lee Kuan Yew School of Public Policy)",
+                  "origin": [
+                    36.53889846801758,
+                    334.7680358886719
+                  ],
+                  "bbox": [
+                    36.53889846801758,
+                    325.8855285644531,
+                    327.25787353515625,
+                    337.1430358886719
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                36.53889846801758,
+                325.8855285644531,
+                327.25787353515625,
+                337.1430358886719
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 9.5,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "FrutigerLTStd-Roman",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9350000023841858,
+                  "descender": -0.25,
+                  "text": "\tMaster of Science in Management",
+                  "origin": [
+                    36.53889846801758,
+                    346.2680358886719
+                  ],
+                  "bbox": [
+                    36.53889846801758,
+                    337.3855285644531,
+                    187.80740356445312,
+                    348.6430358886719
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                36.53889846801758,
+                337.3855285644531,
+                187.80740356445312,
+                348.6430358886719
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 9,
+          "flags": 0,
+          "bbox": [
+            34.011898040771484,
+            261.42352294921875,
+            462.9939270019531,
+            307.1944885253906
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 9.5,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "FrutigerLTStd-Roman",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9350000023841858,
+                  "descender": -0.25,
+                  "text": "The Concurrent Degree programme (CDP) is similar to the Double Degree programme in duration. ",
+                  "origin": [
+                    34.011898040771484,
+                    270.3060302734375
+                  ],
+                  "bbox": [
+                    34.011898040771484,
+                    261.42352294921875,
+                    462.9939270019531,
+                    272.6810302734375
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                34.011898040771484,
+                261.42352294921875,
+                462.9939270019531,
+                272.6810302734375
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 9.5,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "FrutigerLTStd-Roman",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9350000023841858,
+                  "descender": -0.25,
+                  "text": "In a DDP, the student is awarded two Bachelor degrees upon graduation. However, for a CDP, the ",
+                  "origin": [
+                    34.011898040771484,
+                    281.8105163574219
+                  ],
+                  "bbox": [
+                    34.011898040771484,
+                    272.9280090332031,
+                    458.4244689941406,
+                    284.1855163574219
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                34.011898040771484,
+                272.9280090332031,
+                458.4244689941406,
+                284.1855163574219
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 9.5,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "FrutigerLTStd-Roman",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9350000023841858,
+                  "descender": -0.25,
+                  "text": "student is awarded a Bachelor and a Master’s degree upon completion. A student may choose ",
+                  "origin": [
+                    34.011898040771484,
+                    293.31500244140625
+                  ],
+                  "bbox": [
+                    34.011898040771484,
+                    284.4324951171875,
+                    443.7468566894531,
+                    295.69000244140625
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                34.011898040771484,
+                284.4324951171875,
+                443.7468566894531,
+                295.69000244140625
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 9.5,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "FrutigerLTStd-Roman",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9350000023841858,
+                  "descender": -0.25,
+                  "text": "from the following options:",
+                  "origin": [
+                    34.011898040771484,
+                    304.8194885253906
+                  ],
+                  "bbox": [
+                    34.011898040771484,
+                    295.9369812011719,
+                    154.5289306640625,
+                    307.1944885253906
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                34.011898040771484,
+                295.9369812011719,
+                154.5289306640625,
+                307.1944885253906
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 10,
+          "flags": 0,
+          "bbox": [
+            53.949798583984375,
+            369.1548156738281,
+            258.3763732910156,
+            377.4498291015625
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 7.0,
+                  "flags": 20,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "FrutigerLTStd-Bold",
+                  "color": 2176104,
+                  "alpha": 255,
+                  "ascender": 0.9350000023841858,
+                  "descender": -0.25,
+                  "text": "https://bba.nus.edu.sg/academic-programmes/dcdp/cdp/mpp/",
+                  "origin": [
+                    53.949798583984375,
+                    375.6998291015625
+                  ],
+                  "bbox": [
+                    53.949798583984375,
+                    369.1548156738281,
+                    258.3763732910156,
+                    377.4498291015625
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                53.949798583984375,
+                369.1548156738281,
+                258.3763732910156,
+                377.4498291015625
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 11,
+          "flags": 0,
+          "bbox": [
+            52.88949966430664,
+            533.5750122070312,
+            139.83580017089844,
+            549.8710327148438
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 7.0,
+                  "flags": 20,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "FrutigerLTStd-Bold",
+                  "color": 16777215,
+                  "alpha": 255,
+                  "ascender": 0.9350000023841858,
+                  "descender": -0.25,
+                  "text": "FOR MORE INFORMATION ",
+                  "origin": [
+                    52.88949966430664,
+                    540.1199951171875
+                  ],
+                  "bbox": [
+                    52.88949966430664,
+                    533.5750122070312,
+                    139.83580017089844,
+                    541.8699951171875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                52.88949966430664,
+                533.5750122070312,
+                139.83580017089844,
+                541.8699951171875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.0,
+                  "flags": 20,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "FrutigerLTStd-Bold",
+                  "color": 16777215,
+                  "alpha": 255,
+                  "ascender": 0.9350000023841858,
+                  "descender": -0.25,
+                  "text": "ON CURRICULUM, PLEASE ",
+                  "origin": [
+                    53.00149917602539,
+                    548.1210327148438
+                  ],
+                  "bbox": [
+                    53.00149917602539,
+                    541.5760498046875,
+                    139.7314910888672,
+                    549.8710327148438
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                53.00149917602539,
+                541.5760498046875,
+                139.7314910888672,
+                549.8710327148438
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 12,
+          "flags": 0,
+          "bbox": [
+            75.3594970703125,
+            549.5770263671875,
+            115.42049407958984,
+            557.8720092773438
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 7.0,
+                  "flags": 20,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "FrutigerLTStd-Bold",
+                  "color": 16777215,
+                  "alpha": 255,
+                  "ascender": 0.9350000023841858,
+                  "descender": -0.25,
+                  "text": "SCAN HERE!",
+                  "origin": [
+                    75.3594970703125,
+                    556.1220092773438
+                  ],
+                  "bbox": [
+                    75.3594970703125,
+                    549.5770263671875,
+                    115.42049407958984,
+                    557.8720092773438
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                75.3594970703125,
+                549.5770263671875,
+                115.42049407958984,
+                557.8720092773438
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 13,
+          "flags": 0,
+          "bbox": [
+            33.86149978637695,
+            636.56689453125,
+            38.84248352050781,
+            647.7608032226562
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 9.000004768371582,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "FrutigerLTStd-Roman",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9350000023841858,
+                  "descender": -0.25,
+                  "text": "8",
+                  "origin": [
+                    33.86149978637695,
+                    645.5004272460938
+                  ],
+                  "bbox": [
+                    33.86149978637695,
+                    636.56689453125,
+                    38.84248352050781,
+                    647.7608032226562
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                0.9953963160514832,
+                -0.0958440899848938
+              ],
+              "bbox": [
+                33.86149978637695,
+                636.56689453125,
+                38.84248352050781,
+                647.7608032226562
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "extraction_flags": 195,
+    "sort": false
+  },
+  "images": {
+    "status": "ok",
+    "options": {
+      "hashes": true,
+      "xrefs": true
+    },
+    "digest_algorithm": "md5",
+    "digest_encoding": "hex",
+    "items": [
+      {
+        "number": 0,
+        "bbox": [
+          0.0,
+          0.0,
+          438.0,
+          528.0
+        ],
+        "transform": [
+          438.0,
+          0.0,
+          0.0,
+          528.0,
+          0.0,
+          0.0
+        ],
+        "width": 438,
+        "height": 528,
+        "colorspace": 3,
+        "cs-name": "DeviceRGB",
+        "xres": 96,
+        "yres": 96,
+        "bpc": 8,
+        "size": 693792,
+        "digest": "7e96e4730a32683a1c37de5f2ee33c31",
+        "has-mask": false,
+        "xref": 0
+      },
+      {
+        "number": 1,
+        "bbox": [
+          0.0,
+          0.0,
+          304.0,
+          393.0
+        ],
+        "transform": [
+          304.0,
+          0.0,
+          0.0,
+          393.0,
+          0.0,
+          0.0
+        ],
+        "width": 304,
+        "height": 393,
+        "colorspace": 3,
+        "cs-name": "DeviceRGB",
+        "xres": 96,
+        "yres": 96,
+        "bpc": 8,
+        "size": 358416,
+        "digest": "f40c0e7f2efe3e8b59d360c80ae4a7af",
+        "has-mask": false,
+        "xref": 0
+      },
+      {
+        "number": 2,
+        "bbox": [
+          -9.604827880859375,
+          -19.54315185546875,
+          302.74017333984375,
+          391.1813659667969
+        ],
+        "transform": [
+          -312.3450012207031,
+          -0.0,
+          -0.0,
+          -410.7245178222656,
+          302.74017333984375,
+          391.1813659667969
+        ],
+        "width": 625,
+        "height": 822,
+        "colorspace": 3,
+        "cs-name": "ICCBased(RGB,sRGB IEC61966-2.1)",
+        "xres": 96,
+        "yres": 96,
+        "bpc": 8,
+        "size": 143713,
+        "digest": "4e98539875a51a939fb4f4e0f343a130",
+        "has-mask": true,
+        "xref": 937
+      },
+      {
+        "number": 3,
+        "bbox": [
+          0.0,
+          0.0,
+          438.0,
+          528.0
+        ],
+        "transform": [
+          438.0,
+          0.0,
+          0.0,
+          528.0,
+          0.0,
+          0.0
+        ],
+        "width": 438,
+        "height": 528,
+        "colorspace": 3,
+        "cs-name": "DeviceRGB",
+        "xres": 96,
+        "yres": 96,
+        "bpc": 8,
+        "size": 693792,
+        "digest": "7e96e4730a32683a1c37de5f2ee33c31",
+        "has-mask": false,
+        "xref": 0
+      },
+      {
+        "number": 4,
+        "bbox": [
+          0.0,
+          0.0,
+          304.0,
+          393.0
+        ],
+        "transform": [
+          304.0,
+          0.0,
+          0.0,
+          393.0,
+          0.0,
+          0.0
+        ],
+        "width": 304,
+        "height": 393,
+        "colorspace": 3,
+        "cs-name": "DeviceRGB",
+        "xres": 96,
+        "yres": 96,
+        "bpc": 8,
+        "size": 358416,
+        "digest": "f40c0e7f2efe3e8b59d360c80ae4a7af",
+        "has-mask": false,
+        "xref": 0
+      },
+      {
+        "number": 5,
+        "bbox": [
+          -1.1029052734375,
+          -1.122314453125,
+          302.74017333984375,
+          391.181396484375
+        ],
+        "transform": [
+          -303.84307861328125,
+          -0.0,
+          -0.0,
+          -392.3037109375,
+          302.74017333984375,
+          391.181396484375
+        ],
+        "width": 608,
+        "height": 785,
+        "colorspace": 3,
+        "cs-name": "ICCBased(RGB,sRGB IEC61966-2.1)",
+        "xres": 96,
+        "yres": 96,
+        "bpc": 8,
+        "size": 133718,
+        "digest": "318f8ed9d4a5cf8e8a95ec0177b576ba",
+        "has-mask": true,
+        "xref": 930
+      },
+      {
+        "number": 10,
+        "bbox": [
+          19.51136589050293,
+          32.69366455078125,
+          227.51136779785156,
+          73.19366455078125
+        ],
+        "transform": [
+          208.0,
+          0.0,
+          -0.0,
+          40.5,
+          19.51136589050293,
+          32.69366455078125
+        ],
+        "width": 416,
+        "height": 81,
+        "colorspace": 1,
+        "cs-name": "DeviceGray",
+        "xres": 96,
+        "yres": 96,
+        "bpc": 8,
+        "size": 1659,
+        "digest": "81f4149e403fdd885e834832dbea50d1",
+        "has-mask": false,
+        "xref": 0
+      },
+      {
+        "number": 13,
+        "bbox": [
+          19.511350631713867,
+          212.92205810546875,
+          257.5113525390625,
+          253.42205810546875
+        ],
+        "transform": [
+          238.0,
+          0.0,
+          -0.0,
+          40.5,
+          19.511350631713867,
+          212.92205810546875
+        ],
+        "width": 476,
+        "height": 81,
+        "colorspace": 1,
+        "cs-name": "DeviceGray",
+        "xres": 96,
+        "yres": 96,
+        "bpc": 8,
+        "size": 1839,
+        "digest": "a1bb46d37bfcdc30a2a31c414b3266be",
+        "has-mask": false,
+        "xref": 0
+      },
+      {
+        "number": 19,
+        "bbox": [
+          59.6211051940918,
+          374.01214599609375,
+          462.0472717285156,
+          621.4047241210938
+        ],
+        "transform": [
+          402.4261779785156,
+          0.0,
+          -0.0,
+          247.39256286621094,
+          59.6211051940918,
+          374.01214599609375
+        ],
+        "width": 805,
+        "height": 495,
+        "colorspace": 3,
+        "cs-name": "ICCBased(RGB,sRGB IEC61966-2.1)",
+        "xres": 96,
+        "yres": 96,
+        "bpc": 8,
+        "size": 39602,
+        "digest": "c1e73df78fdae9d327c73c5338c6908e",
+        "has-mask": false,
+        "xref": 386
+      },
+      {
+        "number": 20,
+        "bbox": [
+          72.00566864013672,
+          561.789306640625,
+          118.77381896972656,
+          608.5574340820312
+        ],
+        "transform": [
+          46.76814651489258,
+          0.0,
+          -0.0,
+          46.76814651489258,
+          72.00566864013672,
+          561.789306640625
+        ],
+        "width": 94,
+        "height": 94,
+        "colorspace": 1,
+        "cs-name": "Indexed(251,ICCBased(RGB,sRGB IEC61966-2.1))",
+        "xres": 96,
+        "yres": 96,
+        "bpc": 8,
+        "size": 10977,
+        "digest": "950ec1f04b2c825587787e09a9fd6e33",
+        "has-mask": false,
+        "xref": 388
+      },
+      {
+        "number": 23,
+        "bbox": [
+          496.0,
+          60.0,
+          497.0,
+          149.0
+        ],
+        "transform": [
+          1.0,
+          0.0,
+          0.0,
+          89.0,
+          496.0,
+          60.0
+        ],
+        "width": 1,
+        "height": 89,
+        "colorspace": 3,
+        "cs-name": "DeviceRGB",
+        "xres": 96,
+        "yres": 96,
+        "bpc": 8,
+        "size": 267,
+        "digest": "c333904e4fb6ccff38d77c003b540bf0",
+        "has-mask": false,
+        "xref": 0
+      }
+    ]
+  },
+  "render": {
+    "status": "ok",
+    "dpi": 144,
+    "dpi_rule": null,
+    "width": 993,
+    "height": 1333,
+    "coordinate_system": "rendered_page_image_pixels",
+    "origin": "top_left",
+    "unit": "pixel",
+    "render_color_order": "RGB",
+    "input_color_order": "BGR",
+    "annotation_included": true,
+    "pixmap_origin_pixels": [
+      0,
+      0
+    ],
+    "pixel_to_pdf_matrix": [
+      0.5,
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      0.0
+    ]
+  },
+  "page_image": {
+    "path": "documents/d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a/page_00010.png",
+    "sha256": "d969ed98407e00eab47baeaba92ba4bb949d46e5024b87fab5b6a4da2b01b95e"
+  },
+  "parsing": {
+    "page_id": "d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a:p10",
+    "source": "pp_structure_v3",
+    "status": "ok",
+    "raw": {
+      "res": {
+        "input_path": null,
+        "page_index": null,
+        "page_count": null,
+        "width": 993,
+        "height": 1333,
+        "model_settings": {
+          "use_doc_preprocessor": true,
+          "use_seal_recognition": false,
+          "use_table_recognition": true,
+          "use_formula_recognition": true,
+          "use_chart_recognition": true,
+          "use_region_detection": true,
+          "format_block_content": false,
+          "markdown_ignore_labels": []
+        },
+        "parsing_res_list": [
+          {
+            "block_label": "paragraph_title",
+            "block_content": "DOUBLE DEGREE PROGRAMME ",
+            "block_bbox": [
+              77,
+              104,
+              420,
+              125
+            ],
+            "block_id": 0,
+            "block_order": 1
+          },
+          {
+            "block_label": "text",
+            "block_content": "Are you a highly motivated student with an interest in two complementing disciplines? You may consider the Double Degree programme (DDP). Choose from the following options:",
+            "block_bbox": [
+              62,
+              162,
+              902,
+              204
+            ],
+            "block_id": 1,
+            "block_order": 2
+          },
+          {
+            "block_label": "text",
+            "block_content": "Business Analytics ",
+            "block_bbox": [
+              64,
+              220,
+              234,
+              237
+            ],
+            "block_id": 2,
+            "block_order": 3
+          },
+          {
+            "block_label": "text",
+            "block_content": "Communications & New Media ",
+            "block_bbox": [
+              65,
+              242,
+              347,
+              260
+            ],
+            "block_id": 3,
+            "block_order": 4
+          },
+          {
+            "block_label": "text",
+            "block_content": "Computer Science ",
+            "block_bbox": [
+              65,
+              266,
+              235,
+              283
+            ],
+            "block_id": 4,
+            "block_order": 5
+          },
+          {
+            "block_label": "text",
+            "block_content": "Economics ",
+            "block_bbox": [
+              65,
+              289,
+              170,
+              306
+            ],
+            "block_id": 5,
+            "block_order": 6
+          },
+          {
+            "block_label": "text",
+            "block_content": "Engineering ",
+            "block_bbox": [
+              65,
+              312,
+              185,
+              331
+            ],
+            "block_id": 6,
+            "block_order": 7
+          },
+          {
+            "block_label": "text",
+            "block_content": "* Students may apply to pursue self-initiated DDP combinations after the first year of study.",
+            "block_bbox": [
+              65,
+              341,
+              652,
+              357
+            ],
+            "block_id": 7,
+            "block_order": 8
+          },
+          {
+            "block_label": "text",
+            "block_content": "Information Systems \nLaw \n\nNUS – PKU Extended Exchange \nOthers*\n\n",
+            "block_bbox": [
+              504,
+              220,
+              786,
+              307
+            ],
+            "block_id": 8,
+            "block_order": 9
+          },
+          {
+            "block_label": "paragraph_title",
+            "block_content": "O ",
+            "block_bbox": [
+              69,
+              396,
+              93,
+              418
+            ],
+            "block_id": 9,
+            "block_order": 10
+          },
+          {
+            "block_label": "text",
+            "block_content": "https://bba.nus.edu.sg/academic-programmes/dcdp/ddp/ad-hoc-double-degrees/",
+            "block_bbox": [
+              103,
+              399,
+              640,
+              417
+            ],
+            "block_id": 10,
+            "block_order": 11
+          },
+          {
+            "block_label": "paragraph_title",
+            "block_content": "CONCURRENT DEGREE PROGRAMME ",
+            "block_bbox": [
+              76,
+              465,
+              481,
+              486
+            ],
+            "block_id": 11,
+            "block_order": 12
+          },
+          {
+            "block_label": "text",
+            "block_content": "The Concurrent Degree programme (CDP) is similar to the Double Degree programme in duration.In a DDP, the student is awarded two Bachelor degrees upon graduation. However, for a CDP, the student is awarded a Bachelor and a Master's degree upon completion. A student may choose from the following options:",
+            "block_bbox": [
+              62,
+              523,
+              917,
+              610
+            ],
+            "block_id": 12,
+            "block_order": 13
+          },
+          {
+            "block_label": "paragraph_title",
+            "block_content": "BACHELOR & MASTERS DEGREE ",
+            "block_bbox": [
+              64,
+              629,
+              369,
+              646
+            ],
+            "block_id": 13,
+            "block_order": 14
+          },
+          {
+            "block_label": "text",
+            "block_content": "Master in Public Policy (with Lee Kuan Yew School of Public Policy)",
+            "block_bbox": [
+              64,
+              652,
+              654,
+              671
+            ],
+            "block_id": 14,
+            "block_order": 15
+          },
+          {
+            "block_label": "text",
+            "block_content": "Master of Science in Management ",
+            "block_bbox": [
+              64,
+              676,
+              376,
+              694
+            ],
+            "block_id": 15,
+            "block_order": 16
+          },
+          {
+            "block_label": "paragraph_title",
+            "block_content": "O ",
+            "block_bbox": [
+              68,
+              732,
+              93,
+              755
+            ],
+            "block_id": 16,
+            "block_order": 17
+          },
+          {
+            "block_label": "text",
+            "block_content": "https://bba.nus.edu.sg/academic-programmes/dcdp/cdp/mpp/",
+            "block_bbox": [
+              104,
+              735,
+              516,
+              753
+            ],
+            "block_id": 17,
+            "block_order": 18
+          },
+          {
+            "block_label": "number",
+            "block_content": "81",
+            "block_bbox": [
+              67,
+              1276,
+              77,
+              1292
+            ],
+            "block_id": 18,
+            "block_order": 19
+          }
+        ],
+        "doc_preprocessor_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_orientation_classify": false,
+            "use_doc_unwarping": false
+          },
+          "angle": -1
+        },
+        "layout_det_res": {
+          "input_path": null,
+          "page_index": null,
+          "boxes": [
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.984557032585144,
+              "coordinate": [
+                62.52978515625,
+                523.345703125,
+                917.031982421875,
+                610.5904541015625
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9651254415512085,
+              "coordinate": [
+                62.36187744140625,
+                162.44400024414062,
+                902.546875,
+                204.69760131835938
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9244088530540466,
+              "coordinate": [
+                65.44674682617188,
+                341.5058898925781,
+                652.144287109375,
+                357.9281921386719
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9134677052497864,
+              "coordinate": [
+                64.47531127929688,
+                652.1402587890625,
+                654.0589599609375,
+                671.6319580078125
+              ]
+            },
+            {
+              "cls_id": 1,
+              "label": "image",
+              "score": 0.910555899143219,
+              "coordinate": [
+                72.03701782226562,
+                743.5830078125,
+                923.9144287109375,
+                1247.5408935546875
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.8990362882614136,
+              "coordinate": [
+                64.75787353515625,
+                676.632080078125,
+                376.9437255859375,
+                694.39990234375
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.877450168132782,
+              "coordinate": [
+                65.30172729492188,
+                312.97967529296875,
+                185.60601806640625,
+                331.0888671875
+              ]
+            },
+            {
+              "cls_id": 3,
+              "label": "number",
+              "score": 0.8663769960403442,
+              "coordinate": [
+                67.20779418945312,
+                1276.625244140625,
+                77.54745483398438,
+                1292.420654296875
+              ]
+            },
+            {
+              "cls_id": 0,
+              "label": "paragraph_title",
+              "score": 0.8504043817520142,
+              "coordinate": [
+                64.35025024414062,
+                629.335693359375,
+                369.0895690917969,
+                646.044677734375
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.8488250970840454,
+              "coordinate": [
+                64.75955200195312,
+                220.14788818359375,
+                234.6943359375,
+                237.44720458984375
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.8435895442962646,
+              "coordinate": [
+                65.10577392578125,
+                242.74063110351562,
+                347.88165283203125,
+                260.2666931152344
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.8416701555252075,
+              "coordinate": [
+                65.35408020019531,
+                289.4840087890625,
+                170.81166076660156,
+                306.24462890625
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.8406830430030823,
+              "coordinate": [
+                65.37300109863281,
+                266.891357421875,
+                235.30894470214844,
+                283.482666015625
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.8194185495376587,
+              "coordinate": [
+                103.24221801757812,
+                399.57550048828125,
+                640.06591796875,
+                417.10491943359375
+              ]
+            },
+            {
+              "cls_id": 0,
+              "label": "paragraph_title",
+              "score": 0.8005761504173279,
+              "coordinate": [
+                76.18670654296875,
+                465.60888671875,
+                481.02728271484375,
+                486.4996337890625
+              ]
+            },
+            {
+              "cls_id": 0,
+              "label": "paragraph_title",
+              "score": 0.7916384339332581,
+              "coordinate": [
+                77.66802978515625,
+                104.73663330078125,
+                420.5245056152344,
+                125.40570068359375
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.7632778286933899,
+              "coordinate": [
+                104.46038818359375,
+                735.804443359375,
+                516.9927368164062,
+                753.2322998046875
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.7129390835762024,
+              "coordinate": [
+                505.02105712890625,
+                220.1847381591797,
+                697.1817016601562,
+                238.6896514892578
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.6415630578994751,
+              "coordinate": [
+                505.07781982421875,
+                265.60333251953125,
+                786.0440063476562,
+                285.77423095703125
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.6038060188293457,
+              "coordinate": [
+                506.0396728515625,
+                244.17556762695312,
+                555.9112548828125,
+                259.7308044433594
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.5400068759918213,
+              "coordinate": [
+                505.99945068359375,
+                289.02191162109375,
+                582.4595336914062,
+                307.13763427734375
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.4225388467311859,
+              "coordinate": [
+                504.6141357421875,
+                220.65057373046875,
+                786.4971923828125,
+                307.7625732421875
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.41213923692703247,
+              "coordinate": [
+                505.1158447265625,
+                264.56976318359375,
+                786.0325927734375,
+                307.1514892578125
+              ]
+            },
+            {
+              "cls_id": 0,
+              "label": "paragraph_title",
+              "score": 0.4112173914909363,
+              "coordinate": [
+                68.89605712890625,
+                732.8807373046875,
+                93.36227416992188,
+                755.716796875
+              ]
+            },
+            {
+              "cls_id": 0,
+              "label": "paragraph_title",
+              "score": 0.3543883264064789,
+              "coordinate": [
+                69.82908630371094,
+                396.108154296875,
+                93.44813537597656,
+                418.5037841796875
+              ]
+            }
+          ]
+        },
+        "overall_ocr_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_preprocessor": false,
+            "use_textline_orientation": true
+          },
+          "dt_polys": [
+            [
+              [
+                79,
+                106
+              ],
+              [
+                420,
+                106
+              ],
+              [
+                420,
+                126
+              ],
+              [
+                79,
+                126
+              ]
+            ],
+            [
+              [
+                67,
+                164
+              ],
+              [
+                904,
+                164
+              ],
+              [
+                904,
+                183
+              ],
+              [
+                67,
+                183
+              ]
+            ],
+            [
+              [
+                66,
+                186
+              ],
+              [
+                794,
+                186
+              ],
+              [
+                794,
+                206
+              ],
+              [
+                66,
+                206
+              ]
+            ],
+            [
+              [
+                66,
+                220
+              ],
+              [
+                234,
+                220
+              ],
+              [
+                234,
+                240
+              ],
+              [
+                66,
+                240
+              ]
+            ],
+            [
+              [
+                506,
+                220
+              ],
+              [
+                698,
+                220
+              ],
+              [
+                698,
+                240
+              ],
+              [
+                506,
+                240
+              ]
+            ],
+            [
+              [
+                66,
+                243
+              ],
+              [
+                348,
+                243
+              ],
+              [
+                348,
+                263
+              ],
+              [
+                66,
+                263
+              ]
+            ],
+            [
+              [
+                505,
+                243
+              ],
+              [
+                559,
+                243
+              ],
+              [
+                559,
+                264
+              ],
+              [
+                505,
+                264
+              ]
+            ],
+            [
+              [
+                67,
+                268
+              ],
+              [
+                234,
+                268
+              ],
+              [
+                234,
+                285
+              ],
+              [
+                67,
+                285
+              ]
+            ],
+            [
+              [
+                505,
+                265
+              ],
+              [
+                787,
+                267
+              ],
+              [
+                787,
+                287
+              ],
+              [
+                504,
+                285
+              ]
+            ],
+            [
+              [
+                65,
+                286
+              ],
+              [
+                171,
+                289
+              ],
+              [
+                171,
+                310
+              ],
+              [
+                65,
+                307
+              ]
+            ],
+            [
+              [
+                505,
+                287
+              ],
+              [
+                585,
+                287
+              ],
+              [
+                585,
+                310
+              ],
+              [
+                505,
+                310
+              ]
+            ],
+            [
+              [
+                74,
+                312
+              ],
+              [
+                185,
+                312
+              ],
+              [
+                185,
+                333
+              ],
+              [
+                74,
+                333
+              ]
+            ],
+            [
+              [
+                66,
+                341
+              ],
+              [
+                653,
+                342
+              ],
+              [
+                653,
+                359
+              ],
+              [
+                66,
+                358
+              ]
+            ],
+            [
+              [
+                107,
+                403
+              ],
+              [
+                640,
+                403
+              ],
+              [
+                640,
+                417
+              ],
+              [
+                107,
+                417
+              ]
+            ],
+            [
+              [
+                79,
+                467
+              ],
+              [
+                479,
+                467
+              ],
+              [
+                479,
+                487
+              ],
+              [
+                79,
+                487
+              ]
+            ],
+            [
+              [
+                65,
+                523
+              ],
+              [
+                920,
+                524
+              ],
+              [
+                920,
+                545
+              ],
+              [
+                65,
+                544
+              ]
+            ],
+            [
+              [
+                66,
+                547
+              ],
+              [
+                912,
+                547
+              ],
+              [
+                912,
+                567
+              ],
+              [
+                66,
+                567
+              ]
+            ],
+            [
+              [
+                66,
+                570
+              ],
+              [
+                883,
+                570
+              ],
+              [
+                883,
+                590
+              ],
+              [
+                66,
+                590
+              ]
+            ],
+            [
+              [
+                65,
+                592
+              ],
+              [
+                310,
+                593
+              ],
+              [
+                310,
+                614
+              ],
+              [
+                65,
+                613
+              ]
+            ],
+            [
+              [
+                67,
+                631
+              ],
+              [
+                368,
+                631
+              ],
+              [
+                368,
+                648
+              ],
+              [
+                67,
+                648
+              ]
+            ],
+            [
+              [
+                66,
+                654
+              ],
+              [
+                654,
+                654
+              ],
+              [
+                654,
+                673
+              ],
+              [
+                66,
+                673
+              ]
+            ],
+            [
+              [
+                70,
+                675
+              ],
+              [
+                377,
+                676
+              ],
+              [
+                377,
+                696
+              ],
+              [
+                70,
+                695
+              ]
+            ],
+            [
+              [
+                105,
+                737
+              ],
+              [
+                517,
+                738
+              ],
+              [
+                516,
+                755
+              ],
+              [
+                105,
+                754
+              ]
+            ],
+            [
+              [
+                105,
+                1067
+              ],
+              [
+                275,
+                1067
+              ],
+              [
+                275,
+                1081
+              ],
+              [
+                105,
+                1081
+              ]
+            ],
+            [
+              [
+                104,
+                1083
+              ],
+              [
+                276,
+                1083
+              ],
+              [
+                276,
+                1097
+              ],
+              [
+                104,
+                1097
+              ]
+            ],
+            [
+              [
+                147,
+                1098
+              ],
+              [
+                232,
+                1096
+              ],
+              [
+                232,
+                1113
+              ],
+              [
+                147,
+                1115
+              ]
+            ],
+            [
+              [
+                64,
+                1273
+              ],
+              [
+                80,
+                1273
+              ],
+              [
+                80,
+                1298
+              ],
+              [
+                64,
+                1298
+              ]
+            ]
+          ],
+          "text_det_params": {
+            "limit_side_len": 736,
+            "limit_type": "min",
+            "thresh": 0.3,
+            "max_side_limit": 4000,
+            "box_thresh": 0.6,
+            "unclip_ratio": 1.5
+          },
+          "text_type": "general",
+          "textline_orientation_angles": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "text_rec_score_thresh": 0.0,
+          "return_word_box": false,
+          "rec_texts": [
+            "DOUBLE DEGREE PROGRAMME",
+            "Are you a highly motivated student with an interest in two complementing disciplines? You may",
+            "consider the Double Degree programme (DDP). Choose from the following options:",
+            "Business Analytics",
+            "Information Systems",
+            "Communications & New Media",
+            "Law",
+            "Computer Science",
+            "NUS – PKU Extended Exchange",
+            "Economics",
+            "Others*",
+            "Engineering",
+            "* Students may apply to pursue self-initiated DDP combinations after the first year of study.",
+            "https://bba.nus.edu.sg/academic-programmes/dcdp/ddp/ad-hoc-double-degrees/",
+            "CONCURRENT DEGREE PROGRAMME",
+            "The Concurrent Degree programme (CDP) is similar to the Double Degree programme in duration.",
+            "In a DDP, the student is awarded two Bachelor degrees upon graduation. However, for a CDP, the",
+            "student is awarded a Bachelor and a Master's degree upon completion. A student may choose",
+            "from the following options:",
+            "BACHELOR & MASTERS DEGREE",
+            "Master in Public Policy (with Lee Kuan Yew School of Public Policy)",
+            "Master of Science in Management",
+            "https://bba.nus.edu.sg/academic-programmes/dcdp/cdp/mpp/",
+            "FOR MORE INFORMATION",
+            "ON CURRICULUM, PLEASE",
+            "SCAN HERE!",
+            "81",
+            "O",
+            "O"
+          ],
+          "rec_scores": [
+            0.9994426369667053,
+            0.999964714050293,
+            0.9999586343765259,
+            0.9993880391120911,
+            0.9999744296073914,
+            0.9851270318031311,
+            0.9999755024909973,
+            0.9989274740219116,
+            0.98947674036026,
+            0.9999497532844543,
+            0.9276226758956909,
+            0.9999927282333374,
+            0.9965227246284485,
+            0.9999857544898987,
+            0.9993888139724731,
+            0.990655243396759,
+            0.9997766613960266,
+            0.9978749752044678,
+            0.9999905824661255,
+            0.9988582730293274,
+            0.9929753541946411,
+            0.999959409236908,
+            0.9999850392341614,
+            0.9992701411247253,
+            0.9761078953742981,
+            0.9882370829582214,
+            0.8065832853317261,
+            0.6504008173942566,
+            0.5203085541725159
+          ],
+          "rec_polys": [
+            [
+              [
+                79,
+                106
+              ],
+              [
+                420,
+                106
+              ],
+              [
+                420,
+                126
+              ],
+              [
+                79,
+                126
+              ]
+            ],
+            [
+              [
+                67,
+                164
+              ],
+              [
+                904,
+                164
+              ],
+              [
+                904,
+                183
+              ],
+              [
+                67,
+                183
+              ]
+            ],
+            [
+              [
+                66,
+                186
+              ],
+              [
+                794,
+                186
+              ],
+              [
+                794,
+                206
+              ],
+              [
+                66,
+                206
+              ]
+            ],
+            [
+              [
+                66,
+                220
+              ],
+              [
+                234,
+                220
+              ],
+              [
+                234,
+                240
+              ],
+              [
+                66,
+                240
+              ]
+            ],
+            [
+              [
+                506,
+                220
+              ],
+              [
+                698,
+                220
+              ],
+              [
+                698,
+                240
+              ],
+              [
+                506,
+                240
+              ]
+            ],
+            [
+              [
+                66,
+                243
+              ],
+              [
+                348,
+                243
+              ],
+              [
+                348,
+                263
+              ],
+              [
+                66,
+                263
+              ]
+            ],
+            [
+              [
+                505,
+                243
+              ],
+              [
+                559,
+                243
+              ],
+              [
+                559,
+                264
+              ],
+              [
+                505,
+                264
+              ]
+            ],
+            [
+              [
+                67,
+                268
+              ],
+              [
+                234,
+                268
+              ],
+              [
+                234,
+                285
+              ],
+              [
+                67,
+                285
+              ]
+            ],
+            [
+              [
+                505,
+                265
+              ],
+              [
+                787,
+                267
+              ],
+              [
+                787,
+                287
+              ],
+              [
+                504,
+                285
+              ]
+            ],
+            [
+              [
+                65,
+                286
+              ],
+              [
+                171,
+                289
+              ],
+              [
+                171,
+                310
+              ],
+              [
+                65,
+                307
+              ]
+            ],
+            [
+              [
+                505,
+                287
+              ],
+              [
+                585,
+                287
+              ],
+              [
+                585,
+                310
+              ],
+              [
+                505,
+                310
+              ]
+            ],
+            [
+              [
+                74,
+                312
+              ],
+              [
+                185,
+                312
+              ],
+              [
+                185,
+                333
+              ],
+              [
+                74,
+                333
+              ]
+            ],
+            [
+              [
+                66,
+                341
+              ],
+              [
+                653,
+                342
+              ],
+              [
+                653,
+                359
+              ],
+              [
+                66,
+                358
+              ]
+            ],
+            [
+              [
+                107,
+                403
+              ],
+              [
+                640,
+                403
+              ],
+              [
+                640,
+                417
+              ],
+              [
+                107,
+                417
+              ]
+            ],
+            [
+              [
+                79,
+                467
+              ],
+              [
+                479,
+                467
+              ],
+              [
+                479,
+                487
+              ],
+              [
+                79,
+                487
+              ]
+            ],
+            [
+              [
+                65,
+                523
+              ],
+              [
+                920,
+                524
+              ],
+              [
+                920,
+                545
+              ],
+              [
+                65,
+                544
+              ]
+            ],
+            [
+              [
+                66,
+                547
+              ],
+              [
+                912,
+                547
+              ],
+              [
+                912,
+                567
+              ],
+              [
+                66,
+                567
+              ]
+            ],
+            [
+              [
+                66,
+                570
+              ],
+              [
+                883,
+                570
+              ],
+              [
+                883,
+                590
+              ],
+              [
+                66,
+                590
+              ]
+            ],
+            [
+              [
+                65,
+                592
+              ],
+              [
+                310,
+                593
+              ],
+              [
+                310,
+                614
+              ],
+              [
+                65,
+                613
+              ]
+            ],
+            [
+              [
+                67,
+                631
+              ],
+              [
+                368,
+                631
+              ],
+              [
+                368,
+                648
+              ],
+              [
+                67,
+                648
+              ]
+            ],
+            [
+              [
+                66,
+                654
+              ],
+              [
+                654,
+                654
+              ],
+              [
+                654,
+                673
+              ],
+              [
+                66,
+                673
+              ]
+            ],
+            [
+              [
+                70,
+                675
+              ],
+              [
+                377,
+                676
+              ],
+              [
+                377,
+                696
+              ],
+              [
+                70,
+                695
+              ]
+            ],
+            [
+              [
+                105,
+                737
+              ],
+              [
+                517,
+                738
+              ],
+              [
+                516,
+                755
+              ],
+              [
+                105,
+                754
+              ]
+            ],
+            [
+              [
+                105,
+                1067
+              ],
+              [
+                275,
+                1067
+              ],
+              [
+                275,
+                1081
+              ],
+              [
+                105,
+                1081
+              ]
+            ],
+            [
+              [
+                104,
+                1083
+              ],
+              [
+                276,
+                1083
+              ],
+              [
+                276,
+                1097
+              ],
+              [
+                104,
+                1097
+              ]
+            ],
+            [
+              [
+                147,
+                1098
+              ],
+              [
+                232,
+                1096
+              ],
+              [
+                232,
+                1113
+              ],
+              [
+                147,
+                1115
+              ]
+            ],
+            [
+              [
+                64,
+                1273
+              ],
+              [
+                80,
+                1273
+              ],
+              [
+                80,
+                1298
+              ],
+              [
+                64,
+                1298
+              ]
+            ],
+            [
+              [
+                68,
+                732
+              ],
+              [
+                93,
+                732
+              ],
+              [
+                93,
+                755
+              ],
+              [
+                68,
+                755
+              ]
+            ],
+            [
+              [
+                69,
+                396
+              ],
+              [
+                93,
+                396
+              ],
+              [
+                93,
+                418
+              ],
+              [
+                69,
+                418
+              ]
+            ]
+          ],
+          "rec_boxes": [
+            [
+              79.0,
+              106.0,
+              420.0,
+              126.0
+            ],
+            [
+              67.0,
+              164.0,
+              904.0,
+              183.0
+            ],
+            [
+              66.0,
+              186.0,
+              794.0,
+              206.0
+            ],
+            [
+              66.0,
+              220.0,
+              234.0,
+              240.0
+            ],
+            [
+              506.0,
+              220.0,
+              698.0,
+              240.0
+            ],
+            [
+              66.0,
+              243.0,
+              348.0,
+              263.0
+            ],
+            [
+              505.0,
+              243.0,
+              559.0,
+              264.0
+            ],
+            [
+              67.0,
+              268.0,
+              234.0,
+              285.0
+            ],
+            [
+              504.0,
+              265.0,
+              787.0,
+              287.0
+            ],
+            [
+              65.0,
+              286.0,
+              171.0,
+              310.0
+            ],
+            [
+              505.0,
+              287.0,
+              585.0,
+              310.0
+            ],
+            [
+              74.0,
+              312.0,
+              185.0,
+              333.0
+            ],
+            [
+              66.0,
+              341.0,
+              653.0,
+              359.0
+            ],
+            [
+              107.0,
+              403.0,
+              640.0,
+              417.0
+            ],
+            [
+              79.0,
+              467.0,
+              479.0,
+              487.0
+            ],
+            [
+              65.0,
+              523.0,
+              920.0,
+              545.0
+            ],
+            [
+              66.0,
+              547.0,
+              912.0,
+              567.0
+            ],
+            [
+              66.0,
+              570.0,
+              883.0,
+              590.0
+            ],
+            [
+              65.0,
+              592.0,
+              310.0,
+              614.0
+            ],
+            [
+              67.0,
+              631.0,
+              368.0,
+              648.0
+            ],
+            [
+              66.0,
+              654.0,
+              654.0,
+              673.0
+            ],
+            [
+              70.0,
+              675.0,
+              377.0,
+              696.0
+            ],
+            [
+              105.0,
+              737.0,
+              517.0,
+              755.0
+            ],
+            [
+              105.0,
+              1067.0,
+              275.0,
+              1081.0
+            ],
+            [
+              104.0,
+              1083.0,
+              276.0,
+              1097.0
+            ],
+            [
+              147.0,
+              1096.0,
+              232.0,
+              1115.0
+            ],
+            [
+              64.0,
+              1273.0,
+              80.0,
+              1298.0
+            ],
+            [
+              68.89605712890625,
+              732.8807373046875,
+              93.36227416992188,
+              755.716796875
+            ],
+            [
+              69.82908630371094,
+              396.108154296875,
+              93.44813537597656,
+              418.5037841796875
+            ]
+          ]
+        }
+      }
+    },
+    "blocks": [
+      {
+        "element_id": "d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a:p10:structure:0",
+        "id_origin": "project_generated",
+        "page_id": "d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a:p10",
+        "source": "pp_structure_v3",
+        "source_list_index": 0,
+        "model_block_id": 0,
+        "model_block_order": 1,
+        "model_group_id": null,
+        "label": "paragraph_title",
+        "content": "DOUBLE DEGREE PROGRAMME ",
+        "bbox_image_pixels": [
+          77.0,
+          104.0,
+          420.0,
+          125.0
+        ],
+        "polygon_pdf_points": [
+          [
+            38.5,
+            52.0
+          ],
+          [
+            210.0,
+            52.0
+          ],
+          [
+            210.0,
+            62.5
+          ],
+          [
+            38.5,
+            62.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          38.5,
+          52.0,
+          210.0,
+          62.5
+        ]
+      },
+      {
+        "element_id": "d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a:p10:structure:1",
+        "id_origin": "project_generated",
+        "page_id": "d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a:p10",
+        "source": "pp_structure_v3",
+        "source_list_index": 1,
+        "model_block_id": 1,
+        "model_block_order": 2,
+        "model_group_id": null,
+        "label": "text",
+        "content": "Are you a highly motivated student with an interest in two complementing disciplines? You may consider the Double Degree programme (DDP). Choose from the following options:",
+        "bbox_image_pixels": [
+          62.0,
+          162.0,
+          902.0,
+          204.0
+        ],
+        "polygon_pdf_points": [
+          [
+            31.0,
+            81.0
+          ],
+          [
+            451.0,
+            81.0
+          ],
+          [
+            451.0,
+            102.0
+          ],
+          [
+            31.0,
+            102.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          31.0,
+          81.0,
+          451.0,
+          102.0
+        ]
+      },
+      {
+        "element_id": "d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a:p10:structure:2",
+        "id_origin": "project_generated",
+        "page_id": "d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a:p10",
+        "source": "pp_structure_v3",
+        "source_list_index": 2,
+        "model_block_id": 2,
+        "model_block_order": 3,
+        "model_group_id": null,
+        "label": "text",
+        "content": "Business Analytics ",
+        "bbox_image_pixels": [
+          64.0,
+          220.0,
+          234.0,
+          237.0
+        ],
+        "polygon_pdf_points": [
+          [
+            32.0,
+            110.0
+          ],
+          [
+            117.0,
+            110.0
+          ],
+          [
+            117.0,
+            118.5
+          ],
+          [
+            32.0,
+            118.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          32.0,
+          110.0,
+          117.0,
+          118.5
+        ]
+      },
+      {
+        "element_id": "d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a:p10:structure:3",
+        "id_origin": "project_generated",
+        "page_id": "d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a:p10",
+        "source": "pp_structure_v3",
+        "source_list_index": 3,
+        "model_block_id": 3,
+        "model_block_order": 4,
+        "model_group_id": null,
+        "label": "text",
+        "content": "Communications & New Media ",
+        "bbox_image_pixels": [
+          65.0,
+          242.0,
+          347.0,
+          260.0
+        ],
+        "polygon_pdf_points": [
+          [
+            32.5,
+            121.0
+          ],
+          [
+            173.5,
+            121.0
+          ],
+          [
+            173.5,
+            130.0
+          ],
+          [
+            32.5,
+            130.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          32.5,
+          121.0,
+          173.5,
+          130.0
+        ]
+      },
+      {
+        "element_id": "d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a:p10:structure:4",
+        "id_origin": "project_generated",
+        "page_id": "d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a:p10",
+        "source": "pp_structure_v3",
+        "source_list_index": 4,
+        "model_block_id": 4,
+        "model_block_order": 5,
+        "model_group_id": null,
+        "label": "text",
+        "content": "Computer Science ",
+        "bbox_image_pixels": [
+          65.0,
+          266.0,
+          235.0,
+          283.0
+        ],
+        "polygon_pdf_points": [
+          [
+            32.5,
+            133.0
+          ],
+          [
+            117.5,
+            133.0
+          ],
+          [
+            117.5,
+            141.5
+          ],
+          [
+            32.5,
+            141.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          32.5,
+          133.0,
+          117.5,
+          141.5
+        ]
+      },
+      {
+        "element_id": "d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a:p10:structure:5",
+        "id_origin": "project_generated",
+        "page_id": "d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a:p10",
+        "source": "pp_structure_v3",
+        "source_list_index": 5,
+        "model_block_id": 5,
+        "model_block_order": 6,
+        "model_group_id": null,
+        "label": "text",
+        "content": "Economics ",
+        "bbox_image_pixels": [
+          65.0,
+          289.0,
+          170.0,
+          306.0
+        ],
+        "polygon_pdf_points": [
+          [
+            32.5,
+            144.5
+          ],
+          [
+            85.0,
+            144.5
+          ],
+          [
+            85.0,
+            153.0
+          ],
+          [
+            32.5,
+            153.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          32.5,
+          144.5,
+          85.0,
+          153.0
+        ]
+      },
+      {
+        "element_id": "d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a:p10:structure:6",
+        "id_origin": "project_generated",
+        "page_id": "d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a:p10",
+        "source": "pp_structure_v3",
+        "source_list_index": 6,
+        "model_block_id": 6,
+        "model_block_order": 7,
+        "model_group_id": null,
+        "label": "text",
+        "content": "Engineering ",
+        "bbox_image_pixels": [
+          65.0,
+          312.0,
+          185.0,
+          331.0
+        ],
+        "polygon_pdf_points": [
+          [
+            32.5,
+            156.0
+          ],
+          [
+            92.5,
+            156.0
+          ],
+          [
+            92.5,
+            165.5
+          ],
+          [
+            32.5,
+            165.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          32.5,
+          156.0,
+          92.5,
+          165.5
+        ]
+      },
+      {
+        "element_id": "d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a:p10:structure:7",
+        "id_origin": "project_generated",
+        "page_id": "d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a:p10",
+        "source": "pp_structure_v3",
+        "source_list_index": 7,
+        "model_block_id": 7,
+        "model_block_order": 8,
+        "model_group_id": null,
+        "label": "text",
+        "content": "* Students may apply to pursue self-initiated DDP combinations after the first year of study.",
+        "bbox_image_pixels": [
+          65.0,
+          341.0,
+          652.0,
+          357.0
+        ],
+        "polygon_pdf_points": [
+          [
+            32.5,
+            170.5
+          ],
+          [
+            326.0,
+            170.5
+          ],
+          [
+            326.0,
+            178.5
+          ],
+          [
+            32.5,
+            178.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          32.5,
+          170.5,
+          326.0,
+          178.5
+        ]
+      },
+      {
+        "element_id": "d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a:p10:structure:8",
+        "id_origin": "project_generated",
+        "page_id": "d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a:p10",
+        "source": "pp_structure_v3",
+        "source_list_index": 8,
+        "model_block_id": 8,
+        "model_block_order": 9,
+        "model_group_id": null,
+        "label": "text",
+        "content": "Information Systems \nLaw \n\nNUS – PKU Extended Exchange \nOthers*\n\n",
+        "bbox_image_pixels": [
+          504.0,
+          220.0,
+          786.0,
+          307.0
+        ],
+        "polygon_pdf_points": [
+          [
+            252.0,
+            110.0
+          ],
+          [
+            393.0,
+            110.0
+          ],
+          [
+            393.0,
+            153.5
+          ],
+          [
+            252.0,
+            153.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          252.0,
+          110.0,
+          393.0,
+          153.5
+        ]
+      },
+      {
+        "element_id": "d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a:p10:structure:9",
+        "id_origin": "project_generated",
+        "page_id": "d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a:p10",
+        "source": "pp_structure_v3",
+        "source_list_index": 9,
+        "model_block_id": 9,
+        "model_block_order": 10,
+        "model_group_id": null,
+        "label": "paragraph_title",
+        "content": "O ",
+        "bbox_image_pixels": [
+          69.0,
+          396.0,
+          93.0,
+          418.0
+        ],
+        "polygon_pdf_points": [
+          [
+            34.5,
+            198.0
+          ],
+          [
+            46.5,
+            198.0
+          ],
+          [
+            46.5,
+            209.0
+          ],
+          [
+            34.5,
+            209.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          34.5,
+          198.0,
+          46.5,
+          209.0
+        ]
+      },
+      {
+        "element_id": "d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a:p10:structure:10",
+        "id_origin": "project_generated",
+        "page_id": "d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a:p10",
+        "source": "pp_structure_v3",
+        "source_list_index": 10,
+        "model_block_id": 10,
+        "model_block_order": 11,
+        "model_group_id": null,
+        "label": "text",
+        "content": "https://bba.nus.edu.sg/academic-programmes/dcdp/ddp/ad-hoc-double-degrees/",
+        "bbox_image_pixels": [
+          103.0,
+          399.0,
+          640.0,
+          417.0
+        ],
+        "polygon_pdf_points": [
+          [
+            51.5,
+            199.5
+          ],
+          [
+            320.0,
+            199.5
+          ],
+          [
+            320.0,
+            208.5
+          ],
+          [
+            51.5,
+            208.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          51.5,
+          199.5,
+          320.0,
+          208.5
+        ]
+      },
+      {
+        "element_id": "d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a:p10:structure:11",
+        "id_origin": "project_generated",
+        "page_id": "d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a:p10",
+        "source": "pp_structure_v3",
+        "source_list_index": 11,
+        "model_block_id": 11,
+        "model_block_order": 12,
+        "model_group_id": null,
+        "label": "paragraph_title",
+        "content": "CONCURRENT DEGREE PROGRAMME ",
+        "bbox_image_pixels": [
+          76.0,
+          465.0,
+          481.0,
+          486.0
+        ],
+        "polygon_pdf_points": [
+          [
+            38.0,
+            232.5
+          ],
+          [
+            240.5,
+            232.5
+          ],
+          [
+            240.5,
+            243.0
+          ],
+          [
+            38.0,
+            243.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          38.0,
+          232.5,
+          240.5,
+          243.0
+        ]
+      },
+      {
+        "element_id": "d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a:p10:structure:12",
+        "id_origin": "project_generated",
+        "page_id": "d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a:p10",
+        "source": "pp_structure_v3",
+        "source_list_index": 12,
+        "model_block_id": 12,
+        "model_block_order": 13,
+        "model_group_id": null,
+        "label": "text",
+        "content": "The Concurrent Degree programme (CDP) is similar to the Double Degree programme in duration.In a DDP, the student is awarded two Bachelor degrees upon graduation. However, for a CDP, the student is awarded a Bachelor and a Master's degree upon completion. A student may choose from the following options:",
+        "bbox_image_pixels": [
+          62.0,
+          523.0,
+          917.0,
+          610.0
+        ],
+        "polygon_pdf_points": [
+          [
+            31.0,
+            261.5
+          ],
+          [
+            458.5,
+            261.5
+          ],
+          [
+            458.5,
+            305.0
+          ],
+          [
+            31.0,
+            305.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          31.0,
+          261.5,
+          458.5,
+          305.0
+        ]
+      },
+      {
+        "element_id": "d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a:p10:structure:13",
+        "id_origin": "project_generated",
+        "page_id": "d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a:p10",
+        "source": "pp_structure_v3",
+        "source_list_index": 13,
+        "model_block_id": 13,
+        "model_block_order": 14,
+        "model_group_id": null,
+        "label": "paragraph_title",
+        "content": "BACHELOR & MASTERS DEGREE ",
+        "bbox_image_pixels": [
+          64.0,
+          629.0,
+          369.0,
+          646.0
+        ],
+        "polygon_pdf_points": [
+          [
+            32.0,
+            314.5
+          ],
+          [
+            184.5,
+            314.5
+          ],
+          [
+            184.5,
+            323.0
+          ],
+          [
+            32.0,
+            323.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          32.0,
+          314.5,
+          184.5,
+          323.0
+        ]
+      },
+      {
+        "element_id": "d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a:p10:structure:14",
+        "id_origin": "project_generated",
+        "page_id": "d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a:p10",
+        "source": "pp_structure_v3",
+        "source_list_index": 14,
+        "model_block_id": 14,
+        "model_block_order": 15,
+        "model_group_id": null,
+        "label": "text",
+        "content": "Master in Public Policy (with Lee Kuan Yew School of Public Policy)",
+        "bbox_image_pixels": [
+          64.0,
+          652.0,
+          654.0,
+          671.0
+        ],
+        "polygon_pdf_points": [
+          [
+            32.0,
+            326.0
+          ],
+          [
+            327.0,
+            326.0
+          ],
+          [
+            327.0,
+            335.5
+          ],
+          [
+            32.0,
+            335.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          32.0,
+          326.0,
+          327.0,
+          335.5
+        ]
+      },
+      {
+        "element_id": "d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a:p10:structure:15",
+        "id_origin": "project_generated",
+        "page_id": "d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a:p10",
+        "source": "pp_structure_v3",
+        "source_list_index": 15,
+        "model_block_id": 15,
+        "model_block_order": 16,
+        "model_group_id": null,
+        "label": "text",
+        "content": "Master of Science in Management ",
+        "bbox_image_pixels": [
+          64.0,
+          676.0,
+          376.0,
+          694.0
+        ],
+        "polygon_pdf_points": [
+          [
+            32.0,
+            338.0
+          ],
+          [
+            188.0,
+            338.0
+          ],
+          [
+            188.0,
+            347.0
+          ],
+          [
+            32.0,
+            347.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          32.0,
+          338.0,
+          188.0,
+          347.0
+        ]
+      },
+      {
+        "element_id": "d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a:p10:structure:16",
+        "id_origin": "project_generated",
+        "page_id": "d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a:p10",
+        "source": "pp_structure_v3",
+        "source_list_index": 16,
+        "model_block_id": 16,
+        "model_block_order": 17,
+        "model_group_id": null,
+        "label": "paragraph_title",
+        "content": "O ",
+        "bbox_image_pixels": [
+          68.0,
+          732.0,
+          93.0,
+          755.0
+        ],
+        "polygon_pdf_points": [
+          [
+            34.0,
+            366.0
+          ],
+          [
+            46.5,
+            366.0
+          ],
+          [
+            46.5,
+            377.5
+          ],
+          [
+            34.0,
+            377.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          34.0,
+          366.0,
+          46.5,
+          377.5
+        ]
+      },
+      {
+        "element_id": "d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a:p10:structure:17",
+        "id_origin": "project_generated",
+        "page_id": "d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a:p10",
+        "source": "pp_structure_v3",
+        "source_list_index": 17,
+        "model_block_id": 17,
+        "model_block_order": 18,
+        "model_group_id": null,
+        "label": "text",
+        "content": "https://bba.nus.edu.sg/academic-programmes/dcdp/cdp/mpp/",
+        "bbox_image_pixels": [
+          104.0,
+          735.0,
+          516.0,
+          753.0
+        ],
+        "polygon_pdf_points": [
+          [
+            52.0,
+            367.5
+          ],
+          [
+            258.0,
+            367.5
+          ],
+          [
+            258.0,
+            376.5
+          ],
+          [
+            52.0,
+            376.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          52.0,
+          367.5,
+          258.0,
+          376.5
+        ]
+      },
+      {
+        "element_id": "d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a:p10:structure:18",
+        "id_origin": "project_generated",
+        "page_id": "d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a:p10",
+        "source": "pp_structure_v3",
+        "source_list_index": 18,
+        "model_block_id": 18,
+        "model_block_order": 19,
+        "model_group_id": null,
+        "label": "number",
+        "content": "81",
+        "bbox_image_pixels": [
+          67.0,
+          1276.0,
+          77.0,
+          1292.0
+        ],
+        "polygon_pdf_points": [
+          [
+            33.5,
+            638.0
+          ],
+          [
+            38.5,
+            638.0
+          ],
+          [
+            38.5,
+            646.0
+          ],
+          [
+            33.5,
+            646.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          33.5,
+          638.0,
+          38.5,
+          646.0
+        ]
+      }
+    ],
+    "block_count": 19,
+    "character_count": 1019,
+    "input_image": {
+      "width": 993,
+      "height": 1333,
+      "color_order": "BGR",
+      "coordinate_system": "rendered_page_image_pixels"
+    },
+    "result_images": {
+      "status": "ok",
+      "items": [
+        {
+          "reference": "imgs/img_in_image_box_72_743_923_1247.jpg",
+          "path": "documents/d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a/page_00010/imgs/img_in_image_box_72_743_923_1247.jpg",
+          "sha256": "809fcf46636436069b5a771ef8ba5c87c4f71c40d8f277a672225ab57e128f47"
+        }
+      ]
+    },
+    "elapsed_seconds": 32.03795730415732,
+    "project_textline_orientation": {
+      "classified_180": 0,
+      "kept_upright": 0,
+      "lines": []
+    },
+    "coordinate_status": "ok"
+  },
+  "review": {
+    "review_page_number": 10,
+    "status": "ok",
+    "drawn_count": 19,
+    "warnings": [],
+    "boundary_rounding": [],
+    "boundary_tolerance_points": 0.5,
+    "json_path": "documents/d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a/page_00010.json",
+    "path": "documents/d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a/review_structure.pdf"
+  },
+  "elapsed_seconds": 33.89812762895599,
+  "experiment": {
+    "run_id": "f7ec070b-d496-4b96-996a-84a707705dc7",
+    "stage_run_id": "cb53e22a-f4c5-4f9b-b29d-599536f42f54"
+  }
+}

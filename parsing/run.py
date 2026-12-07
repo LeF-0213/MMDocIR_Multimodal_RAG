@@ -112,6 +112,9 @@ def add_parsing_arguments(cli: argparse.ArgumentParser) -> None:
     cli.add_argument("--device", default=DEFAULT_DEVICE, help="예: cpu 또는 gpu:0")
     cli.add_argument("--cpu-threads", type=positive_int, default=DEFAULT_CPU_THREADS)
     cli.add_argument("--dpi", type=positive_int, default=DEFAULT_DPI)
+    # 기본값 None은 규칙을 쓰지 않는다는 뜻이다(이전 실행과 같은 렌더링). 값은 run.json의 scan_max_render_dpi에 남는다.
+    cli.add_argument("--scan-max-dpi", type=positive_int, default=None,
+                     help="텍스트층 없는 페이지를 그림 원본 해상도로 렌더링할 때의 DPI 상한. 생략하면 모든 페이지를 --dpi로 렌더링")
     cli.add_argument("--formula-model", help="structure 경로에서 사용할 수식 모델 ID")
     cli.add_argument(
         "--timeout",
@@ -238,7 +241,8 @@ def parse_page(context: DocumentContext, number: int, document, record: dict) ->
 
         page_stage = "prepare_page"
         with measure(recorder, "page_prepare", page_id=page_id):
-            prepared, image, png = prepare_page(document[number - 1], context.args.dpi)
+            prepared, image, png = prepare_page(document[number - 1], context.args.dpi,
+                                                getattr(context.args, "scan_max_dpi", None))
         record.update(prepared)
 
         if png is not None:
@@ -557,6 +561,8 @@ def run_parsing(
         "parser": args.parser,
         "parser_options": options,
         "dpi": args.dpi,
+        # 텍스트층 없는 페이지의 렌더링 DPI 상한이다. null이면 모든 페이지를 dpi로 렌더링했다. 페이지별 실제 DPI는 페이지 JSON render.dpi다.
+        "scan_max_render_dpi": getattr(args, "scan_max_dpi", None),
         "http_timeout_seconds": args.timeout,
         "all_pages": args.all_pages,
         "base_url": args.base_url,

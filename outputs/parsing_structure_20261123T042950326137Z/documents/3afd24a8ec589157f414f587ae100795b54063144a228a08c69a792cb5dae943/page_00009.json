@@ -1,0 +1,6470 @@
+{
+  "page_id": "3afd24a8ec589157f414f587ae100795b54063144a228a08c69a792cb5dae943:p9",
+  "id_origin": "project_generated",
+  "document_id": "3afd24a8ec589157f414f587ae100795b54063144a228a08c69a792cb5dae943",
+  "document_name": "0b85477387a9d0cc33fca0f4becaa0e5",
+  "page_number": 9,
+  "page_numbering": "pdf_viewer_1_based",
+  "page_index": 8,
+  "source_sha256": "004b6c63f504f3868b678e04339be94361434e405ff2cf54fbf84e894a71183c",
+  "status": "ok",
+  "geometry": {
+    "coordinate_system": "pymupdf_unrotated_page_points",
+    "origin": "top_left_of_unrotated_page",
+    "unit": "point_1/72_inch",
+    "rotation_degrees": 0,
+    "mediabox": [
+      0.0,
+      0.0,
+      612.0,
+      792.0
+    ],
+    "cropbox": [
+      0.0,
+      0.0,
+      612.0,
+      792.0
+    ],
+    "rotated_page_rect": [
+      0.0,
+      0.0,
+      612.0,
+      792.0
+    ]
+  },
+  "native": {
+    "status": "ok",
+    "text": "NMR&D News \nVolume IV, Issue 12 \n9 \nAccreditation of Patient Condition Occurrence Verification Tool  \nBy Ralph Nix and Vern Wing, NHRC \n \nSAN DIEGO - The Expeditionary Medicine Modeling, \nSimulation, and Analysis group at the Naval Health Re-\nsearch Center (NHRC) completed development of the Pa-\ntient Condition Occurrence Frequency (PCOF) tool. In Oc-\ntober, the tool was presented to the Force Health Protec-\ntion and Readiness, Strategic Analysis Working Group Of-\nfice of the Assistant Secretary of Defense, Health Affairs as \npart of the verification, validation, and accreditation (VV&A) \nplan for service acceptance. The working group forwarded \ntheir recommendation for accreditation to the Force Health \nProtection Integration Council. Once accredited, NHRC‟s \nPCOF tool will be approved as the Joint patient occurrence \ngenerating application. \nThe PCOF tool generates tables that show the occur-\nrence probabilities of disease and injury types typically sus-\ntained in a contingency by a population at risk. PCOF ta-\nbles exist within casualty categories of wounded in action, \nnonbattle injuries, disease and outpatient visits for a given \ncombat or noncombat scenario throughout the range of \nmilitary operations (ROMO). ROMO is defined for this effort \nto include humanitarian assistance, disaster relief, defense \nsupport of civil authorities and various combat operations. \nThe military medical planning community, until now, lacked \na functional and accurate means of estimating PCOFs, \nwhich are necessary to develop the patient streams used \nin health care simulations. \nUsing an accredited PCOF tool, planners can employ \nbaselined, mission-centric PCOF data and tailor it to more \nprecisely fit the anticipated mission. This will help inform \ndecision makers on the types of patient conditions to ex-\npect during a contingency. The PCOF tool will enable plan-\nners to move beyond anecdotal, rule-of-thumb planning \nestimates into a repeatable, organized and robust estimat-\ning method with the potential to dramatically enhance \nmedical mission planning. \nCombat data sets from Operation Enduring Freedom \nand Operation Iraqi Freedom were derived with data from \nthe Theater Medical Data Store and the Patient Administra-\ntion Systems and Biostatistical Activity. To populate hu-\nmanitarian assistance PCOF tables, patient encounter data \nfrom Operations Continuing Promise and Pacific Partner-\nship, spanning the years 2008–2011, were used. Disaster \nrelief PCOFs for earthquakes, tsunamis, hurricanes and \nfloods were developed from literature reviews and subject \nmatter expert input. \nThe PCOF tool examined through this formal VV&A ef-\nfort provides an effective, accurate and repeatable method \nof generating PCOF estimates using standardized and \ndocumented means of adjusting baseline distributions. \nLt. j.g. Michael Rucker treats the infected feet of a 7-year old \nDjibouti girl at  the Caritas Djibouti complex in Djibouti.  Photo \nby Chief Mass communication Specialist Robert P. Gallagher. \nU.S. Marines and Sailors in transition to Afghanistan to begin a \n7-month deployment in support of Operational Enduring \nFreedom. Photo by LanceCpl. Sean M. Searfus. ",
+    "raw": {
+      "width": 612.0,
+      "height": 792.0,
+      "blocks": [
+        {
+          "type": 0,
+          "number": 0,
+          "flags": 0,
+          "bbox": [
+            38.880001068115234,
+            35.58000183105469,
+            576.5559692382812,
+            48.96000289916992
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 12.0,
+                  "flags": 18,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "Arial,BoldItalic",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9049999713897705,
+                  "descender": -0.20999999344348907,
+                  "text": "NMR&D News ",
+                  "origin": [
+                    38.880001068115234,
+                    46.44000244140625
+                  ],
+                  "bbox": [
+                    38.880001068115234,
+                    35.58000183105469,
+                    121.55599975585938,
+                    48.96000289916992
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                38.880001068115234,
+                35.58000183105469,
+                121.55599975585938,
+                48.96000289916992
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 12.0,
+                  "flags": 16,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "Arial,Bold",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9049999713897705,
+                  "descender": -0.20999999344348907,
+                  "text": "Volume IV, Issue 12 ",
+                  "origin": [
+                    461.1400146484375,
+                    46.44000244140625
+                  ],
+                  "bbox": [
+                    461.1400146484375,
+                    35.58000183105469,
+                    576.5559692382812,
+                    48.96000289916992
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                461.1400146484375,
+                35.58000183105469,
+                576.5559692382812,
+                48.96000289916992
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 1,
+          "flags": 0,
+          "bbox": [
+            302.69000244140625,
+            746.2200317382812,
+            312.7460021972656,
+            759.6000366210938
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 12.0,
+                  "flags": 16,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "Arial,Bold",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9049999713897705,
+                  "descender": -0.20999999344348907,
+                  "text": "9 ",
+                  "origin": [
+                    302.69000244140625,
+                    757.0800170898438
+                  ],
+                  "bbox": [
+                    302.69000244140625,
+                    746.2200317382812,
+                    312.7460021972656,
+                    759.6000366210938
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                302.69000244140625,
+                746.2200317382812,
+                312.7460021972656,
+                759.6000366210938
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 2,
+          "flags": 0,
+          "bbox": [
+            38.880001068115234,
+            57.150001525878906,
+            575.6799926757812,
+            77.3280029296875
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 18.0,
+                  "flags": 16,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "Arial,Bold",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9049999713897705,
+                  "descender": -0.20999999344348907,
+                  "text": "Accreditation of Patient Condition Occurrence Verification Tool",
+                  "origin": [
+                    38.880001068115234,
+                    73.44000244140625
+                  ],
+                  "bbox": [
+                    38.880001068115234,
+                    57.150001525878906,
+                    568.7999267578125,
+                    77.22000122070312
+                  ]
+                },
+                {
+                  "size": 12.0,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "Arial",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9049999713897705,
+                  "descender": -0.20999999344348907,
+                  "text": " ",
+                  "origin": [
+                    568.0599975585938,
+                    73.44000244140625
+                  ],
+                  "bbox": [
+                    568.0599975585938,
+                    62.58000183105469,
+                    571.39599609375,
+                    75.95999908447266
+                  ]
+                },
+                {
+                  "size": 18.0,
+                  "flags": 20,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "Times New Roman,Bold",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.890999972820282,
+                  "descender": -0.2160000056028366,
+                  "text": " ",
+                  "origin": [
+                    571.1799926757812,
+                    73.44000244140625
+                  ],
+                  "bbox": [
+                    571.1799926757812,
+                    57.402000427246094,
+                    575.6799926757812,
+                    77.3280029296875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                38.880001068115234,
+                57.150001525878906,
+                575.6799926757812,
+                77.3280029296875
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 3,
+          "flags": 0,
+          "bbox": [
+            38.880001068115234,
+            87.72618865966797,
+            303.8260498046875,
+            259.901611328125
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 9.960000038146973,
+                  "flags": 2,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "Arial,Italic",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9049999713897705,
+                  "descender": -0.20800000429153442,
+                  "text": "By Ralph Nix and Vern Wing, NHRC ",
+                  "origin": [
+                    38.880001068115234,
+                    96.739990234375
+                  ],
+                  "bbox": [
+                    38.880001068115234,
+                    87.72618865966797,
+                    202.85887145996094,
+                    98.8116683959961
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                38.880001068115234,
+                87.72618865966797,
+                202.85887145996094,
+                98.8116683959961
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 9.960000038146973,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "Arial",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9049999713897705,
+                  "descender": -0.20999999344348907,
+                  "text": " ",
+                  "origin": [
+                    38.880001068115234,
+                    108.260009765625
+                  ],
+                  "bbox": [
+                    38.880001068115234,
+                    99.24620819091797,
+                    41.64888000488281,
+                    110.35160827636719
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                38.880001068115234,
+                99.24620819091797,
+                41.64888000488281,
+                110.35160827636719
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 9.960000038146973,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "Arial",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9049999713897705,
+                  "descender": -0.20999999344348907,
+                  "text": "SAN DIEGO - The Expeditionary Medicine Modeling, ",
+                  "origin": [
+                    38.880001068115234,
+                    119.780029296875
+                  ],
+                  "bbox": [
+                    38.880001068115234,
+                    110.76622772216797,
+                    275.4781799316406,
+                    121.87162780761719
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                38.880001068115234,
+                110.76622772216797,
+                275.4781799316406,
+                121.87162780761719
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 9.960000038146973,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "Arial",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9049999713897705,
+                  "descender": -0.20999999344348907,
+                  "text": "Simulation, and Analysis group at the Naval Health Re-",
+                  "origin": [
+                    38.880001068115234,
+                    131.17999267578125
+                  ],
+                  "bbox": [
+                    38.880001068115234,
+                    122.16619110107422,
+                    282.7306823730469,
+                    133.27159118652344
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                38.880001068115234,
+                122.16619110107422,
+                282.7306823730469,
+                133.27159118652344
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 9.960000038146973,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "Arial",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9049999713897705,
+                  "descender": -0.20999999344348907,
+                  "text": "search Center (",
+                  "origin": [
+                    38.880001068115234,
+                    142.70001220703125
+                  ],
+                  "bbox": [
+                    38.880001068115234,
+                    133.68621826171875,
+                    107.64385223388672,
+                    144.79161071777344
+                  ]
+                },
+                {
+                  "size": 9.960000038146973,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "Arial",
+                  "color": 26367,
+                  "alpha": 255,
+                  "ascender": 0.9049999713897705,
+                  "descender": -0.20999999344348907,
+                  "text": "NHRC",
+                  "origin": [
+                    107.77999877929688,
+                    142.70001220703125
+                  ],
+                  "bbox": [
+                    107.77999877929688,
+                    133.68621826171875,
+                    136.57110595703125,
+                    144.79161071777344
+                  ]
+                },
+                {
+                  "size": 9.960000038146973,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "Arial",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9049999713897705,
+                  "descender": -0.20999999344348907,
+                  "text": ") completed development of the Pa-",
+                  "origin": [
+                    136.5800018310547,
+                    142.70001220703125
+                  ],
+                  "bbox": [
+                    136.5800018310547,
+                    133.68621826171875,
+                    294.8644104003906,
+                    144.79161071777344
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                38.880001068115234,
+                133.68621826171875,
+                294.8644104003906,
+                144.79161071777344
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 9.960000038146973,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "Arial",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9049999713897705,
+                  "descender": -0.20999999344348907,
+                  "text": "tient Condition Occurrence Frequency (PCOF) tool. In Oc-",
+                  "origin": [
+                    38.880001068115234,
+                    154.219970703125
+                  ],
+                  "bbox": [
+                    38.880001068115234,
+                    145.2061767578125,
+                    295.96759033203125,
+                    156.3115692138672
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                38.880001068115234,
+                145.2061767578125,
+                295.96759033203125,
+                156.3115692138672
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 9.960000038146973,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "Arial",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9049999713897705,
+                  "descender": -0.20999999344348907,
+                  "text": "tober, the tool was presented to the Force Health Protec-",
+                  "origin": [
+                    38.880001068115234,
+                    165.739990234375
+                  ],
+                  "bbox": [
+                    38.880001068115234,
+                    156.7261962890625,
+                    290.4895324707031,
+                    167.8315887451172
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                38.880001068115234,
+                156.7261962890625,
+                290.4895324707031,
+                167.8315887451172
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 9.960000038146973,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "Arial",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9049999713897705,
+                  "descender": -0.20999999344348907,
+                  "text": "tion and Readiness, Strategic Analysis Working Group Of-",
+                  "origin": [
+                    38.880001068115234,
+                    177.260009765625
+                  ],
+                  "bbox": [
+                    38.880001068115234,
+                    168.2462158203125,
+                    296.04718017578125,
+                    179.3516082763672
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                38.880001068115234,
+                168.2462158203125,
+                296.04718017578125,
+                179.3516082763672
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 9.960000038146973,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "Arial",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9049999713897705,
+                  "descender": -0.20999999344348907,
+                  "text": "fice of the Assistant Secretary of Defense, Health Affairs as ",
+                  "origin": [
+                    38.880001068115234,
+                    188.780029296875
+                  ],
+                  "bbox": [
+                    38.880001068115234,
+                    179.7662353515625,
+                    303.8260498046875,
+                    190.8716278076172
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                38.880001068115234,
+                179.7662353515625,
+                303.8260498046875,
+                190.8716278076172
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 9.960000038146973,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "Arial",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9049999713897705,
+                  "descender": -0.20999999344348907,
+                  "text": "part of the verification, validation, and accreditation (VV&A) ",
+                  "origin": [
+                    38.880001068115234,
+                    200.17999267578125
+                  ],
+                  "bbox": [
+                    38.880001068115234,
+                    191.16619873046875,
+                    302.5013427734375,
+                    202.27159118652344
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                38.880001068115234,
+                191.16619873046875,
+                302.5013427734375,
+                202.27159118652344
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 9.960000038146973,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "Arial",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9049999713897705,
+                  "descender": -0.20999999344348907,
+                  "text": "plan for service acceptance. The working group forwarded ",
+                  "origin": [
+                    38.880001068115234,
+                    211.70001220703125
+                  ],
+                  "bbox": [
+                    38.880001068115234,
+                    202.68621826171875,
+                    298.7663269042969,
+                    213.79161071777344
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                38.880001068115234,
+                202.68621826171875,
+                298.7663269042969,
+                213.79161071777344
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 9.960000038146973,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "Arial",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9049999713897705,
+                  "descender": -0.20999999344348907,
+                  "text": "their recommendation for accreditation to the Force Health ",
+                  "origin": [
+                    38.880001068115234,
+                    223.219970703125
+                  ],
+                  "bbox": [
+                    38.880001068115234,
+                    214.2061767578125,
+                    299.84197998046875,
+                    225.3115692138672
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                38.880001068115234,
+                214.2061767578125,
+                299.84197998046875,
+                225.3115692138672
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 9.960000038146973,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "Arial",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9049999713897705,
+                  "descender": -0.20999999344348907,
+                  "text": "Protection Integration Council. Once accredited, NHRC‟s ",
+                  "origin": [
+                    38.880001068115234,
+                    234.739990234375
+                  ],
+                  "bbox": [
+                    38.880001068115234,
+                    225.7261962890625,
+                    292.69073486328125,
+                    236.8315887451172
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                38.880001068115234,
+                225.7261962890625,
+                292.69073486328125,
+                236.8315887451172
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 9.960000038146973,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "Arial",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9049999713897705,
+                  "descender": -0.20999999344348907,
+                  "text": "PCOF tool will be approved as the Joint patient occurrence ",
+                  "origin": [
+                    38.880001068115234,
+                    246.260009765625
+                  ],
+                  "bbox": [
+                    38.880001068115234,
+                    237.2462158203125,
+                    301.9435729980469,
+                    248.3516082763672
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                38.880001068115234,
+                237.2462158203125,
+                301.9435729980469,
+                248.3516082763672
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 9.960000038146973,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "Arial",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9049999713897705,
+                  "descender": -0.20999999344348907,
+                  "text": "generating application. ",
+                  "origin": [
+                    38.880001068115234,
+                    257.80999755859375
+                  ],
+                  "bbox": [
+                    38.880001068115234,
+                    248.79620361328125,
+                    142.2288818359375,
+                    259.901611328125
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                38.880001068115234,
+                248.79620361328125,
+                142.2288818359375,
+                259.901611328125
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 4,
+          "flags": 0,
+          "bbox": [
+            38.880001068115234,
+            260.19622802734375,
+            303.8858337402344,
+            409.3016052246094
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 9.960000038146973,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "Arial",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9049999713897705,
+                  "descender": -0.20999999344348907,
+                  "text": "The PCOF tool generates tables that show the occur-",
+                  "origin": [
+                    52.439998626708984,
+                    269.21002197265625
+                  ],
+                  "bbox": [
+                    52.439998626708984,
+                    260.19622802734375,
+                    288.4322814941406,
+                    271.3016357421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                52.439998626708984,
+                260.19622802734375,
+                288.4322814941406,
+                271.3016357421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 9.960000038146973,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "Arial",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9049999713897705,
+                  "descender": -0.20999999344348907,
+                  "text": "rence probabilities of disease and injury types typically sus-",
+                  "origin": [
+                    38.880001068115234,
+                    280.7300109863281
+                  ],
+                  "bbox": [
+                    38.880001068115234,
+                    271.7162170410156,
+                    300.8778076171875,
+                    282.8216247558594
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                38.880001068115234,
+                271.7162170410156,
+                300.8778076171875,
+                282.8216247558594
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 9.960000038146973,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "Arial",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9049999713897705,
+                  "descender": -0.20999999344348907,
+                  "text": "tained in a contingency by a population at risk. PCOF ta-",
+                  "origin": [
+                    38.880001068115234,
+                    292.25
+                  ],
+                  "bbox": [
+                    38.880001068115234,
+                    283.2362060546875,
+                    288.8162841796875,
+                    294.34161376953125
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                38.880001068115234,
+                283.2362060546875,
+                288.8162841796875,
+                294.34161376953125
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 9.960000038146973,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "Arial",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9049999713897705,
+                  "descender": -0.20999999344348907,
+                  "text": "bles exist within casualty categories of wounded in action, ",
+                  "origin": [
+                    38.880001068115234,
+                    303.7699890136719
+                  ],
+                  "bbox": [
+                    38.880001068115234,
+                    294.7561950683594,
+                    297.00347900390625,
+                    305.8616027832031
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                38.880001068115234,
+                294.7561950683594,
+                297.00347900390625,
+                305.8616027832031
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 9.960000038146973,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "Arial",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9049999713897705,
+                  "descender": -0.20999999344348907,
+                  "text": "nonbattle injuries, disease and outpatient visits for a given ",
+                  "origin": [
+                    38.880001068115234,
+                    315.2900085449219
+                  ],
+                  "bbox": [
+                    38.880001068115234,
+                    306.2762145996094,
+                    297.70062255859375,
+                    317.3816223144531
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                38.880001068115234,
+                306.2762145996094,
+                297.70062255859375,
+                317.3816223144531
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 9.960000038146973,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "Arial",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9049999713897705,
+                  "descender": -0.20999999344348907,
+                  "text": "combat or noncombat scenario throughout the range of ",
+                  "origin": [
+                    38.880001068115234,
+                    326.80999755859375
+                  ],
+                  "bbox": [
+                    38.880001068115234,
+                    317.79620361328125,
+                    285.5892333984375,
+                    328.901611328125
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                38.880001068115234,
+                317.79620361328125,
+                285.5892333984375,
+                328.901611328125
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 9.960000038146973,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "Arial",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9049999713897705,
+                  "descender": -0.20999999344348907,
+                  "text": "military operations (ROMO). ROMO is defined for this effort ",
+                  "origin": [
+                    38.880001068115234,
+                    338.2099914550781
+                  ],
+                  "bbox": [
+                    38.880001068115234,
+                    329.1961975097656,
+                    303.8858337402344,
+                    340.3016052246094
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                38.880001068115234,
+                329.1961975097656,
+                303.8858337402344,
+                340.3016052246094
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 9.960000038146973,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "Arial",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9049999713897705,
+                  "descender": -0.20999999344348907,
+                  "text": "to include humanitarian assistance, disaster relief, defense ",
+                  "origin": [
+                    38.880001068115234,
+                    349.7300109863281
+                  ],
+                  "bbox": [
+                    38.880001068115234,
+                    340.7162170410156,
+                    301.0372009277344,
+                    351.8216247558594
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                38.880001068115234,
+                340.7162170410156,
+                301.0372009277344,
+                351.8216247558594
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 9.960000038146973,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "Arial",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9049999713897705,
+                  "descender": -0.20999999344348907,
+                  "text": "support of civil authorities and various combat operations. ",
+                  "origin": [
+                    38.880001068115234,
+                    361.25
+                  ],
+                  "bbox": [
+                    38.880001068115234,
+                    352.2362060546875,
+                    296.5552062988281,
+                    363.34161376953125
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                38.880001068115234,
+                352.2362060546875,
+                296.5552062988281,
+                363.34161376953125
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 9.960000038146973,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "Arial",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9049999713897705,
+                  "descender": -0.20999999344348907,
+                  "text": "The military medical planning community, until now, lacked ",
+                  "origin": [
+                    38.880001068115234,
+                    372.7699890136719
+                  ],
+                  "bbox": [
+                    38.880001068115234,
+                    363.7561950683594,
+                    301.67462158203125,
+                    374.8616027832031
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                38.880001068115234,
+                363.7561950683594,
+                301.67462158203125,
+                374.8616027832031
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 9.960000038146973,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "Arial",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9049999713897705,
+                  "descender": -0.20999999344348907,
+                  "text": "a functional and accurate means of estimating PCOFs, ",
+                  "origin": [
+                    38.880001068115234,
+                    384.2900085449219
+                  ],
+                  "bbox": [
+                    38.880001068115234,
+                    375.2762145996094,
+                    283.7665710449219,
+                    386.3816223144531
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                38.880001068115234,
+                375.2762145996094,
+                283.7665710449219,
+                386.3816223144531
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 9.960000038146973,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "Arial",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9049999713897705,
+                  "descender": -0.20999999344348907,
+                  "text": "which are necessary to develop the patient streams used ",
+                  "origin": [
+                    38.880001068115234,
+                    395.69000244140625
+                  ],
+                  "bbox": [
+                    38.880001068115234,
+                    386.67620849609375,
+                    293.79632568359375,
+                    397.7816162109375
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                38.880001068115234,
+                386.67620849609375,
+                293.79632568359375,
+                397.7816162109375
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 9.960000038146973,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "Arial",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9049999713897705,
+                  "descender": -0.20999999344348907,
+                  "text": "in health care simulations. ",
+                  "origin": [
+                    38.880001068115234,
+                    407.2099914550781
+                  ],
+                  "bbox": [
+                    38.880001068115234,
+                    398.1961975097656,
+                    157.2288818359375,
+                    409.3016052246094
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                38.880001068115234,
+                398.1961975097656,
+                157.2288818359375,
+                409.3016052246094
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 5,
+          "flags": 0,
+          "bbox": [
+            38.880001068115234,
+            409.7162170410156,
+            297.8636779785156,
+            455.401611328125
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 9.960000038146973,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "Arial",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9049999713897705,
+                  "descender": -0.20999999344348907,
+                  "text": "Using an accredited PCOF tool, planners can employ ",
+                  "origin": [
+                    52.439998626708984,
+                    418.7300109863281
+                  ],
+                  "bbox": [
+                    52.439998626708984,
+                    409.7162170410156,
+                    290.5537414550781,
+                    420.8216247558594
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                52.439998626708984,
+                409.7162170410156,
+                290.5537414550781,
+                420.8216247558594
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 9.960000038146973,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "Arial",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9049999713897705,
+                  "descender": -0.20999999344348907,
+                  "text": "baselined, mission-centric PCOF data and tailor it to more ",
+                  "origin": [
+                    38.880001068115234,
+                    430.2699890136719
+                  ],
+                  "bbox": [
+                    38.880001068115234,
+                    421.2561950683594,
+                    297.8636779785156,
+                    432.3616027832031
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                38.880001068115234,
+                421.2561950683594,
+                297.8636779785156,
+                432.3616027832031
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 9.960000038146973,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "Arial",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9049999713897705,
+                  "descender": -0.20999999344348907,
+                  "text": "precisely fit the anticipated mission. This will help inform ",
+                  "origin": [
+                    38.880001068115234,
+                    441.7900085449219
+                  ],
+                  "bbox": [
+                    38.880001068115234,
+                    432.7762145996094,
+                    289.5234069824219,
+                    443.8816223144531
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                38.880001068115234,
+                432.7762145996094,
+                289.5234069824219,
+                443.8816223144531
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 9.960000038146973,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "Arial",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9049999713897705,
+                  "descender": -0.20999999344348907,
+                  "text": "decision makers on the types of patient conditions to ex-",
+                  "origin": [
+                    38.880001068115234,
+                    453.30999755859375
+                  ],
+                  "bbox": [
+                    38.880001068115234,
+                    444.29620361328125,
+                    287.76055908203125,
+                    455.401611328125
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                38.880001068115234,
+                444.29620361328125,
+                287.76055908203125,
+                455.401611328125
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 6,
+          "flags": 0,
+          "bbox": [
+            310.7300109863281,
+            513.2962036132812,
+            571.114501953125,
+            570.3616333007812
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 9.960000038146973,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "Arial",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9049999713897705,
+                  "descender": -0.20999999344348907,
+                  "text": "pect during a contingency. The PCOF tool will enable plan-",
+                  "origin": [
+                    310.7300109863281,
+                    522.3099975585938
+                  ],
+                  "bbox": [
+                    310.7300109863281,
+                    513.2962036132812,
+                    571.114501953125,
+                    524.401611328125
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                310.7300109863281,
+                513.2962036132812,
+                571.114501953125,
+                524.401611328125
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 9.960000038146973,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "Arial",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9049999713897705,
+                  "descender": -0.20999999344348907,
+                  "text": "ners to move beyond anecdotal, rule-of-thumb planning ",
+                  "origin": [
+                    310.7300109863281,
+                    533.7099609375
+                  ],
+                  "bbox": [
+                    310.7300109863281,
+                    524.6961669921875,
+                    558.7142944335938,
+                    535.8015747070312
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                310.7300109863281,
+                524.6961669921875,
+                558.7142944335938,
+                535.8015747070312
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 9.960000038146973,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "Arial",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9049999713897705,
+                  "descender": -0.20999999344348907,
+                  "text": "estimates into a repeatable, organized and robust estimat-",
+                  "origin": [
+                    310.7300109863281,
+                    545.22998046875
+                  ],
+                  "bbox": [
+                    310.7300109863281,
+                    536.2161865234375,
+                    568.6641235351562,
+                    547.3215942382812
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                310.7300109863281,
+                536.2161865234375,
+                568.6641235351562,
+                547.3215942382812
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 9.960000038146973,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "Arial",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9049999713897705,
+                  "descender": -0.20999999344348907,
+                  "text": "ing method with the potential to dramatically enhance ",
+                  "origin": [
+                    310.7300109863281,
+                    556.75
+                  ],
+                  "bbox": [
+                    310.7300109863281,
+                    547.7362060546875,
+                    548.9434814453125,
+                    558.8416137695312
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                310.7300109863281,
+                547.7362060546875,
+                548.9434814453125,
+                558.8416137695312
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 9.960000038146973,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "Arial",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9049999713897705,
+                  "descender": -0.20999999344348907,
+                  "text": "medical mission planning. ",
+                  "origin": [
+                    310.7300109863281,
+                    568.27001953125
+                  ],
+                  "bbox": [
+                    310.7300109863281,
+                    559.2562255859375,
+                    427.8788757324219,
+                    570.3616333007812
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                310.7300109863281,
+                559.2562255859375,
+                427.8788757324219,
+                570.3616333007812
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 7,
+          "flags": 0,
+          "bbox": [
+            310.7300109863281,
+            570.7761840820312,
+            575.0486450195312,
+            685.3516235351562
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 9.960000038146973,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "Arial",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9049999713897705,
+                  "descender": -0.20999999344348907,
+                  "text": "Combat data sets from Operation Enduring Freedom ",
+                  "origin": [
+                    324.30999755859375,
+                    579.7899780273438
+                  ],
+                  "bbox": [
+                    324.30999755859375,
+                    570.7761840820312,
+                    560.5015258789062,
+                    581.881591796875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                324.30999755859375,
+                570.7761840820312,
+                560.5015258789062,
+                581.881591796875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 9.960000038146973,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "Arial",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9049999713897705,
+                  "descender": -0.20999999344348907,
+                  "text": "and Operation Iraqi Freedom were derived with data from ",
+                  "origin": [
+                    310.7300109863281,
+                    591.219970703125
+                  ],
+                  "bbox": [
+                    310.7300109863281,
+                    582.2061767578125,
+                    567.4888305664062,
+                    593.3115844726562
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                310.7300109863281,
+                582.2061767578125,
+                567.4888305664062,
+                593.3115844726562
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 9.960000038146973,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "Arial",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9049999713897705,
+                  "descender": -0.20999999344348907,
+                  "text": "the Theater Medical Data Store and the Patient Administra-",
+                  "origin": [
+                    310.7300109863281,
+                    602.739990234375
+                  ],
+                  "bbox": [
+                    310.7300109863281,
+                    593.7261962890625,
+                    572.8771362304688,
+                    604.8316040039062
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                310.7300109863281,
+                593.7261962890625,
+                572.8771362304688,
+                604.8316040039062
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 9.960000038146973,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "Arial",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9049999713897705,
+                  "descender": -0.20999999344348907,
+                  "text": "tion Systems and Biostatistical Activity. To populate hu-",
+                  "origin": [
+                    310.7300109863281,
+                    614.260009765625
+                  ],
+                  "bbox": [
+                    310.7300109863281,
+                    605.2462158203125,
+                    555.66650390625,
+                    616.3516235351562
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                310.7300109863281,
+                605.2462158203125,
+                555.66650390625,
+                616.3516235351562
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 9.960000038146973,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "Arial",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9049999713897705,
+                  "descender": -0.20999999344348907,
+                  "text": "manitarian assistance PCOF tables, patient encounter data ",
+                  "origin": [
+                    310.7300109863281,
+                    625.780029296875
+                  ],
+                  "bbox": [
+                    310.7300109863281,
+                    616.7662353515625,
+                    575.0486450195312,
+                    627.8716430664062
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                310.7300109863281,
+                616.7662353515625,
+                575.0486450195312,
+                627.8716430664062
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 9.960000038146973,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "Arial",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9049999713897705,
+                  "descender": -0.20999999344348907,
+                  "text": "from Operations Continuing Promise and Pacific Partner-",
+                  "origin": [
+                    310.7300109863281,
+                    637.2999877929688
+                  ],
+                  "bbox": [
+                    310.7300109863281,
+                    628.2861938476562,
+                    562.847412109375,
+                    639.3916015625
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                310.7300109863281,
+                628.2861938476562,
+                562.847412109375,
+                639.3916015625
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 9.960000038146973,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "Arial",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9049999713897705,
+                  "descender": -0.20999999344348907,
+                  "text": "ship, spanning the years 2008–2011, were used. Disaster ",
+                  "origin": [
+                    310.7300109863281,
+                    648.8200073242188
+                  ],
+                  "bbox": [
+                    310.7300109863281,
+                    639.8062133789062,
+                    568.522216796875,
+                    650.91162109375
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                310.7300109863281,
+                639.8062133789062,
+                568.522216796875,
+                650.91162109375
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 9.960000038146973,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "Arial",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9049999713897705,
+                  "descender": -0.20999999344348907,
+                  "text": "relief PCOFs for earthquakes, tsunamis, hurricanes and ",
+                  "origin": [
+                    310.7300109863281,
+                    660.219970703125
+                  ],
+                  "bbox": [
+                    310.7300109863281,
+                    651.2061767578125,
+                    560.048828125,
+                    662.3115844726562
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                310.7300109863281,
+                651.2061767578125,
+                560.048828125,
+                662.3115844726562
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 9.960000038146973,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "Arial",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9049999713897705,
+                  "descender": -0.20999999344348907,
+                  "text": "floods were developed from literature reviews and subject ",
+                  "origin": [
+                    310.7300109863281,
+                    671.739990234375
+                  ],
+                  "bbox": [
+                    310.7300109863281,
+                    662.7261962890625,
+                    568.4152221679688,
+                    673.8316040039062
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                310.7300109863281,
+                662.7261962890625,
+                568.4152221679688,
+                673.8316040039062
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 9.960000038146973,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "Arial",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9049999713897705,
+                  "descender": -0.20999999344348907,
+                  "text": "matter expert input. ",
+                  "origin": [
+                    310.7300109863281,
+                    683.260009765625
+                  ],
+                  "bbox": [
+                    310.7300109863281,
+                    674.2462158203125,
+                    399.55889892578125,
+                    685.3516235351562
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                310.7300109863281,
+                674.2462158203125,
+                399.55889892578125,
+                685.3516235351562
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 8,
+          "flags": 0,
+          "bbox": [
+            310.7300109863281,
+            685.76220703125,
+            571.7817993164062,
+            731.3076171875
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 9.960000038146973,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "Arial",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9049999713897705,
+                  "descender": -0.20999999344348907,
+                  "text": "The PCOF tool examined through this formal VV&A ef-",
+                  "origin": [
+                    324.30999755859375,
+                    694.7760009765625
+                  ],
+                  "bbox": [
+                    324.30999755859375,
+                    685.76220703125,
+                    566.537109375,
+                    696.8676147460938
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                324.30999755859375,
+                685.76220703125,
+                566.537109375,
+                696.8676147460938
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 9.960000038146973,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "Arial",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9049999713897705,
+                  "descender": -0.20999999344348907,
+                  "text": "fort provides an effective, accurate and repeatable method ",
+                  "origin": [
+                    310.7300109863281,
+                    706.2960205078125
+                  ],
+                  "bbox": [
+                    310.7300109863281,
+                    697.2822265625,
+                    571.7817993164062,
+                    708.3876342773438
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                310.7300109863281,
+                697.2822265625,
+                571.7817993164062,
+                708.3876342773438
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 9.960000038146973,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "Arial",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9049999713897705,
+                  "descender": -0.20999999344348907,
+                  "text": "of generating PCOF estimates using standardized and ",
+                  "origin": [
+                    310.7300109863281,
+                    717.8159790039062
+                  ],
+                  "bbox": [
+                    310.7300109863281,
+                    708.8021850585938,
+                    553.9035034179688,
+                    719.9075927734375
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                310.7300109863281,
+                708.8021850585938,
+                553.9035034179688,
+                719.9075927734375
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 9.960000038146973,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "Arial",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9049999713897705,
+                  "descender": -0.20999999344348907,
+                  "text": "documented means of adjusting baseline distributions. ",
+                  "origin": [
+                    310.7300109863281,
+                    729.2160034179688
+                  ],
+                  "bbox": [
+                    310.7300109863281,
+                    720.2022094726562,
+                    554.2688598632812,
+                    731.3076171875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                310.7300109863281,
+                720.2022094726562,
+                554.2688598632812,
+                731.3076171875
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 9,
+          "flags": 0,
+          "bbox": [
+            43.08000183105469,
+            691.9110107421875,
+            291.2720031738281,
+            724.72802734375
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 9.0,
+                  "flags": 2,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "Arial,Italic",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9049999713897705,
+                  "descender": -0.20800000429153442,
+                  "text": "Lt. j.g. Michael Rucker treats the infected feet of a 7-year old ",
+                  "origin": [
+                    43.08000183105469,
+                    700.0560302734375
+                  ],
+                  "bbox": [
+                    43.08000183105469,
+                    691.9110107421875,
+                    286.2080383300781,
+                    701.9280395507812
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                43.08000183105469,
+                691.9110107421875,
+                286.2080383300781,
+                701.9280395507812
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 9.0,
+                  "flags": 2,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "Arial,Italic",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9049999713897705,
+                  "descender": -0.20800000429153442,
+                  "text": "Djibouti girl at  the Caritas Djibouti complex in Djibouti.  Photo ",
+                  "origin": [
+                    43.08000183105469,
+                    711.4559936523438
+                  ],
+                  "bbox": [
+                    43.08000183105469,
+                    703.3109741210938,
+                    290.0309753417969,
+                    713.3280029296875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                43.08000183105469,
+                703.3109741210938,
+                290.0309753417969,
+                713.3280029296875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 9.0,
+                  "flags": 2,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "Arial,Italic",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9049999713897705,
+                  "descender": -0.20800000429153442,
+                  "text": "by Chief Mass communication Specialist Robert P. Gallagher. ",
+                  "origin": [
+                    43.08000183105469,
+                    722.8560180664062
+                  ],
+                  "bbox": [
+                    43.08000183105469,
+                    714.7109985351562,
+                    291.2720031738281,
+                    724.72802734375
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                43.08000183105469,
+                714.7109985351562,
+                291.2720031738281,
+                724.72802734375
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 10,
+          "flags": 0,
+          "bbox": [
+            315.7699890136719,
+            464.125,
+            568.2474365234375,
+            496.9420166015625
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 9.0,
+                  "flags": 2,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "Arial,Italic",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9049999713897705,
+                  "descender": -0.20800000429153442,
+                  "text": "U.S. Marines and Sailors in transition to Afghanistan to begin a ",
+                  "origin": [
+                    315.7699890136719,
+                    472.2699890136719
+                  ],
+                  "bbox": [
+                    315.7699890136719,
+                    464.125,
+                    568.2474365234375,
+                    474.1419982910156
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                315.7699890136719,
+                464.125,
+                568.2474365234375,
+                474.1419982910156
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 9.0,
+                  "flags": 2,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "Arial,Italic",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9049999713897705,
+                  "descender": -0.20800000429153442,
+                  "text": "7-month deployment in support of Operational Enduring ",
+                  "origin": [
+                    315.7699890136719,
+                    483.6700134277344
+                  ],
+                  "bbox": [
+                    315.7699890136719,
+                    475.5250244140625,
+                    539.8212890625,
+                    485.5420227050781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                315.7699890136719,
+                475.5250244140625,
+                539.8212890625,
+                485.5420227050781
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 9.0,
+                  "flags": 2,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "Arial,Italic",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9049999713897705,
+                  "descender": -0.20800000429153442,
+                  "text": "Freedom. Photo by LanceCpl. Sean M. Searfus. ",
+                  "origin": [
+                    315.7699890136719,
+                    495.07000732421875
+                  ],
+                  "bbox": [
+                    315.7699890136719,
+                    486.9250183105469,
+                    509.9620056152344,
+                    496.9420166015625
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                315.7699890136719,
+                486.9250183105469,
+                509.9620056152344,
+                496.9420166015625
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "extraction_flags": 195,
+    "sort": false
+  },
+  "images": {
+    "status": "ok",
+    "options": {
+      "hashes": true,
+      "xrefs": true
+    },
+    "digest_algorithm": "md5",
+    "digest_encoding": "hex",
+    "items": [
+      {
+        "number": 9,
+        "bbox": [
+          35.99800109863281,
+          459.6100158691406,
+          302.39801025390625,
+          685.4500122070312
+        ],
+        "transform": [
+          266.3999938964844,
+          0.0,
+          -0.0,
+          225.83999633789062,
+          35.99800109863281,
+          459.6100158691406
+        ],
+        "width": 1110,
+        "height": 941,
+        "colorspace": 3,
+        "cs-name": "DeviceRGB",
+        "xres": 96,
+        "yres": 96,
+        "bpc": 8,
+        "size": 187261,
+        "digest": "c69c2c0b2c42d7ff7fd5376a7da7b0bd",
+        "has-mask": false,
+        "xref": 100
+      },
+      {
+        "number": 12,
+        "bbox": [
+          309.6000061035156,
+          84.60000610351562,
+          576.0,
+          459.0
+        ],
+        "transform": [
+          266.3999938964844,
+          0.0,
+          -0.0,
+          374.3999938964844,
+          309.6000061035156,
+          84.60000610351562
+        ],
+        "width": 1110,
+        "height": 1560,
+        "colorspace": 3,
+        "cs-name": "DeviceRGB",
+        "xres": 96,
+        "yres": 96,
+        "bpc": 8,
+        "size": 662468,
+        "digest": "0cfa9a82e1c0018b928bd4ca7720740e",
+        "has-mask": false,
+        "xref": 101
+      }
+    ]
+  },
+  "render": {
+    "status": "ok",
+    "dpi": 144,
+    "dpi_rule": null,
+    "width": 1224,
+    "height": 1584,
+    "coordinate_system": "rendered_page_image_pixels",
+    "origin": "top_left",
+    "unit": "pixel",
+    "render_color_order": "RGB",
+    "input_color_order": "BGR",
+    "annotation_included": true,
+    "pixmap_origin_pixels": [
+      0,
+      0
+    ],
+    "pixel_to_pdf_matrix": [
+      0.5,
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      0.0
+    ]
+  },
+  "page_image": {
+    "path": "documents/3afd24a8ec589157f414f587ae100795b54063144a228a08c69a792cb5dae943/page_00009.png",
+    "sha256": "82bcfb831e547196661651bd0b035f3d860758ae94184befdb28bdb78c23a5e4"
+  },
+  "parsing": {
+    "page_id": "3afd24a8ec589157f414f587ae100795b54063144a228a08c69a792cb5dae943:p9",
+    "source": "pp_structure_v3",
+    "status": "ok",
+    "raw": {
+      "res": {
+        "input_path": null,
+        "page_index": null,
+        "page_count": null,
+        "width": 1224,
+        "height": 1584,
+        "model_settings": {
+          "use_doc_preprocessor": true,
+          "use_seal_recognition": false,
+          "use_table_recognition": true,
+          "use_formula_recognition": true,
+          "use_chart_recognition": true,
+          "use_region_detection": true,
+          "format_block_content": false,
+          "markdown_ignore_labels": []
+        },
+        "parsing_res_list": [
+          {
+            "block_label": "header",
+            "block_content": "NMR&D News ",
+            "block_bbox": [
+              75,
+              72,
+              234,
+              91
+            ],
+            "block_id": 0,
+            "block_order": 1
+          },
+          {
+            "block_label": "header",
+            "block_content": "Volume IV, Issue 12",
+            "block_bbox": [
+              918,
+              72,
+              1145,
+              93
+            ],
+            "block_id": 1,
+            "block_order": 2
+          },
+          {
+            "block_label": "doc_title",
+            "block_content": "Accreditation of Patient Condition Occurrence Verification Tool ",
+            "block_bbox": [
+              73,
+              116,
+              1136,
+              149
+            ],
+            "block_id": 2,
+            "block_order": 3
+          },
+          {
+            "block_label": "text",
+            "block_content": "By Ralph Nix and Vern Wing, NHRC ",
+            "block_bbox": [
+              73,
+              174,
+              400,
+              194
+            ],
+            "block_id": 3,
+            "block_order": 4
+          },
+          {
+            "block_label": "text",
+            "block_content": "SAN DIEGO - The Expeditionary Medicine Modeling,Simulation, and Analysis group at the Naval Health Research Center (NHRC) completed development of the Patient Condition Occurrence Frequency (PCOF) tool. In October, the tool was presented to the Force Health Protection and Readiness, Strategic Analysis Working Group Office of the Assistant Secretary of Defense, Health Affairs as part of the verification, validation, and accreditation (VV&A)plan for service acceptance. The working group forwarded their recommendation for accreditation to the Force Health Protection Integration Council. Once accredited, NHRC's PCOF tool will be approved as the Joint patient occurrence generating application.\n",
+            "block_bbox": [
+              71,
+              221,
+              600,
+              517
+            ],
+            "block_id": 4,
+            "block_order": 5
+          },
+          {
+            "block_label": "text",
+            "block_content": "The PCOF tool generates tables that show the occurrence probabilities of disease and injury types typically sustained in a contingency by a population at risk. PCOF tables exist within casualty categories of wounded in action,nonbattle injuries, disease and outpatient visits for a given combat or noncombat scenario throughout the range of military operations (ROMO). ROMO is defined for this effort to include humanitarian assistance, disaster relief, defense support of civil authorities and various combat operations.The military medical planning community, until now, lacked a functional and accurate means of estimating PCOFs,which are necessary to develop the patient streams used in health care simulations.\n",
+            "block_bbox": [
+              72,
+              521,
+              602,
+              814
+            ],
+            "block_id": 5,
+            "block_order": 6
+          },
+          {
+            "block_label": "text",
+            "block_content": "Using an accredited PCOF tool, planners can employ baselined, mission-centric PCOF data and tailor it to more precisely fit the anticipated mission. This will help inform decision makers on the types of patient conditions to ex",
+            "block_bbox": [
+              72,
+              819,
+              590,
+              908
+            ],
+            "block_id": 6,
+            "block_order": 7
+          },
+          {
+            "block_label": "image",
+            "block_content": "asgie ",
+            "block_bbox": [
+              70,
+              919,
+              601,
+              1369
+            ],
+            "block_id": 7,
+            "block_order": null
+          },
+          {
+            "block_label": "figure_title",
+            "block_content": "Lt. j.g. Michael Rucker treats the infected feet of a 7-year old Djibouti girl at the Caritas Djibouti complex in Djibouti. Photo by Chief Mass communication Specialist Robert P. Gallagher.",
+            "block_bbox": [
+              80,
+              1383,
+              576,
+              1448
+            ],
+            "block_id": 8,
+            "block_order": null
+          },
+          {
+            "block_label": "image",
+            "block_content": "",
+            "block_bbox": [
+              618,
+              168,
+              1150,
+              918
+            ],
+            "block_id": 9,
+            "block_order": null
+          },
+          {
+            "block_label": "figure_title",
+            "block_content": "U.S. Marines and Sailors in transition to Afghanistan to begin a 7-month deployment in support of Operational Enduring Freedom. Photo by LanceCpl. Sean M. Searfus.",
+            "block_bbox": [
+              625,
+              928,
+              1132,
+              991
+            ],
+            "block_id": 10,
+            "block_order": null
+          },
+          {
+            "block_label": "text",
+            "block_content": "pect during a contingency. The PCOF tool will enable planners to move beyond anecdotal, rule-of-thumb planning estimates into a repeatable, organized and robust estimating method with the potential to dramatically enhance medical mission planning.\n",
+            "block_bbox": [
+              615,
+              1027,
+              1140,
+              1138
+            ],
+            "block_id": 11,
+            "block_order": 8
+          },
+          {
+            "block_label": "text",
+            "block_content": "Combat data sets from Operation Enduring Freedom and Operation Iraqi Freedom were derived with data from the Theater Medical Data Store and the Patient Administration Systems and Biostatistical Activity. To populate humanitarian assistance PCOF tables, patient encounter data from Operations Continuing Promise and Pacific Partnership, spanning the years 2008-2011, were used. Disaster relief PCOFs for earthquakes, tsunamis, hurricanes and floods were developed from literature reviews and subject matter expert input.\n",
+            "block_bbox": [
+              614,
+              1143,
+              1143,
+              1368
+            ],
+            "block_id": 12,
+            "block_order": 9
+          },
+          {
+            "block_label": "text",
+            "block_content": "The PCOF tool examined through this formal VV&A effort provides an effective, accurate and repeatable method of generating PCOF estimates using standardized and documented means of adjusting baseline distributions.",
+            "block_bbox": [
+              614,
+              1372,
+              1137,
+              1459
+            ],
+            "block_id": 13,
+            "block_order": 10
+          },
+          {
+            "block_label": "number",
+            "block_content": "9",
+            "block_bbox": [
+              603,
+              1495,
+              616,
+              1512
+            ],
+            "block_id": 14,
+            "block_order": 11
+          }
+        ],
+        "doc_preprocessor_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_orientation_classify": false,
+            "use_doc_unwarping": false
+          },
+          "angle": -1
+        },
+        "layout_det_res": {
+          "input_path": null,
+          "page_index": null,
+          "boxes": [
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9873114824295044,
+              "coordinate": [
+                72.01638793945312,
+                521.1983642578125,
+                602.061767578125,
+                814.7025146484375
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.986944854259491,
+              "coordinate": [
+                71.96878051757812,
+                221.37216186523438,
+                600.209228515625,
+                517.8485107421875
+              ]
+            },
+            {
+              "cls_id": 1,
+              "label": "image",
+              "score": 0.9863166213035583,
+              "coordinate": [
+                70.92041015625,
+                919.9244384765625,
+                601.8599243164062,
+                1369.3575439453125
+              ]
+            },
+            {
+              "cls_id": 1,
+              "label": "image",
+              "score": 0.9853940010070801,
+              "coordinate": [
+                618.2965087890625,
+                168.7913818359375,
+                1150.0904541015625,
+                918.0416259765625
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9847652912139893,
+              "coordinate": [
+                614.7420654296875,
+                1143.316650390625,
+                1143.9656982421875,
+                1368.037841796875
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9778695702552795,
+              "coordinate": [
+                615.351806640625,
+                1027.0994873046875,
+                1140.093017578125,
+                1138.2427978515625
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9724819660186768,
+              "coordinate": [
+                72.26412963867188,
+                819.936767578125,
+                590.3629150390625,
+                908.419921875
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9705758094787598,
+              "coordinate": [
+                614.6240234375,
+                1372.2867431640625,
+                1137.723388671875,
+                1459.4605712890625
+              ]
+            },
+            {
+              "cls_id": 12,
+              "label": "header",
+              "score": 0.9137685298919678,
+              "coordinate": [
+                918.8553466796875,
+                72.14614868164062,
+                1145.2523193359375,
+                93.26158142089844
+              ]
+            },
+            {
+              "cls_id": 12,
+              "label": "header",
+              "score": 0.8963402509689331,
+              "coordinate": [
+                75.28053283691406,
+                72.507568359375,
+                234.6379852294922,
+                91.91986083984375
+              ]
+            },
+            {
+              "cls_id": 10,
+              "label": "doc_title",
+              "score": 0.8355050086975098,
+              "coordinate": [
+                73.752685546875,
+                116.22734069824219,
+                1136.9302978515625,
+                149.7722930908203
+              ]
+            },
+            {
+              "cls_id": 3,
+              "label": "number",
+              "score": 0.8333206176757812,
+              "coordinate": [
+                603.9744873046875,
+                1495.299560546875,
+                616.9097900390625,
+                1512.675537109375
+              ]
+            },
+            {
+              "cls_id": 6,
+              "label": "figure_title",
+              "score": 0.7958129048347473,
+              "coordinate": [
+                80.89888000488281,
+                1383.21484375,
+                576.1539916992188,
+                1448.43212890625
+              ]
+            },
+            {
+              "cls_id": 6,
+              "label": "figure_title",
+              "score": 0.7805903553962708,
+              "coordinate": [
+                625.8883056640625,
+                928.407958984375,
+                1132.09814453125,
+                991.6143798828125
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.7779319882392883,
+              "coordinate": [
+                73.87919616699219,
+                174.6147003173828,
+                400.4697265625,
+                194.90464782714844
+              ]
+            }
+          ]
+        },
+        "overall_ocr_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_preprocessor": false,
+            "use_textline_orientation": true
+          },
+          "dt_polys": [
+            [
+              [
+                76,
+                72
+              ],
+              [
+                239,
+                72
+              ],
+              [
+                239,
+                96
+              ],
+              [
+                76,
+                96
+              ]
+            ],
+            [
+              [
+                921,
+                72
+              ],
+              [
+                1148,
+                72
+              ],
+              [
+                1148,
+                96
+              ],
+              [
+                921,
+                96
+              ]
+            ],
+            [
+              [
+                76,
+                117
+              ],
+              [
+                1139,
+                117
+              ],
+              [
+                1139,
+                150
+              ],
+              [
+                76,
+                150
+              ]
+            ],
+            [
+              [
+                75,
+                175
+              ],
+              [
+                401,
+                174
+              ],
+              [
+                401,
+                195
+              ],
+              [
+                76,
+                196
+              ]
+            ],
+            [
+              [
+                75,
+                220
+              ],
+              [
+                546,
+                222
+              ],
+              [
+                545,
+                245
+              ],
+              [
+                74,
+                243
+              ]
+            ],
+            [
+              [
+                75,
+                244
+              ],
+              [
+                566,
+                245
+              ],
+              [
+                566,
+                265
+              ],
+              [
+                74,
+                264
+              ]
+            ],
+            [
+              [
+                74,
+                268
+              ],
+              [
+                590,
+                268
+              ],
+              [
+                590,
+                288
+              ],
+              [
+                74,
+                288
+              ]
+            ],
+            [
+              [
+                75,
+                290
+              ],
+              [
+                592,
+                290
+              ],
+              [
+                592,
+                310
+              ],
+              [
+                75,
+                310
+              ]
+            ],
+            [
+              [
+                75,
+                313
+              ],
+              [
+                582,
+                313
+              ],
+              [
+                582,
+                333
+              ],
+              [
+                75,
+                333
+              ]
+            ],
+            [
+              [
+                74,
+                337
+              ],
+              [
+                594,
+                337
+              ],
+              [
+                594,
+                359
+              ],
+              [
+                74,
+                359
+              ]
+            ],
+            [
+              [
+                75,
+                359
+              ],
+              [
+                602,
+                360
+              ],
+              [
+                602,
+                381
+              ],
+              [
+                74,
+                380
+              ]
+            ],
+            [
+              [
+                75,
+                383
+              ],
+              [
+                600,
+                383
+              ],
+              [
+                600,
+                403
+              ],
+              [
+                75,
+                403
+              ]
+            ],
+            [
+              [
+                74,
+                405
+              ],
+              [
+                595,
+                405
+              ],
+              [
+                595,
+                428
+              ],
+              [
+                74,
+                428
+              ]
+            ],
+            [
+              [
+                75,
+                429
+              ],
+              [
+                595,
+                429
+              ],
+              [
+                595,
+                448
+              ],
+              [
+                75,
+                448
+              ]
+            ],
+            [
+              [
+                75,
+                451
+              ],
+              [
+                582,
+                451
+              ],
+              [
+                582,
+                471
+              ],
+              [
+                75,
+                471
+              ]
+            ],
+            [
+              [
+                74,
+                474
+              ],
+              [
+                600,
+                474
+              ],
+              [
+                600,
+                497
+              ],
+              [
+                74,
+                497
+              ]
+            ],
+            [
+              [
+                75,
+                499
+              ],
+              [
+                279,
+                499
+              ],
+              [
+                279,
+                520
+              ],
+              [
+                75,
+                520
+              ]
+            ],
+            [
+              [
+                102,
+                520
+              ],
+              [
+                579,
+                520
+              ],
+              [
+                579,
+                543
+              ],
+              [
+                102,
+                543
+              ]
+            ],
+            [
+              [
+                74,
+                543
+              ],
+              [
+                602,
+                543
+              ],
+              [
+                602,
+                565
+              ],
+              [
+                74,
+                565
+              ]
+            ],
+            [
+              [
+                73,
+                566
+              ],
+              [
+                580,
+                565
+              ],
+              [
+                580,
+                588
+              ],
+              [
+                74,
+                589
+              ]
+            ],
+            [
+              [
+                75,
+                591
+              ],
+              [
+                588,
+                591
+              ],
+              [
+                588,
+                611
+              ],
+              [
+                75,
+                611
+              ]
+            ],
+            [
+              [
+                75,
+                613
+              ],
+              [
+                590,
+                614
+              ],
+              [
+                590,
+                635
+              ],
+              [
+                74,
+                634
+              ]
+            ],
+            [
+              [
+                75,
+                638
+              ],
+              [
+                568,
+                638
+              ],
+              [
+                568,
+                657
+              ],
+              [
+                75,
+                657
+              ]
+            ],
+            [
+              [
+                74,
+                658
+              ],
+              [
+                603,
+                657
+              ],
+              [
+                603,
+                678
+              ],
+              [
+                75,
+                679
+              ]
+            ],
+            [
+              [
+                75,
+                681
+              ],
+              [
+                597,
+                681
+              ],
+              [
+                597,
+                701
+              ],
+              [
+                75,
+                701
+              ]
+            ],
+            [
+              [
+                74,
+                704
+              ],
+              [
+                589,
+                704
+              ],
+              [
+                589,
+                727
+              ],
+              [
+                74,
+                727
+              ]
+            ],
+            [
+              [
+                75,
+                729
+              ],
+              [
+                597,
+                729
+              ],
+              [
+                597,
+                748
+              ],
+              [
+                75,
+                748
+              ]
+            ],
+            [
+              [
+                75,
+                752
+              ],
+              [
+                563,
+                752
+              ],
+              [
+                563,
+                772
+              ],
+              [
+                75,
+                772
+              ]
+            ],
+            [
+              [
+                75,
+                774
+              ],
+              [
+                582,
+                774
+              ],
+              [
+                582,
+                794
+              ],
+              [
+                75,
+                794
+              ]
+            ],
+            [
+              [
+                74,
+                797
+              ],
+              [
+                309,
+                797
+              ],
+              [
+                309,
+                817
+              ],
+              [
+                74,
+                817
+              ]
+            ],
+            [
+              [
+                102,
+                819
+              ],
+              [
+                578,
+                819
+              ],
+              [
+                578,
+                842
+              ],
+              [
+                102,
+                842
+              ]
+            ],
+            [
+              [
+                76,
+                843
+              ],
+              [
+                590,
+                843
+              ],
+              [
+                590,
+                863
+              ],
+              [
+                76,
+                863
+              ]
+            ],
+            [
+              [
+                75,
+                867
+              ],
+              [
+                574,
+                867
+              ],
+              [
+                574,
+                887
+              ],
+              [
+                75,
+                887
+              ]
+            ],
+            [
+              [
+                75,
+                890
+              ],
+              [
+                577,
+                890
+              ],
+              [
+                577,
+                910
+              ],
+              [
+                75,
+                910
+              ]
+            ],
+            [
+              [
+                629,
+                929
+              ],
+              [
+                1132,
+                929
+              ],
+              [
+                1132,
+                948
+              ],
+              [
+                629,
+                948
+              ]
+            ],
+            [
+              [
+                630,
+                951
+              ],
+              [
+                1075,
+                951
+              ],
+              [
+                1075,
+                971
+              ],
+              [
+                630,
+                971
+              ]
+            ],
+            [
+              [
+                630,
+                975
+              ],
+              [
+                1014,
+                975
+              ],
+              [
+                1014,
+                992
+              ],
+              [
+                630,
+                992
+              ]
+            ],
+            [
+              [
+                619,
+                1027
+              ],
+              [
+                1143,
+                1027
+              ],
+              [
+                1143,
+                1049
+              ],
+              [
+                619,
+                1049
+              ]
+            ],
+            [
+              [
+                617,
+                1048
+              ],
+              [
+                1113,
+                1049
+              ],
+              [
+                1113,
+                1072
+              ],
+              [
+                617,
+                1071
+              ]
+            ],
+            [
+              [
+                618,
+                1072
+              ],
+              [
+                1137,
+                1072
+              ],
+              [
+                1137,
+                1092
+              ],
+              [
+                618,
+                1092
+              ]
+            ],
+            [
+              [
+                619,
+                1096
+              ],
+              [
+                1094,
+                1096
+              ],
+              [
+                1094,
+                1119
+              ],
+              [
+                619,
+                1119
+              ]
+            ],
+            [
+              [
+                497,
+                1126
+              ],
+              [
+                549,
+                1122
+              ],
+              [
+                551,
+                1153
+              ],
+              [
+                499,
+                1157
+              ]
+            ],
+            [
+              [
+                619,
+                1121
+              ],
+              [
+                850,
+                1121
+              ],
+              [
+                850,
+                1141
+              ],
+              [
+                619,
+                1141
+              ]
+            ],
+            [
+              [
+                645,
+                1141
+              ],
+              [
+                1115,
+                1142
+              ],
+              [
+                1115,
+                1163
+              ],
+              [
+                645,
+                1162
+              ]
+            ],
+            [
+              [
+                619,
+                1164
+              ],
+              [
+                1129,
+                1164
+              ],
+              [
+                1129,
+                1184
+              ],
+              [
+                619,
+                1184
+              ]
+            ],
+            [
+              [
+                619,
+                1188
+              ],
+              [
+                1145,
+                1188
+              ],
+              [
+                1145,
+                1208
+              ],
+              [
+                619,
+                1208
+              ]
+            ],
+            [
+              [
+                619,
+                1210
+              ],
+              [
+                1112,
+                1211
+              ],
+              [
+                1112,
+                1234
+              ],
+              [
+                619,
+                1233
+              ]
+            ],
+            [
+              [
+                619,
+                1236
+              ],
+              [
+                1144,
+                1236
+              ],
+              [
+                1144,
+                1255
+              ],
+              [
+                619,
+                1255
+              ]
+            ],
+            [
+              [
+                619,
+                1258
+              ],
+              [
+                1127,
+                1258
+              ],
+              [
+                1127,
+                1278
+              ],
+              [
+                619,
+                1278
+              ]
+            ],
+            [
+              [
+                618,
+                1279
+              ],
+              [
+                1132,
+                1279
+              ],
+              [
+                1132,
+                1302
+              ],
+              [
+                618,
+                1302
+              ]
+            ],
+            [
+              [
+                619,
+                1303
+              ],
+              [
+                1115,
+                1303
+              ],
+              [
+                1115,
+                1323
+              ],
+              [
+                619,
+                1323
+              ]
+            ],
+            [
+              [
+                617,
+                1324
+              ],
+              [
+                1132,
+                1324
+              ],
+              [
+                1132,
+                1346
+              ],
+              [
+                617,
+                1346
+              ]
+            ],
+            [
+              [
+                618,
+                1349
+              ],
+              [
+                792,
+                1349
+              ],
+              [
+                792,
+                1369
+              ],
+              [
+                618,
+                1369
+              ]
+            ],
+            [
+              [
+                646,
+                1371
+              ],
+              [
+                1133,
+                1371
+              ],
+              [
+                1133,
+                1391
+              ],
+              [
+                646,
+                1391
+              ]
+            ],
+            [
+              [
+                85,
+                1384
+              ],
+              [
+                570,
+                1384
+              ],
+              [
+                570,
+                1404
+              ],
+              [
+                85,
+                1404
+              ]
+            ],
+            [
+              [
+                619,
+                1396
+              ],
+              [
+                1138,
+                1396
+              ],
+              [
+                1138,
+                1416
+              ],
+              [
+                619,
+                1416
+              ]
+            ],
+            [
+              [
+                86,
+                1408
+              ],
+              [
+                575,
+                1408
+              ],
+              [
+                575,
+                1425
+              ],
+              [
+                86,
+                1425
+              ]
+            ],
+            [
+              [
+                619,
+                1419
+              ],
+              [
+                1102,
+                1419
+              ],
+              [
+                1102,
+                1438
+              ],
+              [
+                619,
+                1438
+              ]
+            ],
+            [
+              [
+                86,
+                1432
+              ],
+              [
+                576,
+                1432
+              ],
+              [
+                576,
+                1448
+              ],
+              [
+                86,
+                1448
+              ]
+            ],
+            [
+              [
+                620,
+                1441
+              ],
+              [
+                1102,
+                1441
+              ],
+              [
+                1102,
+                1461
+              ],
+              [
+                620,
+                1461
+              ]
+            ],
+            [
+              [
+                603,
+                1493
+              ],
+              [
+                620,
+                1493
+              ],
+              [
+                620,
+                1517
+              ],
+              [
+                603,
+                1517
+              ]
+            ]
+          ],
+          "text_det_params": {
+            "limit_side_len": 736,
+            "limit_type": "min",
+            "thresh": 0.3,
+            "max_side_limit": 4000,
+            "box_thresh": 0.6,
+            "unclip_ratio": 1.5
+          },
+          "text_type": "general",
+          "textline_orientation_angles": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "text_rec_score_thresh": 0.0,
+          "return_word_box": false,
+          "rec_texts": [
+            "NMR&D News",
+            "Volume IV, Issue 12",
+            "Accreditation of Patient Condition Occurrence Verification Tool",
+            "By Ralph Nix and Vern Wing, NHRC",
+            "SAN DIEGO - The Expeditionary Medicine Modeling,",
+            "Simulation, and Analysis group at the Naval Health Re-",
+            "search Center (NHRC) completed development of the Pa-",
+            "tient Condition Occurrence Frequency (PCOF) tool. In Oc-",
+            "tober, the tool was presented to the Force Health Protec-",
+            "tion and Readiness, Strategic Analysis Working Group Of-",
+            "fice of the Assistant Secretary of Defense, Health Affairs as",
+            "part of the verification, validation, and accreditation (VV&A)",
+            "plan for service acceptance. The working group forwarded",
+            "their recommendation for accreditation to the Force Health",
+            "Protection Integration Council. Once accredited, NHRC's",
+            "PCOF tool will be approved as the Joint patient occurrence",
+            "generating application.",
+            "The PCOF tool generates tables that show the occur-",
+            "rence probabilities of disease and injury types typically sus-",
+            "tained in a contingency by a population at risk. PCOF ta-",
+            "bles exist within casualty categories of wounded in action,",
+            "nonbattle injuries, disease and outpatient visits for a given",
+            "combat or noncombat scenario throughout the range of",
+            "military operations (ROMO). ROMO is defined for this effort",
+            "to include humanitarian assistance, disaster relief, defense",
+            "support of civil authorities and various combat operations.",
+            "The military medical planning community, until now, lacked",
+            "a functional and accurate means of estimating PCOFs,",
+            "which are necessary to develop the patient streams used",
+            "in health care simulations.",
+            "Using an accredited PCOF tool, planners can employ",
+            "baselined, mission-centric PCOF data and tailor it to more",
+            "precisely fit the anticipated mission. This will help inform",
+            "decision makers on the types of patient conditions to ex-",
+            "U.S. Marines and Sailors in transition to Afghanistan to begin a",
+            "7-month deployment in support of Operational Enduring",
+            "Freedom. Photo by LanceCpl. Sean M. Searfus.",
+            "pect during a contingency. The PCOF tool will enable plan-",
+            "ners to move beyond anecdotal, rule-of-thumb planning",
+            "estimates into a repeatable, organized and robust estimat-",
+            "ing method with the potential to dramatically enhance",
+            "asgie",
+            "medical mission planning.",
+            "Combat data sets from Operation Enduring Freedom",
+            "and Operation Iraqi Freedom were derived with data from",
+            "the Theater Medical Data Store and the Patient Administra-",
+            "tion Systems and Biostatistical Activity. To populate hu-",
+            "manitarian assistance PCOF tables, patient encounter data",
+            "from Operations Continuing Promise and Pacific Partner-",
+            "ship, spanning the years 2008-2011, were used. Disaster",
+            "relief PCOFs for earthquakes, tsunamis, hurricanes and",
+            "floods were developed from literature reviews and subject",
+            "matter expert input.",
+            "The PCOF tool examined through this formal VV&A ef-",
+            "Lt. j.g. Michael Rucker treats the infected feet of a 7-year old",
+            "fort provides an effective, accurate and repeatable method",
+            "Djibouti girl at the Caritas Djibouti complex in Djibouti. Photo",
+            "of generating PCOF estimates using standardized and",
+            "by Chief Mass communication Specialist Robert P. Gallagher.",
+            "documented means of adjusting baseline distributions.",
+            "9"
+          ],
+          "rec_scores": [
+            0.9547950029373169,
+            0.9697402119636536,
+            0.9956223368644714,
+            0.9991171360015869,
+            0.99979567527771,
+            0.9996961951255798,
+            0.9991605281829834,
+            0.9934365153312683,
+            0.9971770644187927,
+            0.9952837228775024,
+            0.9927867650985718,
+            0.9988853335380554,
+            0.999275267124176,
+            0.9975062608718872,
+            0.9998732209205627,
+            0.9985762238502502,
+            0.9999541640281677,
+            0.9995343089103699,
+            0.999976396560669,
+            0.9997757077217102,
+            0.999973714351654,
+            0.9949108958244324,
+            0.9991209506988525,
+            0.9998343586921692,
+            0.9999587535858154,
+            0.9950379729270935,
+            0.9981381893157959,
+            0.9934298396110535,
+            0.9999761581420898,
+            0.9999909400939941,
+            0.9961485862731934,
+            0.9996445775032043,
+            0.9998902082443237,
+            0.9915347695350647,
+            0.9961646795272827,
+            0.9996181726455688,
+            0.9884000420570374,
+            0.9992496371269226,
+            0.9998782873153687,
+            0.9998822212219238,
+            0.9865316152572632,
+            0.8997899889945984,
+            0.9999809265136719,
+            0.9990035891532898,
+            0.9929612874984741,
+            0.9914970397949219,
+            0.9969456195831299,
+            0.9996666312217712,
+            0.9999563097953796,
+            0.9916319251060486,
+            0.9927962422370911,
+            0.9999794363975525,
+            0.9999661445617676,
+            0.994519829750061,
+            0.9961882829666138,
+            0.9876277446746826,
+            0.9983330368995667,
+            0.9997517466545105,
+            0.9943704009056091,
+            0.9999904036521912,
+            0.9999920129776001
+          ],
+          "rec_polys": [
+            [
+              [
+                76,
+                72
+              ],
+              [
+                239,
+                72
+              ],
+              [
+                239,
+                96
+              ],
+              [
+                76,
+                96
+              ]
+            ],
+            [
+              [
+                921,
+                72
+              ],
+              [
+                1148,
+                72
+              ],
+              [
+                1148,
+                96
+              ],
+              [
+                921,
+                96
+              ]
+            ],
+            [
+              [
+                76,
+                117
+              ],
+              [
+                1139,
+                117
+              ],
+              [
+                1139,
+                150
+              ],
+              [
+                76,
+                150
+              ]
+            ],
+            [
+              [
+                75,
+                175
+              ],
+              [
+                401,
+                174
+              ],
+              [
+                401,
+                195
+              ],
+              [
+                76,
+                196
+              ]
+            ],
+            [
+              [
+                75,
+                220
+              ],
+              [
+                546,
+                222
+              ],
+              [
+                545,
+                245
+              ],
+              [
+                74,
+                243
+              ]
+            ],
+            [
+              [
+                75,
+                244
+              ],
+              [
+                566,
+                245
+              ],
+              [
+                566,
+                265
+              ],
+              [
+                74,
+                264
+              ]
+            ],
+            [
+              [
+                74,
+                268
+              ],
+              [
+                590,
+                268
+              ],
+              [
+                590,
+                288
+              ],
+              [
+                74,
+                288
+              ]
+            ],
+            [
+              [
+                75,
+                290
+              ],
+              [
+                592,
+                290
+              ],
+              [
+                592,
+                310
+              ],
+              [
+                75,
+                310
+              ]
+            ],
+            [
+              [
+                75,
+                313
+              ],
+              [
+                582,
+                313
+              ],
+              [
+                582,
+                333
+              ],
+              [
+                75,
+                333
+              ]
+            ],
+            [
+              [
+                74,
+                337
+              ],
+              [
+                594,
+                337
+              ],
+              [
+                594,
+                359
+              ],
+              [
+                74,
+                359
+              ]
+            ],
+            [
+              [
+                75,
+                359
+              ],
+              [
+                602,
+                360
+              ],
+              [
+                602,
+                381
+              ],
+              [
+                74,
+                380
+              ]
+            ],
+            [
+              [
+                75,
+                383
+              ],
+              [
+                600,
+                383
+              ],
+              [
+                600,
+                403
+              ],
+              [
+                75,
+                403
+              ]
+            ],
+            [
+              [
+                74,
+                405
+              ],
+              [
+                595,
+                405
+              ],
+              [
+                595,
+                428
+              ],
+              [
+                74,
+                428
+              ]
+            ],
+            [
+              [
+                75,
+                429
+              ],
+              [
+                595,
+                429
+              ],
+              [
+                595,
+                448
+              ],
+              [
+                75,
+                448
+              ]
+            ],
+            [
+              [
+                75,
+                451
+              ],
+              [
+                582,
+                451
+              ],
+              [
+                582,
+                471
+              ],
+              [
+                75,
+                471
+              ]
+            ],
+            [
+              [
+                74,
+                474
+              ],
+              [
+                600,
+                474
+              ],
+              [
+                600,
+                497
+              ],
+              [
+                74,
+                497
+              ]
+            ],
+            [
+              [
+                75,
+                499
+              ],
+              [
+                279,
+                499
+              ],
+              [
+                279,
+                520
+              ],
+              [
+                75,
+                520
+              ]
+            ],
+            [
+              [
+                102,
+                520
+              ],
+              [
+                579,
+                520
+              ],
+              [
+                579,
+                543
+              ],
+              [
+                102,
+                543
+              ]
+            ],
+            [
+              [
+                74,
+                543
+              ],
+              [
+                602,
+                543
+              ],
+              [
+                602,
+                565
+              ],
+              [
+                74,
+                565
+              ]
+            ],
+            [
+              [
+                73,
+                566
+              ],
+              [
+                580,
+                565
+              ],
+              [
+                580,
+                588
+              ],
+              [
+                74,
+                589
+              ]
+            ],
+            [
+              [
+                75,
+                591
+              ],
+              [
+                588,
+                591
+              ],
+              [
+                588,
+                611
+              ],
+              [
+                75,
+                611
+              ]
+            ],
+            [
+              [
+                75,
+                613
+              ],
+              [
+                590,
+                614
+              ],
+              [
+                590,
+                635
+              ],
+              [
+                74,
+                634
+              ]
+            ],
+            [
+              [
+                75,
+                638
+              ],
+              [
+                568,
+                638
+              ],
+              [
+                568,
+                657
+              ],
+              [
+                75,
+                657
+              ]
+            ],
+            [
+              [
+                74,
+                658
+              ],
+              [
+                603,
+                657
+              ],
+              [
+                603,
+                678
+              ],
+              [
+                75,
+                679
+              ]
+            ],
+            [
+              [
+                75,
+                681
+              ],
+              [
+                597,
+                681
+              ],
+              [
+                597,
+                701
+              ],
+              [
+                75,
+                701
+              ]
+            ],
+            [
+              [
+                74,
+                704
+              ],
+              [
+                589,
+                704
+              ],
+              [
+                589,
+                727
+              ],
+              [
+                74,
+                727
+              ]
+            ],
+            [
+              [
+                75,
+                729
+              ],
+              [
+                597,
+                729
+              ],
+              [
+                597,
+                748
+              ],
+              [
+                75,
+                748
+              ]
+            ],
+            [
+              [
+                75,
+                752
+              ],
+              [
+                563,
+                752
+              ],
+              [
+                563,
+                772
+              ],
+              [
+                75,
+                772
+              ]
+            ],
+            [
+              [
+                75,
+                774
+              ],
+              [
+                582,
+                774
+              ],
+              [
+                582,
+                794
+              ],
+              [
+                75,
+                794
+              ]
+            ],
+            [
+              [
+                74,
+                797
+              ],
+              [
+                309,
+                797
+              ],
+              [
+                309,
+                817
+              ],
+              [
+                74,
+                817
+              ]
+            ],
+            [
+              [
+                102,
+                819
+              ],
+              [
+                578,
+                819
+              ],
+              [
+                578,
+                842
+              ],
+              [
+                102,
+                842
+              ]
+            ],
+            [
+              [
+                76,
+                843
+              ],
+              [
+                590,
+                843
+              ],
+              [
+                590,
+                863
+              ],
+              [
+                76,
+                863
+              ]
+            ],
+            [
+              [
+                75,
+                867
+              ],
+              [
+                574,
+                867
+              ],
+              [
+                574,
+                887
+              ],
+              [
+                75,
+                887
+              ]
+            ],
+            [
+              [
+                75,
+                890
+              ],
+              [
+                577,
+                890
+              ],
+              [
+                577,
+                910
+              ],
+              [
+                75,
+                910
+              ]
+            ],
+            [
+              [
+                629,
+                929
+              ],
+              [
+                1132,
+                929
+              ],
+              [
+                1132,
+                948
+              ],
+              [
+                629,
+                948
+              ]
+            ],
+            [
+              [
+                630,
+                951
+              ],
+              [
+                1075,
+                951
+              ],
+              [
+                1075,
+                971
+              ],
+              [
+                630,
+                971
+              ]
+            ],
+            [
+              [
+                630,
+                975
+              ],
+              [
+                1014,
+                975
+              ],
+              [
+                1014,
+                992
+              ],
+              [
+                630,
+                992
+              ]
+            ],
+            [
+              [
+                619,
+                1027
+              ],
+              [
+                1143,
+                1027
+              ],
+              [
+                1143,
+                1049
+              ],
+              [
+                619,
+                1049
+              ]
+            ],
+            [
+              [
+                617,
+                1048
+              ],
+              [
+                1113,
+                1049
+              ],
+              [
+                1113,
+                1072
+              ],
+              [
+                617,
+                1071
+              ]
+            ],
+            [
+              [
+                618,
+                1072
+              ],
+              [
+                1137,
+                1072
+              ],
+              [
+                1137,
+                1092
+              ],
+              [
+                618,
+                1092
+              ]
+            ],
+            [
+              [
+                619,
+                1096
+              ],
+              [
+                1094,
+                1096
+              ],
+              [
+                1094,
+                1119
+              ],
+              [
+                619,
+                1119
+              ]
+            ],
+            [
+              [
+                497,
+                1126
+              ],
+              [
+                549,
+                1122
+              ],
+              [
+                551,
+                1153
+              ],
+              [
+                499,
+                1157
+              ]
+            ],
+            [
+              [
+                619,
+                1121
+              ],
+              [
+                850,
+                1121
+              ],
+              [
+                850,
+                1141
+              ],
+              [
+                619,
+                1141
+              ]
+            ],
+            [
+              [
+                645,
+                1141
+              ],
+              [
+                1115,
+                1142
+              ],
+              [
+                1115,
+                1163
+              ],
+              [
+                645,
+                1162
+              ]
+            ],
+            [
+              [
+                619,
+                1164
+              ],
+              [
+                1129,
+                1164
+              ],
+              [
+                1129,
+                1184
+              ],
+              [
+                619,
+                1184
+              ]
+            ],
+            [
+              [
+                619,
+                1188
+              ],
+              [
+                1145,
+                1188
+              ],
+              [
+                1145,
+                1208
+              ],
+              [
+                619,
+                1208
+              ]
+            ],
+            [
+              [
+                619,
+                1210
+              ],
+              [
+                1112,
+                1211
+              ],
+              [
+                1112,
+                1234
+              ],
+              [
+                619,
+                1233
+              ]
+            ],
+            [
+              [
+                619,
+                1236
+              ],
+              [
+                1144,
+                1236
+              ],
+              [
+                1144,
+                1255
+              ],
+              [
+                619,
+                1255
+              ]
+            ],
+            [
+              [
+                619,
+                1258
+              ],
+              [
+                1127,
+                1258
+              ],
+              [
+                1127,
+                1278
+              ],
+              [
+                619,
+                1278
+              ]
+            ],
+            [
+              [
+                618,
+                1279
+              ],
+              [
+                1132,
+                1279
+              ],
+              [
+                1132,
+                1302
+              ],
+              [
+                618,
+                1302
+              ]
+            ],
+            [
+              [
+                619,
+                1303
+              ],
+              [
+                1115,
+                1303
+              ],
+              [
+                1115,
+                1323
+              ],
+              [
+                619,
+                1323
+              ]
+            ],
+            [
+              [
+                617,
+                1324
+              ],
+              [
+                1132,
+                1324
+              ],
+              [
+                1132,
+                1346
+              ],
+              [
+                617,
+                1346
+              ]
+            ],
+            [
+              [
+                618,
+                1349
+              ],
+              [
+                792,
+                1349
+              ],
+              [
+                792,
+                1369
+              ],
+              [
+                618,
+                1369
+              ]
+            ],
+            [
+              [
+                646,
+                1371
+              ],
+              [
+                1133,
+                1371
+              ],
+              [
+                1133,
+                1391
+              ],
+              [
+                646,
+                1391
+              ]
+            ],
+            [
+              [
+                85,
+                1384
+              ],
+              [
+                570,
+                1384
+              ],
+              [
+                570,
+                1404
+              ],
+              [
+                85,
+                1404
+              ]
+            ],
+            [
+              [
+                619,
+                1396
+              ],
+              [
+                1138,
+                1396
+              ],
+              [
+                1138,
+                1416
+              ],
+              [
+                619,
+                1416
+              ]
+            ],
+            [
+              [
+                86,
+                1408
+              ],
+              [
+                575,
+                1408
+              ],
+              [
+                575,
+                1425
+              ],
+              [
+                86,
+                1425
+              ]
+            ],
+            [
+              [
+                619,
+                1419
+              ],
+              [
+                1102,
+                1419
+              ],
+              [
+                1102,
+                1438
+              ],
+              [
+                619,
+                1438
+              ]
+            ],
+            [
+              [
+                86,
+                1432
+              ],
+              [
+                576,
+                1432
+              ],
+              [
+                576,
+                1448
+              ],
+              [
+                86,
+                1448
+              ]
+            ],
+            [
+              [
+                620,
+                1441
+              ],
+              [
+                1102,
+                1441
+              ],
+              [
+                1102,
+                1461
+              ],
+              [
+                620,
+                1461
+              ]
+            ],
+            [
+              [
+                603,
+                1493
+              ],
+              [
+                620,
+                1493
+              ],
+              [
+                620,
+                1517
+              ],
+              [
+                603,
+                1517
+              ]
+            ]
+          ],
+          "rec_boxes": [
+            [
+              76,
+              72,
+              239,
+              96
+            ],
+            [
+              921,
+              72,
+              1148,
+              96
+            ],
+            [
+              76,
+              117,
+              1139,
+              150
+            ],
+            [
+              75,
+              174,
+              401,
+              196
+            ],
+            [
+              74,
+              220,
+              546,
+              245
+            ],
+            [
+              74,
+              244,
+              566,
+              265
+            ],
+            [
+              74,
+              268,
+              590,
+              288
+            ],
+            [
+              75,
+              290,
+              592,
+              310
+            ],
+            [
+              75,
+              313,
+              582,
+              333
+            ],
+            [
+              74,
+              337,
+              594,
+              359
+            ],
+            [
+              74,
+              359,
+              602,
+              381
+            ],
+            [
+              75,
+              383,
+              600,
+              403
+            ],
+            [
+              74,
+              405,
+              595,
+              428
+            ],
+            [
+              75,
+              429,
+              595,
+              448
+            ],
+            [
+              75,
+              451,
+              582,
+              471
+            ],
+            [
+              74,
+              474,
+              600,
+              497
+            ],
+            [
+              75,
+              499,
+              279,
+              520
+            ],
+            [
+              102,
+              520,
+              579,
+              543
+            ],
+            [
+              74,
+              543,
+              602,
+              565
+            ],
+            [
+              73,
+              565,
+              580,
+              589
+            ],
+            [
+              75,
+              591,
+              588,
+              611
+            ],
+            [
+              74,
+              613,
+              590,
+              635
+            ],
+            [
+              75,
+              638,
+              568,
+              657
+            ],
+            [
+              74,
+              657,
+              603,
+              679
+            ],
+            [
+              75,
+              681,
+              597,
+              701
+            ],
+            [
+              74,
+              704,
+              589,
+              727
+            ],
+            [
+              75,
+              729,
+              597,
+              748
+            ],
+            [
+              75,
+              752,
+              563,
+              772
+            ],
+            [
+              75,
+              774,
+              582,
+              794
+            ],
+            [
+              74,
+              797,
+              309,
+              817
+            ],
+            [
+              102,
+              819,
+              578,
+              842
+            ],
+            [
+              76,
+              843,
+              590,
+              863
+            ],
+            [
+              75,
+              867,
+              574,
+              887
+            ],
+            [
+              75,
+              890,
+              577,
+              910
+            ],
+            [
+              629,
+              929,
+              1132,
+              948
+            ],
+            [
+              630,
+              951,
+              1075,
+              971
+            ],
+            [
+              630,
+              975,
+              1014,
+              992
+            ],
+            [
+              619,
+              1027,
+              1143,
+              1049
+            ],
+            [
+              617,
+              1048,
+              1113,
+              1072
+            ],
+            [
+              618,
+              1072,
+              1137,
+              1092
+            ],
+            [
+              619,
+              1096,
+              1094,
+              1119
+            ],
+            [
+              497,
+              1122,
+              551,
+              1157
+            ],
+            [
+              619,
+              1121,
+              850,
+              1141
+            ],
+            [
+              645,
+              1141,
+              1115,
+              1163
+            ],
+            [
+              619,
+              1164,
+              1129,
+              1184
+            ],
+            [
+              619,
+              1188,
+              1145,
+              1208
+            ],
+            [
+              619,
+              1210,
+              1112,
+              1234
+            ],
+            [
+              619,
+              1236,
+              1144,
+              1255
+            ],
+            [
+              619,
+              1258,
+              1127,
+              1278
+            ],
+            [
+              618,
+              1279,
+              1132,
+              1302
+            ],
+            [
+              619,
+              1303,
+              1115,
+              1323
+            ],
+            [
+              617,
+              1324,
+              1132,
+              1346
+            ],
+            [
+              618,
+              1349,
+              792,
+              1369
+            ],
+            [
+              646,
+              1371,
+              1133,
+              1391
+            ],
+            [
+              85,
+              1384,
+              570,
+              1404
+            ],
+            [
+              619,
+              1396,
+              1138,
+              1416
+            ],
+            [
+              86,
+              1408,
+              575,
+              1425
+            ],
+            [
+              619,
+              1419,
+              1102,
+              1438
+            ],
+            [
+              86,
+              1432,
+              576,
+              1448
+            ],
+            [
+              620,
+              1441,
+              1102,
+              1461
+            ],
+            [
+              603,
+              1493,
+              620,
+              1517
+            ]
+          ]
+        }
+      }
+    },
+    "blocks": [
+      {
+        "element_id": "3afd24a8ec589157f414f587ae100795b54063144a228a08c69a792cb5dae943:p9:structure:0",
+        "id_origin": "project_generated",
+        "page_id": "3afd24a8ec589157f414f587ae100795b54063144a228a08c69a792cb5dae943:p9",
+        "source": "pp_structure_v3",
+        "source_list_index": 0,
+        "model_block_id": 0,
+        "model_block_order": 1,
+        "model_group_id": null,
+        "label": "header",
+        "content": "NMR&D News ",
+        "bbox_image_pixels": [
+          75.0,
+          72.0,
+          234.0,
+          91.0
+        ],
+        "polygon_pdf_points": [
+          [
+            37.5,
+            36.0
+          ],
+          [
+            117.0,
+            36.0
+          ],
+          [
+            117.0,
+            45.5
+          ],
+          [
+            37.5,
+            45.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          37.5,
+          36.0,
+          117.0,
+          45.5
+        ]
+      },
+      {
+        "element_id": "3afd24a8ec589157f414f587ae100795b54063144a228a08c69a792cb5dae943:p9:structure:1",
+        "id_origin": "project_generated",
+        "page_id": "3afd24a8ec589157f414f587ae100795b54063144a228a08c69a792cb5dae943:p9",
+        "source": "pp_structure_v3",
+        "source_list_index": 1,
+        "model_block_id": 1,
+        "model_block_order": 2,
+        "model_group_id": null,
+        "label": "header",
+        "content": "Volume IV, Issue 12",
+        "bbox_image_pixels": [
+          918.0,
+          72.0,
+          1145.0,
+          93.0
+        ],
+        "polygon_pdf_points": [
+          [
+            459.0,
+            36.0
+          ],
+          [
+            572.5,
+            36.0
+          ],
+          [
+            572.5,
+            46.5
+          ],
+          [
+            459.0,
+            46.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          459.0,
+          36.0,
+          572.5,
+          46.5
+        ]
+      },
+      {
+        "element_id": "3afd24a8ec589157f414f587ae100795b54063144a228a08c69a792cb5dae943:p9:structure:2",
+        "id_origin": "project_generated",
+        "page_id": "3afd24a8ec589157f414f587ae100795b54063144a228a08c69a792cb5dae943:p9",
+        "source": "pp_structure_v3",
+        "source_list_index": 2,
+        "model_block_id": 2,
+        "model_block_order": 3,
+        "model_group_id": null,
+        "label": "doc_title",
+        "content": "Accreditation of Patient Condition Occurrence Verification Tool ",
+        "bbox_image_pixels": [
+          73.0,
+          116.0,
+          1136.0,
+          149.0
+        ],
+        "polygon_pdf_points": [
+          [
+            36.5,
+            58.0
+          ],
+          [
+            568.0,
+            58.0
+          ],
+          [
+            568.0,
+            74.5
+          ],
+          [
+            36.5,
+            74.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          36.5,
+          58.0,
+          568.0,
+          74.5
+        ]
+      },
+      {
+        "element_id": "3afd24a8ec589157f414f587ae100795b54063144a228a08c69a792cb5dae943:p9:structure:3",
+        "id_origin": "project_generated",
+        "page_id": "3afd24a8ec589157f414f587ae100795b54063144a228a08c69a792cb5dae943:p9",
+        "source": "pp_structure_v3",
+        "source_list_index": 3,
+        "model_block_id": 3,
+        "model_block_order": 4,
+        "model_group_id": null,
+        "label": "text",
+        "content": "By Ralph Nix and Vern Wing, NHRC ",
+        "bbox_image_pixels": [
+          73.0,
+          174.0,
+          400.0,
+          194.0
+        ],
+        "polygon_pdf_points": [
+          [
+            36.5,
+            87.0
+          ],
+          [
+            200.0,
+            87.0
+          ],
+          [
+            200.0,
+            97.0
+          ],
+          [
+            36.5,
+            97.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          36.5,
+          87.0,
+          200.0,
+          97.0
+        ]
+      },
+      {
+        "element_id": "3afd24a8ec589157f414f587ae100795b54063144a228a08c69a792cb5dae943:p9:structure:4",
+        "id_origin": "project_generated",
+        "page_id": "3afd24a8ec589157f414f587ae100795b54063144a228a08c69a792cb5dae943:p9",
+        "source": "pp_structure_v3",
+        "source_list_index": 4,
+        "model_block_id": 4,
+        "model_block_order": 5,
+        "model_group_id": null,
+        "label": "text",
+        "content": "SAN DIEGO - The Expeditionary Medicine Modeling,Simulation, and Analysis group at the Naval Health Research Center (NHRC) completed development of the Patient Condition Occurrence Frequency (PCOF) tool. In October, the tool was presented to the Force Health Protection and Readiness, Strategic Analysis Working Group Office of the Assistant Secretary of Defense, Health Affairs as part of the verification, validation, and accreditation (VV&A)plan for service acceptance. The working group forwarded their recommendation for accreditation to the Force Health Protection Integration Council. Once accredited, NHRC's PCOF tool will be approved as the Joint patient occurrence generating application.\n",
+        "bbox_image_pixels": [
+          71.0,
+          221.0,
+          600.0,
+          517.0
+        ],
+        "polygon_pdf_points": [
+          [
+            35.5,
+            110.5
+          ],
+          [
+            300.0,
+            110.5
+          ],
+          [
+            300.0,
+            258.5
+          ],
+          [
+            35.5,
+            258.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          35.5,
+          110.5,
+          300.0,
+          258.5
+        ]
+      },
+      {
+        "element_id": "3afd24a8ec589157f414f587ae100795b54063144a228a08c69a792cb5dae943:p9:structure:5",
+        "id_origin": "project_generated",
+        "page_id": "3afd24a8ec589157f414f587ae100795b54063144a228a08c69a792cb5dae943:p9",
+        "source": "pp_structure_v3",
+        "source_list_index": 5,
+        "model_block_id": 5,
+        "model_block_order": 6,
+        "model_group_id": null,
+        "label": "text",
+        "content": "The PCOF tool generates tables that show the occurrence probabilities of disease and injury types typically sustained in a contingency by a population at risk. PCOF tables exist within casualty categories of wounded in action,nonbattle injuries, disease and outpatient visits for a given combat or noncombat scenario throughout the range of military operations (ROMO). ROMO is defined for this effort to include humanitarian assistance, disaster relief, defense support of civil authorities and various combat operations.The military medical planning community, until now, lacked a functional and accurate means of estimating PCOFs,which are necessary to develop the patient streams used in health care simulations.\n",
+        "bbox_image_pixels": [
+          72.0,
+          521.0,
+          602.0,
+          814.0
+        ],
+        "polygon_pdf_points": [
+          [
+            36.0,
+            260.5
+          ],
+          [
+            301.0,
+            260.5
+          ],
+          [
+            301.0,
+            407.0
+          ],
+          [
+            36.0,
+            407.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          36.0,
+          260.5,
+          301.0,
+          407.0
+        ]
+      },
+      {
+        "element_id": "3afd24a8ec589157f414f587ae100795b54063144a228a08c69a792cb5dae943:p9:structure:6",
+        "id_origin": "project_generated",
+        "page_id": "3afd24a8ec589157f414f587ae100795b54063144a228a08c69a792cb5dae943:p9",
+        "source": "pp_structure_v3",
+        "source_list_index": 6,
+        "model_block_id": 6,
+        "model_block_order": 7,
+        "model_group_id": null,
+        "label": "text",
+        "content": "Using an accredited PCOF tool, planners can employ baselined, mission-centric PCOF data and tailor it to more precisely fit the anticipated mission. This will help inform decision makers on the types of patient conditions to ex",
+        "bbox_image_pixels": [
+          72.0,
+          819.0,
+          590.0,
+          908.0
+        ],
+        "polygon_pdf_points": [
+          [
+            36.0,
+            409.5
+          ],
+          [
+            295.0,
+            409.5
+          ],
+          [
+            295.0,
+            454.0
+          ],
+          [
+            36.0,
+            454.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          36.0,
+          409.5,
+          295.0,
+          454.0
+        ]
+      },
+      {
+        "element_id": "3afd24a8ec589157f414f587ae100795b54063144a228a08c69a792cb5dae943:p9:structure:7",
+        "id_origin": "project_generated",
+        "page_id": "3afd24a8ec589157f414f587ae100795b54063144a228a08c69a792cb5dae943:p9",
+        "source": "pp_structure_v3",
+        "source_list_index": 7,
+        "model_block_id": 7,
+        "model_block_order": null,
+        "model_group_id": null,
+        "label": "image",
+        "content": "asgie ",
+        "bbox_image_pixels": [
+          70.0,
+          919.0,
+          601.0,
+          1369.0
+        ],
+        "polygon_pdf_points": [
+          [
+            35.0,
+            459.5
+          ],
+          [
+            300.5,
+            459.5
+          ],
+          [
+            300.5,
+            684.5
+          ],
+          [
+            35.0,
+            684.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          35.0,
+          459.5,
+          300.5,
+          684.5
+        ]
+      },
+      {
+        "element_id": "3afd24a8ec589157f414f587ae100795b54063144a228a08c69a792cb5dae943:p9:structure:8",
+        "id_origin": "project_generated",
+        "page_id": "3afd24a8ec589157f414f587ae100795b54063144a228a08c69a792cb5dae943:p9",
+        "source": "pp_structure_v3",
+        "source_list_index": 8,
+        "model_block_id": 8,
+        "model_block_order": null,
+        "model_group_id": null,
+        "label": "figure_title",
+        "content": "Lt. j.g. Michael Rucker treats the infected feet of a 7-year old Djibouti girl at the Caritas Djibouti complex in Djibouti. Photo by Chief Mass communication Specialist Robert P. Gallagher.",
+        "bbox_image_pixels": [
+          80.0,
+          1383.0,
+          576.0,
+          1448.0
+        ],
+        "polygon_pdf_points": [
+          [
+            40.0,
+            691.5
+          ],
+          [
+            288.0,
+            691.5
+          ],
+          [
+            288.0,
+            724.0
+          ],
+          [
+            40.0,
+            724.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          40.0,
+          691.5,
+          288.0,
+          724.0
+        ]
+      },
+      {
+        "element_id": "3afd24a8ec589157f414f587ae100795b54063144a228a08c69a792cb5dae943:p9:structure:9",
+        "id_origin": "project_generated",
+        "page_id": "3afd24a8ec589157f414f587ae100795b54063144a228a08c69a792cb5dae943:p9",
+        "source": "pp_structure_v3",
+        "source_list_index": 9,
+        "model_block_id": 9,
+        "model_block_order": null,
+        "model_group_id": null,
+        "label": "image",
+        "content": "",
+        "bbox_image_pixels": [
+          618.0,
+          168.0,
+          1150.0,
+          918.0
+        ],
+        "polygon_pdf_points": [
+          [
+            309.0,
+            84.0
+          ],
+          [
+            575.0,
+            84.0
+          ],
+          [
+            575.0,
+            459.0
+          ],
+          [
+            309.0,
+            459.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          309.0,
+          84.0,
+          575.0,
+          459.0
+        ]
+      },
+      {
+        "element_id": "3afd24a8ec589157f414f587ae100795b54063144a228a08c69a792cb5dae943:p9:structure:10",
+        "id_origin": "project_generated",
+        "page_id": "3afd24a8ec589157f414f587ae100795b54063144a228a08c69a792cb5dae943:p9",
+        "source": "pp_structure_v3",
+        "source_list_index": 10,
+        "model_block_id": 10,
+        "model_block_order": null,
+        "model_group_id": null,
+        "label": "figure_title",
+        "content": "U.S. Marines and Sailors in transition to Afghanistan to begin a 7-month deployment in support of Operational Enduring Freedom. Photo by LanceCpl. Sean M. Searfus.",
+        "bbox_image_pixels": [
+          625.0,
+          928.0,
+          1132.0,
+          991.0
+        ],
+        "polygon_pdf_points": [
+          [
+            312.5,
+            464.0
+          ],
+          [
+            566.0,
+            464.0
+          ],
+          [
+            566.0,
+            495.5
+          ],
+          [
+            312.5,
+            495.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          312.5,
+          464.0,
+          566.0,
+          495.5
+        ]
+      },
+      {
+        "element_id": "3afd24a8ec589157f414f587ae100795b54063144a228a08c69a792cb5dae943:p9:structure:11",
+        "id_origin": "project_generated",
+        "page_id": "3afd24a8ec589157f414f587ae100795b54063144a228a08c69a792cb5dae943:p9",
+        "source": "pp_structure_v3",
+        "source_list_index": 11,
+        "model_block_id": 11,
+        "model_block_order": 8,
+        "model_group_id": null,
+        "label": "text",
+        "content": "pect during a contingency. The PCOF tool will enable planners to move beyond anecdotal, rule-of-thumb planning estimates into a repeatable, organized and robust estimating method with the potential to dramatically enhance medical mission planning.\n",
+        "bbox_image_pixels": [
+          615.0,
+          1027.0,
+          1140.0,
+          1138.0
+        ],
+        "polygon_pdf_points": [
+          [
+            307.5,
+            513.5
+          ],
+          [
+            570.0,
+            513.5
+          ],
+          [
+            570.0,
+            569.0
+          ],
+          [
+            307.5,
+            569.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          307.5,
+          513.5,
+          570.0,
+          569.0
+        ]
+      },
+      {
+        "element_id": "3afd24a8ec589157f414f587ae100795b54063144a228a08c69a792cb5dae943:p9:structure:12",
+        "id_origin": "project_generated",
+        "page_id": "3afd24a8ec589157f414f587ae100795b54063144a228a08c69a792cb5dae943:p9",
+        "source": "pp_structure_v3",
+        "source_list_index": 12,
+        "model_block_id": 12,
+        "model_block_order": 9,
+        "model_group_id": null,
+        "label": "text",
+        "content": "Combat data sets from Operation Enduring Freedom and Operation Iraqi Freedom were derived with data from the Theater Medical Data Store and the Patient Administration Systems and Biostatistical Activity. To populate humanitarian assistance PCOF tables, patient encounter data from Operations Continuing Promise and Pacific Partnership, spanning the years 2008-2011, were used. Disaster relief PCOFs for earthquakes, tsunamis, hurricanes and floods were developed from literature reviews and subject matter expert input.\n",
+        "bbox_image_pixels": [
+          614.0,
+          1143.0,
+          1143.0,
+          1368.0
+        ],
+        "polygon_pdf_points": [
+          [
+            307.0,
+            571.5
+          ],
+          [
+            571.5,
+            571.5
+          ],
+          [
+            571.5,
+            684.0
+          ],
+          [
+            307.0,
+            684.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          307.0,
+          571.5,
+          571.5,
+          684.0
+        ]
+      },
+      {
+        "element_id": "3afd24a8ec589157f414f587ae100795b54063144a228a08c69a792cb5dae943:p9:structure:13",
+        "id_origin": "project_generated",
+        "page_id": "3afd24a8ec589157f414f587ae100795b54063144a228a08c69a792cb5dae943:p9",
+        "source": "pp_structure_v3",
+        "source_list_index": 13,
+        "model_block_id": 13,
+        "model_block_order": 10,
+        "model_group_id": null,
+        "label": "text",
+        "content": "The PCOF tool examined through this formal VV&A effort provides an effective, accurate and repeatable method of generating PCOF estimates using standardized and documented means of adjusting baseline distributions.",
+        "bbox_image_pixels": [
+          614.0,
+          1372.0,
+          1137.0,
+          1459.0
+        ],
+        "polygon_pdf_points": [
+          [
+            307.0,
+            686.0
+          ],
+          [
+            568.5,
+            686.0
+          ],
+          [
+            568.5,
+            729.5
+          ],
+          [
+            307.0,
+            729.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          307.0,
+          686.0,
+          568.5,
+          729.5
+        ]
+      },
+      {
+        "element_id": "3afd24a8ec589157f414f587ae100795b54063144a228a08c69a792cb5dae943:p9:structure:14",
+        "id_origin": "project_generated",
+        "page_id": "3afd24a8ec589157f414f587ae100795b54063144a228a08c69a792cb5dae943:p9",
+        "source": "pp_structure_v3",
+        "source_list_index": 14,
+        "model_block_id": 14,
+        "model_block_order": 11,
+        "model_group_id": null,
+        "label": "number",
+        "content": "9",
+        "bbox_image_pixels": [
+          603.0,
+          1495.0,
+          616.0,
+          1512.0
+        ],
+        "polygon_pdf_points": [
+          [
+            301.5,
+            747.5
+          ],
+          [
+            308.0,
+            747.5
+          ],
+          [
+            308.0,
+            756.0
+          ],
+          [
+            301.5,
+            756.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          301.5,
+          747.5,
+          308.0,
+          756.0
+        ]
+      }
+    ],
+    "block_count": 15,
+    "character_count": 3101,
+    "input_image": {
+      "width": 1224,
+      "height": 1584,
+      "color_order": "BGR",
+      "coordinate_system": "rendered_page_image_pixels"
+    },
+    "result_images": {
+      "status": "ok",
+      "items": [
+        {
+          "reference": "imgs/img_in_image_box_618_168_1150_918.jpg",
+          "path": "documents/3afd24a8ec589157f414f587ae100795b54063144a228a08c69a792cb5dae943/page_00009/imgs/img_in_image_box_618_168_1150_918.jpg",
+          "sha256": "f2359c19fde24d557a2ba94fd692d720777becc623ca390d81c0cadbc64fbbed"
+        },
+        {
+          "reference": "imgs/img_in_image_box_70_919_601_1369.jpg",
+          "path": "documents/3afd24a8ec589157f414f587ae100795b54063144a228a08c69a792cb5dae943/page_00009/imgs/img_in_image_box_70_919_601_1369.jpg",
+          "sha256": "a7f074e3f51ca40a03d8cf062dcf7057fd91f107247834fca02a07ce51efbc08"
+        }
+      ]
+    },
+    "elapsed_seconds": 57.144621497020125,
+    "project_textline_orientation": {
+      "classified_180": 0,
+      "kept_upright": 0,
+      "lines": []
+    },
+    "coordinate_status": "ok"
+  },
+  "review": {
+    "review_page_number": 9,
+    "status": "ok",
+    "drawn_count": 15,
+    "warnings": [],
+    "boundary_rounding": [],
+    "boundary_tolerance_points": 0.5,
+    "json_path": "documents/3afd24a8ec589157f414f587ae100795b54063144a228a08c69a792cb5dae943/page_00009.json",
+    "path": "documents/3afd24a8ec589157f414f587ae100795b54063144a228a08c69a792cb5dae943/review_structure.pdf"
+  },
+  "elapsed_seconds": 58.80942599801347,
+  "experiment": {
+    "run_id": "f7ec070b-d496-4b96-996a-84a707705dc7",
+    "stage_run_id": "cb53e22a-f4c5-4f9b-b29d-599536f42f54"
+  }
+}

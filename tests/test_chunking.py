@@ -78,6 +78,17 @@ class TableTests(unittest.TestCase):
                                header_rows_without_th=1)
         self.assertEqual(rows.row_texts(), ["Name: Kim; Age: 40"])
 
+    def test_header_text_of_column_without_values_is_kept(self):
+        # 첫 행의 빈 칸이 세 행을 덮어 rowspan 규칙이 본문 두 행까지 머리글로 본다. 오른쪽 열은 값이 없다.
+        html = ("<table><tr><td rowspan='3'></td><td>Topic</td><td>Note</td></tr>"
+                "<tr><td>2018</td><td>fellow system</td></tr><tr><td>2019</td><td>new grade</td></tr>"
+                "<tr><td>2020</td><td>merged roles</td><td></td></tr></table>")
+        rows = html_table_rows(html, 1, ["rowspan"])
+        self.assertEqual(rows.headers[2], "Note / fellow system / new grade")
+        self.assertEqual(rows.row_texts(), ["2020; Topic / 2018 / 2019: merged roles", "Note / fellow system / new grade"])
+        # 모든 열에 값이 있는 표는 줄이 늘지 않는다.
+        self.assertEqual(html_table_rows("<table><tr><td>A</td></tr><tr><td>1</td></tr></table>", 1).row_texts(), ["A: 1"])
+
     def test_pipe_table_and_non_table_text(self):
         rows = pipe_table_rows("Year | Value\n---|---\n2018 | 5")
         self.assertEqual(rows.row_texts(), ["Year: 2018; Value: 5"])

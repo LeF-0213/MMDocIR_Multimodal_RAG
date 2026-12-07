@@ -11,6 +11,7 @@
   "device": "cpu",
   "cpu_threads": 4,
   "dpi": 144,
+  "scan_max_render_dpi": null,
   "http_timeout_seconds": 30,
   "formula_model": null,
   "all_pages": false,

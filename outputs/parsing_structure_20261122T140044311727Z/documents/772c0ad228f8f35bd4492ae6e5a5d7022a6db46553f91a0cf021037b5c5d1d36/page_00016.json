@@ -1,0 +1,4816 @@
+{
+  "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p16",
+  "id_origin": "project_generated",
+  "document_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36",
+  "document_name": "3M_2018_10K",
+  "page_number": 16,
+  "page_numbering": "pdf_viewer_1_based",
+  "page_index": 15,
+  "source_sha256": "faf10c53fc6f1a8aa346ec3db79145e3ae6fbb3753c8064924e174d0a973934d",
+  "status": "ok",
+  "geometry": {
+    "coordinate_system": "pymupdf_unrotated_page_points",
+    "origin": "top_left_of_unrotated_page",
+    "unit": "point_1/72_inch",
+    "rotation_degrees": 0,
+    "mediabox": [
+      0.0,
+      0.0,
+      612.0,
+      792.0
+    ],
+    "cropbox": [
+      0.0,
+      0.0,
+      612.0,
+      792.0
+    ],
+    "rotated_page_rect": [
+      0.0,
+      0.0,
+      612.0,
+      792.0
+    ]
+  },
+  "native": {
+    "status": "ok",
+    "text": "Table of Contents \n \nYear 2018 and fourth quarter EPS:\n \nFor the fourth quarter of 2018, net income attributable to 3M was $1.347 billion, or $2.27 per diluted share, compared to $523 million, or $0.85 per diluted\nshare, in the fourth quarter of 2017, an increase of 167 percent on a per diluted share basis. Adjusting for the impacts related to the resolution of the\nMinnesota natural resource damages (NRD) matter and accounting for the enactment of the Tax Cuts and Jobs Act (TCJA), as further described in the\nOperating income, operating income margin, income before taxes, net income, earnings per share, and effective tax rate adjusted for impacts of the\nMinnesota NRD resolution and the measurement period adjustment to the impact of the enactment of the Tax Cuts and Jobs Act (TCJA) - (non-GAAP\nmeasures) section below, net income attributable to 3M was $1.366 billion, or $2.31 diluted share for the fourth quarter of 2018, compared to $1.285 billion,\nor $2.10 per diluted share for the fourth quarter of 2017, an increase of 10.0 percent on a per diluted share basis.\n \nFor full year 2018, net income attributable to 3M was $5.349 billion, or $8.89 per diluted share basis, compared to $4.858 billion, or $7.93 per diluted share,\nfor full year 2017, an increase of 12.1 percent on a per diluted share. Adjusting for the NRD matter and the TCJA as described further below, net income\nwas $6.295 billion, or $10.46 per diluted share for the full year 2018, compared to $5.620 billion, or $9.17 per diluted share for full year 2017, an increase\nof 14.1 percent on a per diluted share basis.\n \nThese non-GAAP measures are further described and reconciled to the most directly comparable GAAP financial measures in the section that follows.\n \nAdditional discussion related to the components of the year-on-year change in earnings per diluted share follows:\n \n2017 divestiture of identity management business:\n·\nIn May 2017, 3M completed the related sale or transfer of control, as applicable of its identity management business and reflected a pre-tax gain\nof $457 million, which was reported within the Company’s Safety and Graphics business. The earnings per share impact reflects the specific\nincome tax rate used for this divestiture.\n \nOrganic growth/productivity and other:\n·\nFourth quarter and full year 2018 year-on-year benefits include higher organic local-currency sales, selling price increases, and business\ntransformation, which is having a positive impact on 3M’s productivity efforts. Higher raw material costs partially offset these year-on-year\nbenefits.\n·\nLower year-on-year restructuring (other than activity related to the Communication Markets Division divestiture), portfolio and footprint actions\nincreased pre-tax earnings by approximately $58 million and $307 million in the fourth quarter and full year 2018, respectively. These charges\nincluded $24 million related to exit activities and $80 million in asset charges, accelerated depreciation and other costs taken in the first quarter\nof 2017, $99 million in restructuring actions and $51 million in asset charges, accelerated depreciation and other costs taken in the second quarter\nof 2017, $35 million in asset charges, accelerated depreciation and other costs taken in the third quarter of 2017, in addition to $23 million\nrelated to exit activities and $41 million in asset charges, accelerated depreciation and other costs taken in the fourth quarter of 2017.\n \nAcquisitions/other divestiture gains:\n·\nIn aggregate, acquisitions, year-on-year divestitures gains (other than the sale of the Communication Markets Division and identity management\nbusiness), and lost operating income from divested businesses (other than lost income related to the  divestiture of the Communication Markets\nDivision) decreased earnings per diluted share by 12 cents year-on-year for the fourth quarter of 2018 and decreased earnings per diluted share by\n10 cents for full year 2018.\n·\nRemaining stranded costs and lost operating income related to the divestiture of the Communication Markets Division decreased earnings per\ndiluted share by 3 cents and 5 cents year-on-year for the fourth quarter of 2018 and full year 2018, respectively.\n16\n ",
+    "raw": {
+      "width": 612.0,
+      "height": 792.0,
+      "blocks": [
+        {
+          "type": 0,
+          "number": 0,
+          "flags": 0,
+          "bbox": [
+            56.70000076293945,
+            19.74951171875,
+            114.43440246582031,
+            28.387401580810547
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 353217,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Table of Contents ",
+                  "origin": [
+                    56.70000076293945,
+                    26.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    19.74951171875,
+                    114.43440246582031,
+                    28.387401580810547
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                19.74951171875,
+                114.43440246582031,
+                28.387401580810547
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 1,
+          "flags": 0,
+          "bbox": [
+            56.70000076293945,
+            52.74951171875,
+            546.0781860351562,
+            286.38739013671875
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    59.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    52.74951171875,
+                    58.6343994140625,
+                    61.38740158081055
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                52.74951171875,
+                58.6343994140625,
+                61.38740158081055
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 22,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "TimesNewRomanPS-BoldItalicMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Year 2018 and fourth quarter EPS:",
+                  "origin": [
+                    56.70000076293945,
+                    68.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    61.74951171875,
+                    170.35838317871094,
+                    70.38740539550781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                61.74951171875,
+                170.35838317871094,
+                70.38740539550781
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    77.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    70.74951171875,
+                    58.6343994140625,
+                    79.38740539550781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                70.74951171875,
+                58.6343994140625,
+                79.38740539550781
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "For the fourth quarter of 2018, net income attributable to 3M was $1.347 billion, or $2.27 per diluted share, compared to $523 million, or $0.85 per diluted",
+                  "origin": [
+                    56.70000076293945,
+                    86.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    79.74951171875,
+                    540.2500610351562,
+                    88.38740539550781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                79.74951171875,
+                540.2500610351562,
+                88.38740539550781
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "share, in the fourth quarter of 2017, an increase of 167 percent on a per diluted share basis. Adjusting for the impacts related to the resolution of the",
+                  "origin": [
+                    56.70000076293945,
+                    95.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    88.74951171875,
+                    516.9757690429688,
+                    97.38740539550781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                88.74951171875,
+                516.9757690429688,
+                97.38740539550781
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Minnesota natural resource damages (NRD) matter and accounting for the enactment of the Tax Cuts and Jobs Act (TCJA), as further described in the",
+                  "origin": [
+                    56.70000076293945,
+                    104.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    97.74951171875,
+                    525.1320190429688,
+                    106.38740539550781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                97.74951171875,
+                525.1320190429688,
+                106.38740539550781
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 6,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPS-ItalicMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Operating income, operating income margin, income before taxes, net income, earnings per share, and effective tax rate adjusted for impacts of the",
+                  "origin": [
+                    56.70000076293945,
+                    113.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    106.74951171875,
+                    517.8101806640625,
+                    115.38740539550781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                106.74951171875,
+                517.8101806640625,
+                115.38740539550781
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 6,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPS-ItalicMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Minnesota NRD resolution and the measurement period adjustment to the impact of the enactment of the Tax Cuts and Jobs Act (TCJA) - (non-GAAP",
+                  "origin": [
+                    56.70000076293945,
+                    122.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    115.74951171875,
+                    523.679931640625,
+                    124.38740539550781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                115.74951171875,
+                523.679931640625,
+                124.38740539550781
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 6,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPS-ItalicMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "measures) ",
+                  "origin": [
+                    56.70000076293945,
+                    131.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    124.74951171875,
+                    90.65940856933594,
+                    133.3874053955078
+                  ]
+                },
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "section below, net income attributable to 3M was $1.366 billion, or $2.31 diluted share for the fourth quarter of 2018, compared to $1.285 billion,",
+                  "origin": [
+                    90.9000015258789,
+                    131.7001953125
+                  ],
+                  "bbox": [
+                    90.9000015258789,
+                    124.74951171875,
+                    546.0781860351562,
+                    133.3874053955078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                124.74951171875,
+                546.0781860351562,
+                133.3874053955078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "or $2.10 per diluted share for the fourth quarter of 2017, an increase of 10.0 percent on a per diluted share basis.",
+                  "origin": [
+                    56.70000076293945,
+                    140.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    133.74951171875,
+                    406.3625183105469,
+                    142.3874053955078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                133.74951171875,
+                406.3625183105469,
+                142.3874053955078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    149.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    142.74951171875,
+                    58.6343994140625,
+                    151.3874053955078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                142.74951171875,
+                58.6343994140625,
+                151.3874053955078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "For full year 2018, net income attributable to 3M was $5.349 billion, or $8.89 per diluted share basis, compared to $4.858 billion, or $7.93 per diluted share,",
+                  "origin": [
+                    56.70000076293945,
+                    158.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    151.74951171875,
+                    545.0093994140625,
+                    160.3874053955078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                151.74951171875,
+                545.0093994140625,
+                160.3874053955078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "for full year 2017, an increase of 12.1 percent on a per diluted share. Adjusting for the NRD matter and the TCJA as described further below, net income",
+                  "origin": [
+                    56.70000076293945,
+                    167.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    160.74951171875,
+                    533.6163940429688,
+                    169.3874053955078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                160.74951171875,
+                533.6163940429688,
+                169.3874053955078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "was $6.295 billion, or $10.46 per diluted share for the full year 2018, compared to $5.620 billion, or $9.17 per diluted share for full year 2017, an increase",
+                  "origin": [
+                    56.70000076293945,
+                    176.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    169.74951171875,
+                    538.0601806640625,
+                    178.3874053955078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                169.74951171875,
+                538.0601806640625,
+                178.3874053955078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "of 14.1 percent on a per diluted share basis.",
+                  "origin": [
+                    56.70000076293945,
+                    185.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    178.74951171875,
+                    192.21878051757812,
+                    187.3874053955078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                178.74951171875,
+                192.21878051757812,
+                187.3874053955078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    194.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    187.74951171875,
+                    58.6343994140625,
+                    196.3874053955078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                187.74951171875,
+                58.6343994140625,
+                196.3874053955078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "These non-GAAP measures are further described and reconciled to the most directly comparable GAAP financial measures in the section that follows.",
+                  "origin": [
+                    56.70000076293945,
+                    203.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    196.74951171875,
+                    526.2125244140625,
+                    205.3874053955078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                196.74951171875,
+                526.2125244140625,
+                205.3874053955078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    212.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    205.74951171875,
+                    58.6343994140625,
+                    214.3874053955078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                205.74951171875,
+                58.6343994140625,
+                214.3874053955078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Additional discussion related to the components of the year-on-year change in earnings per diluted share follows:",
+                  "origin": [
+                    56.70000076293945,
+                    221.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    214.74951171875,
+                    410.2371826171875,
+                    223.3874053955078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                214.74951171875,
+                410.2371826171875,
+                223.3874053955078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    230.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    223.74951171875,
+                    58.6343994140625,
+                    232.3874053955078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                223.74951171875,
+                58.6343994140625,
+                232.3874053955078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 6,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPS-ItalicMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "2017 divestiture of identity management business:",
+                  "origin": [
+                    56.70000076293945,
+                    239.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    232.74951171875,
+                    212.27401733398438,
+                    241.3874053955078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                232.74951171875,
+                212.27401733398438,
+                241.3874053955078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "·",
+                  "origin": [
+                    71.10000610351562,
+                    248.7001953125
+                  ],
+                  "bbox": [
+                    71.10000610351562,
+                    241.74951171875,
+                    73.67400360107422,
+                    250.3874053955078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                71.10000610351562,
+                241.74951171875,
+                73.67400360107422,
+                250.3874053955078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "In May 2017, 3M completed the related sale or transfer of control, as applicable of its identity management business and reflected a pre-tax gain",
+                  "origin": [
+                    84.9000015258789,
+                    248.7001953125
+                  ],
+                  "bbox": [
+                    84.9000015258789,
+                    241.74951171875,
+                    534.578125,
+                    250.3874053955078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                84.9000015258789,
+                241.74951171875,
+                534.578125,
+                250.3874053955078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "of $457 million, which was reported within the Company’s Safety and Graphics business. The earnings per share impact reflects the specific",
+                  "origin": [
+                    84.9000015258789,
+                    257.7001953125
+                  ],
+                  "bbox": [
+                    84.9000015258789,
+                    250.74951171875,
+                    523.4820556640625,
+                    259.38739013671875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                84.9000015258789,
+                250.74951171875,
+                523.4820556640625,
+                259.38739013671875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "income tax rate used for this divestiture.",
+                  "origin": [
+                    84.9000015258789,
+                    266.7001953125
+                  ],
+                  "bbox": [
+                    84.9000015258789,
+                    259.74951171875,
+                    210.23753356933594,
+                    268.38739013671875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                84.9000015258789,
+                259.74951171875,
+                210.23753356933594,
+                268.38739013671875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    275.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    268.74951171875,
+                    58.6343994140625,
+                    277.38739013671875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                268.74951171875,
+                58.6343994140625,
+                277.38739013671875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 6,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPS-ItalicMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Organic growth/productivity and other:",
+                  "origin": [
+                    56.70000076293945,
+                    284.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    277.74951171875,
+                    181.17713928222656,
+                    286.38739013671875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                277.74951171875,
+                181.17713928222656,
+                286.38739013671875
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 2,
+          "flags": 0,
+          "bbox": [
+            56.70000076293945,
+            286.74951171875,
+            539.1146240234375,
+            385.38739013671875
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "·",
+                  "origin": [
+                    71.10000610351562,
+                    293.7001953125
+                  ],
+                  "bbox": [
+                    71.10000610351562,
+                    286.74951171875,
+                    73.67400360107422,
+                    295.38739013671875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                71.10000610351562,
+                286.74951171875,
+                73.67400360107422,
+                295.38739013671875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Fourth quarter and full year 2018 year-on-year benefits include higher organic local-currency sales, selling price increases, and business",
+                  "origin": [
+                    84.9000015258789,
+                    293.7001953125
+                  ],
+                  "bbox": [
+                    84.9000015258789,
+                    286.74951171875,
+                    509.41082763671875,
+                    295.38739013671875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                84.9000015258789,
+                286.74951171875,
+                509.41082763671875,
+                295.38739013671875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "transformation, which is having a positive impact on 3M’s productivity efforts. Higher raw material costs partially offset these year-on-year",
+                  "origin": [
+                    84.9000015258789,
+                    302.7001953125
+                  ],
+                  "bbox": [
+                    84.9000015258789,
+                    295.74951171875,
+                    521.3302001953125,
+                    304.38739013671875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                84.9000015258789,
+                295.74951171875,
+                521.3302001953125,
+                304.38739013671875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "benefits.",
+                  "origin": [
+                    84.9000015258789,
+                    311.7001953125
+                  ],
+                  "bbox": [
+                    84.9000015258789,
+                    304.74951171875,
+                    111.50940704345703,
+                    313.38739013671875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                84.9000015258789,
+                304.74951171875,
+                111.50940704345703,
+                313.38739013671875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "·",
+                  "origin": [
+                    71.10000610351562,
+                    320.7001953125
+                  ],
+                  "bbox": [
+                    71.10000610351562,
+                    313.74951171875,
+                    73.67400360107422,
+                    322.38739013671875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                71.10000610351562,
+                313.74951171875,
+                73.67400360107422,
+                322.38739013671875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Lower year-on-year restructuring (other than activity related to the Communication Markets Division divestiture), portfolio and footprint actions",
+                  "origin": [
+                    84.9000015258789,
+                    320.7001953125
+                  ],
+                  "bbox": [
+                    84.9000015258789,
+                    313.74951171875,
+                    536.3076782226562,
+                    322.38739013671875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                84.9000015258789,
+                313.74951171875,
+                536.3076782226562,
+                322.38739013671875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "increased pre-tax earnings by approximately $58 million and $307 million in the fourth quarter and full year 2018, respectively. These charges",
+                  "origin": [
+                    84.9000015258789,
+                    329.7001953125
+                  ],
+                  "bbox": [
+                    84.9000015258789,
+                    322.74951171875,
+                    530.0545654296875,
+                    331.38739013671875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                84.9000015258789,
+                322.74951171875,
+                530.0545654296875,
+                331.38739013671875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "included $24 million related to exit activities and $80 million in asset charges, accelerated depreciation and other costs taken in the first quarter",
+                  "origin": [
+                    84.9000015258789,
+                    338.7001953125
+                  ],
+                  "bbox": [
+                    84.9000015258789,
+                    331.74951171875,
+                    531.9427490234375,
+                    340.38739013671875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                84.9000015258789,
+                331.74951171875,
+                531.9427490234375,
+                340.38739013671875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "of 2017, $99 million in restructuring actions and $51 million in asset charges, accelerated depreciation and other costs taken in the second quarter",
+                  "origin": [
+                    84.9000015258789,
+                    347.7001953125
+                  ],
+                  "bbox": [
+                    84.9000015258789,
+                    340.74951171875,
+                    539.1146240234375,
+                    349.38739013671875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                84.9000015258789,
+                340.74951171875,
+                539.1146240234375,
+                349.38739013671875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "of 2017, $35 million in asset charges, accelerated depreciation and other costs taken in the third quarter of 2017, in addition to $23 million",
+                  "origin": [
+                    84.9000015258789,
+                    356.7001953125
+                  ],
+                  "bbox": [
+                    84.9000015258789,
+                    349.74951171875,
+                    516.6343994140625,
+                    358.38739013671875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                84.9000015258789,
+                349.74951171875,
+                516.6343994140625,
+                358.38739013671875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "related to exit activities and $41 million in asset charges, accelerated depreciation and other costs taken in the fourth quarter of 2017.",
+                  "origin": [
+                    84.9000015258789,
+                    365.7001953125
+                  ],
+                  "bbox": [
+                    84.9000015258789,
+                    358.74951171875,
+                    499.47503662109375,
+                    367.38739013671875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                84.9000015258789,
+                358.74951171875,
+                499.47503662109375,
+                367.38739013671875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    374.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    367.74951171875,
+                    58.6343994140625,
+                    376.38739013671875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                367.74951171875,
+                58.6343994140625,
+                376.38739013671875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 6,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPS-ItalicMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Acquisitions/other divestiture gains:",
+                  "origin": [
+                    56.70000076293945,
+                    383.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    376.74951171875,
+                    170.12400817871094,
+                    385.38739013671875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                376.74951171875,
+                170.12400817871094,
+                385.38739013671875
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 3,
+          "flags": 0,
+          "bbox": [
+            71.10000610351562,
+            385.74951171875,
+            539.940673828125,
+            439.38739013671875
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "·",
+                  "origin": [
+                    71.10000610351562,
+                    392.7001953125
+                  ],
+                  "bbox": [
+                    71.10000610351562,
+                    385.74951171875,
+                    73.67400360107422,
+                    394.38739013671875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                71.10000610351562,
+                385.74951171875,
+                73.67400360107422,
+                394.38739013671875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "In aggregate, acquisitions, year-on-year divestitures gains (other than the sale of the Communication Markets Division and identity management",
+                  "origin": [
+                    84.9000015258789,
+                    392.7001953125
+                  ],
+                  "bbox": [
+                    84.9000015258789,
+                    385.74951171875,
+                    535.430908203125,
+                    394.38739013671875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                84.9000015258789,
+                385.74951171875,
+                535.430908203125,
+                394.38739013671875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "business), and lost operating income from divested businesses (other than lost income related to the  divestiture of the Communication Markets",
+                  "origin": [
+                    84.9000015258789,
+                    401.7001953125
+                  ],
+                  "bbox": [
+                    84.9000015258789,
+                    394.74951171875,
+                    531.5452270507812,
+                    403.38739013671875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                84.9000015258789,
+                394.74951171875,
+                531.5452270507812,
+                403.38739013671875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Division) decreased earnings per diluted share by 12 cents year-on-year for the fourth quarter of 2018 and decreased earnings per diluted share by",
+                  "origin": [
+                    84.9000015258789,
+                    410.7001953125
+                  ],
+                  "bbox": [
+                    84.9000015258789,
+                    403.74951171875,
+                    539.940673828125,
+                    412.38739013671875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                84.9000015258789,
+                403.74951171875,
+                539.940673828125,
+                412.38739013671875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "10 cents for full year 2018.",
+                  "origin": [
+                    84.9000015258789,
+                    419.7001953125
+                  ],
+                  "bbox": [
+                    84.9000015258789,
+                    412.74951171875,
+                    169.33441162109375,
+                    421.38739013671875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                84.9000015258789,
+                412.74951171875,
+                169.33441162109375,
+                421.38739013671875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "·",
+                  "origin": [
+                    71.10000610351562,
+                    428.7001953125
+                  ],
+                  "bbox": [
+                    71.10000610351562,
+                    421.74951171875,
+                    73.67400360107422,
+                    430.38739013671875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                71.10000610351562,
+                421.74951171875,
+                73.67400360107422,
+                430.38739013671875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Remaining stranded costs and lost operating income related to the divestiture of the Communication Markets Division decreased earnings per",
+                  "origin": [
+                    84.9000015258789,
+                    428.7001953125
+                  ],
+                  "bbox": [
+                    84.9000015258789,
+                    421.74951171875,
+                    526.5333251953125,
+                    430.38739013671875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                84.9000015258789,
+                421.74951171875,
+                526.5333251953125,
+                430.38739013671875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "diluted share by 3 cents and 5 cents year-on-year for the fourth quarter of 2018 and full year 2018, respectively.",
+                  "origin": [
+                    84.9000015258789,
+                    437.7001953125
+                  ],
+                  "bbox": [
+                    84.9000015258789,
+                    430.74951171875,
+                    433.2593994140625,
+                    439.38739013671875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                84.9000015258789,
+                430.74951171875,
+                433.2593994140625,
+                439.38739013671875
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 4,
+          "flags": 0,
+          "bbox": [
+            293.70001220703125,
+            458.94970703125,
+            301.46881103515625,
+            467.58758544921875
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "16",
+                  "origin": [
+                    293.70001220703125,
+                    465.900390625
+                  ],
+                  "bbox": [
+                    293.70001220703125,
+                    458.94970703125,
+                    301.46881103515625,
+                    467.58758544921875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                293.70001220703125,
+                458.94970703125,
+                301.46881103515625,
+                467.58758544921875
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 5,
+          "flags": 0,
+          "bbox": [
+            56.70000076293945,
+            483.74609375,
+            59.08080291748047,
+            494.3773498535156
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 9.600000381469727,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    492.30078125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    483.74609375,
+                    59.08080291748047,
+                    494.3773498535156
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                483.74609375,
+                59.08080291748047,
+                494.3773498535156
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "extraction_flags": 195,
+    "sort": false
+  },
+  "images": {
+    "status": "ok",
+    "options": {
+      "hashes": true,
+      "xrefs": true
+    },
+    "digest_algorithm": "md5",
+    "digest_encoding": "hex",
+    "items": []
+  },
+  "render": {
+    "status": "ok",
+    "dpi": 144,
+    "dpi_rule": null,
+    "width": 1224,
+    "height": 1584,
+    "coordinate_system": "rendered_page_image_pixels",
+    "origin": "top_left",
+    "unit": "pixel",
+    "render_color_order": "RGB",
+    "input_color_order": "BGR",
+    "annotation_included": true,
+    "pixmap_origin_pixels": [
+      0,
+      0
+    ],
+    "pixel_to_pdf_matrix": [
+      0.5,
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      0.0
+    ]
+  },
+  "page_image": {
+    "path": "documents/772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36/page_00016.png",
+    "sha256": "9be171b57233cfeab32e7d603a60a54409d11134e4afc2aaf7c1051b492af3e5"
+  },
+  "parsing": {
+    "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p16",
+    "source": "pp_structure_v3",
+    "status": "ok",
+    "raw": {
+      "res": {
+        "input_path": null,
+        "page_index": null,
+        "page_count": null,
+        "width": 1224,
+        "height": 1584,
+        "model_settings": {
+          "use_doc_preprocessor": true,
+          "use_seal_recognition": false,
+          "use_table_recognition": true,
+          "use_formula_recognition": true,
+          "use_chart_recognition": true,
+          "use_region_detection": true,
+          "format_block_content": false,
+          "markdown_ignore_labels": []
+        },
+        "parsing_res_list": [
+          {
+            "block_label": "header",
+            "block_content": "Table of Contents ",
+            "block_bbox": [
+              110,
+              39,
+              223,
+              53
+            ],
+            "block_id": 0,
+            "block_order": 1
+          },
+          {
+            "block_label": "paragraph_title",
+            "block_content": "Year 2018 and fourth quarter EPS:",
+            "block_bbox": [
+              111,
+              123,
+              339,
+              138
+            ],
+            "block_id": 1,
+            "block_order": 2
+          },
+          {
+            "block_label": "text",
+            "block_content": "For the fourth quarter of 2018, net income attributable to 3M was $1.347 billion, or $2.27 per diluted share, compared to $523 million, or $0.85 per diluted share, in the fourth quarter of 2017, an increase of 167 percent on a per diluted share basis. Adjusting for the impacts related to the resolution of the Minnesota natural resource damages (NRD) matter and accounting for the enactment of the Tax Cuts and Jobs Act (TCJA), as further described in the Operating income, operating income margin, income before taxes, net income, earnings per share, and effective tax rate adjusted for impacts of the Minnesota NRD resolution and the measurement period adjustment to the impact of the enactment of the Tax Cuts and Jobs Act (TCJA) - (non-GAAP measures) section below, net income attributable to 3M was $1.366 billion, or $2.31 diluted share for the fourth quarter of 2018, compared to $1.285 billion,or $2.10 per diluted share for the fourth quarter of 2017, an increase of 10.0 percent on a per diluted share basis.",
+            "block_bbox": [
+              107,
+              158,
+              1089,
+              283
+            ],
+            "block_id": 2,
+            "block_order": 3
+          },
+          {
+            "block_label": "text",
+            "block_content": "For full year 2018, net income attributable to 3M was $5.349 billion, or $8.89 per diluted share basis, compared to $4.858 billion, or $7.93 per diluted share,for full year 2017, an increase of 12.1 percent on a per diluted share. Adjusting for the NRD matter and the TCJA as described further below, net income was $6.295 billion, or $10.46 per diluted share for the full vear 2018, compared to $5.620 billion, or $9.17 per diluted share for full vear 2017, an increase of 14.1 percent on a per diluted share basis.\n",
+            "block_bbox": [
+              107,
+              302,
+              1088,
+              372
+            ],
+            "block_id": 3,
+            "block_order": 4
+          },
+          {
+            "block_label": "text",
+            "block_content": "These non-GAAP measures are further described and reconciled to the most directly comparable GAAP financial measures in the section that follows.",
+            "block_bbox": [
+              108,
+              393,
+              1050,
+              408
+            ],
+            "block_id": 4,
+            "block_order": 5
+          },
+          {
+            "block_label": "paragraph_title",
+            "block_content": "Additional discussion related to the components of the year-on-year change in earnings per diluted share follows:",
+            "block_bbox": [
+              108,
+              429,
+              819,
+              444
+            ],
+            "block_id": 5,
+            "block_order": 6
+          },
+          {
+            "block_label": "paragraph_title",
+            "block_content": "2017 divestiture of identity management business:",
+            "block_bbox": [
+              109,
+              465,
+              425,
+              479
+            ],
+            "block_id": 6,
+            "block_order": 7
+          },
+          {
+            "block_label": "text",
+            "block_content": "In May 2017, 3M completed the related sale or transfer of control, as applicable of its identity management business and reflected a pre-tax gain of $457 million, which was reported within the Company's Safety and Graphics business. The earnings per share impact reflects the specific income tax rate used for this divestiture.\n",
+            "block_bbox": [
+              138,
+              482,
+              1067,
+              533
+            ],
+            "block_id": 7,
+            "block_order": 8
+          },
+          {
+            "block_label": "paragraph_title",
+            "block_content": "Organic growth/productivity and other.",
+            "block_bbox": [
+              109,
+              556,
+              362,
+              569
+            ],
+            "block_id": 8,
+            "block_order": 9
+          },
+          {
+            "block_label": "text",
+            "block_content": "Fourth quarter and full year 2018 year-on-year benefits include higher organic local-currency sales, selling price increases, and business transformation, which is having a positive impact on 3M's productivity efforts. Higher raw material costs partially offset these year-on-year benefits.\n",
+            "block_bbox": [
+              136,
+              572,
+              1043,
+              622
+            ],
+            "block_id": 9,
+            "block_order": 10
+          },
+          {
+            "block_label": "text",
+            "block_content": "Lower year-on-year restructuring (other than activity related to the Communication Markets Division divestiture), portfolio and footprint actions increased pre-tax earnings by approximately $58 million and $307 million in the fourth quarter and full year 2018, respectively. These charges included $24 million related to exit activities and $80 million in asset charges, accelerated depreciation and other costs taken in the first quarter of 2017, $99 million in restructuring actions and $51 million in asset charges, accelerated depreciation and other costs taken in the second quarter of 2017, $35 million in asset charges, accelerated depreciation and other costs taken in the third quarter of 2017, in addition to $23 million related to exit activities and $41 million in asset charges, accelerated depreciation and other costs taken in the fourth quarter of 2017.",
+            "block_bbox": [
+              136,
+              627,
+              1078,
+              732
+            ],
+            "block_id": 10,
+            "block_order": 11
+          },
+          {
+            "block_label": "paragraph_title",
+            "block_content": "Acquisitions/other divestiture gains:",
+            "block_bbox": [
+              109,
+              754,
+              340,
+              768
+            ],
+            "block_id": 11,
+            "block_order": 12
+          },
+          {
+            "block_label": "text",
+            "block_content": "In aggregate, acquisitions, year-on-year divestitures gains (other than the sale of the Communication Markets Division and identity management business), and lost operating income from divested businesses (other than lost income related to the divestiture of the Communication Markets Division) decreased earnings per diluted share by 12 cents year-on-year for the fourth quarter of 2018 and decreased earnings per diluted share by 10 cents for full year 2018.\n",
+            "block_bbox": [
+              138,
+              771,
+              1079,
+              839
+            ],
+            "block_id": 12,
+            "block_order": 13
+          },
+          {
+            "block_label": "text",
+            "block_content": "Remaining stranded costs and lost operating income related to the divestiture of the Communication Markets Division decreased earnings per diluted share by 3 cents and 5 cents year-on-year for the fourth quarter of 2018 and full year 2018, respectively.",
+            "block_bbox": [
+              138,
+              843,
+              1053,
+              877
+            ],
+            "block_id": 13,
+            "block_order": 14
+          },
+          {
+            "block_label": "number",
+            "block_content": "16",
+            "block_bbox": [
+              586,
+              919,
+              602,
+              930
+            ],
+            "block_id": 14,
+            "block_order": 15
+          }
+        ],
+        "doc_preprocessor_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_orientation_classify": false,
+            "use_doc_unwarping": false
+          },
+          "angle": -1
+        },
+        "layout_det_res": {
+          "input_path": null,
+          "page_index": null,
+          "boxes": [
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9867384433746338,
+              "coordinate": [
+                107.588134765625,
+                158.92221069335938,
+                1089.654541015625,
+                283.0421447753906
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9821590781211853,
+              "coordinate": [
+                136.37789916992188,
+                627.7742309570312,
+                1078.041259765625,
+                732.3400268554688
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9807037115097046,
+              "coordinate": [
+                107.70034790039062,
+                302.8014831542969,
+                1088.3353271484375,
+                372.4736022949219
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9721305966377258,
+              "coordinate": [
+                138.44253540039062,
+                771.5873413085938,
+                1079.2391357421875,
+                839.2036743164062
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9674935340881348,
+              "coordinate": [
+                138.98080444335938,
+                482.91259765625,
+                1067.78515625,
+                533.5958251953125
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9651088118553162,
+              "coordinate": [
+                136.1416015625,
+                572.9321899414062,
+                1043.2587890625,
+                622.8275756835938
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9540464282035828,
+              "coordinate": [
+                138.24774169921875,
+                843.3270263671875,
+                1053.917236328125,
+                877.5408935546875
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9224688410758972,
+              "coordinate": [
+                108.76318359375,
+                393.28387451171875,
+                1050.542724609375,
+                408.31170654296875
+              ]
+            },
+            {
+              "cls_id": 0,
+              "label": "paragraph_title",
+              "score": 0.907038152217865,
+              "coordinate": [
+                111.18464660644531,
+                123.18193054199219,
+                339.06689453125,
+                138.5161590576172
+              ]
+            },
+            {
+              "cls_id": 12,
+              "label": "header",
+              "score": 0.9045770764350891,
+              "coordinate": [
+                110.46742248535156,
+                39.34771728515625,
+                223.16090393066406,
+                53.132354736328125
+              ]
+            },
+            {
+              "cls_id": 0,
+              "label": "paragraph_title",
+              "score": 0.9033715724945068,
+              "coordinate": [
+                109.56954956054688,
+                754.1732177734375,
+                340.75592041015625,
+                768.2249755859375
+              ]
+            },
+            {
+              "cls_id": 0,
+              "label": "paragraph_title",
+              "score": 0.8951140642166138,
+              "coordinate": [
+                109.52061462402344,
+                465.62109375,
+                425.3414306640625,
+                479.51934814453125
+              ]
+            },
+            {
+              "cls_id": 0,
+              "label": "paragraph_title",
+              "score": 0.8929150104522705,
+              "coordinate": [
+                109.67770385742188,
+                556.188720703125,
+                362.4254455566406,
+                569.727294921875
+              ]
+            },
+            {
+              "cls_id": 3,
+              "label": "number",
+              "score": 0.8543291091918945,
+              "coordinate": [
+                586.7725830078125,
+                919.89794921875,
+                602.2891845703125,
+                930.881591796875
+              ]
+            },
+            {
+              "cls_id": 0,
+              "label": "paragraph_title",
+              "score": 0.5933694243431091,
+              "coordinate": [
+                108.71142578125,
+                429.44610595703125,
+                819.6866455078125,
+                444.36846923828125
+              ]
+            }
+          ]
+        },
+        "overall_ocr_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_preprocessor": false,
+            "use_textline_orientation": true
+          },
+          "dt_polys": [
+            [
+              [
+                111,
+                40
+              ],
+              [
+                226,
+                40
+              ],
+              [
+                226,
+                56
+              ],
+              [
+                111,
+                56
+              ]
+            ],
+            [
+              [
+                114,
+                125
+              ],
+              [
+                339,
+                125
+              ],
+              [
+                339,
+                139
+              ],
+              [
+                114,
+                139
+              ]
+            ],
+            [
+              [
+                113,
+                159
+              ],
+              [
+                1079,
+                159
+              ],
+              [
+                1079,
+                173
+              ],
+              [
+                113,
+                173
+              ]
+            ],
+            [
+              [
+                113,
+                179
+              ],
+              [
+                1034,
+                179
+              ],
+              [
+                1034,
+                193
+              ],
+              [
+                113,
+                193
+              ]
+            ],
+            [
+              [
+                113,
+                197
+              ],
+              [
+                1050,
+                197
+              ],
+              [
+                1050,
+                211
+              ],
+              [
+                113,
+                211
+              ]
+            ],
+            [
+              [
+                114,
+                216
+              ],
+              [
+                1035,
+                216
+              ],
+              [
+                1035,
+                230
+              ],
+              [
+                114,
+                230
+              ]
+            ],
+            [
+              [
+                111,
+                232
+              ],
+              [
+                1048,
+                231
+              ],
+              [
+                1048,
+                247
+              ],
+              [
+                111,
+                248
+              ]
+            ],
+            [
+              [
+                113,
+                251
+              ],
+              [
+                1091,
+                251
+              ],
+              [
+                1091,
+                265
+              ],
+              [
+                113,
+                265
+              ]
+            ],
+            [
+              [
+                113,
+                269
+              ],
+              [
+                812,
+                269
+              ],
+              [
+                812,
+                283
+              ],
+              [
+                113,
+                283
+              ]
+            ],
+            [
+              [
+                113,
+                305
+              ],
+              [
+                1089,
+                305
+              ],
+              [
+                1089,
+                319
+              ],
+              [
+                113,
+                319
+              ]
+            ],
+            [
+              [
+                113,
+                322
+              ],
+              [
+                1066,
+                322
+              ],
+              [
+                1066,
+                336
+              ],
+              [
+                113,
+                336
+              ]
+            ],
+            [
+              [
+                113,
+                340
+              ],
+              [
+                1075,
+                340
+              ],
+              [
+                1075,
+                353
+              ],
+              [
+                113,
+                353
+              ]
+            ],
+            [
+              [
+                113,
+                359
+              ],
+              [
+                384,
+                359
+              ],
+              [
+                384,
+                373
+              ],
+              [
+                113,
+                373
+              ]
+            ],
+            [
+              [
+                113,
+                395
+              ],
+              [
+                1051,
+                395
+              ],
+              [
+                1051,
+                409
+              ],
+              [
+                113,
+                409
+              ]
+            ],
+            [
+              [
+                114,
+                431
+              ],
+              [
+                820,
+                431
+              ],
+              [
+                820,
+                445
+              ],
+              [
+                114,
+                445
+              ]
+            ],
+            [
+              [
+                112,
+                464
+              ],
+              [
+                425,
+                465
+              ],
+              [
+                425,
+                482
+              ],
+              [
+                112,
+                481
+              ]
+            ],
+            [
+              [
+                168,
+                485
+              ],
+              [
+                1068,
+                485
+              ],
+              [
+                1068,
+                499
+              ],
+              [
+                168,
+                499
+              ]
+            ],
+            [
+              [
+                169,
+                503
+              ],
+              [
+                1045,
+                503
+              ],
+              [
+                1045,
+                517
+              ],
+              [
+                169,
+                517
+              ]
+            ],
+            [
+              [
+                169,
+                521
+              ],
+              [
+                419,
+                521
+              ],
+              [
+                419,
+                535
+              ],
+              [
+                169,
+                535
+              ]
+            ],
+            [
+              [
+                114,
+                556
+              ],
+              [
+                360,
+                556
+              ],
+              [
+                360,
+                570
+              ],
+              [
+                114,
+                570
+              ]
+            ],
+            [
+              [
+                168,
+                575
+              ],
+              [
+                1019,
+                575
+              ],
+              [
+                1019,
+                589
+              ],
+              [
+                168,
+                589
+              ]
+            ],
+            [
+              [
+                166,
+                591
+              ],
+              [
+                1044,
+                592
+              ],
+              [
+                1044,
+                609
+              ],
+              [
+                166,
+                608
+              ]
+            ],
+            [
+              [
+                167,
+                610
+              ],
+              [
+                224,
+                610
+              ],
+              [
+                224,
+                627
+              ],
+              [
+                167,
+                627
+              ]
+            ],
+            [
+              [
+                168,
+                630
+              ],
+              [
+                1071,
+                630
+              ],
+              [
+                1071,
+                644
+              ],
+              [
+                168,
+                644
+              ]
+            ],
+            [
+              [
+                169,
+                647
+              ],
+              [
+                1060,
+                647
+              ],
+              [
+                1060,
+                661
+              ],
+              [
+                169,
+                661
+              ]
+            ],
+            [
+              [
+                169,
+                665
+              ],
+              [
+                1064,
+                665
+              ],
+              [
+                1064,
+                679
+              ],
+              [
+                169,
+                679
+              ]
+            ],
+            [
+              [
+                169,
+                682
+              ],
+              [
+                1077,
+                682
+              ],
+              [
+                1077,
+                696
+              ],
+              [
+                169,
+                696
+              ]
+            ],
+            [
+              [
+                169,
+                701
+              ],
+              [
+                1034,
+                701
+              ],
+              [
+                1034,
+                715
+              ],
+              [
+                169,
+                715
+              ]
+            ],
+            [
+              [
+                168,
+                719
+              ],
+              [
+                999,
+                719
+              ],
+              [
+                999,
+                733
+              ],
+              [
+                168,
+                733
+              ]
+            ],
+            [
+              [
+                113,
+                754
+              ],
+              [
+                338,
+                754
+              ],
+              [
+                338,
+                768
+              ],
+              [
+                113,
+                768
+              ]
+            ],
+            [
+              [
+                167,
+                772
+              ],
+              [
+                1072,
+                772
+              ],
+              [
+                1072,
+                789
+              ],
+              [
+                167,
+                789
+              ]
+            ],
+            [
+              [
+                169,
+                791
+              ],
+              [
+                1062,
+                791
+              ],
+              [
+                1062,
+                805
+              ],
+              [
+                169,
+                805
+              ]
+            ],
+            [
+              [
+                168,
+                807
+              ],
+              [
+                1079,
+                808
+              ],
+              [
+                1079,
+                825
+              ],
+              [
+                168,
+                824
+              ]
+            ],
+            [
+              [
+                169,
+                827
+              ],
+              [
+                338,
+                827
+              ],
+              [
+                338,
+                841
+              ],
+              [
+                169,
+                841
+              ]
+            ],
+            [
+              [
+                169,
+                845
+              ],
+              [
+                1053,
+                845
+              ],
+              [
+                1053,
+                859
+              ],
+              [
+                169,
+                859
+              ]
+            ],
+            [
+              [
+                169,
+                863
+              ],
+              [
+                865,
+                863
+              ],
+              [
+                865,
+                877
+              ],
+              [
+                169,
+                877
+              ]
+            ],
+            [
+              [
+                585,
+                917
+              ],
+              [
+                606,
+                917
+              ],
+              [
+                606,
+                936
+              ],
+              [
+                585,
+                936
+              ]
+            ]
+          ],
+          "text_det_params": {
+            "limit_side_len": 736,
+            "limit_type": "min",
+            "thresh": 0.3,
+            "max_side_limit": 4000,
+            "box_thresh": 0.6,
+            "unclip_ratio": 1.5
+          },
+          "text_type": "general",
+          "textline_orientation_angles": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "text_rec_score_thresh": 0.0,
+          "return_word_box": false,
+          "rec_texts": [
+            "Table of Contents",
+            "Year 2018 and fourth quarter EPS:",
+            "For the fourth quarter of 2018, net income attributable to 3M was $1.347 billion, or $2.27 per diluted share, compared to $523 million, or $0.85 per diluted",
+            "share, in the fourth quarter of 2017, an increase of 167 percent on a per diluted share basis. Adjusting for the impacts related to the resolution of the",
+            "Minnesota natural resource damages (NRD) matter and accounting for the enactment of the Tax Cuts and Jobs Act (TCJA), as further described in the",
+            "Operating income, operating income margin, income before taxes, net income, earnings per share, and effective tax rate adjusted for impacts of the",
+            "Minnesota NRD resolution and the measurement period adjustment to the impact of the enactment of the Tax Cuts and Jobs Act (TCJA) - (non-GAAP",
+            "measures) section below, net income attributable to 3M was $1.366 billion, or $2.31 diluted share for the fourth quarter of 2018, compared to $1.285 billion,",
+            "or $2.10 per diluted share for the fourth quarter of 2017, an increase of 10.0 percent on a per diluted share basis.",
+            "For full year 2018, net income attributable to 3M was $5.349 billion, or $8.89 per diluted share basis, compared to $4.858 billion, or $7.93 per diluted share,",
+            "for full year 2017, an increase of 12.1 percent on a per diluted share. Adjusting for the NRD matter and the TCJA as described further below, net income",
+            "was $6.295 billion, or $10.46 per diluted share for the full vear 2018, compared to $5.620 billion, or $9.17 per diluted share for full vear 2017, an increase",
+            "of 14.1 percent on a per diluted share basis.",
+            "These non-GAAP measures are further described and reconciled to the most directly comparable GAAP financial measures in the section that follows.",
+            "Additional discussion related to the components of the year-on-year change in earnings per diluted share follows:",
+            "2017 divestiture of identity management business:",
+            "In May 2017, 3M completed the related sale or transfer of control, as applicable of its identity management business and reflected a pre-tax gain",
+            "of $457 million, which was reported within the Company's Safety and Graphics business. The earnings per share impact reflects the specific",
+            "income tax rate used for this divestiture.",
+            "Organic growth/productivity and other.",
+            "Fourth quarter and full year 2018 year-on-year benefits include higher organic local-currency sales, selling price increases, and business",
+            "transformation, which is having a positive impact on 3M's productivity efforts. Higher raw material costs partially offset these year-on-year",
+            "benefits.",
+            "Lower year-on-year restructuring (other than activity related to the Communication Markets Division divestiture), portfolio and footprint actions",
+            "increased pre-tax earnings by approximately $58 million and $307 million in the fourth quarter and full year 2018, respectively. These charges",
+            "included $24 million related to exit activities and $80 million in asset charges, accelerated depreciation and other costs taken in the first quarter",
+            "of 2017, $99 million in restructuring actions and $51 million in asset charges, accelerated depreciation and other costs taken in the second quarter",
+            "of 2017, $35 million in asset charges, accelerated depreciation and other costs taken in the third quarter of 2017, in addition to $23 million",
+            "related to exit activities and $41 million in asset charges, accelerated depreciation and other costs taken in the fourth quarter of 2017.",
+            "Acquisitions/other divestiture gains:",
+            "In aggregate, acquisitions, year-on-year divestitures gains (other than the sale of the Communication Markets Division and identity management",
+            "business), and lost operating income from divested businesses (other than lost income related to the divestiture of the Communication Markets",
+            "Division) decreased earnings per diluted share by 12 cents year-on-year for the fourth quarter of 2018 and decreased earnings per diluted share by",
+            "10 cents for full year 2018.",
+            "Remaining stranded costs and lost operating income related to the divestiture of the Communication Markets Division decreased earnings per",
+            "diluted share by 3 cents and 5 cents year-on-year for the fourth quarter of 2018 and full year 2018, respectively.",
+            "16"
+          ],
+          "rec_scores": [
+            0.999907910823822,
+            0.9982747435569763,
+            0.9966403245925903,
+            0.9944764971733093,
+            0.9999711513519287,
+            0.9958266019821167,
+            0.998870313167572,
+            0.9915883541107178,
+            0.9996713399887085,
+            0.9997888803482056,
+            0.9951050281524658,
+            0.9864903688430786,
+            0.9995625019073486,
+            0.9999814629554749,
+            0.9999930262565613,
+            0.9980784058570862,
+            0.999478280544281,
+            0.9999479055404663,
+            0.9892085790634155,
+            0.9998233914375305,
+            0.9963122606277466,
+            0.9964427351951599,
+            0.9999665021896362,
+            0.9951525330543518,
+            0.9961073994636536,
+            0.9992009401321411,
+            0.9981104135513306,
+            0.9972355961799622,
+            0.9993327856063843,
+            0.9948263168334961,
+            0.9982979893684387,
+            0.9997586607933044,
+            0.9999625086784363,
+            0.9988542199134827,
+            0.9999876022338867,
+            0.9975281357765198,
+            0.9999943375587463
+          ],
+          "rec_polys": [
+            [
+              [
+                111,
+                40
+              ],
+              [
+                226,
+                40
+              ],
+              [
+                226,
+                56
+              ],
+              [
+                111,
+                56
+              ]
+            ],
+            [
+              [
+                114,
+                125
+              ],
+              [
+                339,
+                125
+              ],
+              [
+                339,
+                139
+              ],
+              [
+                114,
+                139
+              ]
+            ],
+            [
+              [
+                113,
+                159
+              ],
+              [
+                1079,
+                159
+              ],
+              [
+                1079,
+                173
+              ],
+              [
+                113,
+                173
+              ]
+            ],
+            [
+              [
+                113,
+                179
+              ],
+              [
+                1034,
+                179
+              ],
+              [
+                1034,
+                193
+              ],
+              [
+                113,
+                193
+              ]
+            ],
+            [
+              [
+                113,
+                197
+              ],
+              [
+                1050,
+                197
+              ],
+              [
+                1050,
+                211
+              ],
+              [
+                113,
+                211
+              ]
+            ],
+            [
+              [
+                114,
+                216
+              ],
+              [
+                1035,
+                216
+              ],
+              [
+                1035,
+                230
+              ],
+              [
+                114,
+                230
+              ]
+            ],
+            [
+              [
+                111,
+                232
+              ],
+              [
+                1048,
+                231
+              ],
+              [
+                1048,
+                247
+              ],
+              [
+                111,
+                248
+              ]
+            ],
+            [
+              [
+                113,
+                251
+              ],
+              [
+                1091,
+                251
+              ],
+              [
+                1091,
+                265
+              ],
+              [
+                113,
+                265
+              ]
+            ],
+            [
+              [
+                113,
+                269
+              ],
+              [
+                812,
+                269
+              ],
+              [
+                812,
+                283
+              ],
+              [
+                113,
+                283
+              ]
+            ],
+            [
+              [
+                113,
+                305
+              ],
+              [
+                1089,
+                305
+              ],
+              [
+                1089,
+                319
+              ],
+              [
+                113,
+                319
+              ]
+            ],
+            [
+              [
+                113,
+                322
+              ],
+              [
+                1066,
+                322
+              ],
+              [
+                1066,
+                336
+              ],
+              [
+                113,
+                336
+              ]
+            ],
+            [
+              [
+                113,
+                340
+              ],
+              [
+                1075,
+                340
+              ],
+              [
+                1075,
+                353
+              ],
+              [
+                113,
+                353
+              ]
+            ],
+            [
+              [
+                113,
+                359
+              ],
+              [
+                384,
+                359
+              ],
+              [
+                384,
+                373
+              ],
+              [
+                113,
+                373
+              ]
+            ],
+            [
+              [
+                113,
+                395
+              ],
+              [
+                1051,
+                395
+              ],
+              [
+                1051,
+                409
+              ],
+              [
+                113,
+                409
+              ]
+            ],
+            [
+              [
+                114,
+                431
+              ],
+              [
+                820,
+                431
+              ],
+              [
+                820,
+                445
+              ],
+              [
+                114,
+                445
+              ]
+            ],
+            [
+              [
+                112,
+                464
+              ],
+              [
+                425,
+                465
+              ],
+              [
+                425,
+                482
+              ],
+              [
+                112,
+                481
+              ]
+            ],
+            [
+              [
+                168,
+                485
+              ],
+              [
+                1068,
+                485
+              ],
+              [
+                1068,
+                499
+              ],
+              [
+                168,
+                499
+              ]
+            ],
+            [
+              [
+                169,
+                503
+              ],
+              [
+                1045,
+                503
+              ],
+              [
+                1045,
+                517
+              ],
+              [
+                169,
+                517
+              ]
+            ],
+            [
+              [
+                169,
+                521
+              ],
+              [
+                419,
+                521
+              ],
+              [
+                419,
+                535
+              ],
+              [
+                169,
+                535
+              ]
+            ],
+            [
+              [
+                114,
+                556
+              ],
+              [
+                360,
+                556
+              ],
+              [
+                360,
+                570
+              ],
+              [
+                114,
+                570
+              ]
+            ],
+            [
+              [
+                168,
+                575
+              ],
+              [
+                1019,
+                575
+              ],
+              [
+                1019,
+                589
+              ],
+              [
+                168,
+                589
+              ]
+            ],
+            [
+              [
+                166,
+                591
+              ],
+              [
+                1044,
+                592
+              ],
+              [
+                1044,
+                609
+              ],
+              [
+                166,
+                608
+              ]
+            ],
+            [
+              [
+                167,
+                610
+              ],
+              [
+                224,
+                610
+              ],
+              [
+                224,
+                627
+              ],
+              [
+                167,
+                627
+              ]
+            ],
+            [
+              [
+                168,
+                630
+              ],
+              [
+                1071,
+                630
+              ],
+              [
+                1071,
+                644
+              ],
+              [
+                168,
+                644
+              ]
+            ],
+            [
+              [
+                169,
+                647
+              ],
+              [
+                1060,
+                647
+              ],
+              [
+                1060,
+                661
+              ],
+              [
+                169,
+                661
+              ]
+            ],
+            [
+              [
+                169,
+                665
+              ],
+              [
+                1064,
+                665
+              ],
+              [
+                1064,
+                679
+              ],
+              [
+                169,
+                679
+              ]
+            ],
+            [
+              [
+                169,
+                682
+              ],
+              [
+                1077,
+                682
+              ],
+              [
+                1077,
+                696
+              ],
+              [
+                169,
+                696
+              ]
+            ],
+            [
+              [
+                169,
+                701
+              ],
+              [
+                1034,
+                701
+              ],
+              [
+                1034,
+                715
+              ],
+              [
+                169,
+                715
+              ]
+            ],
+            [
+              [
+                168,
+                719
+              ],
+              [
+                999,
+                719
+              ],
+              [
+                999,
+                733
+              ],
+              [
+                168,
+                733
+              ]
+            ],
+            [
+              [
+                113,
+                754
+              ],
+              [
+                338,
+                754
+              ],
+              [
+                338,
+                768
+              ],
+              [
+                113,
+                768
+              ]
+            ],
+            [
+              [
+                167,
+                772
+              ],
+              [
+                1072,
+                772
+              ],
+              [
+                1072,
+                789
+              ],
+              [
+                167,
+                789
+              ]
+            ],
+            [
+              [
+                169,
+                791
+              ],
+              [
+                1062,
+                791
+              ],
+              [
+                1062,
+                805
+              ],
+              [
+                169,
+                805
+              ]
+            ],
+            [
+              [
+                168,
+                807
+              ],
+              [
+                1079,
+                808
+              ],
+              [
+                1079,
+                825
+              ],
+              [
+                168,
+                824
+              ]
+            ],
+            [
+              [
+                169,
+                827
+              ],
+              [
+                338,
+                827
+              ],
+              [
+                338,
+                841
+              ],
+              [
+                169,
+                841
+              ]
+            ],
+            [
+              [
+                169,
+                845
+              ],
+              [
+                1053,
+                845
+              ],
+              [
+                1053,
+                859
+              ],
+              [
+                169,
+                859
+              ]
+            ],
+            [
+              [
+                169,
+                863
+              ],
+              [
+                865,
+                863
+              ],
+              [
+                865,
+                877
+              ],
+              [
+                169,
+                877
+              ]
+            ],
+            [
+              [
+                585,
+                917
+              ],
+              [
+                606,
+                917
+              ],
+              [
+                606,
+                936
+              ],
+              [
+                585,
+                936
+              ]
+            ]
+          ],
+          "rec_boxes": [
+            [
+              111,
+              40,
+              226,
+              56
+            ],
+            [
+              114,
+              125,
+              339,
+              139
+            ],
+            [
+              113,
+              159,
+              1079,
+              173
+            ],
+            [
+              113,
+              179,
+              1034,
+              193
+            ],
+            [
+              113,
+              197,
+              1050,
+              211
+            ],
+            [
+              114,
+              216,
+              1035,
+              230
+            ],
+            [
+              111,
+              231,
+              1048,
+              248
+            ],
+            [
+              113,
+              251,
+              1091,
+              265
+            ],
+            [
+              113,
+              269,
+              812,
+              283
+            ],
+            [
+              113,
+              305,
+              1089,
+              319
+            ],
+            [
+              113,
+              322,
+              1066,
+              336
+            ],
+            [
+              113,
+              340,
+              1075,
+              353
+            ],
+            [
+              113,
+              359,
+              384,
+              373
+            ],
+            [
+              113,
+              395,
+              1051,
+              409
+            ],
+            [
+              114,
+              431,
+              820,
+              445
+            ],
+            [
+              112,
+              464,
+              425,
+              482
+            ],
+            [
+              168,
+              485,
+              1068,
+              499
+            ],
+            [
+              169,
+              503,
+              1045,
+              517
+            ],
+            [
+              169,
+              521,
+              419,
+              535
+            ],
+            [
+              114,
+              556,
+              360,
+              570
+            ],
+            [
+              168,
+              575,
+              1019,
+              589
+            ],
+            [
+              166,
+              591,
+              1044,
+              609
+            ],
+            [
+              167,
+              610,
+              224,
+              627
+            ],
+            [
+              168,
+              630,
+              1071,
+              644
+            ],
+            [
+              169,
+              647,
+              1060,
+              661
+            ],
+            [
+              169,
+              665,
+              1064,
+              679
+            ],
+            [
+              169,
+              682,
+              1077,
+              696
+            ],
+            [
+              169,
+              701,
+              1034,
+              715
+            ],
+            [
+              168,
+              719,
+              999,
+              733
+            ],
+            [
+              113,
+              754,
+              338,
+              768
+            ],
+            [
+              167,
+              772,
+              1072,
+              789
+            ],
+            [
+              169,
+              791,
+              1062,
+              805
+            ],
+            [
+              168,
+              807,
+              1079,
+              825
+            ],
+            [
+              169,
+              827,
+              338,
+              841
+            ],
+            [
+              169,
+              845,
+              1053,
+              859
+            ],
+            [
+              169,
+              863,
+              865,
+              877
+            ],
+            [
+              585,
+              917,
+              606,
+              936
+            ]
+          ]
+        }
+      }
+    },
+    "blocks": [
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p16:structure:0",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p16",
+        "source": "pp_structure_v3",
+        "source_list_index": 0,
+        "model_block_id": 0,
+        "model_block_order": 1,
+        "model_group_id": null,
+        "label": "header",
+        "content": "Table of Contents ",
+        "bbox_image_pixels": [
+          110.0,
+          39.0,
+          223.0,
+          53.0
+        ],
+        "polygon_pdf_points": [
+          [
+            55.0,
+            19.5
+          ],
+          [
+            111.5,
+            19.5
+          ],
+          [
+            111.5,
+            26.5
+          ],
+          [
+            55.0,
+            26.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          55.0,
+          19.5,
+          111.5,
+          26.5
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p16:structure:1",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p16",
+        "source": "pp_structure_v3",
+        "source_list_index": 1,
+        "model_block_id": 1,
+        "model_block_order": 2,
+        "model_group_id": null,
+        "label": "paragraph_title",
+        "content": "Year 2018 and fourth quarter EPS:",
+        "bbox_image_pixels": [
+          111.0,
+          123.0,
+          339.0,
+          138.0
+        ],
+        "polygon_pdf_points": [
+          [
+            55.5,
+            61.5
+          ],
+          [
+            169.5,
+            61.5
+          ],
+          [
+            169.5,
+            69.0
+          ],
+          [
+            55.5,
+            69.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          55.5,
+          61.5,
+          169.5,
+          69.0
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p16:structure:2",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p16",
+        "source": "pp_structure_v3",
+        "source_list_index": 2,
+        "model_block_id": 2,
+        "model_block_order": 3,
+        "model_group_id": null,
+        "label": "text",
+        "content": "For the fourth quarter of 2018, net income attributable to 3M was $1.347 billion, or $2.27 per diluted share, compared to $523 million, or $0.85 per diluted share, in the fourth quarter of 2017, an increase of 167 percent on a per diluted share basis. Adjusting for the impacts related to the resolution of the Minnesota natural resource damages (NRD) matter and accounting for the enactment of the Tax Cuts and Jobs Act (TCJA), as further described in the Operating income, operating income margin, income before taxes, net income, earnings per share, and effective tax rate adjusted for impacts of the Minnesota NRD resolution and the measurement period adjustment to the impact of the enactment of the Tax Cuts and Jobs Act (TCJA) - (non-GAAP measures) section below, net income attributable to 3M was $1.366 billion, or $2.31 diluted share for the fourth quarter of 2018, compared to $1.285 billion,or $2.10 per diluted share for the fourth quarter of 2017, an increase of 10.0 percent on a per diluted share basis.",
+        "bbox_image_pixels": [
+          107.0,
+          158.0,
+          1089.0,
+          283.0
+        ],
+        "polygon_pdf_points": [
+          [
+            53.5,
+            79.0
+          ],
+          [
+            544.5,
+            79.0
+          ],
+          [
+            544.5,
+            141.5
+          ],
+          [
+            53.5,
+            141.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          53.5,
+          79.0,
+          544.5,
+          141.5
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p16:structure:3",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p16",
+        "source": "pp_structure_v3",
+        "source_list_index": 3,
+        "model_block_id": 3,
+        "model_block_order": 4,
+        "model_group_id": null,
+        "label": "text",
+        "content": "For full year 2018, net income attributable to 3M was $5.349 billion, or $8.89 per diluted share basis, compared to $4.858 billion, or $7.93 per diluted share,for full year 2017, an increase of 12.1 percent on a per diluted share. Adjusting for the NRD matter and the TCJA as described further below, net income was $6.295 billion, or $10.46 per diluted share for the full vear 2018, compared to $5.620 billion, or $9.17 per diluted share for full vear 2017, an increase of 14.1 percent on a per diluted share basis.\n",
+        "bbox_image_pixels": [
+          107.0,
+          302.0,
+          1088.0,
+          372.0
+        ],
+        "polygon_pdf_points": [
+          [
+            53.5,
+            151.0
+          ],
+          [
+            544.0,
+            151.0
+          ],
+          [
+            544.0,
+            186.0
+          ],
+          [
+            53.5,
+            186.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          53.5,
+          151.0,
+          544.0,
+          186.0
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p16:structure:4",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p16",
+        "source": "pp_structure_v3",
+        "source_list_index": 4,
+        "model_block_id": 4,
+        "model_block_order": 5,
+        "model_group_id": null,
+        "label": "text",
+        "content": "These non-GAAP measures are further described and reconciled to the most directly comparable GAAP financial measures in the section that follows.",
+        "bbox_image_pixels": [
+          108.0,
+          393.0,
+          1050.0,
+          408.0
+        ],
+        "polygon_pdf_points": [
+          [
+            54.0,
+            196.5
+          ],
+          [
+            525.0,
+            196.5
+          ],
+          [
+            525.0,
+            204.0
+          ],
+          [
+            54.0,
+            204.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          54.0,
+          196.5,
+          525.0,
+          204.0
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p16:structure:5",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p16",
+        "source": "pp_structure_v3",
+        "source_list_index": 5,
+        "model_block_id": 5,
+        "model_block_order": 6,
+        "model_group_id": null,
+        "label": "paragraph_title",
+        "content": "Additional discussion related to the components of the year-on-year change in earnings per diluted share follows:",
+        "bbox_image_pixels": [
+          108.0,
+          429.0,
+          819.0,
+          444.0
+        ],
+        "polygon_pdf_points": [
+          [
+            54.0,
+            214.5
+          ],
+          [
+            409.5,
+            214.5
+          ],
+          [
+            409.5,
+            222.0
+          ],
+          [
+            54.0,
+            222.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          54.0,
+          214.5,
+          409.5,
+          222.0
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p16:structure:6",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p16",
+        "source": "pp_structure_v3",
+        "source_list_index": 6,
+        "model_block_id": 6,
+        "model_block_order": 7,
+        "model_group_id": null,
+        "label": "paragraph_title",
+        "content": "2017 divestiture of identity management business:",
+        "bbox_image_pixels": [
+          109.0,
+          465.0,
+          425.0,
+          479.0
+        ],
+        "polygon_pdf_points": [
+          [
+            54.5,
+            232.5
+          ],
+          [
+            212.5,
+            232.5
+          ],
+          [
+            212.5,
+            239.5
+          ],
+          [
+            54.5,
+            239.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          54.5,
+          232.5,
+          212.5,
+          239.5
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p16:structure:7",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p16",
+        "source": "pp_structure_v3",
+        "source_list_index": 7,
+        "model_block_id": 7,
+        "model_block_order": 8,
+        "model_group_id": null,
+        "label": "text",
+        "content": "In May 2017, 3M completed the related sale or transfer of control, as applicable of its identity management business and reflected a pre-tax gain of $457 million, which was reported within the Company's Safety and Graphics business. The earnings per share impact reflects the specific income tax rate used for this divestiture.\n",
+        "bbox_image_pixels": [
+          138.0,
+          482.0,
+          1067.0,
+          533.0
+        ],
+        "polygon_pdf_points": [
+          [
+            69.0,
+            241.0
+          ],
+          [
+            533.5,
+            241.0
+          ],
+          [
+            533.5,
+            266.5
+          ],
+          [
+            69.0,
+            266.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          69.0,
+          241.0,
+          533.5,
+          266.5
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p16:structure:8",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p16",
+        "source": "pp_structure_v3",
+        "source_list_index": 8,
+        "model_block_id": 8,
+        "model_block_order": 9,
+        "model_group_id": null,
+        "label": "paragraph_title",
+        "content": "Organic growth/productivity and other.",
+        "bbox_image_pixels": [
+          109.0,
+          556.0,
+          362.0,
+          569.0
+        ],
+        "polygon_pdf_points": [
+          [
+            54.5,
+            278.0
+          ],
+          [
+            181.0,
+            278.0
+          ],
+          [
+            181.0,
+            284.5
+          ],
+          [
+            54.5,
+            284.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          54.5,
+          278.0,
+          181.0,
+          284.5
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p16:structure:9",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p16",
+        "source": "pp_structure_v3",
+        "source_list_index": 9,
+        "model_block_id": 9,
+        "model_block_order": 10,
+        "model_group_id": null,
+        "label": "text",
+        "content": "Fourth quarter and full year 2018 year-on-year benefits include higher organic local-currency sales, selling price increases, and business transformation, which is having a positive impact on 3M's productivity efforts. Higher raw material costs partially offset these year-on-year benefits.\n",
+        "bbox_image_pixels": [
+          136.0,
+          572.0,
+          1043.0,
+          622.0
+        ],
+        "polygon_pdf_points": [
+          [
+            68.0,
+            286.0
+          ],
+          [
+            521.5,
+            286.0
+          ],
+          [
+            521.5,
+            311.0
+          ],
+          [
+            68.0,
+            311.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          68.0,
+          286.0,
+          521.5,
+          311.0
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p16:structure:10",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p16",
+        "source": "pp_structure_v3",
+        "source_list_index": 10,
+        "model_block_id": 10,
+        "model_block_order": 11,
+        "model_group_id": null,
+        "label": "text",
+        "content": "Lower year-on-year restructuring (other than activity related to the Communication Markets Division divestiture), portfolio and footprint actions increased pre-tax earnings by approximately $58 million and $307 million in the fourth quarter and full year 2018, respectively. These charges included $24 million related to exit activities and $80 million in asset charges, accelerated depreciation and other costs taken in the first quarter of 2017, $99 million in restructuring actions and $51 million in asset charges, accelerated depreciation and other costs taken in the second quarter of 2017, $35 million in asset charges, accelerated depreciation and other costs taken in the third quarter of 2017, in addition to $23 million related to exit activities and $41 million in asset charges, accelerated depreciation and other costs taken in the fourth quarter of 2017.",
+        "bbox_image_pixels": [
+          136.0,
+          627.0,
+          1078.0,
+          732.0
+        ],
+        "polygon_pdf_points": [
+          [
+            68.0,
+            313.5
+          ],
+          [
+            539.0,
+            313.5
+          ],
+          [
+            539.0,
+            366.0
+          ],
+          [
+            68.0,
+            366.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          68.0,
+          313.5,
+          539.0,
+          366.0
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p16:structure:11",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p16",
+        "source": "pp_structure_v3",
+        "source_list_index": 11,
+        "model_block_id": 11,
+        "model_block_order": 12,
+        "model_group_id": null,
+        "label": "paragraph_title",
+        "content": "Acquisitions/other divestiture gains:",
+        "bbox_image_pixels": [
+          109.0,
+          754.0,
+          340.0,
+          768.0
+        ],
+        "polygon_pdf_points": [
+          [
+            54.5,
+            377.0
+          ],
+          [
+            170.0,
+            377.0
+          ],
+          [
+            170.0,
+            384.0
+          ],
+          [
+            54.5,
+            384.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          54.5,
+          377.0,
+          170.0,
+          384.0
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p16:structure:12",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p16",
+        "source": "pp_structure_v3",
+        "source_list_index": 12,
+        "model_block_id": 12,
+        "model_block_order": 13,
+        "model_group_id": null,
+        "label": "text",
+        "content": "In aggregate, acquisitions, year-on-year divestitures gains (other than the sale of the Communication Markets Division and identity management business), and lost operating income from divested businesses (other than lost income related to the divestiture of the Communication Markets Division) decreased earnings per diluted share by 12 cents year-on-year for the fourth quarter of 2018 and decreased earnings per diluted share by 10 cents for full year 2018.\n",
+        "bbox_image_pixels": [
+          138.0,
+          771.0,
+          1079.0,
+          839.0
+        ],
+        "polygon_pdf_points": [
+          [
+            69.0,
+            385.5
+          ],
+          [
+            539.5,
+            385.5
+          ],
+          [
+            539.5,
+            419.5
+          ],
+          [
+            69.0,
+            419.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          69.0,
+          385.5,
+          539.5,
+          419.5
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p16:structure:13",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p16",
+        "source": "pp_structure_v3",
+        "source_list_index": 13,
+        "model_block_id": 13,
+        "model_block_order": 14,
+        "model_group_id": null,
+        "label": "text",
+        "content": "Remaining stranded costs and lost operating income related to the divestiture of the Communication Markets Division decreased earnings per diluted share by 3 cents and 5 cents year-on-year for the fourth quarter of 2018 and full year 2018, respectively.",
+        "bbox_image_pixels": [
+          138.0,
+          843.0,
+          1053.0,
+          877.0
+        ],
+        "polygon_pdf_points": [
+          [
+            69.0,
+            421.5
+          ],
+          [
+            526.5,
+            421.5
+          ],
+          [
+            526.5,
+            438.5
+          ],
+          [
+            69.0,
+            438.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          69.0,
+          421.5,
+          526.5,
+          438.5
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p16:structure:14",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p16",
+        "source": "pp_structure_v3",
+        "source_list_index": 14,
+        "model_block_id": 14,
+        "model_block_order": 15,
+        "model_group_id": null,
+        "label": "number",
+        "content": "16",
+        "bbox_image_pixels": [
+          586.0,
+          919.0,
+          602.0,
+          930.0
+        ],
+        "polygon_pdf_points": [
+          [
+            293.0,
+            459.5
+          ],
+          [
+            301.0,
+            459.5
+          ],
+          [
+            301.0,
+            465.0
+          ],
+          [
+            293.0,
+            465.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          293.0,
+          459.5,
+          301.0,
+          465.0
+        ]
+      }
+    ],
+    "block_count": 15,
+    "character_count": 4168,
+    "input_image": {
+      "width": 1224,
+      "height": 1584,
+      "color_order": "BGR",
+      "coordinate_system": "rendered_page_image_pixels"
+    },
+    "result_images": {
+      "status": "ok",
+      "items": []
+    },
+    "elapsed_seconds": 80.76208308606874,
+    "coordinate_status": "ok"
+  },
+  "review": {
+    "review_page_number": 16,
+    "status": "ok",
+    "drawn_count": 15,
+    "warnings": [],
+    "boundary_rounding": [],
+    "boundary_tolerance_points": 0.5,
+    "json_path": "documents/772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36/page_00016.json",
+    "path": "documents/772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36/review_structure.pdf"
+  },
+  "elapsed_seconds": 82.1446504839696,
+  "experiment": {
+    "run_id": "12963a77-bf50-4f4a-a1e6-2fb731d0c919",
+    "stage_run_id": "abe2140c-99ec-4850-90c9-d036d7fe6957"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "code_sha256": {
+    "common/__init__.py": "d43a97caf05055d3d8664ae488b3405a82900999a2a2d6db43c12d087cce2b04",
+    "common/files.py": "298c1f68e948e8ee41f895788014e83dcd1374642132c3e30625992a48a07a99",
+    "common/redaction.py": "b155c293493e1643807eb8aaf696ba89202c431d6a67c09653effccc29831c93",
+    "common/resume.py": "899279cf84b2b7c82154a421cd375f08517f3e1d2ad846754d4472bb23f1bca0",
+    "parsing/caption.py": "a422818d4d0615760c2140307dd4d95f58f1f4b739be69eac99d6debe84ec3a3",
+    "parsing/enrich.py": "390831c0711b18cec00e5ee54c179fd3f4b488913ba42de6b21e5702d70c47f3",
+    "parsing/ocr_agreement.py": "182e805d2ec6389c3cecabb0e249754da5cfc30a43b917ac8fcd720e5ca0a4f3",
+    "parsing/pdf_source.py": "bf8f763de977872dd5a3b70e5e7b26891a1e1aef8c2d345e65302f14014e55e6",
+    "parsing/quality_checks.py": "4b2e9c6605d37576f79af2c8c931c468632d810699d850776ba89881022a2628",
+    "parsing/rerecognize.py": "556a6d28a0ee985540c153027d09c9dfaaa279ad007c3ea7c71e321fd3335705",
+    "parsing/result_store.py": "b8b7f637c281daaf057fac319eccff491a2a90dba7ba4517c1b29bbdeb5f2594",
+    "parsing/text_layer.py": "98be65c93a7ca279f867a92c286e076c36bc616e4b43e182fcbcda210f756008"
+  },
+  "config": {
+    "dpi": 288,
+    "input_run": "../outputs/parsing_structure_20261123T004101886702Z",
+    "line_overlap_ratio": 0.6,
+    "max_dpi": 576,
+    "min_layout_score": 0.5,
+    "output_root": "../outputs",
+    "raster_min_coverage": 0.5,
+    "readers": [
+      "text_ocr",
+      "vlm"
+    ],
+    "region_labels": [
+      "image",
+      "chart"
+    ],
+    "schema_version": "project.ocr_agreement.v1",
+    "text_ocr": {
+      "cpu_threads": 8,
+      "device": "cpu",
+      "model_root": "~/.paddlex/official_models",
+      "text_detection_model_name": "PP-OCRv6_medium_det",
+      "text_recognition_model_name": "PP-OCRv6_medium_rec",
+      "textline_orientation_model_name": "PP-LCNet_x1_0_textline_ori",
+      "textline_orientation_rule": "recognition_score",
+      "use_textline_orientation": true
+    },
+    "vlm": {
+      "cpu_threads": 16,
+      "device": "cpu",
+      "dtype": "float32",
+      "max_new_tokens": 1024,
+      "max_pixels": 1003520,
+      "min_pixels": 65536,
+      "prompt": "Transcribe all text in this image exactly as written, one line per text line. Output only the text. If the image contains no text, output nothing.",
+      "quantization": "dynamic_int8",
+      "repetition_stop": {
+        "max_period_lines": 20,
+        "min_repeats": 4
+      },
+      "repo_id": "Qwen/Qwen3-VL-2B-Instruct",
+      "revision": "89644892e4d85e24eaac8bacfd4f463576704203"
+    }
+  },
+  "config_path": "/home/yeeun-hwang/abs-sandbox/MMDocIR_Multimodal_RAG/configs/ocr_agreement.json",
+  "config_sha256": "ae6d504ea0f89dd93f071e2d2648949242ffe4020ac7c75674af78ed692f8a6c",
+  "input_parser": "structure",
+  "input_run": "/home/yeeun-hwang/abs-sandbox/MMDocIR_Multimodal_RAG/outputs/parsing_structure_20261123T004101886702Z",
+  "input_run_json_sha256": "7365fa7253ed39fd8ba79043664dc1cefafdb0a12f0cfdfeac2b1d0dde77a05e",
+  "schema_version": "project.ocr_agreement.v1",
+  "span_join_max_gap_em": 0.1,
+  "started_at_utc": "2026-12-02T15:00:00.319348+00:00"
+}

@@ -1,0 +1,935 @@
+{
+  "page_id": "670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82:p1",
+  "id_origin": "project_generated",
+  "document_id": "670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82",
+  "document_name": "0e94b4197b10096b1f4c699701570fbf",
+  "page_number": 1,
+  "page_numbering": "pdf_viewer_1_based",
+  "page_index": 0,
+  "source_sha256": "13ff22623b747d1facbb405369001c6d3793322b24a56365bb8cef89db2f903e",
+  "status": "ok",
+  "geometry": {
+    "coordinate_system": "pymupdf_unrotated_page_points",
+    "origin": "top_left_of_unrotated_page",
+    "unit": "point_1/72_inch",
+    "rotation_degrees": 0,
+    "mediabox": [
+      0.0,
+      0.0,
+      720.0,
+      405.0
+    ],
+    "cropbox": [
+      0.0,
+      0.0,
+      720.0,
+      405.0
+    ],
+    "rotated_page_rect": [
+      0.0,
+      0.0,
+      720.0,
+      405.0
+    ]
+  },
+  "native": {
+    "status": "ok",
+    "text": "Data \nPresentation",
+    "raw": {
+      "width": 720.0,
+      "height": 405.0,
+      "blocks": [
+        {
+          "type": 0,
+          "number": 0,
+          "flags": 0,
+          "bbox": [
+            45.35236358642578,
+            211.8000030517578,
+            385.7323913574219,
+            343.8000183105469
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 60.0,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "Lato-Regular",
+                  "color": 16777215,
+                  "alpha": 255,
+                  "ascender": 0.8050000071525574,
+                  "descender": -0.19499999284744263,
+                  "text": "Data ",
+                  "origin": [
+                    45.35236358642578,
+                    260.1000061035156
+                  ],
+                  "bbox": [
+                    45.35236358642578,
+                    211.8000030517578,
+                    185.3323516845703,
+                    271.8000183105469
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                45.35236358642578,
+                211.8000030517578,
+                185.3323516845703,
+                271.8000183105469
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 60.0,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "Lato-Regular",
+                  "color": 16777215,
+                  "alpha": 255,
+                  "ascender": 0.8050000071525574,
+                  "descender": -0.19499999284744263,
+                  "text": "Presentation",
+                  "origin": [
+                    45.35236358642578,
+                    332.1000061035156
+                  ],
+                  "bbox": [
+                    45.35236358642578,
+                    283.8000183105469,
+                    385.7323913574219,
+                    343.8000183105469
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                45.35236358642578,
+                283.8000183105469,
+                385.7323913574219,
+                343.8000183105469
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "extraction_flags": 195,
+    "sort": false
+  },
+  "images": {
+    "status": "ok",
+    "options": {
+      "hashes": true,
+      "xrefs": true
+    },
+    "digest_algorithm": "md5",
+    "digest_encoding": "hex",
+    "items": [
+      {
+        "number": 1,
+        "bbox": [
+          240.0491180419922,
+          -24.88189697265625,
+          726.5413208007812,
+          319.0826110839844
+        ],
+        "transform": [
+          486.4922180175781,
+          0.0,
+          -0.0,
+          343.9645080566406,
+          240.0491180419922,
+          -24.88189697265625
+        ],
+        "width": 1280,
+        "height": 905,
+        "colorspace": 3,
+        "cs-name": "DeviceRGB",
+        "xres": 96,
+        "yres": 96,
+        "bpc": 8,
+        "size": 35759,
+        "digest": "838872e3fffb60071293d46008f71f9b",
+        "has-mask": true,
+        "xref": 14
+      }
+    ]
+  },
+  "render": {
+    "status": "ok",
+    "dpi": 144,
+    "dpi_rule": null,
+    "width": 1440,
+    "height": 810,
+    "coordinate_system": "rendered_page_image_pixels",
+    "origin": "top_left",
+    "unit": "pixel",
+    "render_color_order": "RGB",
+    "input_color_order": "BGR",
+    "annotation_included": true,
+    "pixmap_origin_pixels": [
+      0,
+      0
+    ],
+    "pixel_to_pdf_matrix": [
+      0.5,
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      0.0
+    ]
+  },
+  "page_image": {
+    "path": "documents/670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82/page_00001.png",
+    "sha256": "9eb819cef7d1f0e190df216445d31653410bd0a8d896b80c959f692caec58b11"
+  },
+  "parsing": {
+    "page_id": "670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82:p1",
+    "source": "pp_structure_v3",
+    "status": "ok",
+    "raw": {
+      "res": {
+        "input_path": null,
+        "page_index": null,
+        "page_count": null,
+        "width": 1440,
+        "height": 810,
+        "model_settings": {
+          "use_doc_preprocessor": true,
+          "use_seal_recognition": false,
+          "use_table_recognition": true,
+          "use_formula_recognition": true,
+          "use_chart_recognition": true,
+          "use_region_detection": true,
+          "format_block_content": false,
+          "markdown_ignore_labels": []
+        },
+        "parsing_res_list": [
+          {
+            "block_label": "doc_title",
+            "block_content": "Data Fechamento  Presentation ",
+            "block_bbox": [
+              93,
+              428,
+              771,
+              669
+            ],
+            "block_id": 0,
+            "block_order": 1
+          },
+          {
+            "block_label": "image",
+            "block_content": "Segregação Proximidade Semelhança GESTALT Unidade Continuidade Pregnância ",
+            "block_bbox": [
+              568,
+              101,
+              1391,
+              486
+            ],
+            "block_id": 1,
+            "block_order": null
+          }
+        ],
+        "doc_preprocessor_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_orientation_classify": false,
+            "use_doc_unwarping": false
+          },
+          "angle": -1
+        },
+        "layout_det_res": {
+          "input_path": null,
+          "page_index": null,
+          "boxes": [
+            {
+              "cls_id": 1,
+              "label": "image",
+              "score": 0.6944887042045593,
+              "coordinate": [
+                568.24609375,
+                101.0927734375,
+                1391.0037841796875,
+                486.5538330078125
+              ]
+            },
+            {
+              "cls_id": 0,
+              "label": "paragraph_title",
+              "score": 0.4143102169036865,
+              "coordinate": [
+                93.72293090820312,
+                428.04486083984375,
+                771.4429931640625,
+                669.5241088867188
+              ]
+            }
+          ]
+        },
+        "overall_ocr_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_preprocessor": false,
+            "use_textline_orientation": true
+          },
+          "dt_polys": [
+            [
+              [
+                616,
+                133
+              ],
+              [
+                716,
+                136
+              ],
+              [
+                716,
+                157
+              ],
+              [
+                616,
+                155
+              ]
+            ],
+            [
+              [
+                763,
+                136
+              ],
+              [
+                865,
+                136
+              ],
+              [
+                865,
+                153
+              ],
+              [
+                763,
+                153
+              ]
+            ],
+            [
+              [
+                1061,
+                131
+              ],
+              [
+                1163,
+                134
+              ],
+              [
+                1163,
+                155
+              ],
+              [
+                1061,
+                153
+              ]
+            ],
+            [
+              [
+                612,
+                189
+              ],
+              [
+                1299,
+                182
+              ],
+              [
+                1302,
+                389
+              ],
+              [
+                615,
+                397
+              ]
+            ],
+            [
+              [
+                1325,
+                287
+              ],
+              [
+                1394,
+                287
+              ],
+              [
+                1394,
+                305
+              ],
+              [
+                1325,
+                305
+              ]
+            ],
+            [
+              [
+                87,
+                419
+              ],
+              [
+                359,
+                424
+              ],
+              [
+                356,
+                540
+              ],
+              [
+                84,
+                535
+              ]
+            ],
+            [
+              [
+                644,
+                443
+              ],
+              [
+                746,
+                443
+              ],
+              [
+                746,
+                464
+              ],
+              [
+                644,
+                464
+              ]
+            ],
+            [
+              [
+                843,
+                443
+              ],
+              [
+                953,
+                443
+              ],
+              [
+                953,
+                464
+              ],
+              [
+                843,
+                464
+              ]
+            ],
+            [
+              [
+                1071,
+                442
+              ],
+              [
+                1164,
+                442
+              ],
+              [
+                1164,
+                464
+              ],
+              [
+                1071,
+                464
+              ]
+            ],
+            [
+              [
+                86,
+                563
+              ],
+              [
+                777,
+                565
+              ],
+              [
+                777,
+                684
+              ],
+              [
+                86,
+                681
+              ]
+            ],
+            [
+              [
+                644,
+                443
+              ],
+              [
+                746,
+                443
+              ],
+              [
+                746,
+                464
+              ],
+              [
+                644,
+                464
+              ]
+            ]
+          ],
+          "text_det_params": {
+            "limit_side_len": 736,
+            "limit_type": "min",
+            "thresh": 0.3,
+            "max_side_limit": 4000,
+            "box_thresh": 0.6,
+            "unclip_ratio": 1.5
+          },
+          "text_type": "general",
+          "textline_orientation_angles": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "text_rec_score_thresh": 0.0,
+          "return_word_box": false,
+          "rec_texts": [
+            "Segregação",
+            "Proximidade",
+            "Semelhança",
+            "GESTALT",
+            "Unidade",
+            "Data",
+            "",
+            "Continuidade",
+            "Pregnância",
+            "Presentation",
+            "Fechamento"
+          ],
+          "rec_scores": [
+            0.9999788403511047,
+            0.9999971985816956,
+            0.999890923500061,
+            0.9935694336891174,
+            0.9999857544898987,
+            0.999992311000824,
+            0.9999977350234985,
+            0.9999949336051941,
+            0.9999634027481079,
+            0.9999961256980896,
+            0.9999977350234985
+          ],
+          "rec_polys": [
+            [
+              [
+                616,
+                133
+              ],
+              [
+                716,
+                136
+              ],
+              [
+                716,
+                157
+              ],
+              [
+                616,
+                155
+              ]
+            ],
+            [
+              [
+                763,
+                136
+              ],
+              [
+                865,
+                136
+              ],
+              [
+                865,
+                153
+              ],
+              [
+                763,
+                153
+              ]
+            ],
+            [
+              [
+                1061,
+                131
+              ],
+              [
+                1163,
+                134
+              ],
+              [
+                1163,
+                155
+              ],
+              [
+                1061,
+                153
+              ]
+            ],
+            [
+              [
+                612,
+                189
+              ],
+              [
+                1299,
+                182
+              ],
+              [
+                1302,
+                389
+              ],
+              [
+                615,
+                397
+              ]
+            ],
+            [
+              [
+                1325,
+                287
+              ],
+              [
+                1394,
+                287
+              ],
+              [
+                1394,
+                305
+              ],
+              [
+                1325,
+                305
+              ]
+            ],
+            [
+              [
+                87,
+                419
+              ],
+              [
+                359,
+                424
+              ],
+              [
+                356,
+                540
+              ],
+              [
+                84,
+                535
+              ]
+            ],
+            [
+              [
+                644,
+                443
+              ],
+              [
+                746,
+                443
+              ],
+              [
+                746,
+                464
+              ],
+              [
+                644,
+                464
+              ]
+            ],
+            [
+              [
+                843,
+                443
+              ],
+              [
+                953,
+                443
+              ],
+              [
+                953,
+                464
+              ],
+              [
+                843,
+                464
+              ]
+            ],
+            [
+              [
+                1071,
+                442
+              ],
+              [
+                1164,
+                442
+              ],
+              [
+                1164,
+                464
+              ],
+              [
+                1071,
+                464
+              ]
+            ],
+            [
+              [
+                86,
+                563
+              ],
+              [
+                777,
+                565
+              ],
+              [
+                777,
+                684
+              ],
+              [
+                86,
+                681
+              ]
+            ],
+            [
+              [
+                644,
+                443
+              ],
+              [
+                746,
+                443
+              ],
+              [
+                746,
+                464
+              ],
+              [
+                644,
+                464
+              ]
+            ]
+          ],
+          "rec_boxes": [
+            [
+              616,
+              133,
+              716,
+              157
+            ],
+            [
+              763,
+              136,
+              865,
+              153
+            ],
+            [
+              1061,
+              131,
+              1163,
+              155
+            ],
+            [
+              612,
+              182,
+              1302,
+              397
+            ],
+            [
+              1325,
+              287,
+              1394,
+              305
+            ],
+            [
+              84,
+              419,
+              359,
+              540
+            ],
+            [
+              644,
+              443,
+              746,
+              464
+            ],
+            [
+              843,
+              443,
+              953,
+              464
+            ],
+            [
+              1071,
+              442,
+              1164,
+              464
+            ],
+            [
+              86,
+              563,
+              777,
+              684
+            ],
+            [
+              644,
+              443,
+              746,
+              464
+            ]
+          ]
+        }
+      }
+    },
+    "blocks": [
+      {
+        "element_id": "670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82:p1:structure:0",
+        "id_origin": "project_generated",
+        "page_id": "670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82:p1",
+        "source": "pp_structure_v3",
+        "source_list_index": 0,
+        "model_block_id": 0,
+        "model_block_order": 1,
+        "model_group_id": null,
+        "label": "doc_title",
+        "content": "Data Fechamento  Presentation ",
+        "bbox_image_pixels": [
+          93.0,
+          428.0,
+          771.0,
+          669.0
+        ],
+        "polygon_pdf_points": [
+          [
+            46.5,
+            214.0
+          ],
+          [
+            385.5,
+            214.0
+          ],
+          [
+            385.5,
+            334.5
+          ],
+          [
+            46.5,
+            334.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          46.5,
+          214.0,
+          385.5,
+          334.5
+        ]
+      },
+      {
+        "element_id": "670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82:p1:structure:1",
+        "id_origin": "project_generated",
+        "page_id": "670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82:p1",
+        "source": "pp_structure_v3",
+        "source_list_index": 1,
+        "model_block_id": 1,
+        "model_block_order": null,
+        "model_group_id": null,
+        "label": "image",
+        "content": "Segregação Proximidade Semelhança GESTALT Unidade Continuidade Pregnância ",
+        "bbox_image_pixels": [
+          568.0,
+          101.0,
+          1391.0,
+          486.0
+        ],
+        "polygon_pdf_points": [
+          [
+            284.0,
+            50.5
+          ],
+          [
+            695.5,
+            50.5
+          ],
+          [
+            695.5,
+            243.0
+          ],
+          [
+            284.0,
+            243.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          284.0,
+          50.5,
+          695.5,
+          243.0
+        ]
+      }
+    ],
+    "block_count": 2,
+    "character_count": 102,
+    "input_image": {
+      "width": 1440,
+      "height": 810,
+      "color_order": "BGR",
+      "coordinate_system": "rendered_page_image_pixels"
+    },
+    "result_images": {
+      "status": "ok",
+      "items": [
+        {
+          "reference": "imgs/img_in_image_box_568_101_1391_486.jpg",
+          "path": "documents/670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82/page_00001/imgs/img_in_image_box_568_101_1391_486.jpg",
+          "sha256": "b9c9d8aebb6fc55e1599ab50a35fc97727940858cf1fa962324abce291fadeea"
+        }
+      ]
+    },
+    "elapsed_seconds": 13.709196799900383,
+    "coordinate_status": "ok"
+  },
+  "review": {
+    "review_page_number": 1,
+    "status": "ok",
+    "drawn_count": 2,
+    "warnings": [],
+    "boundary_rounding": [],
+    "boundary_tolerance_points": 0.5,
+    "json_path": "documents/670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82/page_00001.json",
+    "path": "documents/670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82/review_structure.pdf"
+  },
+  "elapsed_seconds": 15.216833349899389,
+  "experiment": {
+    "run_id": "12963a77-bf50-4f4a-a1e6-2fb731d0c919",
+    "stage_run_id": "abe2140c-99ec-4850-90c9-d036d7fe6957"
+  }
+}

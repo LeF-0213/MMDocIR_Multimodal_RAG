@@ -1,0 +1,13 @@
+{
+  "all_pages": false,
+  "baseline": null,
+  "candidate": "/home/yeeun-hwang/abs-sandbox/MMDocIR_Multimodal_RAG/outputs/parsing_structure_20261122T134337926235Z",
+  "evaluation_config": null,
+  "gold": null,
+  "ignored": [],
+  "mode": "latest_compatible_sibling",
+  "reason": "같은 파서·선정 범위의 종료 실행 없음",
+  "schema_version": "project.parsing_auto_comparison.v1",
+  "search_root": "/home/yeeun-hwang/abs-sandbox/MMDocIR_Multimodal_RAG/outputs",
+  "status": "skipped"
+}

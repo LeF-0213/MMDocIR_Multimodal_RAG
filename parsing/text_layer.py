@@ -2,7 +2,9 @@
 
 전체 위치: 파싱 결과(page_N.json) → 규칙 검사(quality_checks)·보강(enrich)이 모델 출력과 대조할 근거로 읽는다.
 입력: page.get_text("dict")가 만든 블록 → 줄 → span 구조. 좌표는 회전 전 PDF point이고 원점은 왼쪽 위다.
-출력: 단어·줄의 글자와 사각형(PDF point), 숫자 토큰 목록. 원본 기록은 바꾸지 않는다.
+출력: 단어·줄의 글자와 사각형(PDF point), 숫자 토큰 목록, 문자 체계 집합. 원본 기록은 바꾸지 않는다.
+사각형 계산(넓이·겹침·중심 포함)과 XY-cut 영역 나누기(xycut_regions)도 여기 둔다. 보강의 읽기 순서와 표 재분할의
+표 상자 나누기가 같은 함수를 쓴다.
 
 한계
 - span 안 단어의 좌표는 span 폭을 글자 수로 나눠 어림한다. 비례폭 글꼴에서는 단어 경계가 몇 point 어긋날 수 있다.
@@ -11,7 +13,7 @@
 - 회전이 있는 페이지는 텍스트층 좌표와 블록 좌표의 기준이 같은지 확인하지 않았으므로 호출부가 걸러야 한다.
 """
 
-# 표준 라이브러리: re는 단어·숫자 토큰 분리, unicodedata는 한중일 문자 판별과 단어 토큰의 호환 정규화(NFKC)에 쓴다.
+# 표준 라이브러리: re는 단어·숫자 토큰 분리, unicodedata는 한중일 문자·문자 체계 판별과 단어 토큰의 호환 정규화(NFKC)에 쓴다.
 import re
 import unicodedata
 
@@ -138,6 +140,56 @@ def is_cjk(character: str) -> bool:
     """한중일 문자(한자·히라가나·가타카나·한글)인지 본다. 유니코드 문자 이름으로 판별한다."""
     name = unicodedata.name(character, "")
     return name.startswith(("CJK UNIFIED", "CJK COMPATIBILITY IDEOGRAPH", "HIRAGANA", "KATAKANA", "HANGUL"))
+
+
+# 문자 체계를 볼 글자 범주다. 대문자·소문자·제목 글자·기타 글자이고, 수식 글자(Lm: ー, 々, ʰ)는 여러 문자 체계에 걸쳐 쓰여 뺀다.
+SCRIPT_CATEGORIES = frozenset({"Lu", "Ll", "Lt", "Lo"})
+
+
+def scripts(text: str) -> set[str]:
+    """글자의 문자 체계 이름 집합이다. 유니코드 문자 이름의 첫 단어(LATIN, CJK, HANGUL, HIRAGANA …)로 나눈다.
+
+    먼저 NFKC로 정규화해 전각·반각 글자(Ａ, ｱ)와 서수 표시(ª)를 기본 글자로 바꾼다. 그러지 않으면 FULLWIDTH·HALFWIDTH가
+    따로 문자 체계로 잡힌다. 표준 라이브러리에 유니코드 문자 체계 속성이 없어 이름으로 어림한 것이다.
+    숫자·기호(✓, $)는 글자가 아니라 문자 체계가 없다. 아이콘 글자 거르기(enrich.py)가 OCR 글자의 문자 체계가 문서 텍스트층에
+    있는지 보는 데 쓴다.
+    """
+    return {unicodedata.name(ch, "").split(" ")[0] for ch in unicodedata.normalize("NFKC", text)
+            if unicodedata.category(ch) in SCRIPT_CATEGORIES and unicodedata.name(ch, "")}
+
+
+def xycut_regions(items: list[dict], region: list, min_gap: float, allowed=None) -> list[tuple[list, list[dict]]]:
+    """상자 목록을 XY-cut으로 나눈 (조각 영역, 조각 안 상자) 목록이다. 왼쪽 열 → 오른쪽 열, 위 → 아래 순서다.
+
+    가로 투영에 min_gap 이상의 빈 틈이 있으면 그 틈의 가운데에서 열로 나누고, 없으면 세로 투영의 틈에서 행으로 나눈 뒤
+    나뉜 조각 안에서 되풀이한다. 조각 영역은 상자 묶음의 범위가 아니라 자른 위치로 정한다. 그래서 상자가 영역 일부에만
+    있어도(오른쪽 표의 날짜 열에만 선이 있는 경우) 영역 끝까지가 조각에 들어간다.
+    items: [{"box": [x0, y0, x1, y1]}]. region: 전체 영역. allowed(axis, position, region): 그 자리에서 잘라도 되는지
+    알려 주는 함수(axis 0은 세로선 x, 1은 가로선 y). 다른 근거가 그 자리를 막으면 그 틈은 자르지 않는다.
+    """
+    if len(items) <= 1:
+        return [(list(region), list(items))]
+    for low, high in ((0, 2), (1, 3)):
+        ordered = sorted(items, key=lambda item: item["box"][low])
+        parts, cuts, current, end = [], [], [ordered[0]], ordered[0]["box"][high]
+        for item in ordered[1:]:
+            start = item["box"][low]
+            if start - end >= min_gap and (allowed is None or allowed(low, (start + end) / 2, region)):
+                parts.append(current)
+                cuts.append((start + end) / 2)
+                current = []
+            current.append(item)
+            end = max(end, item["box"][high])
+        parts.append(current)
+        if len(parts) > 1:
+            edges = [region[low], *cuts, region[high]]
+            found = []
+            for part, a, b in zip(parts, edges, edges[1:]):
+                sub = list(region)
+                sub[low], sub[high] = a, b
+                found += xycut_regions(part, sub, min_gap, allowed)
+            return found
+    return [(list(region), list(items))]
 
 
 def group_rows(words: list[dict], y_tolerance: float) -> list[list[dict]]:

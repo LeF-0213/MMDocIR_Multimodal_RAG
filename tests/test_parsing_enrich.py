@@ -123,6 +123,29 @@ class EnrichTests(unittest.TestCase):
         self.assertEqual(rows["table_unplaced_ocr"]["after_element_id"], table["element_id"])
         self.assertNotIn("uncovered_text_layer", rows)
 
+    def test_ocr_item_counts_as_read_into_table_only_when_its_words_are_adjacent_in_the_table(self):
+        # 텍스트층 "2018: Sustainability Meeting"의 단어가 표의 다른 칸에 흩어져만 있으면 표에 들어간 글이 아니다.
+        words = [{"text": t, "bbox": box} for t, box in
+                 (("2018:", [10, 10, 20, 14]), ("Sustainability", [22, 10, 50, 14]), ("Meeting", [52, 10, 66, 14]))]
+        scattered = "<table><tr><td>2018: 9</td><td>Compensation Sustainability</td><td>Governance Meeting</td></tr></table>"
+        self.assertFalse(enrich.read_into_table([0, 0, 80, 20], words, scattered))
+        self.assertTrue(enrich.read_into_table([0, 0, 80, 20], words, scattered.replace("2018: 9", "2018: Sustainability Meeting")))
+        # OCR 상자 하나가 두 칸에 걸치고 칸 글이 두 줄로 감기면, 줄·칸으로 나눈 조각마다 표에서 찾는다.
+        wrapped = [{"text": t, "bbox": box} for t, box in
+                   (("2018:", [10, 10, 20, 14]), ("Sustainability", [22, 10, 50, 14]), ("Annual", [70, 10, 90, 14]),
+                    ("Meeting", [10, 16, 25, 20]), ("report", [70, 16, 85, 20]))]
+        two_cells = "<table><tr><td>2018: Sustainability Meeting</td><td>Annual report</td></tr></table>"
+        self.assertTrue(enrich.read_into_table([0, 0, 100, 30], wrapped, two_cells))
+        # 텍스트층 단어가 스트림 순서로 오른쪽 단어부터 와도, 같은 글자를 두 번 그린 굵은 글씨여도 표에 들어간 글로 본다.
+        reversed_order = [{"text": "Revenue", "bbox": [32, 10, 60, 14]}, {"text": "Total", "bbox": [10, 10, 30, 14]}]
+        self.assertTrue(enrich.read_into_table([0, 0, 80, 20], reversed_order, "<table><tr><td>Total Revenue</td></tr></table>"))
+        bold = [{"text": "Total", "bbox": [10, 10, 30, 14]}, {"text": "Total", "bbox": [10.5, 10, 30.5, 14]},
+                {"text": "assets", "bbox": [32, 10, 50, 14]}, {"text": "assets", "bbox": [32.5, 10, 50.5, 14]}]
+        self.assertTrue(enrich.read_into_table([0, 0, 80, 20], bold, "<table><tr><td>Total assets</td></tr></table>"))
+        # 텍스트층 대조가 칸을 기호로 고친 경우(J→✓)는 기호가 표에 있으면 표에 들어간 글로 본다.
+        self.assertTrue(enrich.read_into_table([0, 0, 30, 20], [{"text": "✓", "bbox": [10, 10, 14, 14]}],
+                                               "<table><tr><td>✓</td></tr></table>"))
+
     def test_chunking_reinspects_replaced_content_and_skips_structure_limit_for_derived_tables(self):
         # 모델 한 번의 출력이 상한에 닿은 표는 신호가 붙고, 조각을 이어 붙인 파생 표로 바꾸면 새 글자로 다시 검사해 사라진다.
         rows = "".join("<tr><td>a</td><td>b</td></tr>" for _ in range(LIMITS["table_structure_tokens"] // 4 + 1))

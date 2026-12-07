@@ -1,0 +1,1728 @@
+{
+  "page_id": "d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a:p15",
+  "id_origin": "project_generated",
+  "document_id": "d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a",
+  "document_name": "NUS-Business-School-BBA-Brochure-2024",
+  "page_number": 15,
+  "page_numbering": "pdf_viewer_1_based",
+  "page_index": 14,
+  "source_sha256": "482a559e9e2cae5a831c11565786ac274d67e0f5b1096927e7fdf1c25152358e",
+  "status": "ok",
+  "geometry": {
+    "coordinate_system": "pymupdf_unrotated_page_points",
+    "origin": "top_left_of_unrotated_page",
+    "unit": "point_1/72_inch",
+    "rotation_degrees": 0,
+    "mediabox": [
+      0.0,
+      0.0,
+      496.06298828125,
+      666.1420288085938
+    ],
+    "cropbox": [
+      0.0,
+      0.0,
+      496.06298828125,
+      666.1420288085938
+    ],
+    "rotated_page_rect": [
+      0.0,
+      0.0,
+      496.06298828125,
+      666.1420288085938
+    ]
+  },
+  "native": {
+    "status": "ok",
+    "text": "RELEVANT\n  NDUSTRY\nDive into an immersive Career Compass Starter Workshop where you gain \nvaluable skills in interview and resume-writing, together with industry-\nfocused experiences through internships and work-study programmes. \nThis dynamic combination ensures you emerge market-ready and a highly \nsought-after job candidate.\nYour journey to success starts with a programme designed to set you \napart and open doors to exciting opportunities!\nI\n13",
+    "raw": {
+      "width": 496.06298828125,
+      "height": 666.1420288085938,
+      "blocks": [
+        {
+          "type": 0,
+          "number": 0,
+          "flags": 0,
+          "bbox": [
+            81.29010009765625,
+            86.55656433105469,
+            218.47079467773438,
+            131.67529296875
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 26.38117027282715,
+                  "flags": 20,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "FrutigerLTStd-Black",
+                  "color": 16777215,
+                  "alpha": 255,
+                  "ascender": 0.9539999961853027,
+                  "descender": -0.25,
+                  "text": "RELEVANT",
+                  "origin": [
+                    81.29010009765625,
+                    125.04949951171875
+                  ],
+                  "bbox": [
+                    81.29010009765625,
+                    86.55656433105469,
+                    218.47079467773438,
+                    131.67529296875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                0.9953962564468384,
+                -0.09584493935108185
+              ],
+              "bbox": [
+                81.29010009765625,
+                86.55656433105469,
+                218.47079467773438,
+                131.67529296875
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 1,
+          "flags": 0,
+          "bbox": [
+            38.83679962158203,
+            46.26884841918945,
+            180.8755340576172,
+            91.85535430908203
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 26.38117027282715,
+                  "flags": 20,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "FrutigerLTStd-Black",
+                  "color": 16777215,
+                  "alpha": 255,
+                  "ascender": 0.9539999961853027,
+                  "descender": -0.25,
+                  "text": "  NDUSTRY",
+                  "origin": [
+                    38.83679962158203,
+                    85.22955322265625
+                  ],
+                  "bbox": [
+                    38.83679962158203,
+                    46.26884841918945,
+                    180.8755340576172,
+                    91.85535430908203
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                0.9953962564468384,
+                -0.09584493935108185
+              ],
+              "bbox": [
+                38.83679962158203,
+                46.26884841918945,
+                180.8755340576172,
+                91.85535430908203
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 2,
+          "flags": 0,
+          "bbox": [
+            34.01570129394531,
+            115.29220581054688,
+            473.9178466796875,
+            237.4126434326172
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 13.000011444091797,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "FrutigerLTStd-Roman",
+                  "color": 16777215,
+                  "alpha": 255,
+                  "ascender": 0.9350000023841858,
+                  "descender": -0.25,
+                  "text": "Dive into an immersive ",
+                  "origin": [
+                    34.01570129394531,
+                    169.83963012695312
+                  ],
+                  "bbox": [
+                    34.01570129394531,
+                    144.2613525390625,
+                    172.8382110595703,
+                    173.1046600341797
+                  ]
+                },
+                {
+                  "size": 13.000011444091797,
+                  "flags": 6,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "FrutigerLTStd-Italic",
+                  "color": 16777215,
+                  "alpha": 255,
+                  "ascender": 0.9300000071525574,
+                  "descender": -0.25,
+                  "text": "Career Compass Starter Workshop",
+                  "origin": [
+                    172.70880126953125,
+                    156.48501586914062
+                  ],
+                  "bbox": [
+                    172.70880126953125,
+                    124.93289184570312,
+                    374.25238037109375,
+                    159.7500457763672
+                  ]
+                },
+                {
+                  "size": 13.000011444091797,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "FrutigerLTStd-Roman",
+                  "color": 16777215,
+                  "alpha": 255,
+                  "ascender": 0.9350000023841858,
+                  "descender": -0.25,
+                  "text": " where you gain ",
+                  "origin": [
+                    374.12298583984375,
+                    137.09124755859375
+                  ],
+                  "bbox": [
+                    374.12298583984375,
+                    115.29220581054688,
+                    473.6978759765625,
+                    140.3562774658203
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                0.9953961968421936,
+                -0.0958457887172699
+              ],
+              "bbox": [
+                34.01570129394531,
+                115.29220581054688,
+                473.6978759765625,
+                173.1046600341797
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 13.000011444091797,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "FrutigerLTStd-Roman",
+                  "color": 16777215,
+                  "alpha": 255,
+                  "ascender": 0.9350000023841858,
+                  "descender": -0.25,
+                  "text": "valuable skills in interview and resume-writing, together with industry-",
+                  "origin": [
+                    34.01570129394531,
+                    185.9166259765625
+                  ],
+                  "bbox": [
+                    34.01570129394531,
+                    133.32395935058594,
+                    453.39471435546875,
+                    189.18165588378906
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                0.9953961968421936,
+                -0.0958457887172699
+              ],
+              "bbox": [
+                34.01570129394531,
+                133.32395935058594,
+                453.39471435546875,
+                189.18165588378906
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 13.000011444091797,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "FrutigerLTStd-Roman",
+                  "color": 16777215,
+                  "alpha": 255,
+                  "ascender": 0.9350000023841858,
+                  "descender": -0.25,
+                  "text": "focused experiences through internships and work-study programmes. ",
+                  "origin": [
+                    34.01570129394531,
+                    201.99362182617188
+                  ],
+                  "bbox": [
+                    34.01570129394531,
+                    149.32989501953125,
+                    454.13232421875,
+                    205.25865173339844
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                0.9953961968421936,
+                -0.0958457887172699
+              ],
+              "bbox": [
+                34.01570129394531,
+                149.32989501953125,
+                454.13232421875,
+                205.25865173339844
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 13.000011444091797,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "FrutigerLTStd-Roman",
+                  "color": 16777215,
+                  "alpha": 255,
+                  "ascender": 0.9350000023841858,
+                  "descender": -0.25,
+                  "text": "This dynamic combination ensures you emerge market-ready and a highly ",
+                  "origin": [
+                    34.01570129394531,
+                    218.07061767578125
+                  ],
+                  "bbox": [
+                    34.01570129394531,
+                    163.50164794921875,
+                    473.9178466796875,
+                    221.3356475830078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                0.9953961968421936,
+                -0.0958457887172699
+              ],
+              "bbox": [
+                34.01570129394531,
+                163.50164794921875,
+                473.9178466796875,
+                221.3356475830078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 13.000011444091797,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "FrutigerLTStd-Roman",
+                  "color": 16777215,
+                  "alpha": 255,
+                  "ascender": 0.9350000023841858,
+                  "descender": -0.25,
+                  "text": "sought-after job candidate.",
+                  "origin": [
+                    34.01570129394531,
+                    234.14761352539062
+                  ],
+                  "bbox": [
+                    34.01570129394531,
+                    206.33651733398438,
+                    196.02700805664062,
+                    237.4126434326172
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                0.9953961968421936,
+                -0.0958457887172699
+              ],
+              "bbox": [
+                34.01570129394531,
+                206.33651733398438,
+                196.02700805664062,
+                237.4126434326172
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 3,
+          "flags": 0,
+          "bbox": [
+            34.01570129394531,
+            214.73931884765625,
+            442.6932067871094,
+            285.6435852050781
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 13.000011444091797,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "FrutigerLTStd-Roman",
+                  "color": 16777215,
+                  "alpha": 255,
+                  "ascender": 0.9350000023841858,
+                  "descender": -0.25,
+                  "text": "Your journey to success starts with a programme designed to set you ",
+                  "origin": [
+                    34.01570129394531,
+                    266.30157470703125
+                  ],
+                  "bbox": [
+                    34.01570129394531,
+                    214.73931884765625,
+                    442.6932067871094,
+                    269.56658935546875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                0.9953961968421936,
+                -0.0958457887172699
+              ],
+              "bbox": [
+                34.01570129394531,
+                214.73931884765625,
+                442.6932067871094,
+                269.56658935546875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 13.000011444091797,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "FrutigerLTStd-Roman",
+                  "color": 16777215,
+                  "alpha": 255,
+                  "ascender": 0.9350000023841858,
+                  "descender": -0.25,
+                  "text": "apart and open doors to exciting opportunities!",
+                  "origin": [
+                    34.01570129394531,
+                    282.3785705566406
+                  ],
+                  "bbox": [
+                    34.01570129394531,
+                    242.90875244140625,
+                    317.10845947265625,
+                    285.6435852050781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                0.9953961968421936,
+                -0.0958457887172699
+              ],
+              "bbox": [
+                34.01570129394531,
+                242.90875244140625,
+                317.10845947265625,
+                285.6435852050781
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 4,
+          "flags": 0,
+          "bbox": [
+            36.62179946899414,
+            41.42582702636719,
+            54.54460906982422,
+            108.35855865478516
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 53.90927505493164,
+                  "flags": 20,
+                  "bidi": 0,
+                  "char_flags": 40,
+                  "font": "FrutigerLTStd-Black",
+                  "color": 16224798,
+                  "alpha": 255,
+                  "ascender": 0.9539999961853027,
+                  "descender": -0.25,
+                  "text": "I",
+                  "origin": [
+                    36.62179946899414,
+                    94.81890869140625
+                  ],
+                  "bbox": [
+                    36.62179946899414,
+                    41.42582702636719,
+                    54.54460906982422,
+                    108.35855865478516
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                0.9953961372375488,
+                -0.09584618359804153
+              ],
+              "bbox": [
+                36.62179946899414,
+                41.42582702636719,
+                54.54460906982422,
+                108.35855865478516
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 5,
+          "flags": 0,
+          "bbox": [
+            452.0852966308594,
+            638.3795776367188,
+            462.0472717285156,
+            650.0531005859375
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 9.000004768371582,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "FrutigerLTStd-Roman",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9350000023841858,
+                  "descender": -0.25,
+                  "text": "13",
+                  "origin": [
+                    452.0852966308594,
+                    647.792724609375
+                  ],
+                  "bbox": [
+                    452.0852966308594,
+                    638.3795776367188,
+                    462.0472717285156,
+                    650.0531005859375
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                0.9953963160514832,
+                -0.0958440899848938
+              ],
+              "bbox": [
+                452.0852966308594,
+                638.3795776367188,
+                462.0472717285156,
+                650.0531005859375
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "extraction_flags": 195,
+    "sort": false
+  },
+  "images": {
+    "status": "ok",
+    "options": {
+      "hashes": true,
+      "xrefs": true
+    },
+    "digest_algorithm": "md5",
+    "digest_encoding": "hex",
+    "items": [
+      {
+        "number": 0,
+        "bbox": [
+          89.0,
+          129.0,
+          497.0,
+          667.0
+        ],
+        "transform": [
+          408.0,
+          0.0,
+          0.0,
+          538.0,
+          89.0,
+          129.0
+        ],
+        "width": 408,
+        "height": 538,
+        "colorspace": 3,
+        "cs-name": "DeviceRGB",
+        "xres": 96,
+        "yres": 96,
+        "bpc": 8,
+        "size": 658512,
+        "digest": "9ae9f46d1c713d5ab0afff0054edef6a",
+        "has-mask": false,
+        "xref": 0
+      },
+      {
+        "number": 1,
+        "bbox": [
+          223.0,
+          200.0,
+          497.0,
+          667.0
+        ],
+        "transform": [
+          274.0,
+          0.0,
+          0.0,
+          467.0,
+          223.0,
+          200.0
+        ],
+        "width": 274,
+        "height": 467,
+        "colorspace": 3,
+        "cs-name": "DeviceRGB",
+        "xres": 96,
+        "yres": 96,
+        "bpc": 8,
+        "size": 383874,
+        "digest": "08993a6f356cc72d2cee5b5697b755c1",
+        "has-mask": false,
+        "xref": 0
+      },
+      {
+        "number": 2,
+        "bbox": [
+          224.5039520263672,
+          201.28778076171875,
+          536.8489379882812,
+          675.77685546875
+        ],
+        "transform": [
+          312.3450012207031,
+          0.0,
+          -0.0,
+          474.48907470703125,
+          224.5039520263672,
+          201.28778076171875
+        ],
+        "width": 625,
+        "height": 949,
+        "colorspace": 3,
+        "cs-name": "ICCBased(RGB,sRGB IEC61966-2.1)",
+        "xres": 96,
+        "yres": 96,
+        "bpc": 8,
+        "size": 170120,
+        "digest": "50786f3770903a706446eafb58c11707",
+        "has-mask": true,
+        "xref": 847
+      },
+      {
+        "number": 3,
+        "bbox": [
+          59.0,
+          0.0,
+          497.0,
+          667.0
+        ],
+        "transform": [
+          438.0,
+          0.0,
+          0.0,
+          667.0,
+          59.0,
+          0.0
+        ],
+        "width": 438,
+        "height": 667,
+        "colorspace": 3,
+        "cs-name": "DeviceRGB",
+        "xres": 96,
+        "yres": 96,
+        "bpc": 8,
+        "size": 876438,
+        "digest": "07fdb871f36b0d851c0f214ed5b5200c",
+        "has-mask": false,
+        "xref": 0
+      },
+      {
+        "number": 4,
+        "bbox": [
+          78.63481140136719,
+          -1.03875732421875,
+          497.1348876953125,
+          591.9365234375
+        ],
+        "transform": [
+          418.50006103515625,
+          0.0,
+          -0.0,
+          592.9752807617188,
+          78.63481140136719,
+          -1.03875732421875
+        ],
+        "width": 838,
+        "height": 1186,
+        "colorspace": 3,
+        "cs-name": "ICCBased(RGB,sRGB IEC61966-2.1)",
+        "xres": 96,
+        "yres": 96,
+        "bpc": 8,
+        "size": 147850,
+        "digest": "1bca3efe1e807df8354de03e8821413a",
+        "has-mask": true,
+        "xref": 969
+      },
+      {
+        "number": 5,
+        "bbox": [
+          0.0,
+          72.0,
+          497.0,
+          667.0
+        ],
+        "transform": [
+          497.0,
+          0.0,
+          0.0,
+          595.0,
+          0.0,
+          72.0
+        ],
+        "width": 497,
+        "height": 595,
+        "colorspace": 3,
+        "cs-name": "DeviceRGB",
+        "xres": 96,
+        "yres": 96,
+        "bpc": 8,
+        "size": 887145,
+        "digest": "f87eb1d4984ff41d4c96cb5d56ec8e7f",
+        "has-mask": false,
+        "xref": 0
+      },
+      {
+        "number": 6,
+        "bbox": [
+          -1.0146262645721436,
+          265.2150573730469,
+          497.2231140136719,
+          624.3128662109375
+        ],
+        "transform": [
+          498.23773193359375,
+          0.0,
+          -0.0,
+          359.0978088378906,
+          -1.0146262645721436,
+          265.2150573730469
+        ],
+        "width": 997,
+        "height": 719,
+        "colorspace": 3,
+        "cs-name": "ICCBased(RGB,sRGB IEC61966-2.1)",
+        "xres": 96,
+        "yres": 96,
+        "bpc": 8,
+        "size": 128073,
+        "digest": "88a603caf0054d68840d3f44b1960fcd",
+        "has-mask": false,
+        "xref": 531
+      },
+      {
+        "number": 7,
+        "bbox": [
+          0.0,
+          55.0,
+          422.0,
+          150.0
+        ],
+        "transform": [
+          422.0,
+          0.0,
+          0.0,
+          95.0,
+          0.0,
+          55.0
+        ],
+        "width": 422,
+        "height": 95,
+        "colorspace": 3,
+        "cs-name": "DeviceRGB",
+        "xres": 96,
+        "yres": 96,
+        "bpc": 8,
+        "size": 120270,
+        "digest": "9290c2941b07a8c83ad40e74eb14a062",
+        "has-mask": false,
+        "xref": 0
+      },
+      {
+        "number": 9,
+        "bbox": [
+          421.0,
+          55.0,
+          441.0,
+          109.0
+        ],
+        "transform": [
+          20.0,
+          0.0,
+          0.0,
+          54.0,
+          421.0,
+          55.0
+        ],
+        "width": 20,
+        "height": 54,
+        "colorspace": 3,
+        "cs-name": "DeviceRGB",
+        "xres": 96,
+        "yres": 96,
+        "bpc": 8,
+        "size": 3240,
+        "digest": "d646b527fe4a5a1fb2fcc340e4d1c013",
+        "has-mask": false,
+        "xref": 0
+      },
+      {
+        "number": 10,
+        "bbox": [
+          0.0,
+          29.0,
+          234.0,
+          106.0
+        ],
+        "transform": [
+          234.0,
+          0.0,
+          0.0,
+          77.0,
+          0.0,
+          29.0
+        ],
+        "width": 234,
+        "height": 77,
+        "colorspace": 3,
+        "cs-name": "DeviceRGB",
+        "xres": 96,
+        "yres": 96,
+        "bpc": 8,
+        "size": 54054,
+        "digest": "9a4f471304a3bcfe5af6ba9d3539e241",
+        "has-mask": false,
+        "xref": 0
+      },
+      {
+        "number": 12,
+        "bbox": [
+          233.0,
+          29.0,
+          254.0,
+          84.0
+        ],
+        "transform": [
+          21.0,
+          0.0,
+          0.0,
+          55.0,
+          233.0,
+          29.0
+        ],
+        "width": 21,
+        "height": 55,
+        "colorspace": 3,
+        "cs-name": "DeviceRGB",
+        "xres": 96,
+        "yres": 96,
+        "bpc": 8,
+        "size": 3465,
+        "digest": "cb9f209f9ed39642ee8385c5d8ea7680",
+        "has-mask": false,
+        "xref": 0
+      },
+      {
+        "number": 16,
+        "bbox": [
+          -1.038468599319458,
+          340.6775817871094,
+          3.933906555175781e-06,
+          588.3175048828125
+        ],
+        "transform": [
+          1.0384725332260132,
+          0.0,
+          -0.0,
+          247.63992309570312,
+          -1.038468599319458,
+          340.6775817871094
+        ],
+        "width": 3,
+        "height": 496,
+        "colorspace": 3,
+        "cs-name": "ICCBased(RGB,sRGB IEC61966-2.1)",
+        "xres": 96,
+        "yres": 96,
+        "bpc": 8,
+        "size": 1301,
+        "digest": "585c7371b0cc47951b929b0e6034bb69",
+        "has-mask": false,
+        "xref": 533
+      }
+    ]
+  },
+  "render": {
+    "status": "ok",
+    "dpi": 144,
+    "dpi_rule": null,
+    "width": 993,
+    "height": 1333,
+    "coordinate_system": "rendered_page_image_pixels",
+    "origin": "top_left",
+    "unit": "pixel",
+    "render_color_order": "RGB",
+    "input_color_order": "BGR",
+    "annotation_included": true,
+    "pixmap_origin_pixels": [
+      0,
+      0
+    ],
+    "pixel_to_pdf_matrix": [
+      0.5,
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      0.0
+    ]
+  },
+  "page_image": {
+    "path": "documents/d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a/page_00015.png",
+    "sha256": "ca4f2bbb79d777dc36afa802f082af2ca132e875aba52265648f0fa93fff3619"
+  },
+  "parsing": {
+    "page_id": "d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a:p15",
+    "source": "pp_structure_v3",
+    "status": "ok",
+    "raw": {
+      "res": {
+        "input_path": null,
+        "page_index": null,
+        "page_count": null,
+        "width": 993,
+        "height": 1333,
+        "model_settings": {
+          "use_doc_preprocessor": true,
+          "use_seal_recognition": false,
+          "use_table_recognition": true,
+          "use_formula_recognition": true,
+          "use_chart_recognition": true,
+          "use_region_detection": true,
+          "format_block_content": false,
+          "markdown_ignore_labels": []
+        },
+        "parsing_res_list": [
+          {
+            "block_label": "paragraph_title",
+            "block_content": "NDUSTRY KLLEU ",
+            "block_bbox": [
+              107,
+              99,
+              442,
+              251
+            ],
+            "block_id": 0,
+            "block_order": 1
+          },
+          {
+            "block_label": "text",
+            "block_content": "focused experiences through internships and work-study programmes.This dynamic combination ensures you emerge market-ready and a highly valuable skills in interview and resume-writing, together with industrysought-after job candidate.Your journey to success starts with a programme designed to set you ",
+            "block_bbox": [
+              62,
+              234,
+              944,
+              474
+            ],
+            "block_id": 1,
+            "block_order": 2
+          }
+        ],
+        "doc_preprocessor_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_orientation_classify": false,
+            "use_doc_unwarping": false
+          },
+          "angle": -1
+        },
+        "layout_det_res": {
+          "input_path": null,
+          "page_index": null,
+          "boxes": [
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.6491876244544983,
+              "coordinate": [
+                62.26336669921875,
+                234.17164611816406,
+                944.4415893554688,
+                474.138671875
+              ]
+            },
+            {
+              "cls_id": 0,
+              "label": "paragraph_title",
+              "score": 0.4584241509437561,
+              "coordinate": [
+                107.718994140625,
+                99.30858612060547,
+                442.59234619140625,
+                251.46539306640625
+              ]
+            }
+          ]
+        },
+        "overall_ocr_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_preprocessor": false,
+            "use_textline_orientation": true
+          },
+          "dt_polys": [
+            [
+              [
+                59,
+                100
+              ],
+              [
+                372,
+                75
+              ],
+              [
+                380,
+                171
+              ],
+              [
+                67,
+                197
+              ]
+            ],
+            [
+              [
+                155,
+                234
+              ],
+              [
+                444,
+                234
+              ],
+              [
+                444,
+                258
+              ],
+              [
+                155,
+                258
+              ]
+            ],
+            [
+              [
+                64,
+                234
+              ],
+              [
+                943,
+                234
+              ],
+              [
+                943,
+                345
+              ],
+              [
+                64,
+                345
+              ]
+            ],
+            [
+              [
+                62,
+                346
+              ],
+              [
+                906,
+                268
+              ],
+              [
+                909,
+                299
+              ],
+              [
+                65,
+                377
+              ]
+            ],
+            [
+              [
+                61,
+                379
+              ],
+              [
+                901,
+                299
+              ],
+              [
+                904,
+                331
+              ],
+              [
+                64,
+                412
+              ]
+            ],
+            [
+              [
+                61,
+                411
+              ],
+              [
+                941,
+                327
+              ],
+              [
+                944,
+                360
+              ],
+              [
+                64,
+                443
+              ]
+            ],
+            [
+              [
+                62,
+                444
+              ],
+              [
+                392,
+                413
+              ],
+              [
+                395,
+                444
+              ],
+              [
+                65,
+                475
+              ]
+            ],
+            [
+              [
+                63,
+                508
+              ],
+              [
+                878,
+                431
+              ],
+              [
+                881,
+                461
+              ],
+              [
+                66,
+                538
+              ]
+            ],
+            [
+              [
+                63,
+                541
+              ],
+              [
+                633,
+                486
+              ],
+              [
+                637,
+                517
+              ],
+              [
+                66,
+                572
+              ]
+            ],
+            [
+              [
+                901,
+                1278
+              ],
+              [
+                926,
+                1278
+              ],
+              [
+                926,
+                1300
+              ],
+              [
+                901,
+                1300
+              ]
+            ],
+            [
+              [
+                155,
+                175
+              ],
+              [
+                442,
+                175
+              ],
+              [
+                442,
+                251
+              ],
+              [
+                155,
+                251
+              ]
+            ],
+            [
+              [
+                107,
+                231
+              ],
+              [
+                442,
+                231
+              ],
+              [
+                442,
+                251
+              ],
+              [
+                107,
+                251
+              ]
+            ]
+          ],
+          "text_det_params": {
+            "limit_side_len": 736,
+            "limit_type": "min",
+            "thresh": 0.3,
+            "max_side_limit": 4000,
+            "box_thresh": 0.6,
+            "unclip_ratio": 1.5
+          },
+          "text_type": "general",
+          "textline_orientation_angles": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "text_rec_score_thresh": 0.0,
+          "return_word_box": false,
+          "rec_texts": [
+            "NDUSTRY",
+            "",
+            "",
+            "valuable skills in interview and resume-writing, together with industry-",
+            "focused experiences through internships and work-study programmes.",
+            "This dynamic combination ensures you emerge market-ready and a highly",
+            "sought-after job candidate.",
+            "Your journey to success starts with a programme designed to set you",
+            "apart and open doors to exciting opportunities!",
+            "13",
+            "",
+            "KLLEU"
+          ],
+          "rec_scores": [
+            0.9999733567237854,
+            0.3743700683116913,
+            0.4391191005706787,
+            0.9999877214431763,
+            0.9843549728393555,
+            0.9999105334281921,
+            0.99986732006073,
+            0.9976253509521484,
+            0.9999883770942688,
+            0.9988781213760376,
+            0.9999894499778748,
+            0.5323018431663513
+          ],
+          "rec_polys": [
+            [
+              [
+                59,
+                100
+              ],
+              [
+                372,
+                75
+              ],
+              [
+                380,
+                171
+              ],
+              [
+                67,
+                197
+              ]
+            ],
+            [
+              [
+                155,
+                234
+              ],
+              [
+                444,
+                234
+              ],
+              [
+                444,
+                258
+              ],
+              [
+                155,
+                258
+              ]
+            ],
+            [
+              [
+                64,
+                234
+              ],
+              [
+                943,
+                234
+              ],
+              [
+                943,
+                345
+              ],
+              [
+                64,
+                345
+              ]
+            ],
+            [
+              [
+                62,
+                346
+              ],
+              [
+                906,
+                268
+              ],
+              [
+                909,
+                299
+              ],
+              [
+                65,
+                377
+              ]
+            ],
+            [
+              [
+                61,
+                379
+              ],
+              [
+                901,
+                299
+              ],
+              [
+                904,
+                331
+              ],
+              [
+                64,
+                412
+              ]
+            ],
+            [
+              [
+                61,
+                411
+              ],
+              [
+                941,
+                327
+              ],
+              [
+                944,
+                360
+              ],
+              [
+                64,
+                443
+              ]
+            ],
+            [
+              [
+                62,
+                444
+              ],
+              [
+                392,
+                413
+              ],
+              [
+                395,
+                444
+              ],
+              [
+                65,
+                475
+              ]
+            ],
+            [
+              [
+                63,
+                508
+              ],
+              [
+                878,
+                431
+              ],
+              [
+                881,
+                461
+              ],
+              [
+                66,
+                538
+              ]
+            ],
+            [
+              [
+                63,
+                541
+              ],
+              [
+                633,
+                486
+              ],
+              [
+                637,
+                517
+              ],
+              [
+                66,
+                572
+              ]
+            ],
+            [
+              [
+                901,
+                1278
+              ],
+              [
+                926,
+                1278
+              ],
+              [
+                926,
+                1300
+              ],
+              [
+                901,
+                1300
+              ]
+            ],
+            [
+              [
+                155,
+                175
+              ],
+              [
+                442,
+                175
+              ],
+              [
+                442,
+                251
+              ],
+              [
+                155,
+                251
+              ]
+            ],
+            [
+              [
+                107,
+                231
+              ],
+              [
+                442,
+                231
+              ],
+              [
+                442,
+                251
+              ],
+              [
+                107,
+                251
+              ]
+            ]
+          ],
+          "rec_boxes": [
+            [
+              59.0,
+              75.0,
+              380.0,
+              197.0
+            ],
+            [
+              155.0,
+              234.0,
+              444.0,
+              258.0
+            ],
+            [
+              64.0,
+              234.17164611816406,
+              943.0,
+              345.0
+            ],
+            [
+              62.0,
+              268.0,
+              909.0,
+              377.0
+            ],
+            [
+              61.0,
+              299.0,
+              904.0,
+              412.0
+            ],
+            [
+              61.0,
+              327.0,
+              944.0,
+              443.0
+            ],
+            [
+              62.0,
+              413.0,
+              395.0,
+              475.0
+            ],
+            [
+              63.0,
+              431.0,
+              881.0,
+              538.0
+            ],
+            [
+              63.0,
+              486.0,
+              637.0,
+              572.0
+            ],
+            [
+              901.0,
+              1278.0,
+              926.0,
+              1300.0
+            ],
+            [
+              155.0,
+              175.0,
+              442.59234619140625,
+              251.46539306640625
+            ],
+            [
+              107.718994140625,
+              231.0,
+              442.59234619140625,
+              251.46539306640625
+            ]
+          ]
+        }
+      }
+    },
+    "blocks": [
+      {
+        "element_id": "d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a:p15:structure:0",
+        "id_origin": "project_generated",
+        "page_id": "d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a:p15",
+        "source": "pp_structure_v3",
+        "source_list_index": 0,
+        "model_block_id": 0,
+        "model_block_order": 1,
+        "model_group_id": null,
+        "label": "paragraph_title",
+        "content": "NDUSTRY KLLEU ",
+        "bbox_image_pixels": [
+          107.0,
+          99.0,
+          442.0,
+          251.0
+        ],
+        "polygon_pdf_points": [
+          [
+            53.5,
+            49.5
+          ],
+          [
+            221.0,
+            49.5
+          ],
+          [
+            221.0,
+            125.5
+          ],
+          [
+            53.5,
+            125.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          53.5,
+          49.5,
+          221.0,
+          125.5
+        ]
+      },
+      {
+        "element_id": "d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a:p15:structure:1",
+        "id_origin": "project_generated",
+        "page_id": "d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a:p15",
+        "source": "pp_structure_v3",
+        "source_list_index": 1,
+        "model_block_id": 1,
+        "model_block_order": 2,
+        "model_group_id": null,
+        "label": "text",
+        "content": "focused experiences through internships and work-study programmes.This dynamic combination ensures you emerge market-ready and a highly valuable skills in interview and resume-writing, together with industrysought-after job candidate.Your journey to success starts with a programme designed to set you ",
+        "bbox_image_pixels": [
+          62.0,
+          234.0,
+          944.0,
+          474.0
+        ],
+        "polygon_pdf_points": [
+          [
+            31.0,
+            117.0
+          ],
+          [
+            472.0,
+            117.0
+          ],
+          [
+            472.0,
+            237.0
+          ],
+          [
+            31.0,
+            237.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          31.0,
+          117.0,
+          472.0,
+          237.0
+        ]
+      }
+    ],
+    "block_count": 2,
+    "character_count": 314,
+    "input_image": {
+      "width": 993,
+      "height": 1333,
+      "color_order": "BGR",
+      "coordinate_system": "rendered_page_image_pixels"
+    },
+    "result_images": {
+      "status": "ok",
+      "items": []
+    },
+    "elapsed_seconds": 20.91821376187727,
+    "project_textline_orientation": {
+      "classified_180": 0,
+      "kept_upright": 0,
+      "lines": []
+    },
+    "coordinate_status": "ok"
+  },
+  "review": {
+    "review_page_number": 15,
+    "status": "ok",
+    "drawn_count": 2,
+    "warnings": [],
+    "boundary_rounding": [],
+    "boundary_tolerance_points": 0.5,
+    "json_path": "documents/d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a/page_00015.json",
+    "path": "documents/d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a/review_structure.pdf"
+  },
+  "elapsed_seconds": 22.963097929023206,
+  "experiment": {
+    "run_id": "f7ec070b-d496-4b96-996a-84a707705dc7",
+    "stage_run_id": "cb53e22a-f4c5-4f9b-b29d-599536f42f54"
+  }
+}

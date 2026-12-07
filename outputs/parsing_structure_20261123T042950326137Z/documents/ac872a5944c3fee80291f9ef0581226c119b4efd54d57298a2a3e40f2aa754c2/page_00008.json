@@ -1,0 +1,713 @@
+{
+  "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p8",
+  "id_origin": "project_generated",
+  "document_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2",
+  "document_name": "competitiveoutcomes-091006065143-phpapp01_95",
+  "page_number": 8,
+  "page_numbering": "pdf_viewer_1_based",
+  "page_index": 7,
+  "source_sha256": "964fc4748a7698dd5af398a714f97cf430ff93f8646b75021c43bfb392fae870",
+  "status": "ok",
+  "geometry": {
+    "coordinate_system": "pymupdf_unrotated_page_points",
+    "origin": "top_left_of_unrotated_page",
+    "unit": "point_1/72_inch",
+    "rotation_degrees": 0,
+    "mediabox": [
+      0.0,
+      0.0,
+      768.0,
+      576.0
+    ],
+    "cropbox": [
+      0.0,
+      0.0,
+      768.0,
+      576.0
+    ],
+    "rotated_page_rect": [
+      0.0,
+      0.0,
+      768.0,
+      576.0
+    ]
+  },
+  "native": {
+    "status": "empty",
+    "text": "",
+    "raw": {
+      "width": 768.0,
+      "height": 576.0,
+      "blocks": []
+    },
+    "extraction_flags": 195,
+    "sort": false
+  },
+  "images": {
+    "status": "ok",
+    "options": {
+      "hashes": true,
+      "xrefs": true
+    },
+    "digest_algorithm": "md5",
+    "digest_encoding": "hex",
+    "items": [
+      {
+        "number": 0,
+        "bbox": [
+          0.0,
+          0.0,
+          768.0,
+          576.0
+        ],
+        "transform": [
+          768.0,
+          0.0,
+          -0.0,
+          576.0,
+          0.0,
+          0.0
+        ],
+        "width": 1024,
+        "height": 768,
+        "colorspace": 3,
+        "cs-name": "DeviceRGB",
+        "xres": 96,
+        "yres": 96,
+        "bpc": 8,
+        "size": 87360,
+        "digest": "150d2f26e091429b59ae0b9b605194ad",
+        "has-mask": false,
+        "xref": 25
+      }
+    ]
+  },
+  "render": {
+    "status": "ok",
+    "dpi": 144,
+    "dpi_rule": null,
+    "width": 1536,
+    "height": 1152,
+    "coordinate_system": "rendered_page_image_pixels",
+    "origin": "top_left",
+    "unit": "pixel",
+    "render_color_order": "RGB",
+    "input_color_order": "BGR",
+    "annotation_included": true,
+    "pixmap_origin_pixels": [
+      0,
+      0
+    ],
+    "pixel_to_pdf_matrix": [
+      0.5,
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      0.0
+    ]
+  },
+  "page_image": {
+    "path": "documents/ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2/page_00008.png",
+    "sha256": "780bf272a72a42deefc19c21a7bda93a166fc45b2e6efad1c488e17fa4eccdde"
+  },
+  "parsing": {
+    "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p8",
+    "source": "pp_structure_v3",
+    "status": "ok",
+    "raw": {
+      "res": {
+        "input_path": null,
+        "page_index": null,
+        "page_count": null,
+        "width": 1536,
+        "height": 1152,
+        "model_settings": {
+          "use_doc_preprocessor": true,
+          "use_seal_recognition": false,
+          "use_table_recognition": true,
+          "use_formula_recognition": true,
+          "use_chart_recognition": true,
+          "use_region_detection": true,
+          "format_block_content": false,
+          "markdown_ignore_labels": []
+        },
+        "parsing_res_list": [
+          {
+            "block_label": "doc_title",
+            "block_content": "Focus and differential outcomes ",
+            "block_bbox": [
+              155,
+              101,
+              1374,
+              178
+            ],
+            "block_id": 0,
+            "block_order": 1
+          },
+          {
+            "block_label": "text",
+            "block_content": "Does musical talent exist?Does athletic talent exist?",
+            "block_bbox": [
+              86,
+              287,
+              807,
+              443
+            ],
+            "block_id": 1,
+            "block_order": 2
+          },
+          {
+            "block_label": "image",
+            "block_content": "",
+            "block_bbox": [
+              0,
+              484,
+              1002,
+              1150
+            ],
+            "block_id": 2,
+            "block_order": null
+          },
+          {
+            "block_label": "text",
+            "block_content": "Obviously, Yes,Right?\n",
+            "block_bbox": [
+              1034,
+              862,
+              1443,
+              1009
+            ],
+            "block_id": 3,
+            "block_order": 3
+          }
+        ],
+        "doc_preprocessor_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_orientation_classify": false,
+            "use_doc_unwarping": false
+          },
+          "angle": -1
+        },
+        "layout_det_res": {
+          "input_path": null,
+          "page_index": null,
+          "boxes": [
+            {
+              "cls_id": 1,
+              "label": "image",
+              "score": 0.9575485587120056,
+              "coordinate": [
+                0.22613525390625,
+                484.2982177734375,
+                1002.5491333007812,
+                1150.7188720703125
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.8359906077384949,
+              "coordinate": [
+                86.41061401367188,
+                287.198486328125,
+                807.7633056640625,
+                443.26275634765625
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.8082776069641113,
+              "coordinate": [
+                1034.486083984375,
+                862.546875,
+                1443.818359375,
+                1009.27783203125
+              ]
+            },
+            {
+              "cls_id": 10,
+              "label": "doc_title",
+              "score": 0.724047839641571,
+              "coordinate": [
+                155.28228759765625,
+                101.70820617675781,
+                1374.9892578125,
+                178.89707946777344
+              ]
+            }
+          ]
+        },
+        "overall_ocr_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_preprocessor": false,
+            "use_textline_orientation": true
+          },
+          "dt_polys": [
+            [
+              [
+                150,
+                96
+              ],
+              [
+                1384,
+                99
+              ],
+              [
+                1384,
+                187
+              ],
+              [
+                150,
+                184
+              ]
+            ],
+            [
+              [
+                90,
+                287
+              ],
+              [
+                810,
+                287
+              ],
+              [
+                810,
+                348
+              ],
+              [
+                90,
+                348
+              ]
+            ],
+            [
+              [
+                91,
+                386
+              ],
+              [
+                807,
+                386
+              ],
+              [
+                807,
+                447
+              ],
+              [
+                91,
+                447
+              ]
+            ],
+            [
+              [
+                1034,
+                860
+              ],
+              [
+                1446,
+                862
+              ],
+              [
+                1446,
+                931
+              ],
+              [
+                1034,
+                929
+              ]
+            ],
+            [
+              [
+                1032,
+                941
+              ],
+              [
+                1219,
+                941
+              ],
+              [
+                1219,
+                1017
+              ],
+              [
+                1032,
+                1017
+              ]
+            ]
+          ],
+          "text_det_params": {
+            "limit_side_len": 736,
+            "limit_type": "min",
+            "thresh": 0.3,
+            "max_side_limit": 4000,
+            "box_thresh": 0.6,
+            "unclip_ratio": 1.5
+          },
+          "text_type": "general",
+          "textline_orientation_angles": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "text_rec_score_thresh": 0.0,
+          "return_word_box": false,
+          "rec_texts": [
+            "Focus and differential outcomes",
+            "Does musical talent exist?",
+            "Does athletic talent exist?",
+            "Obviously, Yes,",
+            "Right?"
+          ],
+          "rec_scores": [
+            0.996336817741394,
+            0.999191164970398,
+            0.9999958276748657,
+            0.9978996515274048,
+            0.9999558925628662
+          ],
+          "rec_polys": [
+            [
+              [
+                150,
+                96
+              ],
+              [
+                1384,
+                99
+              ],
+              [
+                1384,
+                187
+              ],
+              [
+                150,
+                184
+              ]
+            ],
+            [
+              [
+                90,
+                287
+              ],
+              [
+                810,
+                287
+              ],
+              [
+                810,
+                348
+              ],
+              [
+                90,
+                348
+              ]
+            ],
+            [
+              [
+                91,
+                386
+              ],
+              [
+                807,
+                386
+              ],
+              [
+                807,
+                447
+              ],
+              [
+                91,
+                447
+              ]
+            ],
+            [
+              [
+                1034,
+                860
+              ],
+              [
+                1446,
+                862
+              ],
+              [
+                1446,
+                931
+              ],
+              [
+                1034,
+                929
+              ]
+            ],
+            [
+              [
+                1032,
+                941
+              ],
+              [
+                1219,
+                941
+              ],
+              [
+                1219,
+                1017
+              ],
+              [
+                1032,
+                1017
+              ]
+            ]
+          ],
+          "rec_boxes": [
+            [
+              150,
+              96,
+              1384,
+              187
+            ],
+            [
+              90,
+              287,
+              810,
+              348
+            ],
+            [
+              91,
+              386,
+              807,
+              447
+            ],
+            [
+              1034,
+              860,
+              1446,
+              931
+            ],
+            [
+              1032,
+              941,
+              1219,
+              1017
+            ]
+          ]
+        }
+      }
+    },
+    "blocks": [
+      {
+        "element_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p8:structure:0",
+        "id_origin": "project_generated",
+        "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p8",
+        "source": "pp_structure_v3",
+        "source_list_index": 0,
+        "model_block_id": 0,
+        "model_block_order": 1,
+        "model_group_id": null,
+        "label": "doc_title",
+        "content": "Focus and differential outcomes ",
+        "bbox_image_pixels": [
+          155.0,
+          101.0,
+          1374.0,
+          178.0
+        ],
+        "polygon_pdf_points": [
+          [
+            77.5,
+            50.5
+          ],
+          [
+            687.0,
+            50.5
+          ],
+          [
+            687.0,
+            89.0
+          ],
+          [
+            77.5,
+            89.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          77.5,
+          50.5,
+          687.0,
+          89.0
+        ]
+      },
+      {
+        "element_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p8:structure:1",
+        "id_origin": "project_generated",
+        "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p8",
+        "source": "pp_structure_v3",
+        "source_list_index": 1,
+        "model_block_id": 1,
+        "model_block_order": 2,
+        "model_group_id": null,
+        "label": "text",
+        "content": "Does musical talent exist?Does athletic talent exist?",
+        "bbox_image_pixels": [
+          86.0,
+          287.0,
+          807.0,
+          443.0
+        ],
+        "polygon_pdf_points": [
+          [
+            43.0,
+            143.5
+          ],
+          [
+            403.5,
+            143.5
+          ],
+          [
+            403.5,
+            221.5
+          ],
+          [
+            43.0,
+            221.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          43.0,
+          143.5,
+          403.5,
+          221.5
+        ]
+      },
+      {
+        "element_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p8:structure:2",
+        "id_origin": "project_generated",
+        "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p8",
+        "source": "pp_structure_v3",
+        "source_list_index": 2,
+        "model_block_id": 2,
+        "model_block_order": null,
+        "model_group_id": null,
+        "label": "image",
+        "content": "",
+        "bbox_image_pixels": [
+          0.0,
+          484.0,
+          1002.0,
+          1150.0
+        ],
+        "polygon_pdf_points": [
+          [
+            0.0,
+            242.0
+          ],
+          [
+            501.0,
+            242.0
+          ],
+          [
+            501.0,
+            575.0
+          ],
+          [
+            0.0,
+            575.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          0.0,
+          242.0,
+          501.0,
+          575.0
+        ]
+      },
+      {
+        "element_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p8:structure:3",
+        "id_origin": "project_generated",
+        "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p8",
+        "source": "pp_structure_v3",
+        "source_list_index": 3,
+        "model_block_id": 3,
+        "model_block_order": 3,
+        "model_group_id": null,
+        "label": "text",
+        "content": "Obviously, Yes,Right?\n",
+        "bbox_image_pixels": [
+          1034.0,
+          862.0,
+          1443.0,
+          1009.0
+        ],
+        "polygon_pdf_points": [
+          [
+            517.0,
+            431.0
+          ],
+          [
+            721.5,
+            431.0
+          ],
+          [
+            721.5,
+            504.5
+          ],
+          [
+            517.0,
+            504.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          517.0,
+          431.0,
+          721.5,
+          504.5
+        ]
+      }
+    ],
+    "block_count": 4,
+    "character_count": 105,
+    "input_image": {
+      "width": 1536,
+      "height": 1152,
+      "color_order": "BGR",
+      "coordinate_system": "rendered_page_image_pixels"
+    },
+    "result_images": {
+      "status": "ok",
+      "items": [
+        {
+          "reference": "imgs/img_in_image_box_0_484_1002_1150.jpg",
+          "path": "documents/ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2/page_00008/imgs/img_in_image_box_0_484_1002_1150.jpg",
+          "sha256": "0f5ed435ff28f494bc6a7e7a8cd539d0c11320fb909729d5df5de73fc75ba4af"
+        }
+      ]
+    },
+    "elapsed_seconds": 17.624042003182694,
+    "project_textline_orientation": {
+      "classified_180": 0,
+      "kept_upright": 0,
+      "lines": []
+    },
+    "coordinate_status": "ok"
+  },
+  "review": {
+    "review_page_number": 8,
+    "status": "ok",
+    "drawn_count": 4,
+    "warnings": [],
+    "boundary_rounding": [],
+    "boundary_tolerance_points": 0.5,
+    "json_path": "documents/ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2/page_00008.json",
+    "path": "documents/ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2/review_structure.pdf"
+  },
+  "elapsed_seconds": 19.437476232880726,
+  "experiment": {
+    "run_id": "f7ec070b-d496-4b96-996a-84a707705dc7",
+    "stage_run_id": "cb53e22a-f4c5-4f9b-b29d-599536f42f54"
+  }
+}

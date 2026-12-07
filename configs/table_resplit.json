@@ -1,6 +1,6 @@
 {
-  "schema_version": "project.table_resplit.v2",
-  "input_run": "../outputs/parsing_structure_20261115T230635858744Z",
+  "schema_version": "project.table_resplit.v3",
+  "input_run": "../outputs/parsing_structure_20261123T004101886702Z",
   "output_root": "../outputs",
   "device": "cpu",
   "cpu_threads": 4,
@@ -8,8 +8,12 @@
   "white_threshold": 245,
   "min_band_pixels": 2,
   "structures": {
+    "methods": ["vector_graphics", "white_bands"],
     "min_piece_pixels": 20,
-    "min_vertical_band_pixels": 20
+    "min_vertical_band_pixels": 20,
+    "link_gap_points": 2.0,
+    "text_min_gap_ratio": 2.0,
+    "text_min_piece_columns": 2
   },
   "table_options": {
     "use_e2e_wired_table_rec_model": false,

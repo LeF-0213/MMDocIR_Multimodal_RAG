@@ -1,0 +1,1780 @@
+{
+  "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p53",
+  "id_origin": "project_generated",
+  "document_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36",
+  "document_name": "3M_2018_10K",
+  "page_number": 53,
+  "page_numbering": "pdf_viewer_1_based",
+  "page_index": 52,
+  "source_sha256": "faf10c53fc6f1a8aa346ec3db79145e3ae6fbb3753c8064924e174d0a973934d",
+  "status": "ok",
+  "geometry": {
+    "coordinate_system": "pymupdf_unrotated_page_points",
+    "origin": "top_left_of_unrotated_page",
+    "unit": "point_1/72_inch",
+    "rotation_degrees": 0,
+    "mediabox": [
+      0.0,
+      0.0,
+      612.0,
+      792.0
+    ],
+    "cropbox": [
+      0.0,
+      0.0,
+      612.0,
+      792.0
+    ],
+    "rotated_page_rect": [
+      0.0,
+      0.0,
+      612.0,
+      792.0
+    ]
+  },
+  "native": {
+    "status": "ok",
+    "text": "Table of Contents \n \nManagement’s Report  on Internal Control Over Financial Reporting\n \nManagement is responsible for establishing and maintaining an adequate system of internal control over financial reporting. Management conducted an\nassessment of the Company’s internal control over financial reporting based on the framework established by the Committee of Sponsoring Organizations\nof the Treadway Commission in Internal Control — Integrated Framework (2013). Based on the assessment, management concluded that, as of December\n31, 2018, the Company’s internal control over financial reporting is effective.\n \nThe Company’s internal control over financial reporting as of December 31, 2018 has been audited by PricewaterhouseCoopers LLP, an independent\nregistered public accounting firm, as stated in their report which is included herein, which expresses an unqualified opinion on the effectiveness of the\nCompany’s internal control over financial reporting as of December 31, 2018.\n \n3M Company\n53\n ",
+    "raw": {
+      "width": 612.0,
+      "height": 792.0,
+      "blocks": [
+        {
+          "type": 0,
+          "number": 0,
+          "flags": 0,
+          "bbox": [
+            56.70000076293945,
+            19.75244140625,
+            114.43440246582031,
+            28.390331268310547
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 353217,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Table of Contents ",
+                  "origin": [
+                    56.70000076293945,
+                    26.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    19.75244140625,
+                    114.43440246582031,
+                    28.390331268310547
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                19.75244140625,
+                114.43440246582031,
+                28.390331268310547
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 1,
+          "flags": 0,
+          "bbox": [
+            185.40000915527344,
+            52.75244140625,
+            416.5844421386719,
+            70.39033508300781
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    299.4000244140625,
+                    59.703125
+                  ],
+                  "bbox": [
+                    299.4000244140625,
+                    52.75244140625,
+                    301.33441162109375,
+                    61.39033126831055
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                299.4000244140625,
+                52.75244140625,
+                301.33441162109375,
+                61.39033126831055
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 20,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Management’s Report  on Internal Control Over Financial Reporting",
+                  "origin": [
+                    185.40000915527344,
+                    68.703125
+                  ],
+                  "bbox": [
+                    185.40000915527344,
+                    61.75244140625,
+                    416.5844421386719,
+                    70.39033508300781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                185.40000915527344,
+                61.75244140625,
+                416.5844421386719,
+                70.39033508300781
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 2,
+          "flags": 0,
+          "bbox": [
+            56.70000076293945,
+            70.75244140625,
+            539.5927734375,
+            169.3903350830078
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    299.4000244140625,
+                    77.703125
+                  ],
+                  "bbox": [
+                    299.4000244140625,
+                    70.75244140625,
+                    301.33441162109375,
+                    79.39033508300781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                299.4000244140625,
+                70.75244140625,
+                301.33441162109375,
+                79.39033508300781
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Management is responsible for establishing and maintaining an adequate system of internal control over financial reporting. Management conducted an",
+                  "origin": [
+                    56.70000076293945,
+                    86.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    79.75244140625,
+                    528.8687744140625,
+                    88.39033508300781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                79.75244140625,
+                528.8687744140625,
+                88.39033508300781
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "assessment of the Company’s internal control over financial reporting based on the framework established by the Committee of Sponsoring Organizations",
+                  "origin": [
+                    56.70000076293945,
+                    95.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    88.75244140625,
+                    537.5452270507812,
+                    97.39033508300781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                88.75244140625,
+                537.5452270507812,
+                97.39033508300781
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "of the Treadway Commission in ",
+                  "origin": [
+                    56.70000076293945,
+                    104.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    97.75244140625,
+                    159.09690856933594,
+                    106.39033508300781
+                  ]
+                },
+                {
+                  "size": 7.800000190734863,
+                  "flags": 6,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPS-ItalicMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Internal Control — Integrated Framework (2013)",
+                  "origin": [
+                    159.3000030517578,
+                    104.703125
+                  ],
+                  "bbox": [
+                    159.3000030517578,
+                    97.75244140625,
+                    314.9490051269531,
+                    106.39033508300781
+                  ]
+                },
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": ". Based on the assessment, management concluded that, as of December",
+                  "origin": [
+                    314.70001220703125,
+                    104.703125
+                  ],
+                  "bbox": [
+                    314.70001220703125,
+                    97.75244140625,
+                    539.5927734375,
+                    106.39033508300781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                97.75244140625,
+                539.5927734375,
+                106.39033508300781
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "31, 2018, the Company’s internal control over financial reporting is effective.",
+                  "origin": [
+                    56.70000076293945,
+                    113.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    106.75244140625,
+                    298.9718933105469,
+                    115.39033508300781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                106.75244140625,
+                298.9718933105469,
+                115.39033508300781
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    122.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    115.75244140625,
+                    58.6343994140625,
+                    124.39033508300781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                115.75244140625,
+                58.6343994140625,
+                124.39033508300781
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "The Company’s internal control over financial reporting as of December 31, 2018 has been audited by PricewaterhouseCoopers LLP, an independent",
+                  "origin": [
+                    56.70000076293945,
+                    131.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    124.75244140625,
+                    522.3903198242188,
+                    133.3903350830078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                124.75244140625,
+                522.3903198242188,
+                133.3903350830078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "registered public accounting firm, as stated in their report which is included herein, which expresses an unqualified opinion on the effectiveness of the",
+                  "origin": [
+                    56.70000076293945,
+                    140.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    133.75244140625,
+                    525.1788940429688,
+                    142.3903350830078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                133.75244140625,
+                525.1788940429688,
+                142.3903350830078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Company’s internal control over financial reporting as of December 31, 2018.",
+                  "origin": [
+                    56.70000076293945,
+                    149.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    142.75244140625,
+                    300.0500183105469,
+                    151.3903350830078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                142.75244140625,
+                300.0500183105469,
+                151.3903350830078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    158.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    151.75244140625,
+                    58.6343994140625,
+                    160.3903350830078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                151.75244140625,
+                58.6343994140625,
+                160.3903350830078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "3M Company",
+                  "origin": [
+                    56.70000076293945,
+                    167.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    160.75244140625,
+                    99.76567840576172,
+                    169.3903350830078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                160.75244140625,
+                99.76567840576172,
+                169.3903350830078
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 3,
+          "flags": 0,
+          "bbox": [
+            293.70001220703125,
+            188.95166015625,
+            301.46881103515625,
+            197.5895538330078
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "53",
+                  "origin": [
+                    293.70001220703125,
+                    195.90234375
+                  ],
+                  "bbox": [
+                    293.70001220703125,
+                    188.95166015625,
+                    301.46881103515625,
+                    197.5895538330078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                293.70001220703125,
+                188.95166015625,
+                301.46881103515625,
+                197.5895538330078
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 4,
+          "flags": 0,
+          "bbox": [
+            56.70000076293945,
+            213.75,
+            59.08080291748047,
+            224.38125610351562
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 9.600000381469727,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    222.3046875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    213.75,
+                    59.08080291748047,
+                    224.38125610351562
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                213.75,
+                59.08080291748047,
+                224.38125610351562
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "extraction_flags": 195,
+    "sort": false
+  },
+  "images": {
+    "status": "ok",
+    "options": {
+      "hashes": true,
+      "xrefs": true
+    },
+    "digest_algorithm": "md5",
+    "digest_encoding": "hex",
+    "items": []
+  },
+  "render": {
+    "status": "ok",
+    "dpi": 144,
+    "dpi_rule": null,
+    "width": 1224,
+    "height": 1584,
+    "coordinate_system": "rendered_page_image_pixels",
+    "origin": "top_left",
+    "unit": "pixel",
+    "render_color_order": "RGB",
+    "input_color_order": "BGR",
+    "annotation_included": true,
+    "pixmap_origin_pixels": [
+      0,
+      0
+    ],
+    "pixel_to_pdf_matrix": [
+      0.5,
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      0.0
+    ]
+  },
+  "page_image": {
+    "path": "documents/772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36/page_00053.png",
+    "sha256": "6370d8753abb8c8de59eb3d0c22f9b85ead6454d63dc1d835fe5d289f666235c"
+  },
+  "parsing": {
+    "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p53",
+    "source": "pp_structure_v3",
+    "status": "ok",
+    "raw": {
+      "res": {
+        "input_path": null,
+        "page_index": null,
+        "page_count": null,
+        "width": 1224,
+        "height": 1584,
+        "model_settings": {
+          "use_doc_preprocessor": true,
+          "use_seal_recognition": false,
+          "use_table_recognition": true,
+          "use_formula_recognition": true,
+          "use_chart_recognition": true,
+          "use_region_detection": true,
+          "format_block_content": false,
+          "markdown_ignore_labels": []
+        },
+        "parsing_res_list": [
+          {
+            "block_label": "header",
+            "block_content": "Table of Contents ",
+            "block_bbox": [
+              110,
+              39,
+              223,
+              53
+            ],
+            "block_id": 0,
+            "block_order": 1
+          },
+          {
+            "block_label": "paragraph_title",
+            "block_content": "Management's Report on Internal Control Over Financial Reporting ",
+            "block_bbox": [
+              367,
+              123,
+              832,
+              139
+            ],
+            "block_id": 1,
+            "block_order": 2
+          },
+          {
+            "block_label": "text",
+            "block_content": "Management is responsible for establishing and maintaining an adequate system of internal control over financial reporting. Management conducted an assessment of the Company's internal control over financial reporting based on the framework established by the Committee of Sponsoring Organizations of the Treadway Commission in Internal Control — Integrated Framework (2013). Based on the assessment, management concluded that, as of December 31, 2018, the Company's internal control over financial reporting is effective.\n",
+            "block_bbox": [
+              108,
+              159,
+              1077,
+              229
+            ],
+            "block_id": 2,
+            "block_order": 3
+          },
+          {
+            "block_label": "text",
+            "block_content": "The Company's internal control over financial reporting as of December 31, 2018 has been audited by PricewaterhouseCoopers LLP, an independent registered public accounting firm, as stated in their report which is included herein, which expresses an unqualified opinion on the effectiveness of the Company's internal control over financial reporting as of December 31, 2018.\n",
+            "block_bbox": [
+              108,
+              248,
+              1048,
+              301
+            ],
+            "block_id": 3,
+            "block_order": 4
+          },
+          {
+            "block_label": "text",
+            "block_content": "3M Company ",
+            "block_bbox": [
+              110,
+              321,
+              198,
+              337
+            ],
+            "block_id": 4,
+            "block_order": 5
+          },
+          {
+            "block_label": "number",
+            "block_content": "53",
+            "block_bbox": [
+              585,
+              379,
+              601,
+              390
+            ],
+            "block_id": 5,
+            "block_order": 6
+          }
+        ],
+        "doc_preprocessor_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_orientation_classify": false,
+            "use_doc_unwarping": false
+          },
+          "angle": -1
+        },
+        "layout_det_res": {
+          "input_path": null,
+          "page_index": null,
+          "boxes": [
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9712798595428467,
+              "coordinate": [
+                108.239501953125,
+                159.79083251953125,
+                1077.9263916015625,
+                229.060546875
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9635463953018188,
+              "coordinate": [
+                108.29989624023438,
+                248.8134002685547,
+                1048.9769287109375,
+                301.10614013671875
+              ]
+            },
+            {
+              "cls_id": 12,
+              "label": "header",
+              "score": 0.8675383925437927,
+              "coordinate": [
+                110.40653228759766,
+                39.460594177246094,
+                223.30355834960938,
+                53.247718811035156
+              ]
+            },
+            {
+              "cls_id": 3,
+              "label": "number",
+              "score": 0.8389788269996643,
+              "coordinate": [
+                585.9342041015625,
+                379.8961181640625,
+                601.6121826171875,
+                390.4420166015625
+              ]
+            },
+            {
+              "cls_id": 0,
+              "label": "paragraph_title",
+              "score": 0.8196772336959839,
+              "coordinate": [
+                367.47283935546875,
+                123.44014739990234,
+                832.5368041992188,
+                139.34701538085938
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.6836618781089783,
+              "coordinate": [
+                110.8096923828125,
+                321.36676025390625,
+                198.82522583007812,
+                337.79461669921875
+              ]
+            }
+          ]
+        },
+        "overall_ocr_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_preprocessor": false,
+            "use_textline_orientation": true
+          },
+          "dt_polys": [
+            [
+              [
+                110,
+                38
+              ],
+              [
+                227,
+                38
+              ],
+              [
+                227,
+                57
+              ],
+              [
+                110,
+                57
+              ]
+            ],
+            [
+              [
+                369,
+                124
+              ],
+              [
+                834,
+                124
+              ],
+              [
+                834,
+                141
+              ],
+              [
+                369,
+                141
+              ]
+            ],
+            [
+              [
+                112,
+                158
+              ],
+              [
+                1058,
+                158
+              ],
+              [
+                1058,
+                175
+              ],
+              [
+                112,
+                175
+              ]
+            ],
+            [
+              [
+                112,
+                178
+              ],
+              [
+                1074,
+                178
+              ],
+              [
+                1074,
+                192
+              ],
+              [
+                112,
+                192
+              ]
+            ],
+            [
+              [
+                113,
+                197
+              ],
+              [
+                1079,
+                197
+              ],
+              [
+                1079,
+                211
+              ],
+              [
+                113,
+                211
+              ]
+            ],
+            [
+              [
+                113,
+                215
+              ],
+              [
+                597,
+                215
+              ],
+              [
+                597,
+                229
+              ],
+              [
+                113,
+                229
+              ]
+            ],
+            [
+              [
+                113,
+                249
+              ],
+              [
+                1047,
+                249
+              ],
+              [
+                1047,
+                266
+              ],
+              [
+                113,
+                266
+              ]
+            ],
+            [
+              [
+                111,
+                267
+              ],
+              [
+                1051,
+                266
+              ],
+              [
+                1051,
+                283
+              ],
+              [
+                111,
+                284
+              ]
+            ],
+            [
+              [
+                113,
+                286
+              ],
+              [
+                598,
+                286
+              ],
+              [
+                598,
+                300
+              ],
+              [
+                113,
+                300
+              ]
+            ],
+            [
+              [
+                110,
+                319
+              ],
+              [
+                201,
+                321
+              ],
+              [
+                201,
+                342
+              ],
+              [
+                110,
+                339
+              ]
+            ],
+            [
+              [
+                584,
+                377
+              ],
+              [
+                605,
+                377
+              ],
+              [
+                605,
+                396
+              ],
+              [
+                584,
+                396
+              ]
+            ]
+          ],
+          "text_det_params": {
+            "limit_side_len": 736,
+            "limit_type": "min",
+            "thresh": 0.3,
+            "max_side_limit": 4000,
+            "box_thresh": 0.6,
+            "unclip_ratio": 1.5
+          },
+          "text_type": "general",
+          "textline_orientation_angles": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "text_rec_score_thresh": 0.0,
+          "return_word_box": false,
+          "rec_texts": [
+            "Table of Contents",
+            "Management's Report on Internal Control Over Financial Reporting",
+            "Management is responsible for establishing and maintaining an adequate system of internal control over financial reporting. Management conducted an",
+            "assessment of the Company's internal control over financial reporting based on the framework established by the Committee of Sponsoring Organizations",
+            "of the Treadway Commission in Internal Control — Integrated Framework (2013). Based on the assessment, management concluded that, as of December",
+            "31, 2018, the Company's internal control over financial reporting is effective.",
+            "The Company's internal control over financial reporting as of December 31, 2018 has been audited by PricewaterhouseCoopers LLP, an independent",
+            "registered public accounting firm, as stated in their report which is included herein, which expresses an unqualified opinion on the effectiveness of the",
+            "Company's internal control over financial reporting as of December 31, 2018.",
+            "3M Company",
+            "53"
+          ],
+          "rec_scores": [
+            0.9874504208564758,
+            0.9962906837463379,
+            0.9999640583992004,
+            0.9988089203834534,
+            0.9984596967697144,
+            0.9999092221260071,
+            0.9960789084434509,
+            0.9937169551849365,
+            0.9936147928237915,
+            0.9777735471725464,
+            0.9998758435249329
+          ],
+          "rec_polys": [
+            [
+              [
+                110,
+                38
+              ],
+              [
+                227,
+                38
+              ],
+              [
+                227,
+                57
+              ],
+              [
+                110,
+                57
+              ]
+            ],
+            [
+              [
+                369,
+                124
+              ],
+              [
+                834,
+                124
+              ],
+              [
+                834,
+                141
+              ],
+              [
+                369,
+                141
+              ]
+            ],
+            [
+              [
+                112,
+                158
+              ],
+              [
+                1058,
+                158
+              ],
+              [
+                1058,
+                175
+              ],
+              [
+                112,
+                175
+              ]
+            ],
+            [
+              [
+                112,
+                178
+              ],
+              [
+                1074,
+                178
+              ],
+              [
+                1074,
+                192
+              ],
+              [
+                112,
+                192
+              ]
+            ],
+            [
+              [
+                113,
+                197
+              ],
+              [
+                1079,
+                197
+              ],
+              [
+                1079,
+                211
+              ],
+              [
+                113,
+                211
+              ]
+            ],
+            [
+              [
+                113,
+                215
+              ],
+              [
+                597,
+                215
+              ],
+              [
+                597,
+                229
+              ],
+              [
+                113,
+                229
+              ]
+            ],
+            [
+              [
+                113,
+                249
+              ],
+              [
+                1047,
+                249
+              ],
+              [
+                1047,
+                266
+              ],
+              [
+                113,
+                266
+              ]
+            ],
+            [
+              [
+                111,
+                267
+              ],
+              [
+                1051,
+                266
+              ],
+              [
+                1051,
+                283
+              ],
+              [
+                111,
+                284
+              ]
+            ],
+            [
+              [
+                113,
+                286
+              ],
+              [
+                598,
+                286
+              ],
+              [
+                598,
+                300
+              ],
+              [
+                113,
+                300
+              ]
+            ],
+            [
+              [
+                110,
+                319
+              ],
+              [
+                201,
+                321
+              ],
+              [
+                201,
+                342
+              ],
+              [
+                110,
+                339
+              ]
+            ],
+            [
+              [
+                584,
+                377
+              ],
+              [
+                605,
+                377
+              ],
+              [
+                605,
+                396
+              ],
+              [
+                584,
+                396
+              ]
+            ]
+          ],
+          "rec_boxes": [
+            [
+              110,
+              38,
+              227,
+              57
+            ],
+            [
+              369,
+              124,
+              834,
+              141
+            ],
+            [
+              112,
+              158,
+              1058,
+              175
+            ],
+            [
+              112,
+              178,
+              1074,
+              192
+            ],
+            [
+              113,
+              197,
+              1079,
+              211
+            ],
+            [
+              113,
+              215,
+              597,
+              229
+            ],
+            [
+              113,
+              249,
+              1047,
+              266
+            ],
+            [
+              111,
+              266,
+              1051,
+              284
+            ],
+            [
+              113,
+              286,
+              598,
+              300
+            ],
+            [
+              110,
+              319,
+              201,
+              342
+            ],
+            [
+              584,
+              377,
+              605,
+              396
+            ]
+          ]
+        }
+      }
+    },
+    "blocks": [
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p53:structure:0",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p53",
+        "source": "pp_structure_v3",
+        "source_list_index": 0,
+        "model_block_id": 0,
+        "model_block_order": 1,
+        "model_group_id": null,
+        "label": "header",
+        "content": "Table of Contents ",
+        "bbox_image_pixels": [
+          110.0,
+          39.0,
+          223.0,
+          53.0
+        ],
+        "polygon_pdf_points": [
+          [
+            55.0,
+            19.5
+          ],
+          [
+            111.5,
+            19.5
+          ],
+          [
+            111.5,
+            26.5
+          ],
+          [
+            55.0,
+            26.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          55.0,
+          19.5,
+          111.5,
+          26.5
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p53:structure:1",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p53",
+        "source": "pp_structure_v3",
+        "source_list_index": 1,
+        "model_block_id": 1,
+        "model_block_order": 2,
+        "model_group_id": null,
+        "label": "paragraph_title",
+        "content": "Management's Report on Internal Control Over Financial Reporting ",
+        "bbox_image_pixels": [
+          367.0,
+          123.0,
+          832.0,
+          139.0
+        ],
+        "polygon_pdf_points": [
+          [
+            183.5,
+            61.5
+          ],
+          [
+            416.0,
+            61.5
+          ],
+          [
+            416.0,
+            69.5
+          ],
+          [
+            183.5,
+            69.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          183.5,
+          61.5,
+          416.0,
+          69.5
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p53:structure:2",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p53",
+        "source": "pp_structure_v3",
+        "source_list_index": 2,
+        "model_block_id": 2,
+        "model_block_order": 3,
+        "model_group_id": null,
+        "label": "text",
+        "content": "Management is responsible for establishing and maintaining an adequate system of internal control over financial reporting. Management conducted an assessment of the Company's internal control over financial reporting based on the framework established by the Committee of Sponsoring Organizations of the Treadway Commission in Internal Control — Integrated Framework (2013). Based on the assessment, management concluded that, as of December 31, 2018, the Company's internal control over financial reporting is effective.\n",
+        "bbox_image_pixels": [
+          108.0,
+          159.0,
+          1077.0,
+          229.0
+        ],
+        "polygon_pdf_points": [
+          [
+            54.0,
+            79.5
+          ],
+          [
+            538.5,
+            79.5
+          ],
+          [
+            538.5,
+            114.5
+          ],
+          [
+            54.0,
+            114.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          54.0,
+          79.5,
+          538.5,
+          114.5
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p53:structure:3",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p53",
+        "source": "pp_structure_v3",
+        "source_list_index": 3,
+        "model_block_id": 3,
+        "model_block_order": 4,
+        "model_group_id": null,
+        "label": "text",
+        "content": "The Company's internal control over financial reporting as of December 31, 2018 has been audited by PricewaterhouseCoopers LLP, an independent registered public accounting firm, as stated in their report which is included herein, which expresses an unqualified opinion on the effectiveness of the Company's internal control over financial reporting as of December 31, 2018.\n",
+        "bbox_image_pixels": [
+          108.0,
+          248.0,
+          1048.0,
+          301.0
+        ],
+        "polygon_pdf_points": [
+          [
+            54.0,
+            124.0
+          ],
+          [
+            524.0,
+            124.0
+          ],
+          [
+            524.0,
+            150.5
+          ],
+          [
+            54.0,
+            150.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          54.0,
+          124.0,
+          524.0,
+          150.5
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p53:structure:4",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p53",
+        "source": "pp_structure_v3",
+        "source_list_index": 4,
+        "model_block_id": 4,
+        "model_block_order": 5,
+        "model_group_id": null,
+        "label": "text",
+        "content": "3M Company ",
+        "bbox_image_pixels": [
+          110.0,
+          321.0,
+          198.0,
+          337.0
+        ],
+        "polygon_pdf_points": [
+          [
+            55.0,
+            160.5
+          ],
+          [
+            99.0,
+            160.5
+          ],
+          [
+            99.0,
+            168.5
+          ],
+          [
+            55.0,
+            168.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          55.0,
+          160.5,
+          99.0,
+          168.5
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p53:structure:5",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p53",
+        "source": "pp_structure_v3",
+        "source_list_index": 5,
+        "model_block_id": 5,
+        "model_block_order": 6,
+        "model_group_id": null,
+        "label": "number",
+        "content": "53",
+        "bbox_image_pixels": [
+          585.0,
+          379.0,
+          601.0,
+          390.0
+        ],
+        "polygon_pdf_points": [
+          [
+            292.5,
+            189.5
+          ],
+          [
+            300.5,
+            189.5
+          ],
+          [
+            300.5,
+            195.0
+          ],
+          [
+            292.5,
+            195.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          292.5,
+          189.5,
+          300.5,
+          195.0
+        ]
+      }
+    ],
+    "block_count": 6,
+    "character_count": 988,
+    "input_image": {
+      "width": 1224,
+      "height": 1584,
+      "color_order": "BGR",
+      "coordinate_system": "rendered_page_image_pixels"
+    },
+    "result_images": {
+      "status": "ok",
+      "items": []
+    },
+    "elapsed_seconds": 37.35188179905526,
+    "project_textline_orientation": {
+      "classified_180": 0,
+      "kept_upright": 0,
+      "lines": []
+    },
+    "coordinate_status": "ok"
+  },
+  "review": {
+    "review_page_number": 53,
+    "status": "ok",
+    "drawn_count": 6,
+    "warnings": [],
+    "boundary_rounding": [],
+    "boundary_tolerance_points": 0.5,
+    "json_path": "documents/772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36/page_00053.json",
+    "path": "documents/772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36/review_structure.pdf"
+  },
+  "elapsed_seconds": 38.93405205896124,
+  "experiment": {
+    "run_id": "f7ec070b-d496-4b96-996a-84a707705dc7",
+    "stage_run_id": "cb53e22a-f4c5-4f9b-b29d-599536f42f54"
+  }
+}

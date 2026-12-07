@@ -2,15 +2,15 @@
   "schema_version": "project.chunking.v1",
   "input_runs": [
     "../outputs/parsing_vl_20261115T235327333287Z",
-    "../outputs/parsing_structure_20261115T230635858744Z"
+    "../outputs/parsing_structure_20261123T004101886702Z"
   ],
   "rerecognition_runs": [
     "../outputs/rerecognition_vl_20261121T012133440656Z"
   ],
   "enrichment_runs": [
     "../outputs/enrichment_vl_20261121T032228271060Z",
-    "../outputs/enrichment_structure_20261121T044428022876Z",
-    "../outputs/table_resplit_structure_20261121T043703131126Z"
+    "../outputs/enrichment_structure_20261123T045427707534Z",
+    "../outputs/table_resplit_structure_20261123T030700222108Z"
   ],
   "selection": "selection.json",
   "output_root": "../outputs",
@@ -65,7 +65,8 @@
     "table_row_misalignment",
     "visual_text_layer_recall",
     "visual_text_layer_missing_lines",
-    "text_block_text_layer_recall"
+    "text_block_text_layer_recall",
+    "low_ocr_score"
   ],
   "repeated_margin": {
     "margin_ratio": 0.05,

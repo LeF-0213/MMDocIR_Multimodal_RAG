@@ -1,0 +1,2182 @@
+{
+  "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p158",
+  "id_origin": "project_generated",
+  "document_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36",
+  "document_name": "3M_2018_10K",
+  "page_number": 158,
+  "page_numbering": "pdf_viewer_1_based",
+  "page_index": 157,
+  "source_sha256": "faf10c53fc6f1a8aa346ec3db79145e3ae6fbb3753c8064924e174d0a973934d",
+  "status": "ok",
+  "geometry": {
+    "coordinate_system": "pymupdf_unrotated_page_points",
+    "origin": "top_left_of_unrotated_page",
+    "unit": "point_1/72_inch",
+    "rotation_degrees": 0,
+    "mediabox": [
+      0.0,
+      0.0,
+      612.0,
+      792.0
+    ],
+    "cropbox": [
+      0.0,
+      0.0,
+      612.0,
+      792.0
+    ],
+    "rotated_page_rect": [
+      0.0,
+      0.0,
+      612.0,
+      792.0
+    ]
+  },
+  "native": {
+    "status": "ok",
+    "text": "EXHIBIT 32.1\n \nSARBANES-OXLEY SECTION 906 CERTIFICATION\n \nIn connection with the Annual Report of 3M Company (the “Company”) on Form 10-K for the period ended December 31, 2018 as filed\nwith the Securities and Exchange Commission on the date hereof (the “Report”), I, Michael F. Roman, Chief Executive Officer of the\nCompany, certify, pursuant to 18 U.S.C. Section 1350, as adopted pursuant to Section 906 of the Sarbanes-Oxley Act of 2002, that, to my\nknowledge:\n \n1. The Report fully complies with the requirements of Section 13(a) or 15(d) of the Securities Exchange Act of 1934; and\n \n2. The information contained in the Report fairly presents, in all material respects, the financial condition and results of operations of the\nCompany.\n \n/s/ Michael F. Roman\n \nMichael F. Roman\n \nChief Executive Officer\n \n \nFebruary 7, 2019\n ",
+    "raw": {
+      "width": 612.0,
+      "height": 792.0,
+      "blocks": [
+        {
+          "type": 0,
+          "number": 0,
+          "flags": 0,
+          "bbox": [
+            470.70001220703125,
+            19.149316787719727,
+            519.596923828125,
+            27.787206649780273
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 20,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "EXHIBIT 32.1",
+                  "origin": [
+                    470.70001220703125,
+                    26.100000381469727
+                  ],
+                  "bbox": [
+                    470.70001220703125,
+                    19.149316787719727,
+                    519.596923828125,
+                    27.787206649780273
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                470.70001220703125,
+                19.149316787719727,
+                519.596923828125,
+                27.787206649780273
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 1,
+          "flags": 0,
+          "bbox": [
+            206.70001220703125,
+            26.949317932128906,
+            520.0343627929688,
+            43.38720703125
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    518.0999755859375,
+                    33.900001525878906
+                  ],
+                  "bbox": [
+                    518.0999755859375,
+                    26.949317932128906,
+                    520.0343627929688,
+                    35.58720779418945
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                518.0999755859375,
+                26.949317932128906,
+                520.0343627929688,
+                35.58720779418945
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 20,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "SARBANES-OXLEY SECTION 906 CERTIFICATION",
+                  "origin": [
+                    206.70001220703125,
+                    41.70000076293945
+                  ],
+                  "bbox": [
+                    206.70001220703125,
+                    34.74931716918945,
+                    394.7410583496094,
+                    43.38720703125
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                206.70001220703125,
+                34.74931716918945,
+                394.7410583496094,
+                43.38720703125
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 2,
+          "flags": 0,
+          "bbox": [
+            81.30000305175781,
+            42.54931640625,
+            511.3188171386719,
+            90.18721008300781
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    299.70001220703125,
+                    49.5
+                  ],
+                  "bbox": [
+                    299.70001220703125,
+                    42.54931640625,
+                    301.6343994140625,
+                    51.18720626831055
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                299.70001220703125,
+                42.54931640625,
+                301.6343994140625,
+                51.18720626831055
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "In connection with the Annual Report of 3M Company (the “Company”) on Form 10-K for the period ended December 31, 2018 as filed",
+                  "origin": [
+                    81.30000305175781,
+                    57.30000305175781
+                  ],
+                  "bbox": [
+                    81.30000305175781,
+                    50.34931945800781,
+                    508.04693603515625,
+                    58.98720932006836
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                81.30000305175781,
+                50.34931945800781,
+                508.04693603515625,
+                58.98720932006836
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "with the Securities and Exchange Commission on the date hereof (the “Report”), I, Michael F. Roman, Chief Executive Officer of the",
+                  "origin": [
+                    81.30000305175781,
+                    65.10000610351562
+                  ],
+                  "bbox": [
+                    81.30000305175781,
+                    58.149322509765625,
+                    498.6664123535156,
+                    66.78721618652344
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                81.30000305175781,
+                58.149322509765625,
+                498.6664123535156,
+                66.78721618652344
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Company, certify, pursuant to 18 U.S.C. Section 1350, as adopted pursuant to Section 906 of the Sarbanes-Oxley Act of 2002, that, to my",
+                  "origin": [
+                    81.30000305175781,
+                    72.9000015258789
+                  ],
+                  "bbox": [
+                    81.30000305175781,
+                    65.9493179321289,
+                    511.3188171386719,
+                    74.58721160888672
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                81.30000305175781,
+                65.9493179321289,
+                511.3188171386719,
+                74.58721160888672
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "knowledge:",
+                  "origin": [
+                    81.30000305175781,
+                    80.69999694824219
+                  ],
+                  "bbox": [
+                    81.30000305175781,
+                    73.74931335449219,
+                    117.66217803955078,
+                    82.38720703125
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                81.30000305175781,
+                73.74931335449219,
+                117.66217803955078,
+                82.38720703125
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    81.30000305175781,
+                    88.5
+                  ],
+                  "bbox": [
+                    81.30000305175781,
+                    81.54931640625,
+                    83.23440551757812,
+                    90.18721008300781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                81.30000305175781,
+                81.54931640625,
+                83.23440551757812,
+                90.18721008300781
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 3,
+          "flags": 0,
+          "bbox": [
+            81.30000305175781,
+            89.34931945800781,
+            523.3883056640625,
+            177.1872100830078
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "1.",
+                  "origin": [
+                    95.70000457763672,
+                    96.30000305175781
+                  ],
+                  "bbox": [
+                    95.70000457763672,
+                    89.34931945800781,
+                    101.53440856933594,
+                    97.98721313476562
+                  ]
+                },
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 528,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    101.53440856933594,
+                    96.30000305175781
+                  ],
+                  "bbox": [
+                    101.53440856933594,
+                    89.34931945800781,
+                    104.70000457763672,
+                    97.98721313476562
+                  ]
+                },
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "The Report fully complies with the requirements of Section 13(a) or 15(d) of the Securities Exchange Act of 1934; and",
+                  "origin": [
+                    104.70000457763672,
+                    96.30000305175781
+                  ],
+                  "bbox": [
+                    104.70000457763672,
+                    89.34931945800781,
+                    475.99383544921875,
+                    97.98721313476562
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                95.70000457763672,
+                89.34931945800781,
+                475.99383544921875,
+                97.98721313476562
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    95.70000457763672,
+                    104.10000610351562
+                  ],
+                  "bbox": [
+                    95.70000457763672,
+                    97.14932250976562,
+                    97.63440704345703,
+                    105.78721618652344
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                95.70000457763672,
+                97.14932250976562,
+                97.63440704345703,
+                105.78721618652344
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "2.",
+                  "origin": [
+                    95.70000457763672,
+                    111.9000015258789
+                  ],
+                  "bbox": [
+                    95.70000457763672,
+                    104.9493179321289,
+                    101.53440856933594,
+                    113.58721160888672
+                  ]
+                },
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 528,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    101.53440856933594,
+                    111.9000015258789
+                  ],
+                  "bbox": [
+                    101.53440856933594,
+                    104.9493179321289,
+                    104.70000457763672,
+                    113.58721160888672
+                  ]
+                },
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "The information contained in the Report fairly presents, in all material respects, the financial condition and results of operations of the",
+                  "origin": [
+                    104.70000457763672,
+                    111.9000015258789
+                  ],
+                  "bbox": [
+                    104.70000457763672,
+                    104.9493179321289,
+                    523.3883056640625,
+                    113.58721160888672
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                95.70000457763672,
+                104.9493179321289,
+                523.3883056640625,
+                113.58721160888672
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Company.",
+                  "origin": [
+                    110.10000610351562,
+                    119.70000457763672
+                  ],
+                  "bbox": [
+                    110.10000610351562,
+                    112.74932098388672,
+                    142.35316467285156,
+                    121.38721466064453
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                110.10000610351562,
+                112.74932098388672,
+                142.35316467285156,
+                121.38721466064453
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    81.30000305175781,
+                    127.50000762939453
+                  ],
+                  "bbox": [
+                    81.30000305175781,
+                    120.54932403564453,
+                    83.23440551757812,
+                    129.1872100830078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                81.30000305175781,
+                120.54932403564453,
+                83.23440551757812,
+                129.1872100830078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "/s/ Michael F. Roman",
+                  "origin": [
+                    81.30000305175781,
+                    135.89999389648438
+                  ],
+                  "bbox": [
+                    81.30000305175781,
+                    128.94931030273438,
+                    148.815673828125,
+                    137.5872039794922
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                81.30000305175781,
+                128.94931030273438,
+                148.815673828125,
+                137.5872039794922
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    300.9000244140625,
+                    135.89999389648438
+                  ],
+                  "bbox": [
+                    300.9000244140625,
+                    128.94931030273438,
+                    302.83441162109375,
+                    137.5872039794922
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                300.9000244140625,
+                128.94931030273438,
+                302.83441162109375,
+                137.5872039794922
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Michael F. Roman",
+                  "origin": [
+                    81.30000305175781,
+                    144.3000030517578
+                  ],
+                  "bbox": [
+                    81.30000305175781,
+                    137.3493194580078,
+                    139.50631713867188,
+                    145.98721313476562
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                81.30000305175781,
+                137.3493194580078,
+                139.50631713867188,
+                145.98721313476562
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    300.9000244140625,
+                    143.70001220703125
+                  ],
+                  "bbox": [
+                    300.9000244140625,
+                    136.74932861328125,
+                    302.83441162109375,
+                    145.38722229003906
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                300.9000244140625,
+                136.74932861328125,
+                302.83441162109375,
+                145.38722229003906
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Chief Executive Officer",
+                  "origin": [
+                    81.30000305175781,
+                    152.10000610351562
+                  ],
+                  "bbox": [
+                    81.30000305175781,
+                    145.14932250976562,
+                    156.16464233398438,
+                    153.78721618652344
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                81.30000305175781,
+                145.14932250976562,
+                156.16464233398438,
+                153.78721618652344
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    300.9000244140625,
+                    152.10000610351562
+                  ],
+                  "bbox": [
+                    300.9000244140625,
+                    145.14932250976562,
+                    302.83441162109375,
+                    153.78721618652344
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                300.9000244140625,
+                145.14932250976562,
+                302.83441162109375,
+                153.78721618652344
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    81.30000305175781,
+                    159.90000915527344
+                  ],
+                  "bbox": [
+                    81.30000305175781,
+                    152.94932556152344,
+                    83.23440551757812,
+                    161.58721923828125
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                81.30000305175781,
+                152.94932556152344,
+                83.23440551757812,
+                161.58721923828125
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "February 7, 2019",
+                  "origin": [
+                    81.30000305175781,
+                    167.70001220703125
+                  ],
+                  "bbox": [
+                    81.30000305175781,
+                    160.74932861328125,
+                    134.76255798339844,
+                    169.38722229003906
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                81.30000305175781,
+                160.74932861328125,
+                134.76255798339844,
+                169.38722229003906
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    81.30000305175781,
+                    175.5
+                  ],
+                  "bbox": [
+                    81.30000305175781,
+                    168.54931640625,
+                    83.23440551757812,
+                    177.1872100830078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                81.30000305175781,
+                168.54931640625,
+                83.23440551757812,
+                177.1872100830078
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "extraction_flags": 195,
+    "sort": false
+  },
+  "images": {
+    "status": "ok",
+    "options": {
+      "hashes": true,
+      "xrefs": true
+    },
+    "digest_algorithm": "md5",
+    "digest_encoding": "hex",
+    "items": []
+  },
+  "render": {
+    "status": "ok",
+    "dpi": 144,
+    "dpi_rule": null,
+    "width": 1224,
+    "height": 1584,
+    "coordinate_system": "rendered_page_image_pixels",
+    "origin": "top_left",
+    "unit": "pixel",
+    "render_color_order": "RGB",
+    "input_color_order": "BGR",
+    "annotation_included": true,
+    "pixmap_origin_pixels": [
+      0,
+      0
+    ],
+    "pixel_to_pdf_matrix": [
+      0.5,
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      0.0
+    ]
+  },
+  "page_image": {
+    "path": "documents/772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36/page_00158.png",
+    "sha256": "04d1fd77f2472c57a99d51acc232e1b3d87c21a5d10407ec6f8730789b21123f"
+  },
+  "parsing": {
+    "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p158",
+    "source": "pp_structure_v3",
+    "status": "ok",
+    "raw": {
+      "res": {
+        "input_path": null,
+        "page_index": null,
+        "page_count": null,
+        "width": 1224,
+        "height": 1584,
+        "model_settings": {
+          "use_doc_preprocessor": true,
+          "use_seal_recognition": false,
+          "use_table_recognition": true,
+          "use_formula_recognition": true,
+          "use_chart_recognition": true,
+          "use_region_detection": true,
+          "format_block_content": false,
+          "markdown_ignore_labels": []
+        },
+        "parsing_res_list": [
+          {
+            "block_label": "header",
+            "block_content": "EXHIBIT 32.1",
+            "block_bbox": [
+              939,
+              37,
+              1037,
+              50
+            ],
+            "block_id": 0,
+            "block_order": 1
+          },
+          {
+            "block_label": "paragraph_title",
+            "block_content": "SARBANES-OXLEY SECTION 906 CERTIFICATION ",
+            "block_bbox": [
+              409,
+              69,
+              787,
+              82
+            ],
+            "block_id": 1,
+            "block_order": 2
+          },
+          {
+            "block_label": "text",
+            "block_content": "In connection with the Annual Report of 3M Company (the \"Company\") on Form 10-K for the period ended December 31, 2018 as filed with the Securities and Exchange Commission on the date hereof (the \"Report\"), I, Michael F. Roman, Chief Executive Officer of the Company, certify, pursuant to 18 U.S.C. Section 1350, as adopted pursuant to Section 906 of the Sarbanes-Oxley Act of 2002, that, to my knowledge:",
+            "block_bbox": [
+              157,
+              101,
+              1022,
+              161
+            ],
+            "block_id": 2,
+            "block_order": 3
+          },
+          {
+            "block_label": "text",
+            "block_content": "1. The Report fully complies with the requirements of Section 13(a) or 15(d) of the Securities Exchange Act of 1934; and ",
+            "block_bbox": [
+              187,
+              178,
+              953,
+              194
+            ],
+            "block_id": 3,
+            "block_order": 4
+          },
+          {
+            "block_label": "text",
+            "block_content": "2. The information contained in the Report fairly presents, in all material respects, the financial condition and results of operations of the Company.\n",
+            "block_bbox": [
+              187,
+              210,
+              1045,
+              240
+            ],
+            "block_id": 4,
+            "block_order": 5
+          },
+          {
+            "block_label": "text",
+            "block_content": "/s/ Michael F. Roman Michael F. Roman Chief Executive Officer February 7, 2019",
+            "block_bbox": [
+              158,
+              258,
+              312,
+              336
+            ],
+            "block_id": 5,
+            "block_order": 6
+          }
+        ],
+        "doc_preprocessor_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_orientation_classify": false,
+            "use_doc_unwarping": false
+          },
+          "angle": -1
+        },
+        "layout_det_res": {
+          "input_path": null,
+          "page_index": null,
+          "boxes": [
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9752269983291626,
+              "coordinate": [
+                157.2275390625,
+                101.15972137451172,
+                1022.27001953125,
+                161.80035400390625
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9556032419204712,
+              "coordinate": [
+                187.52716064453125,
+                210.18218994140625,
+                1045.52392578125,
+                240.94430541992188
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9261033535003662,
+              "coordinate": [
+                187.11279296875,
+                178.89923095703125,
+                953.2919921875,
+                194.54022216796875
+              ]
+            },
+            {
+              "cls_id": 12,
+              "label": "header",
+              "score": 0.7497744560241699,
+              "coordinate": [
+                939.8211669921875,
+                37.91682815551758,
+                1037.2301025390625,
+                50.9974479675293
+              ]
+            },
+            {
+              "cls_id": 0,
+              "label": "paragraph_title",
+              "score": 0.6783195734024048,
+              "coordinate": [
+                409.8236083984375,
+                69.32023620605469,
+                787.9166259765625,
+                82.56871032714844
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.5958661437034607,
+              "coordinate": [
+                158.84661865234375,
+                258.3370361328125,
+                312.7401123046875,
+                336.857177734375
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.49744895100593567,
+              "coordinate": [
+                159.07366943359375,
+                258.67236328125,
+                312.35723876953125,
+                305.43017578125
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.49153396487236023,
+              "coordinate": [
+                159.5675048828125,
+                320.7964782714844,
+                269.8948669433594,
+                336.9130554199219
+              ]
+            }
+          ]
+        },
+        "overall_ocr_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_preprocessor": false,
+            "use_textline_orientation": true
+          },
+          "dt_polys": [
+            [
+              [
+                940,
+                39
+              ],
+              [
+                1039,
+                39
+              ],
+              [
+                1039,
+                52
+              ],
+              [
+                940,
+                52
+              ]
+            ],
+            [
+              [
+                413,
+                69
+              ],
+              [
+                789,
+                69
+              ],
+              [
+                789,
+                83
+              ],
+              [
+                413,
+                83
+              ]
+            ],
+            [
+              [
+                159,
+                101
+              ],
+              [
+                1018,
+                100
+              ],
+              [
+                1018,
+                117
+              ],
+              [
+                159,
+                118
+              ]
+            ],
+            [
+              [
+                162,
+                118
+              ],
+              [
+                998,
+                118
+              ],
+              [
+                998,
+                132
+              ],
+              [
+                162,
+                132
+              ]
+            ],
+            [
+              [
+                161,
+                133
+              ],
+              [
+                1023,
+                133
+              ],
+              [
+                1023,
+                149
+              ],
+              [
+                161,
+                149
+              ]
+            ],
+            [
+              [
+                160,
+                148
+              ],
+              [
+                237,
+                148
+              ],
+              [
+                237,
+                164
+              ],
+              [
+                160,
+                164
+              ]
+            ],
+            [
+              [
+                190,
+                179
+              ],
+              [
+                953,
+                179
+              ],
+              [
+                953,
+                196
+              ],
+              [
+                190,
+                196
+              ]
+            ],
+            [
+              [
+                190,
+                212
+              ],
+              [
+                1046,
+                212
+              ],
+              [
+                1046,
+                226
+              ],
+              [
+                190,
+                226
+              ]
+            ],
+            [
+              [
+                217,
+                226
+              ],
+              [
+                286,
+                226
+              ],
+              [
+                286,
+                244
+              ],
+              [
+                217,
+                244
+              ]
+            ],
+            [
+              [
+                162,
+                259
+              ],
+              [
+                298,
+                259
+              ],
+              [
+                298,
+                273
+              ],
+              [
+                162,
+                273
+              ]
+            ],
+            [
+              [
+                159,
+                274
+              ],
+              [
+                281,
+                275
+              ],
+              [
+                281,
+                292
+              ],
+              [
+                159,
+                291
+              ]
+            ],
+            [
+              [
+                160,
+                290
+              ],
+              [
+                312,
+                290
+              ],
+              [
+                312,
+                304
+              ],
+              [
+                160,
+                304
+              ]
+            ],
+            [
+              [
+                159,
+                321
+              ],
+              [
+                270,
+                320
+              ],
+              [
+                270,
+                338
+              ],
+              [
+                159,
+                339
+              ]
+            ]
+          ],
+          "text_det_params": {
+            "limit_side_len": 736,
+            "limit_type": "min",
+            "thresh": 0.3,
+            "max_side_limit": 4000,
+            "box_thresh": 0.6,
+            "unclip_ratio": 1.5
+          },
+          "text_type": "general",
+          "textline_orientation_angles": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "text_rec_score_thresh": 0.0,
+          "return_word_box": false,
+          "rec_texts": [
+            "EXHIBIT 32.1",
+            "SARBANES-OXLEY SECTION 906 CERTIFICATION",
+            "In connection with the Annual Report of 3M Company (the \"Company\") on Form 10-K for the period ended December 31, 2018 as filed",
+            "with the Securities and Exchange Commission on the date hereof (the \"Report\"), I, Michael F. Roman, Chief Executive Officer of the",
+            "Company, certify, pursuant to 18 U.S.C. Section 1350, as adopted pursuant to Section 906 of the Sarbanes-Oxley Act of 2002, that, to my",
+            "knowledge:",
+            "1. The Report fully complies with the requirements of Section 13(a) or 15(d) of the Securities Exchange Act of 1934; and",
+            "2. The information contained in the Report fairly presents, in all material respects, the financial condition and results of operations of the",
+            "Company.",
+            "/s/ Michael F. Roman",
+            "Michael F. Roman",
+            "Chief Executive Officer",
+            "February 7, 2019"
+          ],
+          "rec_scores": [
+            0.9963359832763672,
+            0.9939298629760742,
+            0.9987156987190247,
+            0.9965192079544067,
+            0.9927804470062256,
+            0.9999707341194153,
+            0.9912919402122498,
+            0.9980708360671997,
+            0.999968945980072,
+            0.9781633615493774,
+            0.9984979629516602,
+            0.9962936043739319,
+            0.9910596013069153
+          ],
+          "rec_polys": [
+            [
+              [
+                940,
+                39
+              ],
+              [
+                1039,
+                39
+              ],
+              [
+                1039,
+                52
+              ],
+              [
+                940,
+                52
+              ]
+            ],
+            [
+              [
+                413,
+                69
+              ],
+              [
+                789,
+                69
+              ],
+              [
+                789,
+                83
+              ],
+              [
+                413,
+                83
+              ]
+            ],
+            [
+              [
+                159,
+                101
+              ],
+              [
+                1018,
+                100
+              ],
+              [
+                1018,
+                117
+              ],
+              [
+                159,
+                118
+              ]
+            ],
+            [
+              [
+                162,
+                118
+              ],
+              [
+                998,
+                118
+              ],
+              [
+                998,
+                132
+              ],
+              [
+                162,
+                132
+              ]
+            ],
+            [
+              [
+                161,
+                133
+              ],
+              [
+                1023,
+                133
+              ],
+              [
+                1023,
+                149
+              ],
+              [
+                161,
+                149
+              ]
+            ],
+            [
+              [
+                160,
+                148
+              ],
+              [
+                237,
+                148
+              ],
+              [
+                237,
+                164
+              ],
+              [
+                160,
+                164
+              ]
+            ],
+            [
+              [
+                190,
+                179
+              ],
+              [
+                953,
+                179
+              ],
+              [
+                953,
+                196
+              ],
+              [
+                190,
+                196
+              ]
+            ],
+            [
+              [
+                190,
+                212
+              ],
+              [
+                1046,
+                212
+              ],
+              [
+                1046,
+                226
+              ],
+              [
+                190,
+                226
+              ]
+            ],
+            [
+              [
+                217,
+                226
+              ],
+              [
+                286,
+                226
+              ],
+              [
+                286,
+                244
+              ],
+              [
+                217,
+                244
+              ]
+            ],
+            [
+              [
+                162,
+                259
+              ],
+              [
+                298,
+                259
+              ],
+              [
+                298,
+                273
+              ],
+              [
+                162,
+                273
+              ]
+            ],
+            [
+              [
+                159,
+                274
+              ],
+              [
+                281,
+                275
+              ],
+              [
+                281,
+                292
+              ],
+              [
+                159,
+                291
+              ]
+            ],
+            [
+              [
+                160,
+                290
+              ],
+              [
+                312,
+                290
+              ],
+              [
+                312,
+                304
+              ],
+              [
+                160,
+                304
+              ]
+            ],
+            [
+              [
+                159,
+                321
+              ],
+              [
+                270,
+                320
+              ],
+              [
+                270,
+                338
+              ],
+              [
+                159,
+                339
+              ]
+            ]
+          ],
+          "rec_boxes": [
+            [
+              940,
+              39,
+              1039,
+              52
+            ],
+            [
+              413,
+              69,
+              789,
+              83
+            ],
+            [
+              159,
+              100,
+              1018,
+              118
+            ],
+            [
+              162,
+              118,
+              998,
+              132
+            ],
+            [
+              161,
+              133,
+              1023,
+              149
+            ],
+            [
+              160,
+              148,
+              237,
+              164
+            ],
+            [
+              190,
+              179,
+              953,
+              196
+            ],
+            [
+              190,
+              212,
+              1046,
+              226
+            ],
+            [
+              217,
+              226,
+              286,
+              244
+            ],
+            [
+              162,
+              259,
+              298,
+              273
+            ],
+            [
+              159,
+              274,
+              281,
+              292
+            ],
+            [
+              160,
+              290,
+              312,
+              304
+            ],
+            [
+              159,
+              320,
+              270,
+              339
+            ]
+          ]
+        }
+      }
+    },
+    "blocks": [
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p158:structure:0",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p158",
+        "source": "pp_structure_v3",
+        "source_list_index": 0,
+        "model_block_id": 0,
+        "model_block_order": 1,
+        "model_group_id": null,
+        "label": "header",
+        "content": "EXHIBIT 32.1",
+        "bbox_image_pixels": [
+          939.0,
+          37.0,
+          1037.0,
+          50.0
+        ],
+        "polygon_pdf_points": [
+          [
+            469.5,
+            18.5
+          ],
+          [
+            518.5,
+            18.5
+          ],
+          [
+            518.5,
+            25.0
+          ],
+          [
+            469.5,
+            25.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          469.5,
+          18.5,
+          518.5,
+          25.0
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p158:structure:1",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p158",
+        "source": "pp_structure_v3",
+        "source_list_index": 1,
+        "model_block_id": 1,
+        "model_block_order": 2,
+        "model_group_id": null,
+        "label": "paragraph_title",
+        "content": "SARBANES-OXLEY SECTION 906 CERTIFICATION ",
+        "bbox_image_pixels": [
+          409.0,
+          69.0,
+          787.0,
+          82.0
+        ],
+        "polygon_pdf_points": [
+          [
+            204.5,
+            34.5
+          ],
+          [
+            393.5,
+            34.5
+          ],
+          [
+            393.5,
+            41.0
+          ],
+          [
+            204.5,
+            41.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          204.5,
+          34.5,
+          393.5,
+          41.0
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p158:structure:2",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p158",
+        "source": "pp_structure_v3",
+        "source_list_index": 2,
+        "model_block_id": 2,
+        "model_block_order": 3,
+        "model_group_id": null,
+        "label": "text",
+        "content": "In connection with the Annual Report of 3M Company (the \"Company\") on Form 10-K for the period ended December 31, 2018 as filed with the Securities and Exchange Commission on the date hereof (the \"Report\"), I, Michael F. Roman, Chief Executive Officer of the Company, certify, pursuant to 18 U.S.C. Section 1350, as adopted pursuant to Section 906 of the Sarbanes-Oxley Act of 2002, that, to my knowledge:",
+        "bbox_image_pixels": [
+          157.0,
+          101.0,
+          1022.0,
+          161.0
+        ],
+        "polygon_pdf_points": [
+          [
+            78.5,
+            50.5
+          ],
+          [
+            511.0,
+            50.5
+          ],
+          [
+            511.0,
+            80.5
+          ],
+          [
+            78.5,
+            80.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          78.5,
+          50.5,
+          511.0,
+          80.5
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p158:structure:3",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p158",
+        "source": "pp_structure_v3",
+        "source_list_index": 3,
+        "model_block_id": 3,
+        "model_block_order": 4,
+        "model_group_id": null,
+        "label": "text",
+        "content": "1. The Report fully complies with the requirements of Section 13(a) or 15(d) of the Securities Exchange Act of 1934; and ",
+        "bbox_image_pixels": [
+          187.0,
+          178.0,
+          953.0,
+          194.0
+        ],
+        "polygon_pdf_points": [
+          [
+            93.5,
+            89.0
+          ],
+          [
+            476.5,
+            89.0
+          ],
+          [
+            476.5,
+            97.0
+          ],
+          [
+            93.5,
+            97.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          93.5,
+          89.0,
+          476.5,
+          97.0
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p158:structure:4",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p158",
+        "source": "pp_structure_v3",
+        "source_list_index": 4,
+        "model_block_id": 4,
+        "model_block_order": 5,
+        "model_group_id": null,
+        "label": "text",
+        "content": "2. The information contained in the Report fairly presents, in all material respects, the financial condition and results of operations of the Company.\n",
+        "bbox_image_pixels": [
+          187.0,
+          210.0,
+          1045.0,
+          240.0
+        ],
+        "polygon_pdf_points": [
+          [
+            93.5,
+            105.0
+          ],
+          [
+            522.5,
+            105.0
+          ],
+          [
+            522.5,
+            120.0
+          ],
+          [
+            93.5,
+            120.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          93.5,
+          105.0,
+          522.5,
+          120.0
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p158:structure:5",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p158",
+        "source": "pp_structure_v3",
+        "source_list_index": 5,
+        "model_block_id": 5,
+        "model_block_order": 6,
+        "model_group_id": null,
+        "label": "text",
+        "content": "/s/ Michael F. Roman Michael F. Roman Chief Executive Officer February 7, 2019",
+        "bbox_image_pixels": [
+          158.0,
+          258.0,
+          312.0,
+          336.0
+        ],
+        "polygon_pdf_points": [
+          [
+            79.0,
+            129.0
+          ],
+          [
+            156.0,
+            129.0
+          ],
+          [
+            156.0,
+            168.0
+          ],
+          [
+            79.0,
+            168.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          79.0,
+          129.0,
+          156.0,
+          168.0
+        ]
+      }
+    ],
+    "block_count": 6,
+    "character_count": 806,
+    "input_image": {
+      "width": 1224,
+      "height": 1584,
+      "color_order": "BGR",
+      "coordinate_system": "rendered_page_image_pixels"
+    },
+    "result_images": {
+      "status": "ok",
+      "items": []
+    },
+    "elapsed_seconds": 33.337717324029654,
+    "project_textline_orientation": {
+      "classified_180": 0,
+      "kept_upright": 0,
+      "lines": []
+    },
+    "coordinate_status": "ok"
+  },
+  "review": {
+    "review_page_number": 158,
+    "status": "ok",
+    "drawn_count": 6,
+    "warnings": [],
+    "boundary_rounding": [],
+    "boundary_tolerance_points": 0.5,
+    "json_path": "documents/772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36/page_00158.json",
+    "path": "documents/772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36/review_structure.pdf"
+  },
+  "elapsed_seconds": 35.0043347380124,
+  "experiment": {
+    "run_id": "f7ec070b-d496-4b96-996a-84a707705dc7",
+    "stage_run_id": "cb53e22a-f4c5-4f9b-b29d-599536f42f54"
+  }
+}

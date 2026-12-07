@@ -621,7 +621,7 @@ class MainEntryTests(unittest.TestCase):
         config = {"schema_version": "project.parsing_run.v1", "selection": "selected.json",
             "input": {"kind": "local", "pdf_directory": "../inputs", "base_url": None},
             "output_root": "../runs", "parser": "vl", "device": "cpu", "cpu_threads": 1,
-            "dpi": 72, "http_timeout_seconds": 1, "formula_model": None, "all_pages": False,
+            "dpi": 72, "scan_max_render_dpi": None, "http_timeout_seconds": 1, "formula_model": None, "all_pages": False,
             "recording": {"enabled": True, "config": "record.json"},
             "comparison": {"enabled": True, "baseline": None, "output_directory": None,
                            "gold": None, "evaluation_config": None}}
@@ -718,9 +718,11 @@ class MainEntryTests(unittest.TestCase):
             root = Path(directory); path, config = self.configuration(root)
             config["input"] = {"kind": "http", "pdf_directory": None, "base_url": "https://example.invalid/pdfs"}
             config["parser"] = "structure"; config["formula_model"] = "synthetic-formula-model"
+            config["scan_max_render_dpi"] = 300
             path.write_text(json.dumps(config))
             invocation, context = configured_arguments(path)
             args = arguments(invocation)
+            self.assertEqual(args.scan_max_dpi, 300)
             self.assertEqual(args.base_url, config["input"]["base_url"])
             self.assertIsNone(args.pdf_directory)
             self.assertEqual(args.formula_model, config["formula_model"])
@@ -1103,3 +1105,42 @@ class ReviewRegressionTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class PostprocessGateTests(unittest.TestCase):
+    """기준 B 측정(experiments/postprocess_gate.py)이 다른 파싱 실행끼리도 같은 페이지면 비교하고, 페이지가 다르면 멈추는지 본다."""
+
+    def chunk_run(self, root: Path, name: str, selection: dict, flagged: int) -> Path:
+        parse = root / f"parse_{name}"
+        parse.mkdir()
+        write_json(parse / "selection.json", selection)
+        run = root / f"chunk_{name}"
+        run.mkdir()
+        (run / "chunks.jsonl").write_text("", encoding="utf-8")
+        write_json(run / "summary.json", {"input_run": str(parse), "chunks": {"flagged": flagged, "by_flag": {"a": flagged}}})
+        return run
+
+    def test_different_parse_runs_with_same_pages_are_compared_and_other_pages_stop(self):
+        from experiments.postprocess_gate import gate
+        same = {"documents": [{"document_name": "d", "page_numbers": [1]}]}
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            before = self.chunk_run(root, "before", same, 2)
+            after = self.chunk_run(root, "after", same, 1)
+            other = self.chunk_run(root, "other", {"documents": [{"document_name": "d", "page_numbers": [2]}]}, 1)
+            self.assertTrue(gate(before, after, [])["B1"]["pass"])
+            with self.assertRaisesRegex(ValueError, "문서·페이지"):
+                gate(before, other, [])
+
+    def test_repeated_text_in_one_block_does_not_fill_a_word_missing_from_another_block(self):
+        from experiments.postprocess_gate import region_matches
+        # 표 블록(A)이 값을 두 번 되풀이하고, 글 블록(B)은 같은 단어를 빠뜨렸다. 상자 밖 제목 단어는 남은 단어로 찾는다.
+        words = [{"text": "alpha", "bbox": [1, 1, 2, 2]}, {"text": "alpha", "bbox": [11, 1, 12, 2]},
+                 {"text": "title", "bbox": [30, 30, 31, 31]}]
+        chunks = [{"text": "title alpha alpha", "element_ids": ["A"], "boxes": [[0, 0, 5, 5]]},
+                  {"text": "beta", "element_ids": ["B"], "boxes": [[10, 0, 15, 5]]}]
+        self.assertEqual(region_matches(words, chunks), (3, 2))
+        # 같은 블록이 두 청크로 나뉘면 한 묶음으로 보고 어느 조각에서든 찾는다.
+        split = [{"text": "x", "element_ids": ["A"], "boxes": [[0, 0, 5, 5]]},
+                 {"text": "alpha", "element_ids": ["A"], "boxes": [[0, 0, 5, 5]]}]
+        self.assertEqual(region_matches(words[:1], split), (1, 1))

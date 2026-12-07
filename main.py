@@ -30,7 +30,7 @@ DEFAULT_RUN_CONFIG = CONFIG_DIRECTORY / "parsing_run.json"
 # 아래 스키마·필드 목록은 실행 값이 아니라 지원하는 설정 형식의 정의다.
 RUN_CONFIG_SCHEMA = "project.parsing_run.v1"
 RUN_FIELDS = frozenset({"schema_version", "selection", "input", "output_root", "parser", "device",
-                        "cpu_threads", "dpi", "http_timeout_seconds", "formula_model", "all_pages",
+                        "cpu_threads", "dpi", "scan_max_render_dpi", "http_timeout_seconds", "formula_model", "all_pages",
                         "recording", "comparison"})
 SOURCE_FIELDS = frozenset({"kind", "pdf_directory", "base_url"})
 RECORDING_FIELDS = frozenset({"enabled", "config"})
@@ -55,6 +55,9 @@ def configured_arguments(path: Path):
     for key in ("cpu_threads", "dpi"):
         if type(config[key]) is not int:
             raise ValueError(f"{key}는 정수여야 합니다.")
+    if config["scan_max_render_dpi"] is not None and (type(config["scan_max_render_dpi"]) is not int
+                                                      or config["scan_max_render_dpi"] < 1):
+        raise ValueError("scan_max_render_dpi는 1 이상의 정수 또는 null이어야 합니다.")
     if type(config["http_timeout_seconds"]) not in (int, float):
         raise ValueError("http_timeout_seconds는 숫자여야 합니다.")
     for key in ("parser", "device"):
@@ -85,6 +88,8 @@ def configured_arguments(path: Path):
         invocation.extend(["--base-url", source["base_url"]])
     else:
         raise ValueError("input.kind는 local 또는 http여야 합니다.")
+    if config["scan_max_render_dpi"] is not None:
+        invocation.extend(["--scan-max-dpi", str(config["scan_max_render_dpi"])])
     if config["all_pages"]:
         invocation.append("--all-pages")
     if config["formula_model"] is not None:

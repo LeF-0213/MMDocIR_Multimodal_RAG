@@ -1,0 +1,7 @@
+{
+  "schema_version": "project.render_check.v1",
+  "input_run": "../outputs/parsing_structure_20261115T230635858744Z",
+  "output_root": "../outputs",
+  "scan_max_render_dpi": 300,
+  "cpu_threads": 32
+}

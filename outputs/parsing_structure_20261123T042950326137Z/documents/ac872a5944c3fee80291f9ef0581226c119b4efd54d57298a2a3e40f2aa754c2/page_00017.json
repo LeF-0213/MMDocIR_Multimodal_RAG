@@ -1,0 +1,744 @@
+{
+  "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p17",
+  "id_origin": "project_generated",
+  "document_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2",
+  "document_name": "competitiveoutcomes-091006065143-phpapp01_95",
+  "page_number": 17,
+  "page_numbering": "pdf_viewer_1_based",
+  "page_index": 16,
+  "source_sha256": "964fc4748a7698dd5af398a714f97cf430ff93f8646b75021c43bfb392fae870",
+  "status": "ok",
+  "geometry": {
+    "coordinate_system": "pymupdf_unrotated_page_points",
+    "origin": "top_left_of_unrotated_page",
+    "unit": "point_1/72_inch",
+    "rotation_degrees": 0,
+    "mediabox": [
+      0.0,
+      0.0,
+      768.0,
+      576.0
+    ],
+    "cropbox": [
+      0.0,
+      0.0,
+      768.0,
+      576.0
+    ],
+    "rotated_page_rect": [
+      0.0,
+      0.0,
+      768.0,
+      576.0
+    ]
+  },
+  "native": {
+    "status": "empty",
+    "text": "",
+    "raw": {
+      "width": 768.0,
+      "height": 576.0,
+      "blocks": []
+    },
+    "extraction_flags": 195,
+    "sort": false
+  },
+  "images": {
+    "status": "ok",
+    "options": {
+      "hashes": true,
+      "xrefs": true
+    },
+    "digest_algorithm": "md5",
+    "digest_encoding": "hex",
+    "items": [
+      {
+        "number": 0,
+        "bbox": [
+          0.0,
+          0.0,
+          768.0,
+          576.0
+        ],
+        "transform": [
+          768.0,
+          0.0,
+          -0.0,
+          576.0,
+          0.0,
+          0.0
+        ],
+        "width": 1024,
+        "height": 768,
+        "colorspace": 3,
+        "cs-name": "DeviceRGB",
+        "xres": 96,
+        "yres": 96,
+        "bpc": 8,
+        "size": 145277,
+        "digest": "b9d38a2724b1dbed82cb1ee09cd5f2c5",
+        "has-mask": false,
+        "xref": 52
+      }
+    ]
+  },
+  "render": {
+    "status": "ok",
+    "dpi": 144,
+    "dpi_rule": null,
+    "width": 1536,
+    "height": 1152,
+    "coordinate_system": "rendered_page_image_pixels",
+    "origin": "top_left",
+    "unit": "pixel",
+    "render_color_order": "RGB",
+    "input_color_order": "BGR",
+    "annotation_included": true,
+    "pixmap_origin_pixels": [
+      0,
+      0
+    ],
+    "pixel_to_pdf_matrix": [
+      0.5,
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      0.0
+    ]
+  },
+  "page_image": {
+    "path": "documents/ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2/page_00017.png",
+    "sha256": "e42bfd114ca06a9bc256028b13b7ba589205806438e41149be7db5e72a715d8b"
+  },
+  "parsing": {
+    "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p17",
+    "source": "pp_structure_v3",
+    "status": "ok",
+    "raw": {
+      "res": {
+        "input_path": null,
+        "page_index": null,
+        "page_count": null,
+        "width": 1536,
+        "height": 1152,
+        "model_settings": {
+          "use_doc_preprocessor": true,
+          "use_seal_recognition": false,
+          "use_table_recognition": true,
+          "use_formula_recognition": true,
+          "use_chart_recognition": true,
+          "use_region_detection": true,
+          "format_block_content": false,
+          "markdown_ignore_labels": []
+        },
+        "parsing_res_list": [
+          {
+            "block_label": "text",
+            "block_content": "Study of Belgian soccer players.All about 25 years old.All playing since they were about 5.Now some play in local competitions (“provincial”),some in national competitions,some in international competitions.Any difference?\n",
+            "block_bbox": [
+              157,
+              535,
+              797,
+              1003
+            ],
+            "block_id": 0,
+            "block_order": 1
+          }
+        ],
+        "doc_preprocessor_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_orientation_classify": false,
+            "use_doc_unwarping": false
+          },
+          "angle": -1
+        },
+        "layout_det_res": {
+          "input_path": null,
+          "page_index": null,
+          "boxes": [
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.7679980993270874,
+              "coordinate": [
+                157.05819702148438,
+                535.5241088867188,
+                797.3585205078125,
+                1003.9365844726562
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.5851777791976929,
+              "coordinate": [
+                206.15914916992188,
+                927.0358276367188,
+                477.0237121582031,
+                1002.8655395507812
+              ]
+            }
+          ]
+        },
+        "overall_ocr_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_preprocessor": false,
+            "use_textline_orientation": true
+          },
+          "dt_polys": [
+            [
+              [
+                1319,
+                39
+              ],
+              [
+                1462,
+                39
+              ],
+              [
+                1462,
+                184
+              ],
+              [
+                1319,
+                184
+              ]
+            ],
+            [
+              [
+                151,
+                597
+              ],
+              [
+                688,
+                523
+              ],
+              [
+                694,
+                568
+              ],
+              [
+                157,
+                642
+              ]
+            ],
+            [
+              [
+                157,
+                642
+              ],
+              [
+                539,
+                589
+              ],
+              [
+                545,
+                633
+              ],
+              [
+                163,
+                686
+              ]
+            ],
+            [
+              [
+                162,
+                688
+              ],
+              [
+                762,
+                605
+              ],
+              [
+                769,
+                652
+              ],
+              [
+                169,
+                735
+              ]
+            ],
+            [
+              [
+                169,
+                736
+              ],
+              [
+                478,
+                691
+              ],
+              [
+                484,
+                735
+              ],
+              [
+                175,
+                780
+              ]
+            ],
+            [
+              [
+                174,
+                779
+              ],
+              [
+                741,
+                700
+              ],
+              [
+                747,
+                747
+              ],
+              [
+                181,
+                826
+              ]
+            ],
+            [
+              [
+                183,
+                827
+              ],
+              [
+                710,
+                754
+              ],
+              [
+                716,
+                795
+              ],
+              [
+                189,
+                868
+              ]
+            ],
+            [
+              [
+                189,
+                871
+              ],
+              [
+                797,
+                786
+              ],
+              [
+                803,
+                830
+              ],
+              [
+                195,
+                915
+              ]
+            ],
+            [
+              [
+                204,
+                963
+              ],
+              [
+                474,
+                924
+              ],
+              [
+                481,
+                969
+              ],
+              [
+                210,
+                1008
+              ]
+            ]
+          ],
+          "text_det_params": {
+            "limit_side_len": 736,
+            "limit_type": "min",
+            "thresh": 0.3,
+            "max_side_limit": 4000,
+            "box_thresh": 0.6,
+            "unclip_ratio": 1.5
+          },
+          "text_type": "general",
+          "textline_orientation_angles": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "text_rec_score_thresh": 0.0,
+          "return_word_box": false,
+          "rec_texts": [
+            "16",
+            "Study of Belgian soccer players.",
+            "All about 25 years old.",
+            "All playing since they were about 5.",
+            "Now some play in",
+            "local competitions (“provincial”),",
+            "some in national competitions,",
+            "some in international competitions.",
+            "Any difference?"
+          ],
+          "rec_scores": [
+            0.99997478723526,
+            0.9999960660934448,
+            0.9999959468841553,
+            0.997991144657135,
+            0.9988356828689575,
+            0.9926109313964844,
+            0.9999568462371826,
+            0.9997496604919434,
+            0.9999932050704956
+          ],
+          "rec_polys": [
+            [
+              [
+                1319,
+                39
+              ],
+              [
+                1462,
+                39
+              ],
+              [
+                1462,
+                184
+              ],
+              [
+                1319,
+                184
+              ]
+            ],
+            [
+              [
+                151,
+                597
+              ],
+              [
+                688,
+                523
+              ],
+              [
+                694,
+                568
+              ],
+              [
+                157,
+                642
+              ]
+            ],
+            [
+              [
+                157,
+                642
+              ],
+              [
+                539,
+                589
+              ],
+              [
+                545,
+                633
+              ],
+              [
+                163,
+                686
+              ]
+            ],
+            [
+              [
+                162,
+                688
+              ],
+              [
+                762,
+                605
+              ],
+              [
+                769,
+                652
+              ],
+              [
+                169,
+                735
+              ]
+            ],
+            [
+              [
+                169,
+                736
+              ],
+              [
+                478,
+                691
+              ],
+              [
+                484,
+                735
+              ],
+              [
+                175,
+                780
+              ]
+            ],
+            [
+              [
+                174,
+                779
+              ],
+              [
+                741,
+                700
+              ],
+              [
+                747,
+                747
+              ],
+              [
+                181,
+                826
+              ]
+            ],
+            [
+              [
+                183,
+                827
+              ],
+              [
+                710,
+                754
+              ],
+              [
+                716,
+                795
+              ],
+              [
+                189,
+                868
+              ]
+            ],
+            [
+              [
+                189,
+                871
+              ],
+              [
+                797,
+                786
+              ],
+              [
+                803,
+                830
+              ],
+              [
+                195,
+                915
+              ]
+            ],
+            [
+              [
+                204,
+                963
+              ],
+              [
+                474,
+                924
+              ],
+              [
+                481,
+                969
+              ],
+              [
+                210,
+                1008
+              ]
+            ]
+          ],
+          "rec_boxes": [
+            [
+              1319,
+              39,
+              1462,
+              184
+            ],
+            [
+              151,
+              523,
+              694,
+              642
+            ],
+            [
+              157,
+              589,
+              545,
+              686
+            ],
+            [
+              162,
+              605,
+              769,
+              735
+            ],
+            [
+              169,
+              691,
+              484,
+              780
+            ],
+            [
+              174,
+              700,
+              747,
+              826
+            ],
+            [
+              183,
+              754,
+              716,
+              868
+            ],
+            [
+              189,
+              786,
+              803,
+              915
+            ],
+            [
+              204,
+              924,
+              481,
+              1008
+            ]
+          ]
+        }
+      }
+    },
+    "blocks": [
+      {
+        "element_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p17:structure:0",
+        "id_origin": "project_generated",
+        "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p17",
+        "source": "pp_structure_v3",
+        "source_list_index": 0,
+        "model_block_id": 0,
+        "model_block_order": 1,
+        "model_group_id": null,
+        "label": "text",
+        "content": "Study of Belgian soccer players.All about 25 years old.All playing since they were about 5.Now some play in local competitions (“provincial”),some in national competitions,some in international competitions.Any difference?\n",
+        "bbox_image_pixels": [
+          157.0,
+          535.0,
+          797.0,
+          1003.0
+        ],
+        "polygon_pdf_points": [
+          [
+            78.5,
+            267.5
+          ],
+          [
+            398.5,
+            267.5
+          ],
+          [
+            398.5,
+            501.5
+          ],
+          [
+            78.5,
+            501.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          78.5,
+          267.5,
+          398.5,
+          501.5
+        ]
+      }
+    ],
+    "block_count": 1,
+    "character_count": 222,
+    "input_image": {
+      "width": 1536,
+      "height": 1152,
+      "color_order": "BGR",
+      "coordinate_system": "rendered_page_image_pixels"
+    },
+    "result_images": {
+      "status": "ok",
+      "items": []
+    },
+    "elapsed_seconds": 26.125767054967582,
+    "project_textline_orientation": {
+      "classified_180": 8,
+      "kept_upright": 8,
+      "lines": [
+        {
+          "upright_score": 0.9999732375144958,
+          "rotated_score": 0.5920211672782898,
+          "rotated": false
+        },
+        {
+          "upright_score": 0.9999960660934448,
+          "rotated_score": 0.6281805038452148,
+          "rotated": false
+        },
+        {
+          "upright_score": 0.9999959468841553,
+          "rotated_score": 0.7341527342796326,
+          "rotated": false
+        },
+        {
+          "upright_score": 0.9980192184448242,
+          "rotated_score": 0.7222966551780701,
+          "rotated": false
+        },
+        {
+          "upright_score": 0.9985107183456421,
+          "rotated_score": 0.7832343578338623,
+          "rotated": false
+        },
+        {
+          "upright_score": 0.9927625060081482,
+          "rotated_score": 0.42804643511772156,
+          "rotated": false
+        },
+        {
+          "upright_score": 0.9999620318412781,
+          "rotated_score": 0.7278790473937988,
+          "rotated": false
+        },
+        {
+          "upright_score": 0.9997496604919434,
+          "rotated_score": 0.5613982081413269,
+          "rotated": false
+        }
+      ]
+    },
+    "coordinate_status": "ok"
+  },
+  "review": {
+    "review_page_number": 17,
+    "status": "ok",
+    "drawn_count": 1,
+    "warnings": [],
+    "boundary_rounding": [],
+    "boundary_tolerance_points": 0.5,
+    "json_path": "documents/ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2/page_00017.json",
+    "path": "documents/ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2/review_structure.pdf"
+  },
+  "elapsed_seconds": 27.983880108920857,
+  "experiment": {
+    "run_id": "f7ec070b-d496-4b96-996a-84a707705dc7",
+    "stage_run_id": "cb53e22a-f4c5-4f9b-b29d-599536f42f54"
+  }
+}

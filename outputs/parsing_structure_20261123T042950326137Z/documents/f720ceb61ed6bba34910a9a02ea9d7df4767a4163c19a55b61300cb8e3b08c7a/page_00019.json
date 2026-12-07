@@ -1,0 +1,4594 @@
+{
+  "page_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p19",
+  "id_origin": "project_generated",
+  "document_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a",
+  "document_name": "91521110100M_4K_UHD_Display_User_Manual_V1.1",
+  "page_number": 19,
+  "page_numbering": "pdf_viewer_1_based",
+  "page_index": 18,
+  "source_sha256": "a3dfbac95e5c99ea9aa9fb830bd5f338d3278c7df28a775bc314acedc22b20d5",
+  "status": "ok",
+  "geometry": {
+    "coordinate_system": "pymupdf_unrotated_page_points",
+    "origin": "top_left_of_unrotated_page",
+    "unit": "point_1/72_inch",
+    "rotation_degrees": 0,
+    "mediabox": [
+      0.0,
+      0.0,
+      612.0,
+      792.0
+    ],
+    "cropbox": [
+      0.0,
+      0.0,
+      612.0,
+      792.0
+    ],
+    "rotated_page_rect": [
+      0.0,
+      0.0,
+      612.0,
+      792.0
+    ]
+  },
+  "native": {
+    "status": "ok",
+    "text": " \n18 \nChapter 3: Important Information \nChapter 3: Important Information \n3.1 General Guideline \nIt is recommended to reboot the device when some functions are defect or inactive. If it still can't solve the \nproblems please contact your dealer or agent. \n3.2 Indications for Use / Intended Use \nThe LCD Monitor is intended to provide 4K 2D color video display from endoscopic/laparoscopic camera \nsystems and other compatible healthcare imaging systems. The Monitor is a widescreen, high-definition, \nhealthcare grade display for use during minimally invasive surgical procedures and is suitable for hospital \noperating rooms, surgical centers, clinics, doctors’ offices and similar healthcare environments. \n3.3 For Customers in the U.S.A \nThis equipment has been tested and found to comply with the limits for a Class B digital device, pursuant to \npart 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful \ninterference when the equipment is operated in a commercial environment. This equipment uses and can \nradiate radio frequency energy and, if not installed and used in accordance with the instruction manual, may \ncause harmful interference to radio communications.  \nAll interface cables used to connect peripherals must be shielded to comply with the limits for a digital \ndevice pursuant to Subpart B of part 15 of FCC Rules. \nThis device complies with part 15 of the FCC Rules. Operation is subject to the following two conditions: \n(1) This device may not cause harmful interference, and \n(2) This device must accept any interference received, including interference that may cause undesired \noperation. \n3.4 Customers outside the U.S.A \nThis product has been manufactured by Winmate Inc. \nInquiries related to product compliance based on European Union legislation shall be addressed to the \nauthorized representative, Winmate. For any service or guarantee matters, please refer to the addresses \nprovided in the separate service or guarantee documents.  \nThis unit has been certified per Standard CAN/ CSA-C22.2 No.60601-1. \n3.4.1 Important safeguards/notices for use in healthcare applications \n1. All the equipment connected to this unit shall be certified per Standard IEC60601-1, IEC60950-1, \nIEC60065 or other IEC/ISO Standards applicable to the equipment. ",
+    "raw": {
+      "width": 612.0,
+      "height": 792.0,
+      "blocks": [
+        {
+          "type": 0,
+          "number": 0,
+          "flags": 0,
+          "bbox": [
+            36.0,
+            10.733786582946777,
+            598.5014038085938,
+            31.78801155090332
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": " ",
+                  "origin": [
+                    36.0,
+                    28.20001220703125
+                  ],
+                  "bbox": [
+                    36.0,
+                    17.093772888183594,
+                    39.06911849975586,
+                    31.78801155090332
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                36.0,
+                17.093772888183594,
+                39.06911849975586,
+                31.78801155090332
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 16777215,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "18 ",
+                  "origin": [
+                    583.2000122070312,
+                    21.84002685546875
+                  ],
+                  "bbox": [
+                    583.2000122070312,
+                    10.733786582946777,
+                    598.5014038085938,
+                    25.42802619934082
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                583.2000122070312,
+                10.733786582946777,
+                598.5014038085938,
+                25.42802619934082
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "Chapter 3: Important Information ",
+                  "origin": [
+                    409.79998779296875,
+                    21.84002685546875
+                  ],
+                  "bbox": [
+                    409.79998779296875,
+                    10.733786582946777,
+                    571.8383178710938,
+                    25.42802619934082
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                409.79998779296875,
+                10.733786582946777,
+                571.8383178710938,
+                25.42802619934082
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 1,
+          "flags": 0,
+          "bbox": [
+            36.0,
+            34.37999725341797,
+            322.16400146484375,
+            59.32799530029297
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 18.0,
+                  "flags": 16,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "Arial-BoldMT",
+                  "color": 9502720,
+                  "alpha": 255,
+                  "ascender": 1.0099999904632568,
+                  "descender": -0.37599998712539673,
+                  "text": "Chapter 3: Important Information ",
+                  "origin": [
+                    36.0,
+                    52.55999755859375
+                  ],
+                  "bbox": [
+                    36.0,
+                    34.37999725341797,
+                    322.16400146484375,
+                    59.32799530029297
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                36.0,
+                34.37999725341797,
+                322.16400146484375,
+                59.32799530029297
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 2,
+          "flags": 0,
+          "bbox": [
+            36.0,
+            70.5395736694336,
+            183.05496215820312,
+            89.99900817871094
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 14.039999961853027,
+                  "flags": 16,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "Arial-BoldMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.0099999904632568,
+                  "descender": -0.37599998712539673,
+                  "text": "3.1 General Guideline ",
+                  "origin": [
+                    36.0,
+                    84.719970703125
+                  ],
+                  "bbox": [
+                    36.0,
+                    70.5395736694336,
+                    183.05496215820312,
+                    89.99900817871094
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                36.0,
+                70.5395736694336,
+                183.05496215820312,
+                89.99900817871094
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 3,
+          "flags": 0,
+          "bbox": [
+            36.0,
+            99.0537338256836,
+            553.5537109375,
+            113.74797058105469
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "It is recommended to reboot the device when some functions are defect or inactive. If it still can't solve the ",
+                  "origin": [
+                    36.0,
+                    110.15997314453125
+                  ],
+                  "bbox": [
+                    36.0,
+                    99.0537338256836,
+                    553.5537109375,
+                    113.74797058105469
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                36.0,
+                99.0537338256836,
+                553.5537109375,
+                113.74797058105469
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 4,
+          "flags": 0,
+          "bbox": [
+            36.0,
+            118.0094223022461,
+            262.87200927734375,
+            132.7036590576172
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "problems please contact your dealer or agent. ",
+                  "origin": [
+                    36.0,
+                    129.11566162109375
+                  ],
+                  "bbox": [
+                    36.0,
+                    118.0094223022461,
+                    262.87200927734375,
+                    132.7036590576172
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                36.0,
+                118.0094223022461,
+                262.87200927734375,
+                132.7036590576172
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 5,
+          "flags": 0,
+          "bbox": [
+            36.0,
+            148.6596221923828,
+            288.7901916503906,
+            168.1190643310547
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 14.039999961853027,
+                  "flags": 16,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "Arial-BoldMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.0099999904632568,
+                  "descender": -0.37599998712539673,
+                  "text": "3.2 Indications for Use / Intended Use ",
+                  "origin": [
+                    36.0,
+                    162.84002685546875
+                  ],
+                  "bbox": [
+                    36.0,
+                    148.6596221923828,
+                    288.7901916503906,
+                    168.1190643310547
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                36.0,
+                148.6596221923828,
+                288.7901916503906,
+                168.1190643310547
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 6,
+          "flags": 0,
+          "bbox": [
+            36.0,
+            177.05372619628906,
+            545.8999633789062,
+            191.7479705810547
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "The LCD Monitor is intended to provide 4K 2D color video display from endoscopic/laparoscopic camera ",
+                  "origin": [
+                    36.0,
+                    188.15997314453125
+                  ],
+                  "bbox": [
+                    36.0,
+                    177.05372619628906,
+                    545.8999633789062,
+                    191.7479705810547
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                36.0,
+                177.05372619628906,
+                545.8999633789062,
+                191.7479705810547
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 7,
+          "flags": 0,
+          "bbox": [
+            36.000030517578125,
+            196.00941467285156,
+            546.0546264648438,
+            210.7036590576172
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "systems and other compatible healthcare imaging systems. The Monitor is a widescreen, high-definition, ",
+                  "origin": [
+                    36.000030517578125,
+                    207.11566162109375
+                  ],
+                  "bbox": [
+                    36.000030517578125,
+                    196.00941467285156,
+                    546.0546264648438,
+                    210.7036590576172
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                36.000030517578125,
+                196.00941467285156,
+                546.0546264648438,
+                210.7036590576172
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 8,
+          "flags": 0,
+          "bbox": [
+            36.00006103515625,
+            214.96510314941406,
+            550.2653198242188,
+            229.6593475341797
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "healthcare grade display for use during minimally invasive surgical procedures and is suitable for hospital ",
+                  "origin": [
+                    36.00006103515625,
+                    226.07135009765625
+                  ],
+                  "bbox": [
+                    36.00006103515625,
+                    214.96510314941406,
+                    550.2653198242188,
+                    229.6593475341797
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                36.00006103515625,
+                214.96510314941406,
+                550.2653198242188,
+                229.6593475341797
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 9,
+          "flags": 0,
+          "bbox": [
+            36.00006103515625,
+            233.92079162597656,
+            500.1106262207031,
+            248.6150360107422
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "operating rooms, surgical centers, clinics, doctors’ offices and similar healthcare environments. ",
+                  "origin": [
+                    36.00006103515625,
+                    245.02703857421875
+                  ],
+                  "bbox": [
+                    36.00006103515625,
+                    233.92079162597656,
+                    500.1106262207031,
+                    248.6150360107422
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                36.00006103515625,
+                233.92079162597656,
+                500.1106262207031,
+                248.6150360107422
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 10,
+          "flags": 0,
+          "bbox": [
+            36.0,
+            264.5796203613281,
+            245.33639526367188,
+            284.0390625
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 14.039999961853027,
+                  "flags": 16,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "Arial-BoldMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.0099999904632568,
+                  "descender": -0.37599998712539673,
+                  "text": "3.3 For Customers in the U.S.A ",
+                  "origin": [
+                    36.0,
+                    278.760009765625
+                  ],
+                  "bbox": [
+                    36.0,
+                    264.5796203613281,
+                    245.33639526367188,
+                    284.0390625
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                36.0,
+                264.5796203613281,
+                245.33639526367188,
+                284.0390625
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 11,
+          "flags": 0,
+          "bbox": [
+            36.0,
+            292.9737548828125,
+            560.8636474609375,
+            307.6679992675781
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "This equipment has been tested and found to comply with the limits for a Class B digital device, pursuant to ",
+                  "origin": [
+                    36.0,
+                    304.0799865722656
+                  ],
+                  "bbox": [
+                    36.0,
+                    292.9737548828125,
+                    560.8636474609375,
+                    307.6679992675781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                36.0,
+                292.9737548828125,
+                560.8636474609375,
+                307.6679992675781
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 12,
+          "flags": 0,
+          "bbox": [
+            36.0330810546875,
+            312.0508728027344,
+            528.9249267578125,
+            326.7451171875
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful ",
+                  "origin": [
+                    36.0330810546875,
+                    323.1571044921875
+                  ],
+                  "bbox": [
+                    36.0330810546875,
+                    312.0508728027344,
+                    528.9249267578125,
+                    326.7451171875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                36.0330810546875,
+                312.0508728027344,
+                528.9249267578125,
+                326.7451171875
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 13,
+          "flags": 0,
+          "bbox": [
+            36.022064208984375,
+            331.0065612792969,
+            550.18798828125,
+            345.7008056640625
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "interference when the equipment is operated in a commercial environment. This equipment uses and can ",
+                  "origin": [
+                    36.022064208984375,
+                    342.11279296875
+                  ],
+                  "bbox": [
+                    36.022064208984375,
+                    331.0065612792969,
+                    550.18798828125,
+                    345.7008056640625
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                36.022064208984375,
+                331.0065612792969,
+                550.18798828125,
+                345.7008056640625
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 14,
+          "flags": 0,
+          "bbox": [
+            36.044189453125,
+            349.9622497558594,
+            561.2500610351562,
+            364.656494140625
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "radiate radio frequency energy and, if not installed and used in accordance with the instruction manual, may ",
+                  "origin": [
+                    36.044189453125,
+                    361.0684814453125
+                  ],
+                  "bbox": [
+                    36.044189453125,
+                    349.9622497558594,
+                    561.2500610351562,
+                    364.656494140625
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                36.044189453125,
+                349.9622497558594,
+                561.2500610351562,
+                364.656494140625
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 15,
+          "flags": 0,
+          "bbox": [
+            36.06622314453125,
+            368.9179382324219,
+            300.13201904296875,
+            383.6121826171875
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "cause harmful interference to radio communications.  ",
+                  "origin": [
+                    36.06622314453125,
+                    380.024169921875
+                  ],
+                  "bbox": [
+                    36.06622314453125,
+                    368.9179382324219,
+                    300.13201904296875,
+                    383.6121826171875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                36.06622314453125,
+                368.9179382324219,
+                300.13201904296875,
+                383.6121826171875
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 16,
+          "flags": 0,
+          "bbox": [
+            36.066253662109375,
+            399.87408447265625,
+            554.6514282226562,
+            414.5683288574219
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "All interface cables used to connect peripherals must be shielded to comply with the limits for a digital ",
+                  "origin": [
+                    36.066253662109375,
+                    410.9803161621094
+                  ],
+                  "bbox": [
+                    36.066253662109375,
+                    399.87408447265625,
+                    554.6514282226562,
+                    414.5683288574219
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                36.066253662109375,
+                399.87408447265625,
+                554.6514282226562,
+                414.5683288574219
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 17,
+          "flags": 0,
+          "bbox": [
+            36.077178955078125,
+            418.82977294921875,
+            303.27825927734375,
+            433.5240173339844
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "device pursuant to Subpart B of part 15 of FCC Rules. ",
+                  "origin": [
+                    36.077178955078125,
+                    429.9360046386719
+                  ],
+                  "bbox": [
+                    36.077178955078125,
+                    418.82977294921875,
+                    303.27825927734375,
+                    433.5240173339844
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                36.077178955078125,
+                418.82977294921875,
+                303.27825927734375,
+                433.5240173339844
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 18,
+          "flags": 0,
+          "bbox": [
+            36.088165283203125,
+            449.7859191894531,
+            544.7451171875,
+            464.48016357421875
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "This device complies with part 15 of the FCC Rules. Operation is subject to the following two conditions: ",
+                  "origin": [
+                    36.088165283203125,
+                    460.89215087890625
+                  ],
+                  "bbox": [
+                    36.088165283203125,
+                    449.7859191894531,
+                    544.7451171875,
+                    464.48016357421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                36.088165283203125,
+                449.7859191894531,
+                544.7451171875,
+                464.48016357421875
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 19,
+          "flags": 0,
+          "bbox": [
+            54.11651611328125,
+            468.863037109375,
+            330.6795959472656,
+            483.5572814941406
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "Calibri",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9639999866485596,
+                  "descender": -0.3070000112056732,
+                  "text": "(1)",
+                  "origin": [
+                    54.11651611328125,
+                    479.9692687988281
+                  ],
+                  "bbox": [
+                    54.11651611328125,
+                    469.32672119140625,
+                    66.4581298828125,
+                    483.3585510253906
+                  ]
+                },
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": " This device may not cause harmful interference, and ",
+                  "origin": [
+                    66.35987854003906,
+                    479.9692687988281
+                  ],
+                  "bbox": [
+                    66.35987854003906,
+                    468.863037109375,
+                    330.6795959472656,
+                    483.5572814941406
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                54.11651611328125,
+                468.863037109375,
+                330.6795959472656,
+                483.5572814941406
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 20,
+          "flags": 0,
+          "bbox": [
+            54.127593994140625,
+            488.06158447265625,
+            557.5902099609375,
+            502.7558288574219
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "Calibri",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9639999866485596,
+                  "descender": -0.3070000112056732,
+                  "text": "(2)",
+                  "origin": [
+                    54.127593994140625,
+                    499.1678161621094
+                  ],
+                  "bbox": [
+                    54.127593994140625,
+                    488.5252685546875,
+                    66.46920776367188,
+                    502.5570983886719
+                  ]
+                },
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": " This device must accept any interference received, including interference that may cause undesired ",
+                  "origin": [
+                    66.37095642089844,
+                    499.1678161621094
+                  ],
+                  "bbox": [
+                    66.37095642089844,
+                    488.06158447265625,
+                    557.5902099609375,
+                    502.7558288574219
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                54.127593994140625,
+                488.06158447265625,
+                557.5902099609375,
+                502.7558288574219
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 21,
+          "flags": 0,
+          "bbox": [
+            72.13381958007812,
+            507.0173034667969,
+            123.67958068847656,
+            521.7115478515625
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "operation. ",
+                  "origin": [
+                    72.13381958007812,
+                    518.12353515625
+                  ],
+                  "bbox": [
+                    72.13381958007812,
+                    507.0173034667969,
+                    123.67958068847656,
+                    521.7115478515625
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                72.13381958007812,
+                507.0173034667969,
+                123.67958068847656,
+                521.7115478515625
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 22,
+          "flags": 0,
+          "bbox": [
+            36.0,
+            537.6995849609375,
+            256.1471862792969,
+            557.1590576171875
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 14.039999961853027,
+                  "flags": 16,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "Arial-BoldMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.0099999904632568,
+                  "descender": -0.37599998712539673,
+                  "text": "3.4 Customers outside the U.S.A ",
+                  "origin": [
+                    36.0,
+                    551.8800048828125
+                  ],
+                  "bbox": [
+                    36.0,
+                    537.6995849609375,
+                    256.1471862792969,
+                    557.1590576171875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                36.0,
+                537.6995849609375,
+                256.1471862792969,
+                557.1590576171875
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 23,
+          "flags": 0,
+          "bbox": [
+            36.0,
+            566.09375,
+            300.1872253417969,
+            580.7880249023438
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "This product has been manufactured by Winmate Inc. ",
+                  "origin": [
+                    36.0,
+                    577.2000122070312
+                  ],
+                  "bbox": [
+                    36.0,
+                    566.09375,
+                    300.1872253417969,
+                    580.7880249023438
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                36.0,
+                566.09375,
+                300.1872253417969,
+                580.7880249023438
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 24,
+          "flags": 0,
+          "bbox": [
+            36.000030517578125,
+            597.1713256835938,
+            536.8458862304688,
+            611.8656005859375
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "Inquiries related to product compliance based on European Union legislation shall be addressed to the ",
+                  "origin": [
+                    36.000030517578125,
+                    608.277587890625
+                  ],
+                  "bbox": [
+                    36.000030517578125,
+                    597.1713256835938,
+                    536.8458862304688,
+                    611.8656005859375
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                36.000030517578125,
+                597.1713256835938,
+                536.8458862304688,
+                611.8656005859375
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 25,
+          "flags": 0,
+          "bbox": [
+            36.000030517578125,
+            616.1270141601562,
+            547.831787109375,
+            630.8212890625
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "authorized representative, Winmate. For any service or guarantee matters, please refer to the addresses ",
+                  "origin": [
+                    36.000030517578125,
+                    627.2332763671875
+                  ],
+                  "bbox": [
+                    36.000030517578125,
+                    616.1270141601562,
+                    547.831787109375,
+                    630.8212890625
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                36.000030517578125,
+                616.1270141601562,
+                547.831787109375,
+                630.8212890625
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 26,
+          "flags": 0,
+          "bbox": [
+            36.01104736328125,
+            635.0827026367188,
+            323.4815979003906,
+            649.7769775390625
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "provided in the separate service or guarantee documents.  ",
+                  "origin": [
+                    36.01104736328125,
+                    646.18896484375
+                  ],
+                  "bbox": [
+                    36.01104736328125,
+                    635.0827026367188,
+                    323.4815979003906,
+                    649.7769775390625
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                36.01104736328125,
+                635.0827026367188,
+                323.4815979003906,
+                649.7769775390625
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 27,
+          "flags": 0,
+          "bbox": [
+            36.01104736328125,
+            666.0388793945312,
+            388.882568359375,
+            680.733154296875
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "This unit has been certified per Standard CAN/ CSA-C22.2 No.60601-1. ",
+                  "origin": [
+                    36.01104736328125,
+                    677.1451416015625
+                  ],
+                  "bbox": [
+                    36.01104736328125,
+                    666.0388793945312,
+                    388.882568359375,
+                    680.733154296875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                36.01104736328125,
+                666.0388793945312,
+                388.882568359375,
+                680.733154296875
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 28,
+          "flags": 0,
+          "bbox": [
+            36.01104736328125,
+            697.0613403320312,
+            398.5977783203125,
+            712.2523803710938
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 18,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "Arial-BoldItalicMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.0,
+                  "descender": -0.37599998712539673,
+                  "text": "3.4.1 Important safeguards/notices for use in healthcare applications ",
+                  "origin": [
+                    36.01104736328125,
+                    708.101318359375
+                  ],
+                  "bbox": [
+                    36.01104736328125,
+                    697.0613403320312,
+                    398.5977783203125,
+                    712.2523803710938
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                36.01104736328125,
+                697.0613403320312,
+                398.5977783203125,
+                712.2523803710938
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 29,
+          "flags": 0,
+          "bbox": [
+            54.006256103515625,
+            721.5921630859375,
+            546.1871337890625,
+            736.2864379882812
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "1. All the equipment connected to this unit shall be certified per Standard IEC60601-1, IEC60950-1, ",
+                  "origin": [
+                    54.006256103515625,
+                    732.6984252929688
+                  ],
+                  "bbox": [
+                    54.006256103515625,
+                    721.5921630859375,
+                    546.1871337890625,
+                    736.2864379882812
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                54.006256103515625,
+                721.5921630859375,
+                546.1871337890625,
+                736.2864379882812
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 30,
+          "flags": 0,
+          "bbox": [
+            72.00149536132812,
+            740.6692504882812,
+            402.1858215332031,
+            755.363525390625
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "IEC60065 or other IEC/ISO Standards applicable to the equipment. ",
+                  "origin": [
+                    72.00149536132812,
+                    751.7755126953125
+                  ],
+                  "bbox": [
+                    72.00149536132812,
+                    740.6692504882812,
+                    402.1858215332031,
+                    755.363525390625
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                72.00149536132812,
+                740.6692504882812,
+                402.1858215332031,
+                755.363525390625
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "extraction_flags": 195,
+    "sort": false
+  },
+  "images": {
+    "status": "ok",
+    "options": {
+      "hashes": true,
+      "xrefs": true
+    },
+    "digest_algorithm": "md5",
+    "digest_encoding": "hex",
+    "items": [
+      {
+        "number": 1,
+        "bbox": [
+          576.0,
+          11.759986877441406,
+          612.0,
+          24.3599853515625
+        ],
+        "transform": [
+          35.999996185302734,
+          0.0,
+          -0.0,
+          12.599998474121094,
+          576.0,
+          11.759986877441406
+        ],
+        "width": 150,
+        "height": 53,
+        "colorspace": 1,
+        "cs-name": "Indexed(0,DeviceRGB)",
+        "xres": 96,
+        "yres": 96,
+        "bpc": 8,
+        "size": 1081,
+        "digest": "f06240d1790d875718676b782a1cfd1d",
+        "has-mask": true,
+        "xref": 260
+      },
+      {
+        "number": 3,
+        "bbox": [
+          36.0,
+          11.639991760253906,
+          575.9999389648438,
+          24.239990234375
+        ],
+        "transform": [
+          539.9999389648438,
+          0.0,
+          -0.0,
+          12.599998474121094,
+          36.0,
+          11.639991760253906
+        ],
+        "width": 2250,
+        "height": 53,
+        "colorspace": 1,
+        "cs-name": "Indexed(0,DeviceRGB)",
+        "xres": 96,
+        "yres": 96,
+        "bpc": 8,
+        "size": 1081,
+        "digest": "268e97b71bd914070480d75b481cc474",
+        "has-mask": true,
+        "xref": 262
+      }
+    ]
+  },
+  "render": {
+    "status": "ok",
+    "dpi": 144,
+    "dpi_rule": null,
+    "width": 1224,
+    "height": 1584,
+    "coordinate_system": "rendered_page_image_pixels",
+    "origin": "top_left",
+    "unit": "pixel",
+    "render_color_order": "RGB",
+    "input_color_order": "BGR",
+    "annotation_included": true,
+    "pixmap_origin_pixels": [
+      0,
+      0
+    ],
+    "pixel_to_pdf_matrix": [
+      0.5,
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      0.0
+    ]
+  },
+  "page_image": {
+    "path": "documents/f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a/page_00019.png",
+    "sha256": "3d6f5c3e2afa5d8b3fe8efe028e205e9dc5e3a28ec0e497bea0c5aa8e7c173d5"
+  },
+  "parsing": {
+    "page_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p19",
+    "source": "pp_structure_v3",
+    "status": "ok",
+    "raw": {
+      "res": {
+        "input_path": null,
+        "page_index": null,
+        "page_count": null,
+        "width": 1224,
+        "height": 1584,
+        "model_settings": {
+          "use_doc_preprocessor": true,
+          "use_seal_recognition": false,
+          "use_table_recognition": true,
+          "use_formula_recognition": true,
+          "use_chart_recognition": true,
+          "use_region_detection": true,
+          "format_block_content": false,
+          "markdown_ignore_labels": []
+        },
+        "parsing_res_list": [
+          {
+            "block_label": "header",
+            "block_content": "Chapter 3: Important Information ",
+            "block_bbox": [
+              816,
+              24,
+              1136,
+              45
+            ],
+            "block_id": 0,
+            "block_order": 1
+          },
+          {
+            "block_label": "number",
+            "block_content": "18",
+            "block_bbox": [
+              1166,
+              25,
+              1191,
+              43
+            ],
+            "block_id": 1,
+            "block_order": 2
+          },
+          {
+            "block_label": "paragraph_title",
+            "block_content": "Chapter 3: Important Information ",
+            "block_bbox": [
+              67,
+              75,
+              631,
+              109
+            ],
+            "block_id": 2,
+            "block_order": 3
+          },
+          {
+            "block_label": "paragraph_title",
+            "block_content": "3.1 General Guideline ",
+            "block_bbox": [
+              67,
+              144,
+              357,
+              168
+            ],
+            "block_id": 3,
+            "block_order": 4
+          },
+          {
+            "block_label": "text",
+            "block_content": "It is recommended to reboot the device when some functions are defect or inactive. If it still can't solve the problems please contact your dealer or agent.\n",
+            "block_bbox": [
+              65,
+              200,
+              1099,
+              261
+            ],
+            "block_id": 4,
+            "block_order": 5
+          },
+          {
+            "block_label": "paragraph_title",
+            "block_content": "3.2 Indications for Use / Intended Use ",
+            "block_bbox": [
+              67,
+              301,
+              568,
+              325
+            ],
+            "block_id": 5,
+            "block_order": 6
+          },
+          {
+            "block_label": "text",
+            "block_content": "The LCD Monitor is intended to provide 4K 2D color video display from endoscopic/laparoscopic camera systems and other compatible healthcare imaging systems. The Monitor is a widescreen, high-definition,healthcare grade display for use during minimally invasive surgical procedures and is suitable for hospital operating rooms, surgical centers, clinics, doctors' offices and similar healthcare environments.",
+            "block_bbox": [
+              65,
+              356,
+              1094,
+              492
+            ],
+            "block_id": 6,
+            "block_order": 7
+          },
+          {
+            "block_label": "paragraph_title",
+            "block_content": "3.3 For Customers in the U.S.A ",
+            "block_bbox": [
+              67,
+              534,
+              484,
+              558
+            ],
+            "block_id": 7,
+            "block_order": 8
+          },
+          {
+            "block_label": "text",
+            "block_content": "This equipment has been tested and found to comply with the limits for a Class B digital device, pursuant to part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference when the equipment is operated in a commercial environment. This equipment uses and can radiate radio frequency energy and, if not installed and used in accordance with the instruction manual, may cause harmful interference to radio communications.\n",
+            "block_bbox": [
+              65,
+              588,
+              1116,
+              761
+            ],
+            "block_id": 8,
+            "block_order": 9
+          },
+          {
+            "block_label": "text",
+            "block_content": "All interface cables used to connect peripherals must be shielded to comply with the limits for a digital device pursuant to Subpart B of part 15 of FCC Rules.\n",
+            "block_bbox": [
+              66,
+              802,
+              1102,
+              861
+            ],
+            "block_id": 9,
+            "block_order": 10
+          },
+          {
+            "block_label": "text",
+            "block_content": "This device complies with part 15 of the FCC Rules. Operation is subject to the following two conditions:",
+            "block_bbox": [
+              66,
+              902,
+              1083,
+              923
+            ],
+            "block_id": 10,
+            "block_order": 11
+          },
+          {
+            "block_label": "text",
+            "block_content": "(1) This device may not cause harmful interference, and ",
+            "block_bbox": [
+              102,
+              940,
+              658,
+              961
+            ],
+            "block_id": 11,
+            "block_order": 12
+          },
+          {
+            "block_label": "text",
+            "block_content": "(2) This device must accept any interference received, including interference that may cause undesired operation.\n",
+            "block_bbox": [
+              101,
+              978,
+              1107,
+              1037
+            ],
+            "block_id": 12,
+            "block_order": 13
+          },
+          {
+            "block_label": "paragraph_title",
+            "block_content": "3.4 Customers outside the U.S.A ",
+            "block_bbox": [
+              67,
+              1079,
+              506,
+              1103
+            ],
+            "block_id": 13,
+            "block_order": 14
+          },
+          {
+            "block_label": "text",
+            "block_content": "This product has been manufactured by Winmate Inc.",
+            "block_bbox": [
+              67,
+              1134,
+              592,
+              1155
+            ],
+            "block_id": 14,
+            "block_order": 15
+          },
+          {
+            "block_label": "text",
+            "block_content": "Inquiries related to product compliance based on European Union legislation shall be addressed to the authorized representative, Winmate. For any service or guarantee matters, please refer to the addresses provided in the separate service or guarantee documents.\n",
+            "block_bbox": [
+              65,
+              1197,
+              1089,
+              1294
+            ],
+            "block_id": 15,
+            "block_order": 16
+          },
+          {
+            "block_label": "text",
+            "block_content": "This unit has been certified per Standard CAN/ CSA-C22.2 No.60601-1.",
+            "block_bbox": [
+              67,
+              1334,
+              770,
+              1355
+            ],
+            "block_id": 16,
+            "block_order": 17
+          },
+          {
+            "block_label": "paragraph_title",
+            "block_content": "3.4.1 Important safeguards/notices for use in healthcare applications ",
+            "block_bbox": [
+              67,
+              1396,
+              791,
+              1417
+            ],
+            "block_id": 17,
+            "block_order": 18
+          },
+          {
+            "block_label": "text",
+            "block_content": "1. All the equipment connected to this unit shall be certified per Standard IEC60601-1, IEC60950-1,IEC60065 or other IEC/ISO Standards applicable to the equipment.",
+            "block_bbox": [
+              103,
+              1444,
+              1083,
+              1505
+            ],
+            "block_id": 18,
+            "block_order": 19
+          }
+        ],
+        "doc_preprocessor_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_orientation_classify": false,
+            "use_doc_unwarping": false
+          },
+          "angle": -1
+        },
+        "layout_det_res": {
+          "input_path": null,
+          "page_index": null,
+          "boxes": [
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9856849908828735,
+              "coordinate": [
+                65.47052001953125,
+                588.294921875,
+                1116.151611328125,
+                761.300537109375
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9838622212409973,
+              "coordinate": [
+                65.76776123046875,
+                356.51300048828125,
+                1094.033935546875,
+                492.79449462890625
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9795262813568115,
+              "coordinate": [
+                65.58163452148438,
+                1197.488525390625,
+                1089.238525390625,
+                1294.778076171875
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9663844108581543,
+              "coordinate": [
+                103.31985473632812,
+                1444.943603515625,
+                1083.9451904296875,
+                1505.78662109375
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9661213159561157,
+              "coordinate": [
+                66.077880859375,
+                802.068359375,
+                1102.96337890625,
+                861.84375
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9645332098007202,
+              "coordinate": [
+                65.7567138671875,
+                200.12600708007812,
+                1099.549072265625,
+                261.0712585449219
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9623876810073853,
+              "coordinate": [
+                101.85577392578125,
+                978.2498779296875,
+                1107.8701171875,
+                1037.1700439453125
+              ]
+            },
+            {
+              "cls_id": 0,
+              "label": "paragraph_title",
+              "score": 0.9388037919998169,
+              "coordinate": [
+                67.15080261230469,
+                301.895263671875,
+                568.7056274414062,
+                325.8843994140625
+              ]
+            },
+            {
+              "cls_id": 0,
+              "label": "paragraph_title",
+              "score": 0.9353429079055786,
+              "coordinate": [
+                67.31869506835938,
+                1079.899658203125,
+                506.7173156738281,
+                1103.843017578125
+              ]
+            },
+            {
+              "cls_id": 0,
+              "label": "paragraph_title",
+              "score": 0.9349619746208191,
+              "coordinate": [
+                67.3365478515625,
+                534.158203125,
+                484.44342041015625,
+                558.0126953125
+              ]
+            },
+            {
+              "cls_id": 0,
+              "label": "paragraph_title",
+              "score": 0.9299240708351135,
+              "coordinate": [
+                67.3721923828125,
+                144.6826934814453,
+                357.617919921875,
+                168.39356994628906
+              ]
+            },
+            {
+              "cls_id": 0,
+              "label": "paragraph_title",
+              "score": 0.9286419749259949,
+              "coordinate": [
+                67.8311767578125,
+                1396.16455078125,
+                791.3705444335938,
+                1417.68408203125
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9174289703369141,
+              "coordinate": [
+                67.43112182617188,
+                1134.59716796875,
+                592.836669921875,
+                1155.8837890625
+              ]
+            },
+            {
+              "cls_id": 12,
+              "label": "header",
+              "score": 0.9157010316848755,
+              "coordinate": [
+                816.3878173828125,
+                24.18537139892578,
+                1136.2669677734375,
+                45.63750457763672
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9148989915847778,
+              "coordinate": [
+                67.06167602539062,
+                1334.1326904296875,
+                770.232177734375,
+                1355.1280517578125
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.8843106627464294,
+              "coordinate": [
+                66.55255126953125,
+                902.259521484375,
+                1083.1279296875,
+                923.9345703125
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.8828868269920349,
+              "coordinate": [
+                102.5745849609375,
+                940.5736083984375,
+                658.2381591796875,
+                961.8489990234375
+              ]
+            },
+            {
+              "cls_id": 0,
+              "label": "paragraph_title",
+              "score": 0.8402230739593506,
+              "coordinate": [
+                67.59603881835938,
+                75.40618133544922,
+                631.8223876953125,
+                109.5408706665039
+              ]
+            },
+            {
+              "cls_id": 3,
+              "label": "number",
+              "score": 0.8299973607063293,
+              "coordinate": [
+                1166.1307373046875,
+                25.619630813598633,
+                1191.0032958984375,
+                43.61625671386719
+              ]
+            }
+          ]
+        },
+        "overall_ocr_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_preprocessor": false,
+            "use_textline_orientation": true
+          },
+          "dt_polys": [
+            [
+              [
+                817,
+                24
+              ],
+              [
+                1139,
+                24
+              ],
+              [
+                1139,
+                48
+              ],
+              [
+                817,
+                48
+              ]
+            ],
+            [
+              [
+                1160,
+                21
+              ],
+              [
+                1197,
+                21
+              ],
+              [
+                1197,
+                50
+              ],
+              [
+                1160,
+                50
+              ]
+            ],
+            [
+              [
+                71,
+                74
+              ],
+              [
+                634,
+                74
+              ],
+              [
+                634,
+                108
+              ],
+              [
+                71,
+                108
+              ]
+            ],
+            [
+              [
+                69,
+                145
+              ],
+              [
+                359,
+                145
+              ],
+              [
+                359,
+                171
+              ],
+              [
+                69,
+                171
+              ]
+            ],
+            [
+              [
+                69,
+                200
+              ],
+              [
+                1101,
+                200
+              ],
+              [
+                1101,
+                223
+              ],
+              [
+                69,
+                223
+              ]
+            ],
+            [
+              [
+                70,
+                239
+              ],
+              [
+                518,
+                239
+              ],
+              [
+                518,
+                262
+              ],
+              [
+                70,
+                262
+              ]
+            ],
+            [
+              [
+                69,
+                302
+              ],
+              [
+                571,
+                302
+              ],
+              [
+                571,
+                329
+              ],
+              [
+                69,
+                329
+              ]
+            ],
+            [
+              [
+                68,
+                354
+              ],
+              [
+                1087,
+                356
+              ],
+              [
+                1087,
+                380
+              ],
+              [
+                68,
+                378
+              ]
+            ],
+            [
+              [
+                69,
+                395
+              ],
+              [
+                1085,
+                395
+              ],
+              [
+                1085,
+                418
+              ],
+              [
+                69,
+                418
+              ]
+            ],
+            [
+              [
+                68,
+                433
+              ],
+              [
+                1095,
+                433
+              ],
+              [
+                1095,
+                455
+              ],
+              [
+                68,
+                455
+              ]
+            ],
+            [
+              [
+                68,
+                470
+              ],
+              [
+                994,
+                469
+              ],
+              [
+                995,
+                493
+              ],
+              [
+                68,
+                494
+              ]
+            ],
+            [
+              [
+                69,
+                534
+              ],
+              [
+                484,
+                534
+              ],
+              [
+                484,
+                560
+              ],
+              [
+                69,
+                560
+              ]
+            ],
+            [
+              [
+                69,
+                588
+              ],
+              [
+                1116,
+                588
+              ],
+              [
+                1116,
+                612
+              ],
+              [
+                69,
+                612
+              ]
+            ],
+            [
+              [
+                69,
+                626
+              ],
+              [
+                1052,
+                626
+              ],
+              [
+                1052,
+                648
+              ],
+              [
+                69,
+                648
+              ]
+            ],
+            [
+              [
+                68,
+                663
+              ],
+              [
+                1094,
+                663
+              ],
+              [
+                1094,
+                686
+              ],
+              [
+                68,
+                686
+              ]
+            ],
+            [
+              [
+                68,
+                702
+              ],
+              [
+                1117,
+                703
+              ],
+              [
+                1117,
+                727
+              ],
+              [
+                68,
+                726
+              ]
+            ],
+            [
+              [
+                69,
+                740
+              ],
+              [
+                587,
+                740
+              ],
+              [
+                587,
+                762
+              ],
+              [
+                69,
+                762
+              ]
+            ],
+            [
+              [
+                68,
+                801
+              ],
+              [
+                1104,
+                802
+              ],
+              [
+                1104,
+                826
+              ],
+              [
+                68,
+                825
+              ]
+            ],
+            [
+              [
+                70,
+                841
+              ],
+              [
+                600,
+                841
+              ],
+              [
+                600,
+                863
+              ],
+              [
+                70,
+                863
+              ]
+            ],
+            [
+              [
+                68,
+                901
+              ],
+              [
+                1084,
+                902
+              ],
+              [
+                1084,
+                926
+              ],
+              [
+                68,
+                925
+              ]
+            ],
+            [
+              [
+                105,
+                941
+              ],
+              [
+                656,
+                939
+              ],
+              [
+                656,
+                963
+              ],
+              [
+                105,
+                964
+              ]
+            ],
+            [
+              [
+                106,
+                979
+              ],
+              [
+                1109,
+                979
+              ],
+              [
+                1109,
+                1002
+              ],
+              [
+                106,
+                1002
+              ]
+            ],
+            [
+              [
+                140,
+                1015
+              ],
+              [
+                244,
+                1015
+              ],
+              [
+                244,
+                1042
+              ],
+              [
+                140,
+                1042
+              ]
+            ],
+            [
+              [
+                70,
+                1081
+              ],
+              [
+                504,
+                1081
+              ],
+              [
+                504,
+                1105
+              ],
+              [
+                70,
+                1105
+              ]
+            ],
+            [
+              [
+                69,
+                1134
+              ],
+              [
+                593,
+                1134
+              ],
+              [
+                593,
+                1156
+              ],
+              [
+                69,
+                1156
+              ]
+            ],
+            [
+              [
+                70,
+                1198
+              ],
+              [
+                1068,
+                1198
+              ],
+              [
+                1068,
+                1221
+              ],
+              [
+                70,
+                1221
+              ]
+            ],
+            [
+              [
+                69,
+                1234
+              ],
+              [
+                1089,
+                1234
+              ],
+              [
+                1089,
+                1256
+              ],
+              [
+                69,
+                1256
+              ]
+            ],
+            [
+              [
+                69,
+                1272
+              ],
+              [
+                633,
+                1272
+              ],
+              [
+                633,
+                1295
+              ],
+              [
+                69,
+                1295
+              ]
+            ],
+            [
+              [
+                68,
+                1334
+              ],
+              [
+                771,
+                1333
+              ],
+              [
+                771,
+                1356
+              ],
+              [
+                68,
+                1357
+              ]
+            ],
+            [
+              [
+                70,
+                1397
+              ],
+              [
+                792,
+                1397
+              ],
+              [
+                792,
+                1420
+              ],
+              [
+                70,
+                1420
+              ]
+            ],
+            [
+              [
+                107,
+                1445
+              ],
+              [
+                1085,
+                1445
+              ],
+              [
+                1085,
+                1468
+              ],
+              [
+                107,
+                1468
+              ]
+            ],
+            [
+              [
+                141,
+                1483
+              ],
+              [
+                798,
+                1484
+              ],
+              [
+                798,
+                1508
+              ],
+              [
+                141,
+                1507
+              ]
+            ]
+          ],
+          "text_det_params": {
+            "limit_side_len": 736,
+            "limit_type": "min",
+            "thresh": 0.3,
+            "max_side_limit": 4000,
+            "box_thresh": 0.6,
+            "unclip_ratio": 1.5
+          },
+          "text_type": "general",
+          "textline_orientation_angles": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "text_rec_score_thresh": 0.0,
+          "return_word_box": false,
+          "rec_texts": [
+            "Chapter 3: Important Information",
+            "18",
+            "Chapter 3: Important Information",
+            "3.1 General Guideline",
+            "It is recommended to reboot the device when some functions are defect or inactive. If it still can't solve the",
+            "problems please contact your dealer or agent.",
+            "3.2 Indications for Use / Intended Use",
+            "The LCD Monitor is intended to provide 4K 2D color video display from endoscopic/laparoscopic camera",
+            "systems and other compatible healthcare imaging systems. The Monitor is a widescreen, high-definition,",
+            "healthcare grade display for use during minimally invasive surgical procedures and is suitable for hospital",
+            "operating rooms, surgical centers, clinics, doctors' offices and similar healthcare environments.",
+            "3.3 For Customers in the U.S.A",
+            "This equipment has been tested and found to comply with the limits for a Class B digital device, pursuant to",
+            "part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful",
+            "interference when the equipment is operated in a commercial environment. This equipment uses and can",
+            "radiate radio frequency energy and, if not installed and used in accordance with the instruction manual, may",
+            "cause harmful interference to radio communications.",
+            "All interface cables used to connect peripherals must be shielded to comply with the limits for a digital",
+            "device pursuant to Subpart B of part 15 of FCC Rules.",
+            "This device complies with part 15 of the FCC Rules. Operation is subject to the following two conditions:",
+            "(1) This device may not cause harmful interference, and",
+            "(2) This device must accept any interference received, including interference that may cause undesired",
+            "operation.",
+            "3.4 Customers outside the U.S.A",
+            "This product has been manufactured by Winmate Inc.",
+            "Inquiries related to product compliance based on European Union legislation shall be addressed to the",
+            "authorized representative, Winmate. For any service or guarantee matters, please refer to the addresses",
+            "provided in the separate service or guarantee documents.",
+            "This unit has been certified per Standard CAN/ CSA-C22.2 No.60601-1.",
+            "3.4.1 Important safeguards/notices for use in healthcare applications",
+            "1. All the equipment connected to this unit shall be certified per Standard IEC60601-1, IEC60950-1,",
+            "IEC60065 or other IEC/ISO Standards applicable to the equipment."
+          ],
+          "rec_scores": [
+            0.999927818775177,
+            0.9999927282333374,
+            0.9998985528945923,
+            0.9998255968093872,
+            0.9999309182167053,
+            0.9985491633415222,
+            0.9998285174369812,
+            0.9972087144851685,
+            0.9999280571937561,
+            0.9954061508178711,
+            0.992912769317627,
+            0.9943238496780396,
+            0.9999081492424011,
+            0.9993041157722473,
+            0.9963421821594238,
+            0.9998176097869873,
+            0.9966084361076355,
+            0.998012363910675,
+            0.995511531829834,
+            0.996037483215332,
+            0.9993308186531067,
+            0.9967543482780457,
+            0.9999939799308777,
+            0.9999136924743652,
+            0.9997071027755737,
+            0.99969482421875,
+            0.995812177658081,
+            0.9979903101921082,
+            0.9879895448684692,
+            0.9999533295631409,
+            0.9960753917694092,
+            0.9992288947105408
+          ],
+          "rec_polys": [
+            [
+              [
+                817,
+                24
+              ],
+              [
+                1139,
+                24
+              ],
+              [
+                1139,
+                48
+              ],
+              [
+                817,
+                48
+              ]
+            ],
+            [
+              [
+                1160,
+                21
+              ],
+              [
+                1197,
+                21
+              ],
+              [
+                1197,
+                50
+              ],
+              [
+                1160,
+                50
+              ]
+            ],
+            [
+              [
+                71,
+                74
+              ],
+              [
+                634,
+                74
+              ],
+              [
+                634,
+                108
+              ],
+              [
+                71,
+                108
+              ]
+            ],
+            [
+              [
+                69,
+                145
+              ],
+              [
+                359,
+                145
+              ],
+              [
+                359,
+                171
+              ],
+              [
+                69,
+                171
+              ]
+            ],
+            [
+              [
+                69,
+                200
+              ],
+              [
+                1101,
+                200
+              ],
+              [
+                1101,
+                223
+              ],
+              [
+                69,
+                223
+              ]
+            ],
+            [
+              [
+                70,
+                239
+              ],
+              [
+                518,
+                239
+              ],
+              [
+                518,
+                262
+              ],
+              [
+                70,
+                262
+              ]
+            ],
+            [
+              [
+                69,
+                302
+              ],
+              [
+                571,
+                302
+              ],
+              [
+                571,
+                329
+              ],
+              [
+                69,
+                329
+              ]
+            ],
+            [
+              [
+                68,
+                354
+              ],
+              [
+                1087,
+                356
+              ],
+              [
+                1087,
+                380
+              ],
+              [
+                68,
+                378
+              ]
+            ],
+            [
+              [
+                69,
+                395
+              ],
+              [
+                1085,
+                395
+              ],
+              [
+                1085,
+                418
+              ],
+              [
+                69,
+                418
+              ]
+            ],
+            [
+              [
+                68,
+                433
+              ],
+              [
+                1095,
+                433
+              ],
+              [
+                1095,
+                455
+              ],
+              [
+                68,
+                455
+              ]
+            ],
+            [
+              [
+                68,
+                470
+              ],
+              [
+                994,
+                469
+              ],
+              [
+                995,
+                493
+              ],
+              [
+                68,
+                494
+              ]
+            ],
+            [
+              [
+                69,
+                534
+              ],
+              [
+                484,
+                534
+              ],
+              [
+                484,
+                560
+              ],
+              [
+                69,
+                560
+              ]
+            ],
+            [
+              [
+                69,
+                588
+              ],
+              [
+                1116,
+                588
+              ],
+              [
+                1116,
+                612
+              ],
+              [
+                69,
+                612
+              ]
+            ],
+            [
+              [
+                69,
+                626
+              ],
+              [
+                1052,
+                626
+              ],
+              [
+                1052,
+                648
+              ],
+              [
+                69,
+                648
+              ]
+            ],
+            [
+              [
+                68,
+                663
+              ],
+              [
+                1094,
+                663
+              ],
+              [
+                1094,
+                686
+              ],
+              [
+                68,
+                686
+              ]
+            ],
+            [
+              [
+                68,
+                702
+              ],
+              [
+                1117,
+                703
+              ],
+              [
+                1117,
+                727
+              ],
+              [
+                68,
+                726
+              ]
+            ],
+            [
+              [
+                69,
+                740
+              ],
+              [
+                587,
+                740
+              ],
+              [
+                587,
+                762
+              ],
+              [
+                69,
+                762
+              ]
+            ],
+            [
+              [
+                68,
+                801
+              ],
+              [
+                1104,
+                802
+              ],
+              [
+                1104,
+                826
+              ],
+              [
+                68,
+                825
+              ]
+            ],
+            [
+              [
+                70,
+                841
+              ],
+              [
+                600,
+                841
+              ],
+              [
+                600,
+                863
+              ],
+              [
+                70,
+                863
+              ]
+            ],
+            [
+              [
+                68,
+                901
+              ],
+              [
+                1084,
+                902
+              ],
+              [
+                1084,
+                926
+              ],
+              [
+                68,
+                925
+              ]
+            ],
+            [
+              [
+                105,
+                941
+              ],
+              [
+                656,
+                939
+              ],
+              [
+                656,
+                963
+              ],
+              [
+                105,
+                964
+              ]
+            ],
+            [
+              [
+                106,
+                979
+              ],
+              [
+                1109,
+                979
+              ],
+              [
+                1109,
+                1002
+              ],
+              [
+                106,
+                1002
+              ]
+            ],
+            [
+              [
+                140,
+                1015
+              ],
+              [
+                244,
+                1015
+              ],
+              [
+                244,
+                1042
+              ],
+              [
+                140,
+                1042
+              ]
+            ],
+            [
+              [
+                70,
+                1081
+              ],
+              [
+                504,
+                1081
+              ],
+              [
+                504,
+                1105
+              ],
+              [
+                70,
+                1105
+              ]
+            ],
+            [
+              [
+                69,
+                1134
+              ],
+              [
+                593,
+                1134
+              ],
+              [
+                593,
+                1156
+              ],
+              [
+                69,
+                1156
+              ]
+            ],
+            [
+              [
+                70,
+                1198
+              ],
+              [
+                1068,
+                1198
+              ],
+              [
+                1068,
+                1221
+              ],
+              [
+                70,
+                1221
+              ]
+            ],
+            [
+              [
+                69,
+                1234
+              ],
+              [
+                1089,
+                1234
+              ],
+              [
+                1089,
+                1256
+              ],
+              [
+                69,
+                1256
+              ]
+            ],
+            [
+              [
+                69,
+                1272
+              ],
+              [
+                633,
+                1272
+              ],
+              [
+                633,
+                1295
+              ],
+              [
+                69,
+                1295
+              ]
+            ],
+            [
+              [
+                68,
+                1334
+              ],
+              [
+                771,
+                1333
+              ],
+              [
+                771,
+                1356
+              ],
+              [
+                68,
+                1357
+              ]
+            ],
+            [
+              [
+                70,
+                1397
+              ],
+              [
+                792,
+                1397
+              ],
+              [
+                792,
+                1420
+              ],
+              [
+                70,
+                1420
+              ]
+            ],
+            [
+              [
+                107,
+                1445
+              ],
+              [
+                1085,
+                1445
+              ],
+              [
+                1085,
+                1468
+              ],
+              [
+                107,
+                1468
+              ]
+            ],
+            [
+              [
+                141,
+                1483
+              ],
+              [
+                798,
+                1484
+              ],
+              [
+                798,
+                1508
+              ],
+              [
+                141,
+                1507
+              ]
+            ]
+          ],
+          "rec_boxes": [
+            [
+              817,
+              24,
+              1139,
+              48
+            ],
+            [
+              1160,
+              21,
+              1197,
+              50
+            ],
+            [
+              71,
+              74,
+              634,
+              108
+            ],
+            [
+              69,
+              145,
+              359,
+              171
+            ],
+            [
+              69,
+              200,
+              1101,
+              223
+            ],
+            [
+              70,
+              239,
+              518,
+              262
+            ],
+            [
+              69,
+              302,
+              571,
+              329
+            ],
+            [
+              68,
+              354,
+              1087,
+              380
+            ],
+            [
+              69,
+              395,
+              1085,
+              418
+            ],
+            [
+              68,
+              433,
+              1095,
+              455
+            ],
+            [
+              68,
+              469,
+              995,
+              494
+            ],
+            [
+              69,
+              534,
+              484,
+              560
+            ],
+            [
+              69,
+              588,
+              1116,
+              612
+            ],
+            [
+              69,
+              626,
+              1052,
+              648
+            ],
+            [
+              68,
+              663,
+              1094,
+              686
+            ],
+            [
+              68,
+              702,
+              1117,
+              727
+            ],
+            [
+              69,
+              740,
+              587,
+              762
+            ],
+            [
+              68,
+              801,
+              1104,
+              826
+            ],
+            [
+              70,
+              841,
+              600,
+              863
+            ],
+            [
+              68,
+              901,
+              1084,
+              926
+            ],
+            [
+              105,
+              939,
+              656,
+              964
+            ],
+            [
+              106,
+              979,
+              1109,
+              1002
+            ],
+            [
+              140,
+              1015,
+              244,
+              1042
+            ],
+            [
+              70,
+              1081,
+              504,
+              1105
+            ],
+            [
+              69,
+              1134,
+              593,
+              1156
+            ],
+            [
+              70,
+              1198,
+              1068,
+              1221
+            ],
+            [
+              69,
+              1234,
+              1089,
+              1256
+            ],
+            [
+              69,
+              1272,
+              633,
+              1295
+            ],
+            [
+              68,
+              1333,
+              771,
+              1357
+            ],
+            [
+              70,
+              1397,
+              792,
+              1420
+            ],
+            [
+              107,
+              1445,
+              1085,
+              1468
+            ],
+            [
+              141,
+              1483,
+              798,
+              1508
+            ]
+          ]
+        }
+      }
+    },
+    "blocks": [
+      {
+        "element_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p19:structure:0",
+        "id_origin": "project_generated",
+        "page_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p19",
+        "source": "pp_structure_v3",
+        "source_list_index": 0,
+        "model_block_id": 0,
+        "model_block_order": 1,
+        "model_group_id": null,
+        "label": "header",
+        "content": "Chapter 3: Important Information ",
+        "bbox_image_pixels": [
+          816.0,
+          24.0,
+          1136.0,
+          45.0
+        ],
+        "polygon_pdf_points": [
+          [
+            408.0,
+            12.0
+          ],
+          [
+            568.0,
+            12.0
+          ],
+          [
+            568.0,
+            22.5
+          ],
+          [
+            408.0,
+            22.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          408.0,
+          12.0,
+          568.0,
+          22.5
+        ]
+      },
+      {
+        "element_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p19:structure:1",
+        "id_origin": "project_generated",
+        "page_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p19",
+        "source": "pp_structure_v3",
+        "source_list_index": 1,
+        "model_block_id": 1,
+        "model_block_order": 2,
+        "model_group_id": null,
+        "label": "number",
+        "content": "18",
+        "bbox_image_pixels": [
+          1166.0,
+          25.0,
+          1191.0,
+          43.0
+        ],
+        "polygon_pdf_points": [
+          [
+            583.0,
+            12.5
+          ],
+          [
+            595.5,
+            12.5
+          ],
+          [
+            595.5,
+            21.5
+          ],
+          [
+            583.0,
+            21.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          583.0,
+          12.5,
+          595.5,
+          21.5
+        ]
+      },
+      {
+        "element_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p19:structure:2",
+        "id_origin": "project_generated",
+        "page_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p19",
+        "source": "pp_structure_v3",
+        "source_list_index": 2,
+        "model_block_id": 2,
+        "model_block_order": 3,
+        "model_group_id": null,
+        "label": "paragraph_title",
+        "content": "Chapter 3: Important Information ",
+        "bbox_image_pixels": [
+          67.0,
+          75.0,
+          631.0,
+          109.0
+        ],
+        "polygon_pdf_points": [
+          [
+            33.5,
+            37.5
+          ],
+          [
+            315.5,
+            37.5
+          ],
+          [
+            315.5,
+            54.5
+          ],
+          [
+            33.5,
+            54.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          33.5,
+          37.5,
+          315.5,
+          54.5
+        ]
+      },
+      {
+        "element_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p19:structure:3",
+        "id_origin": "project_generated",
+        "page_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p19",
+        "source": "pp_structure_v3",
+        "source_list_index": 3,
+        "model_block_id": 3,
+        "model_block_order": 4,
+        "model_group_id": null,
+        "label": "paragraph_title",
+        "content": "3.1 General Guideline ",
+        "bbox_image_pixels": [
+          67.0,
+          144.0,
+          357.0,
+          168.0
+        ],
+        "polygon_pdf_points": [
+          [
+            33.5,
+            72.0
+          ],
+          [
+            178.5,
+            72.0
+          ],
+          [
+            178.5,
+            84.0
+          ],
+          [
+            33.5,
+            84.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          33.5,
+          72.0,
+          178.5,
+          84.0
+        ]
+      },
+      {
+        "element_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p19:structure:4",
+        "id_origin": "project_generated",
+        "page_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p19",
+        "source": "pp_structure_v3",
+        "source_list_index": 4,
+        "model_block_id": 4,
+        "model_block_order": 5,
+        "model_group_id": null,
+        "label": "text",
+        "content": "It is recommended to reboot the device when some functions are defect or inactive. If it still can't solve the problems please contact your dealer or agent.\n",
+        "bbox_image_pixels": [
+          65.0,
+          200.0,
+          1099.0,
+          261.0
+        ],
+        "polygon_pdf_points": [
+          [
+            32.5,
+            100.0
+          ],
+          [
+            549.5,
+            100.0
+          ],
+          [
+            549.5,
+            130.5
+          ],
+          [
+            32.5,
+            130.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          32.5,
+          100.0,
+          549.5,
+          130.5
+        ]
+      },
+      {
+        "element_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p19:structure:5",
+        "id_origin": "project_generated",
+        "page_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p19",
+        "source": "pp_structure_v3",
+        "source_list_index": 5,
+        "model_block_id": 5,
+        "model_block_order": 6,
+        "model_group_id": null,
+        "label": "paragraph_title",
+        "content": "3.2 Indications for Use / Intended Use ",
+        "bbox_image_pixels": [
+          67.0,
+          301.0,
+          568.0,
+          325.0
+        ],
+        "polygon_pdf_points": [
+          [
+            33.5,
+            150.5
+          ],
+          [
+            284.0,
+            150.5
+          ],
+          [
+            284.0,
+            162.5
+          ],
+          [
+            33.5,
+            162.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          33.5,
+          150.5,
+          284.0,
+          162.5
+        ]
+      },
+      {
+        "element_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p19:structure:6",
+        "id_origin": "project_generated",
+        "page_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p19",
+        "source": "pp_structure_v3",
+        "source_list_index": 6,
+        "model_block_id": 6,
+        "model_block_order": 7,
+        "model_group_id": null,
+        "label": "text",
+        "content": "The LCD Monitor is intended to provide 4K 2D color video display from endoscopic/laparoscopic camera systems and other compatible healthcare imaging systems. The Monitor is a widescreen, high-definition,healthcare grade display for use during minimally invasive surgical procedures and is suitable for hospital operating rooms, surgical centers, clinics, doctors' offices and similar healthcare environments.",
+        "bbox_image_pixels": [
+          65.0,
+          356.0,
+          1094.0,
+          492.0
+        ],
+        "polygon_pdf_points": [
+          [
+            32.5,
+            178.0
+          ],
+          [
+            547.0,
+            178.0
+          ],
+          [
+            547.0,
+            246.0
+          ],
+          [
+            32.5,
+            246.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          32.5,
+          178.0,
+          547.0,
+          246.0
+        ]
+      },
+      {
+        "element_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p19:structure:7",
+        "id_origin": "project_generated",
+        "page_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p19",
+        "source": "pp_structure_v3",
+        "source_list_index": 7,
+        "model_block_id": 7,
+        "model_block_order": 8,
+        "model_group_id": null,
+        "label": "paragraph_title",
+        "content": "3.3 For Customers in the U.S.A ",
+        "bbox_image_pixels": [
+          67.0,
+          534.0,
+          484.0,
+          558.0
+        ],
+        "polygon_pdf_points": [
+          [
+            33.5,
+            267.0
+          ],
+          [
+            242.0,
+            267.0
+          ],
+          [
+            242.0,
+            279.0
+          ],
+          [
+            33.5,
+            279.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          33.5,
+          267.0,
+          242.0,
+          279.0
+        ]
+      },
+      {
+        "element_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p19:structure:8",
+        "id_origin": "project_generated",
+        "page_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p19",
+        "source": "pp_structure_v3",
+        "source_list_index": 8,
+        "model_block_id": 8,
+        "model_block_order": 9,
+        "model_group_id": null,
+        "label": "text",
+        "content": "This equipment has been tested and found to comply with the limits for a Class B digital device, pursuant to part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference when the equipment is operated in a commercial environment. This equipment uses and can radiate radio frequency energy and, if not installed and used in accordance with the instruction manual, may cause harmful interference to radio communications.\n",
+        "bbox_image_pixels": [
+          65.0,
+          588.0,
+          1116.0,
+          761.0
+        ],
+        "polygon_pdf_points": [
+          [
+            32.5,
+            294.0
+          ],
+          [
+            558.0,
+            294.0
+          ],
+          [
+            558.0,
+            380.5
+          ],
+          [
+            32.5,
+            380.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          32.5,
+          294.0,
+          558.0,
+          380.5
+        ]
+      },
+      {
+        "element_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p19:structure:9",
+        "id_origin": "project_generated",
+        "page_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p19",
+        "source": "pp_structure_v3",
+        "source_list_index": 9,
+        "model_block_id": 9,
+        "model_block_order": 10,
+        "model_group_id": null,
+        "label": "text",
+        "content": "All interface cables used to connect peripherals must be shielded to comply with the limits for a digital device pursuant to Subpart B of part 15 of FCC Rules.\n",
+        "bbox_image_pixels": [
+          66.0,
+          802.0,
+          1102.0,
+          861.0
+        ],
+        "polygon_pdf_points": [
+          [
+            33.0,
+            401.0
+          ],
+          [
+            551.0,
+            401.0
+          ],
+          [
+            551.0,
+            430.5
+          ],
+          [
+            33.0,
+            430.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          33.0,
+          401.0,
+          551.0,
+          430.5
+        ]
+      },
+      {
+        "element_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p19:structure:10",
+        "id_origin": "project_generated",
+        "page_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p19",
+        "source": "pp_structure_v3",
+        "source_list_index": 10,
+        "model_block_id": 10,
+        "model_block_order": 11,
+        "model_group_id": null,
+        "label": "text",
+        "content": "This device complies with part 15 of the FCC Rules. Operation is subject to the following two conditions:",
+        "bbox_image_pixels": [
+          66.0,
+          902.0,
+          1083.0,
+          923.0
+        ],
+        "polygon_pdf_points": [
+          [
+            33.0,
+            451.0
+          ],
+          [
+            541.5,
+            451.0
+          ],
+          [
+            541.5,
+            461.5
+          ],
+          [
+            33.0,
+            461.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          33.0,
+          451.0,
+          541.5,
+          461.5
+        ]
+      },
+      {
+        "element_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p19:structure:11",
+        "id_origin": "project_generated",
+        "page_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p19",
+        "source": "pp_structure_v3",
+        "source_list_index": 11,
+        "model_block_id": 11,
+        "model_block_order": 12,
+        "model_group_id": null,
+        "label": "text",
+        "content": "(1) This device may not cause harmful interference, and ",
+        "bbox_image_pixels": [
+          102.0,
+          940.0,
+          658.0,
+          961.0
+        ],
+        "polygon_pdf_points": [
+          [
+            51.0,
+            470.0
+          ],
+          [
+            329.0,
+            470.0
+          ],
+          [
+            329.0,
+            480.5
+          ],
+          [
+            51.0,
+            480.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          51.0,
+          470.0,
+          329.0,
+          480.5
+        ]
+      },
+      {
+        "element_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p19:structure:12",
+        "id_origin": "project_generated",
+        "page_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p19",
+        "source": "pp_structure_v3",
+        "source_list_index": 12,
+        "model_block_id": 12,
+        "model_block_order": 13,
+        "model_group_id": null,
+        "label": "text",
+        "content": "(2) This device must accept any interference received, including interference that may cause undesired operation.\n",
+        "bbox_image_pixels": [
+          101.0,
+          978.0,
+          1107.0,
+          1037.0
+        ],
+        "polygon_pdf_points": [
+          [
+            50.5,
+            489.0
+          ],
+          [
+            553.5,
+            489.0
+          ],
+          [
+            553.5,
+            518.5
+          ],
+          [
+            50.5,
+            518.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          50.5,
+          489.0,
+          553.5,
+          518.5
+        ]
+      },
+      {
+        "element_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p19:structure:13",
+        "id_origin": "project_generated",
+        "page_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p19",
+        "source": "pp_structure_v3",
+        "source_list_index": 13,
+        "model_block_id": 13,
+        "model_block_order": 14,
+        "model_group_id": null,
+        "label": "paragraph_title",
+        "content": "3.4 Customers outside the U.S.A ",
+        "bbox_image_pixels": [
+          67.0,
+          1079.0,
+          506.0,
+          1103.0
+        ],
+        "polygon_pdf_points": [
+          [
+            33.5,
+            539.5
+          ],
+          [
+            253.0,
+            539.5
+          ],
+          [
+            253.0,
+            551.5
+          ],
+          [
+            33.5,
+            551.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          33.5,
+          539.5,
+          253.0,
+          551.5
+        ]
+      },
+      {
+        "element_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p19:structure:14",
+        "id_origin": "project_generated",
+        "page_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p19",
+        "source": "pp_structure_v3",
+        "source_list_index": 14,
+        "model_block_id": 14,
+        "model_block_order": 15,
+        "model_group_id": null,
+        "label": "text",
+        "content": "This product has been manufactured by Winmate Inc.",
+        "bbox_image_pixels": [
+          67.0,
+          1134.0,
+          592.0,
+          1155.0
+        ],
+        "polygon_pdf_points": [
+          [
+            33.5,
+            567.0
+          ],
+          [
+            296.0,
+            567.0
+          ],
+          [
+            296.0,
+            577.5
+          ],
+          [
+            33.5,
+            577.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          33.5,
+          567.0,
+          296.0,
+          577.5
+        ]
+      },
+      {
+        "element_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p19:structure:15",
+        "id_origin": "project_generated",
+        "page_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p19",
+        "source": "pp_structure_v3",
+        "source_list_index": 15,
+        "model_block_id": 15,
+        "model_block_order": 16,
+        "model_group_id": null,
+        "label": "text",
+        "content": "Inquiries related to product compliance based on European Union legislation shall be addressed to the authorized representative, Winmate. For any service or guarantee matters, please refer to the addresses provided in the separate service or guarantee documents.\n",
+        "bbox_image_pixels": [
+          65.0,
+          1197.0,
+          1089.0,
+          1294.0
+        ],
+        "polygon_pdf_points": [
+          [
+            32.5,
+            598.5
+          ],
+          [
+            544.5,
+            598.5
+          ],
+          [
+            544.5,
+            647.0
+          ],
+          [
+            32.5,
+            647.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          32.5,
+          598.5,
+          544.5,
+          647.0
+        ]
+      },
+      {
+        "element_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p19:structure:16",
+        "id_origin": "project_generated",
+        "page_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p19",
+        "source": "pp_structure_v3",
+        "source_list_index": 16,
+        "model_block_id": 16,
+        "model_block_order": 17,
+        "model_group_id": null,
+        "label": "text",
+        "content": "This unit has been certified per Standard CAN/ CSA-C22.2 No.60601-1.",
+        "bbox_image_pixels": [
+          67.0,
+          1334.0,
+          770.0,
+          1355.0
+        ],
+        "polygon_pdf_points": [
+          [
+            33.5,
+            667.0
+          ],
+          [
+            385.0,
+            667.0
+          ],
+          [
+            385.0,
+            677.5
+          ],
+          [
+            33.5,
+            677.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          33.5,
+          667.0,
+          385.0,
+          677.5
+        ]
+      },
+      {
+        "element_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p19:structure:17",
+        "id_origin": "project_generated",
+        "page_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p19",
+        "source": "pp_structure_v3",
+        "source_list_index": 17,
+        "model_block_id": 17,
+        "model_block_order": 18,
+        "model_group_id": null,
+        "label": "paragraph_title",
+        "content": "3.4.1 Important safeguards/notices for use in healthcare applications ",
+        "bbox_image_pixels": [
+          67.0,
+          1396.0,
+          791.0,
+          1417.0
+        ],
+        "polygon_pdf_points": [
+          [
+            33.5,
+            698.0
+          ],
+          [
+            395.5,
+            698.0
+          ],
+          [
+            395.5,
+            708.5
+          ],
+          [
+            33.5,
+            708.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          33.5,
+          698.0,
+          395.5,
+          708.5
+        ]
+      },
+      {
+        "element_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p19:structure:18",
+        "id_origin": "project_generated",
+        "page_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p19",
+        "source": "pp_structure_v3",
+        "source_list_index": 18,
+        "model_block_id": 18,
+        "model_block_order": 19,
+        "model_group_id": null,
+        "label": "text",
+        "content": "1. All the equipment connected to this unit shall be certified per Standard IEC60601-1, IEC60950-1,IEC60065 or other IEC/ISO Standards applicable to the equipment.",
+        "bbox_image_pixels": [
+          103.0,
+          1444.0,
+          1083.0,
+          1505.0
+        ],
+        "polygon_pdf_points": [
+          [
+            51.5,
+            722.0
+          ],
+          [
+            541.5,
+            722.0
+          ],
+          [
+            541.5,
+            752.5
+          ],
+          [
+            51.5,
+            752.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          51.5,
+          722.0,
+          541.5,
+          752.5
+        ]
+      }
+    ],
+    "block_count": 19,
+    "character_count": 2265,
+    "input_image": {
+      "width": 1224,
+      "height": 1584,
+      "color_order": "BGR",
+      "coordinate_system": "rendered_page_image_pixels"
+    },
+    "result_images": {
+      "status": "ok",
+      "items": []
+    },
+    "elapsed_seconds": 51.217805644031614,
+    "project_textline_orientation": {
+      "classified_180": 0,
+      "kept_upright": 0,
+      "lines": []
+    },
+    "coordinate_status": "ok"
+  },
+  "review": {
+    "review_page_number": 19,
+    "status": "ok",
+    "drawn_count": 19,
+    "warnings": [],
+    "boundary_rounding": [],
+    "boundary_tolerance_points": 0.5,
+    "json_path": "documents/f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a/page_00019.json",
+    "path": "documents/f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a/review_structure.pdf"
+  },
+  "elapsed_seconds": 52.893671645084396,
+  "experiment": {
+    "run_id": "f7ec070b-d496-4b96-996a-84a707705dc7",
+    "stage_run_id": "cb53e22a-f4c5-4f9b-b29d-599536f42f54"
+  }
+}

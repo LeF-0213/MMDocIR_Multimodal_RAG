@@ -1,0 +1,873 @@
+{
+  "page_id": "670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82:p5",
+  "id_origin": "project_generated",
+  "document_id": "670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82",
+  "document_name": "0e94b4197b10096b1f4c699701570fbf",
+  "page_number": 5,
+  "page_numbering": "pdf_viewer_1_based",
+  "page_index": 4,
+  "source_sha256": "13ff22623b747d1facbb405369001c6d3793322b24a56365bb8cef89db2f903e",
+  "status": "ok",
+  "geometry": {
+    "coordinate_system": "pymupdf_unrotated_page_points",
+    "origin": "top_left_of_unrotated_page",
+    "unit": "point_1/72_inch",
+    "rotation_degrees": 0,
+    "mediabox": [
+      0.0,
+      0.0,
+      720.0,
+      405.0
+    ],
+    "cropbox": [
+      0.0,
+      0.0,
+      720.0,
+      405.0
+    ],
+    "rotated_page_rect": [
+      0.0,
+      0.0,
+      720.0,
+      405.0
+    ]
+  },
+  "native": {
+    "status": "empty",
+    "text": "",
+    "raw": {
+      "width": 720.0,
+      "height": 405.0,
+      "blocks": []
+    },
+    "extraction_flags": 195,
+    "sort": false
+  },
+  "images": {
+    "status": "ok",
+    "options": {
+      "hashes": true,
+      "xrefs": true
+    },
+    "digest_algorithm": "md5",
+    "digest_encoding": "hex",
+    "items": [
+      {
+        "number": 0,
+        "bbox": [
+          171.37400817871094,
+          89.625,
+          548.6240234375,
+          315.375
+        ],
+        "transform": [
+          377.25,
+          0.0,
+          -0.0,
+          225.75,
+          171.37400817871094,
+          89.625
+        ],
+        "width": 503,
+        "height": 301,
+        "colorspace": 3,
+        "cs-name": "DeviceRGB",
+        "xres": 96,
+        "yres": 96,
+        "bpc": 8,
+        "size": 26272,
+        "digest": "b92526d0d0ac2b346c7f7d5b02e05f9d",
+        "has-mask": false,
+        "xref": 41
+      }
+    ]
+  },
+  "render": {
+    "status": "ok",
+    "dpi": 144,
+    "dpi_rule": null,
+    "width": 1440,
+    "height": 810,
+    "coordinate_system": "rendered_page_image_pixels",
+    "origin": "top_left",
+    "unit": "pixel",
+    "render_color_order": "RGB",
+    "input_color_order": "BGR",
+    "annotation_included": true,
+    "pixmap_origin_pixels": [
+      0,
+      0
+    ],
+    "pixel_to_pdf_matrix": [
+      0.5,
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      0.0
+    ]
+  },
+  "page_image": {
+    "path": "documents/670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82/page_00005.png",
+    "sha256": "34c833f8c1ecddb08410d376796a2760389801ebece5b83cc14ebc4cba12913f"
+  },
+  "parsing": {
+    "page_id": "670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82:p5",
+    "source": "pp_structure_v3",
+    "status": "ok",
+    "raw": {
+      "res": {
+        "input_path": null,
+        "page_index": null,
+        "page_count": null,
+        "width": 1440,
+        "height": 810,
+        "model_settings": {
+          "use_doc_preprocessor": true,
+          "use_seal_recognition": false,
+          "use_table_recognition": true,
+          "use_formula_recognition": true,
+          "use_chart_recognition": true,
+          "use_region_detection": true,
+          "format_block_content": false,
+          "markdown_ignore_labels": []
+        },
+        "parsing_res_list": [
+          {
+            "block_label": "chart",
+            "block_content": "  | June | July | August | October | December\n1 | 66 | 55 | 40 | 55 | 28\n2 | 54 | 40 | 32 | 30 | 25\n3 | 30 | 68 | 57 | 62 | 59\n4 | 25 | 56 | 42 | 41 | 32\n5 | 22 | 40 | 20 | 40 | 29\n6 | 10 | 31 | 45 | 22 | 43\n7 | 25 | 57 | 50 | 16 | 22\n8 | 34 | 50 | 32 | 30 | 33\n9 | 28 | 58 | 40 | 38 | 30\n10 | 20 | 40 | 20 | 52 | 48",
+            "block_bbox": [
+              363,
+              204,
+              1061,
+              618
+            ],
+            "block_id": 0,
+            "block_order": null
+          }
+        ],
+        "doc_preprocessor_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_orientation_classify": false,
+            "use_doc_unwarping": false
+          },
+          "angle": -1
+        },
+        "layout_det_res": {
+          "input_path": null,
+          "page_index": null,
+          "boxes": [
+            {
+              "cls_id": 16,
+              "label": "chart",
+              "score": 0.8329983353614807,
+              "coordinate": [
+                363.5186462402344,
+                204.06724548339844,
+                1061.2684326171875,
+                618.9835205078125
+              ]
+            }
+          ]
+        },
+        "overall_ocr_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_preprocessor": false,
+            "use_textline_orientation": true
+          },
+          "dt_polys": [
+            [
+              [
+                363,
+                204
+              ],
+              [
+                406,
+                204
+              ],
+              [
+                406,
+                233
+              ],
+              [
+                363,
+                233
+              ]
+            ],
+            [
+              [
+                364,
+                254
+              ],
+              [
+                401,
+                254
+              ],
+              [
+                401,
+                285
+              ],
+              [
+                364,
+                285
+              ]
+            ],
+            [
+              [
+                364,
+                307
+              ],
+              [
+                401,
+                307
+              ],
+              [
+                401,
+                337
+              ],
+              [
+                364,
+                337
+              ]
+            ],
+            [
+              [
+                364,
+                358
+              ],
+              [
+                400,
+                358
+              ],
+              [
+                400,
+                388
+              ],
+              [
+                364,
+                388
+              ]
+            ],
+            [
+              [
+                364,
+                411
+              ],
+              [
+                401,
+                411
+              ],
+              [
+                401,
+                440
+              ],
+              [
+                364,
+                440
+              ]
+            ],
+            [
+              [
+                363,
+                462
+              ],
+              [
+                400,
+                462
+              ],
+              [
+                400,
+                493
+              ],
+              [
+                363,
+                493
+              ]
+            ],
+            [
+              [
+                364,
+                514
+              ],
+              [
+                402,
+                514
+              ],
+              [
+                402,
+                544
+              ],
+              [
+                364,
+                544
+              ]
+            ],
+            [
+              [
+                377,
+                567
+              ],
+              [
+                399,
+                567
+              ],
+              [
+                399,
+                593
+              ],
+              [
+                377,
+                593
+              ]
+            ],
+            [
+              [
+                390,
+                588
+              ],
+              [
+                453,
+                588
+              ],
+              [
+                453,
+                619
+              ],
+              [
+                390,
+                619
+              ]
+            ],
+            [
+              [
+                493,
+                587
+              ],
+              [
+                564,
+                587
+              ],
+              [
+                564,
+                622
+              ],
+              [
+                493,
+                622
+              ]
+            ],
+            [
+              [
+                565,
+                588
+              ],
+              [
+                667,
+                588
+              ],
+              [
+                667,
+                621
+              ],
+              [
+                565,
+                621
+              ]
+            ],
+            [
+              [
+                780,
+                586
+              ],
+              [
+                875,
+                586
+              ],
+              [
+                875,
+                619
+              ],
+              [
+                780,
+                619
+              ]
+            ],
+            [
+              [
+                952,
+                587
+              ],
+              [
+                1061,
+                587
+              ],
+              [
+                1061,
+                619
+              ],
+              [
+                952,
+                619
+              ]
+            ]
+          ],
+          "text_det_params": {
+            "limit_side_len": 736,
+            "limit_type": "min",
+            "thresh": 0.3,
+            "max_side_limit": 4000,
+            "box_thresh": 0.6,
+            "unclip_ratio": 1.5
+          },
+          "text_type": "general",
+          "textline_orientation_angles": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "text_rec_score_thresh": 0.0,
+          "return_word_box": false,
+          "rec_texts": [
+            "70",
+            "60",
+            "50",
+            "40",
+            "30",
+            "20",
+            "10",
+            "0",
+            "June",
+            "July",
+            "August",
+            "October",
+            "Decembe"
+          ],
+          "rec_scores": [
+            0.9999980926513672,
+            0.9999969601631165,
+            0.9999988675117493,
+            0.9999986886978149,
+            0.9999895691871643,
+            0.9999920725822449,
+            0.9999651908874512,
+            0.9999814033508301,
+            0.9999815821647644,
+            0.9999908208847046,
+            0.9999909400939941,
+            0.9999598860740662,
+            0.9988884925842285
+          ],
+          "rec_polys": [
+            [
+              [
+                363,
+                204
+              ],
+              [
+                406,
+                204
+              ],
+              [
+                406,
+                233
+              ],
+              [
+                363,
+                233
+              ]
+            ],
+            [
+              [
+                364,
+                254
+              ],
+              [
+                401,
+                254
+              ],
+              [
+                401,
+                285
+              ],
+              [
+                364,
+                285
+              ]
+            ],
+            [
+              [
+                364,
+                307
+              ],
+              [
+                401,
+                307
+              ],
+              [
+                401,
+                337
+              ],
+              [
+                364,
+                337
+              ]
+            ],
+            [
+              [
+                364,
+                358
+              ],
+              [
+                400,
+                358
+              ],
+              [
+                400,
+                388
+              ],
+              [
+                364,
+                388
+              ]
+            ],
+            [
+              [
+                364,
+                411
+              ],
+              [
+                401,
+                411
+              ],
+              [
+                401,
+                440
+              ],
+              [
+                364,
+                440
+              ]
+            ],
+            [
+              [
+                363,
+                462
+              ],
+              [
+                400,
+                462
+              ],
+              [
+                400,
+                493
+              ],
+              [
+                363,
+                493
+              ]
+            ],
+            [
+              [
+                364,
+                514
+              ],
+              [
+                402,
+                514
+              ],
+              [
+                402,
+                544
+              ],
+              [
+                364,
+                544
+              ]
+            ],
+            [
+              [
+                377,
+                567
+              ],
+              [
+                399,
+                567
+              ],
+              [
+                399,
+                593
+              ],
+              [
+                377,
+                593
+              ]
+            ],
+            [
+              [
+                390,
+                588
+              ],
+              [
+                453,
+                588
+              ],
+              [
+                453,
+                619
+              ],
+              [
+                390,
+                619
+              ]
+            ],
+            [
+              [
+                493,
+                587
+              ],
+              [
+                564,
+                587
+              ],
+              [
+                564,
+                622
+              ],
+              [
+                493,
+                622
+              ]
+            ],
+            [
+              [
+                565,
+                588
+              ],
+              [
+                667,
+                588
+              ],
+              [
+                667,
+                621
+              ],
+              [
+                565,
+                621
+              ]
+            ],
+            [
+              [
+                780,
+                586
+              ],
+              [
+                875,
+                586
+              ],
+              [
+                875,
+                619
+              ],
+              [
+                780,
+                619
+              ]
+            ],
+            [
+              [
+                952,
+                587
+              ],
+              [
+                1061,
+                587
+              ],
+              [
+                1061,
+                619
+              ],
+              [
+                952,
+                619
+              ]
+            ]
+          ],
+          "rec_boxes": [
+            [
+              363,
+              204,
+              406,
+              233
+            ],
+            [
+              364,
+              254,
+              401,
+              285
+            ],
+            [
+              364,
+              307,
+              401,
+              337
+            ],
+            [
+              364,
+              358,
+              400,
+              388
+            ],
+            [
+              364,
+              411,
+              401,
+              440
+            ],
+            [
+              363,
+              462,
+              400,
+              493
+            ],
+            [
+              364,
+              514,
+              402,
+              544
+            ],
+            [
+              377,
+              567,
+              399,
+              593
+            ],
+            [
+              390,
+              588,
+              453,
+              619
+            ],
+            [
+              493,
+              587,
+              564,
+              622
+            ],
+            [
+              565,
+              588,
+              667,
+              621
+            ],
+            [
+              780,
+              586,
+              875,
+              619
+            ],
+            [
+              952,
+              587,
+              1061,
+              619
+            ]
+          ]
+        }
+      }
+    },
+    "blocks": [
+      {
+        "element_id": "670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82:p5:structure:0",
+        "id_origin": "project_generated",
+        "page_id": "670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82:p5",
+        "source": "pp_structure_v3",
+        "source_list_index": 0,
+        "model_block_id": 0,
+        "model_block_order": null,
+        "model_group_id": null,
+        "label": "chart",
+        "content": "  | June | July | August | October | December\n1 | 66 | 55 | 40 | 55 | 28\n2 | 54 | 40 | 32 | 30 | 25\n3 | 30 | 68 | 57 | 62 | 59\n4 | 25 | 56 | 42 | 41 | 32\n5 | 22 | 40 | 20 | 40 | 29\n6 | 10 | 31 | 45 | 22 | 43\n7 | 25 | 57 | 50 | 16 | 22\n8 | 34 | 50 | 32 | 30 | 33\n9 | 28 | 58 | 40 | 38 | 30\n10 | 20 | 40 | 20 | 52 | 48",
+        "bbox_image_pixels": [
+          363.0,
+          204.0,
+          1061.0,
+          618.0
+        ],
+        "polygon_pdf_points": [
+          [
+            181.5,
+            102.0
+          ],
+          [
+            530.5,
+            102.0
+          ],
+          [
+            530.5,
+            309.0
+          ],
+          [
+            181.5,
+            309.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          181.5,
+          102.0,
+          530.5,
+          309.0
+        ]
+      }
+    ],
+    "block_count": 1,
+    "character_count": 314,
+    "input_image": {
+      "width": 1440,
+      "height": 810,
+      "color_order": "BGR",
+      "coordinate_system": "rendered_page_image_pixels"
+    },
+    "result_images": {
+      "status": "ok",
+      "items": [
+        {
+          "reference": "imgs/img_in_chart_box_363_204_1061_618.jpg",
+          "path": "documents/670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82/page_00005/imgs/img_in_chart_box_363_204_1061_618.jpg",
+          "sha256": "bd1431ab59b6c4a1f4899bc0c68679d513c6d4e3ee96414e49b3223ebc129e4b"
+        }
+      ]
+    },
+    "elapsed_seconds": 114.01506523601711,
+    "coordinate_status": "ok"
+  },
+  "review": {
+    "review_page_number": 5,
+    "status": "ok",
+    "drawn_count": 1,
+    "warnings": [],
+    "boundary_rounding": [],
+    "boundary_tolerance_points": 0.5,
+    "json_path": "documents/670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82/page_00005.json",
+    "path": "documents/670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82/review_structure.pdf"
+  },
+  "elapsed_seconds": 115.31554606498685,
+  "experiment": {
+    "run_id": "12963a77-bf50-4f4a-a1e6-2fb731d0c919",
+    "stage_run_id": "abe2140c-99ec-4850-90c9-d036d7fe6957"
+  }
+}

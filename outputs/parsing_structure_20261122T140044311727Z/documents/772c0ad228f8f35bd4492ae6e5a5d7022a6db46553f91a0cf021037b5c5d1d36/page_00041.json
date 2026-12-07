@@ -1,0 +1,4651 @@
+{
+  "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p41",
+  "id_origin": "project_generated",
+  "document_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36",
+  "document_name": "3M_2018_10K",
+  "page_number": 41,
+  "page_numbering": "pdf_viewer_1_based",
+  "page_index": 40,
+  "source_sha256": "faf10c53fc6f1a8aa346ec3db79145e3ae6fbb3753c8064924e174d0a973934d",
+  "status": "ok",
+  "geometry": {
+    "coordinate_system": "pymupdf_unrotated_page_points",
+    "origin": "top_left_of_unrotated_page",
+    "unit": "point_1/72_inch",
+    "rotation_degrees": 0,
+    "mediabox": [
+      0.0,
+      0.0,
+      612.0,
+      792.0
+    ],
+    "cropbox": [
+      0.0,
+      0.0,
+      612.0,
+      792.0
+    ],
+    "rotated_page_rect": [
+      0.0,
+      0.0,
+      612.0,
+      792.0
+    ]
+  },
+  "native": {
+    "status": "ok",
+    "text": "Table of Contents \nAsset Impairments:\n \nAs of December 31, 2018, net property, plant and equipment totaled $8.7 billion and net identifiable intangible assets totaled $2.7 billion. Management\nmakes estimates and assumptions in preparing the consolidated financial statements for which actual results will emerge over long periods of time. This\nincludes the recoverability of long-lived assets employed in the business, including assets of acquired businesses. These estimates and assumptions are\nclosely monitored by management and periodically adjusted as circumstances warrant. For instance, expected asset lives may be shortened or an\nimpairment recorded based on a change in the expected use of the asset or performance of the related asset group.\n \nOf the $2.7 billion in net identifiable intangible assets, $0.6 billion relates to indefinite-lived tradenames, primarily Capital Safety, whose tradenames ($520\nmillion at acquisition date) have been in existence for over 55 years (refer to Note 4 for more detail). The primary valuation technique used in estimating\nthe fair value of indefinite lived intangible assets (tradenames) is a discounted cash flow approach. Specifically, a relief of royalty rate is applied to\nestimated sales, with the resulting amounts then discounted using an appropriate market/technology discount rate. The relief of royalty rate is the estimated\nroyalty rate a market participant would pay to acquire the right to market/produce the product. If the resulting discounted cash flows are less than the book\nvalue of the indefinite lived intangible asset, impairment exists, and the asset value must be written down. Based on impairment testing in the third quarter\nof 2018, no impairment was indicated. The discounted cash flows related to the Capital Safety tradenames exceeded its book value by more than 20 percent\nin aggregate.\n \n3M goodwill totaled approximately $10.1 billion as of December 31, 2018. 3M’s annual goodwill impairment testing is performed in the fourth quarter of\neach year. Impairment testing for goodwill is done at a reporting unit level, with all goodwill assigned to a reporting unit. Reporting units are one level\nbelow the business segment level, but are required to be combined when reporting units within the same segment have similar economic characteristics. At\n3M, reporting units correspond to a division. 3M did not combine any of its reporting units for impairment testing.\n \nAn impairment loss would be recognized when the carrying amount of the reporting unit’s net assets exceeds the estimated fair value of the reporting unit,\nand the loss would equal that difference. The estimated fair value of a reporting unit is determined using earnings for the reporting unit multiplied by a\nprice/earnings ratio for comparable industry groups, or by using a discounted cash flow analysis. 3M typically uses the price/earnings ratio approach for\nstable and growing businesses that have a long history and track record of generating positive operating income and cash flows. 3M uses the discounted\ncash flow approach for start-up, loss position and declining businesses, in addition to using for businesses where the price/earnings ratio valuation method\nindicates additional review is warranted. 3M also uses discounted cash flow as an additional tool for businesses that may be growing at a slower rate than\nplanned due to economic or other conditions.\n \nAs described in Note 18, effective in the first quarter of 2018, 3M made business segment reporting changes. For any product moves that resulted in\nreporting unit changes, the Company applied the relative fair value method to determine the impact on goodwill of the associated reporting units. During the\nfirst quarter of 2018, the Company completed its assessment of any potential goodwill impairment for reporting units impacted by this new structure and\ndetermined that no impairment existed. The discussion that follows relates to the separate fourth quarter 2018 annual impairment test and is in the context of\nthe reporting unit structure that existed at that time.\n \nAs of October 1, 2018, 3M had 24 primary reporting units, with ten reporting units accounting for approximately 89 percent of the goodwill. These ten\nreporting units were comprised of the following divisions: Advanced Materials, Display Materials and Systems, Electronics Materials Solutions, Health\nInformation Systems, Industrial Adhesives and Tapes, Infection Prevention, Oral Care Solutions, Personal Safety, Separation and Purification, and\nTransportation Safety. The estimated fair value for all reporting units was in excess of carrying value by approximately 79 percent or more. 3M’s market\nvalue at both December 31, 2018, and September 30, 2018, was significantly in excess of its shareholders’ equity of approximately $10 billion.\n \nAs discussed in Note 3, 3M sold its Communication Markets division in 2018, which comprised substantially all of the $272 million reduction in goodwill\nassociated with divestitures during 2018.\n \nIn 2018, 3M determined fair values using either an industry price-earnings ratio approach or a discounted cash flows analysis. Where applicable, 3M used a\nweighted-average discounted cash flow analysis for certain divisions, using projected cash flows that were\n41\n ",
+    "raw": {
+      "width": 612.0,
+      "height": 792.0,
+      "blocks": [
+        {
+          "type": 0,
+          "number": 0,
+          "flags": 0,
+          "bbox": [
+            56.70000076293945,
+            19.75048828125,
+            114.43440246582031,
+            28.388378143310547
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 353217,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Table of Contents ",
+                  "origin": [
+                    56.70000076293945,
+                    26.701171875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    19.75048828125,
+                    114.43440246582031,
+                    28.388378143310547
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                19.75048828125,
+                114.43440246582031,
+                28.388378143310547
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 1,
+          "flags": 0,
+          "bbox": [
+            56.70000076293945,
+            52.75048828125,
+            544.9320068359375,
+            475.38836669921875
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 22,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "TimesNewRomanPS-BoldItalicMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Asset Impairments:",
+                  "origin": [
+                    56.70000076293945,
+                    59.701171875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    52.75048828125,
+                    119.23650360107422,
+                    61.38837814331055
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                52.75048828125,
+                119.23650360107422,
+                61.38837814331055
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    68.701171875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    61.75048828125,
+                    58.6343994140625,
+                    70.38838195800781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                61.75048828125,
+                58.6343994140625,
+                70.38838195800781
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "As of December 31, 2018, net property, plant and equipment totaled $8.7 billion and net identifiable intangible assets totaled $2.7 billion. Management",
+                  "origin": [
+                    56.70000076293945,
+                    77.701171875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    70.75048828125,
+                    528.5121459960938,
+                    79.38838195800781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                70.75048828125,
+                528.5121459960938,
+                79.38838195800781
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "makes estimates and assumptions in preparing the consolidated financial statements for which actual results will emerge over long periods of time. This",
+                  "origin": [
+                    56.70000076293945,
+                    86.701171875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    79.75048828125,
+                    530.3733520507812,
+                    88.38838195800781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                79.75048828125,
+                530.3733520507812,
+                88.38838195800781
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "includes the recoverability of long-lived assets employed in the business, including assets of acquired businesses. These estimates and assumptions are",
+                  "origin": [
+                    56.70000076293945,
+                    95.701171875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    88.75048828125,
+                    526.6695556640625,
+                    97.38838195800781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                88.75048828125,
+                526.6695556640625,
+                97.38838195800781
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "closely monitored by management and periodically adjusted as circumstances warrant. For instance, expected asset lives may be shortened or an",
+                  "origin": [
+                    56.70000076293945,
+                    104.701171875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    97.75048828125,
+                    507.1750793457031,
+                    106.38838195800781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                97.75048828125,
+                507.1750793457031,
+                106.38838195800781
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "impairment recorded based on a change in the expected use of the asset or performance of the related asset group.",
+                  "origin": [
+                    56.70000076293945,
+                    113.701171875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    106.75048828125,
+                    411.2843933105469,
+                    115.38838195800781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                106.75048828125,
+                411.2843933105469,
+                115.38838195800781
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    122.701171875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    115.75048828125,
+                    58.6343994140625,
+                    124.38838195800781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                115.75048828125,
+                58.6343994140625,
+                124.38838195800781
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Of the $2.7 billion in net identifiable intangible assets, $0.6 billion relates to indefinite-lived tradenames, primarily Capital Safety, whose tradenames ($520",
+                  "origin": [
+                    56.70000076293945,
+                    131.701171875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    124.75048828125,
+                    542.7344360351562,
+                    133.3883819580078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                124.75048828125,
+                542.7344360351562,
+                133.3883819580078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "million at acquisition date) have been in existence for over 55 years (refer to Note 4 for more detail). The primary valuation technique used in estimating",
+                  "origin": [
+                    56.70000076293945,
+                    140.701171875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    133.75048828125,
+                    533.4156494140625,
+                    142.3883819580078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                133.75048828125,
+                533.4156494140625,
+                142.3883819580078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "the fair value of indefinite lived intangible assets (tradenames) is a discounted cash flow approach. Specifically, a relief of royalty rate is applied to",
+                  "origin": [
+                    56.70000076293945,
+                    149.701171875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    142.75048828125,
+                    515.3969116210938,
+                    151.3883819580078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                142.75048828125,
+                515.3969116210938,
+                151.3883819580078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "estimated sales, with the resulting amounts then discounted using an appropriate market/technology discount rate. The relief of royalty rate is the estimated",
+                  "origin": [
+                    56.70000076293945,
+                    158.701171875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    151.75048828125,
+                    540.550048828125,
+                    160.3883819580078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                151.75048828125,
+                540.550048828125,
+                160.3883819580078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "royalty rate a market participant would pay to acquire the right to market/produce the product. If the resulting discounted cash flows are less than the book",
+                  "origin": [
+                    56.70000076293945,
+                    167.701171875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    160.75048828125,
+                    538.6187744140625,
+                    169.3883819580078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                160.75048828125,
+                538.6187744140625,
+                169.3883819580078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "value of the indefinite lived intangible asset, impairment exists, and the asset value must be written down. Based on impairment testing in the third quarter",
+                  "origin": [
+                    56.70000076293945,
+                    176.701171875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    169.75048828125,
+                    538.4114990234375,
+                    178.3883819580078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                169.75048828125,
+                538.4114990234375,
+                178.3883819580078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "of 2018, no impairment was indicated. The discounted cash flows related to the Capital Safety tradenames exceeded its book value by more than 20 percent",
+                  "origin": [
+                    56.70000076293945,
+                    185.701171875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    178.75048828125,
+                    542.5184326171875,
+                    187.3883819580078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                178.75048828125,
+                542.5184326171875,
+                187.3883819580078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "in aggregate.",
+                  "origin": [
+                    56.70000076293945,
+                    194.701171875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    187.75048828125,
+                    96.95002746582031,
+                    196.3883819580078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                187.75048828125,
+                96.95002746582031,
+                196.3883819580078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    203.701171875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    196.75048828125,
+                    58.6343994140625,
+                    205.3883819580078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                196.75048828125,
+                58.6343994140625,
+                205.3883819580078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "3M goodwill totaled approximately $10.1 billion as of December 31, 2018. 3M’s annual goodwill impairment testing is performed in the fourth quarter of",
+                  "origin": [
+                    56.70000076293945,
+                    212.701171875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    205.75048828125,
+                    537.183349609375,
+                    214.3883819580078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                205.75048828125,
+                537.183349609375,
+                214.3883819580078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "each year. Impairment testing for goodwill is done at a reporting unit level, with all goodwill assigned to a reporting unit. Reporting units are one level",
+                  "origin": [
+                    56.70000076293945,
+                    221.701171875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    214.75048828125,
+                    526.9746704101562,
+                    223.3883819580078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                214.75048828125,
+                526.9746704101562,
+                223.3883819580078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "below the business segment level, but are required to be combined when reporting units within the same segment have similar economic characteristics. At",
+                  "origin": [
+                    56.70000076293945,
+                    230.701171875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    223.75048828125,
+                    540.3340454101562,
+                    232.3883819580078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                223.75048828125,
+                540.3340454101562,
+                232.3883819580078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "3M, reporting units correspond to a division. 3M did not combine any of its reporting units for impairment testing.",
+                  "origin": [
+                    56.70000076293945,
+                    239.701171875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    232.75048828125,
+                    413.78753662109375,
+                    241.3883819580078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                232.75048828125,
+                413.78753662109375,
+                241.3883819580078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    248.701171875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    241.75048828125,
+                    58.6343994140625,
+                    250.3883819580078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                241.75048828125,
+                58.6343994140625,
+                250.3883819580078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "An impairment loss would be recognized when the carrying amount of the reporting unit’s net assets exceeds the estimated fair value of the reporting unit,",
+                  "origin": [
+                    56.70000076293945,
+                    257.701171875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    250.75048828125,
+                    538.409423828125,
+                    259.38836669921875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                250.75048828125,
+                538.409423828125,
+                259.38836669921875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "and the loss would equal that difference. The estimated fair value of a reporting unit is determined using earnings for the reporting unit multiplied by a",
+                  "origin": [
+                    56.70000076293945,
+                    266.701171875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    259.75048828125,
+                    526.51953125,
+                    268.38836669921875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                259.75048828125,
+                526.51953125,
+                268.38836669921875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "price/earnings ratio for comparable industry groups, or by using a discounted cash flow analysis. 3M typically uses the price/earnings ratio approach for",
+                  "origin": [
+                    56.70000076293945,
+                    275.701171875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    268.75048828125,
+                    531.042724609375,
+                    277.38836669921875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                268.75048828125,
+                531.042724609375,
+                277.38836669921875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "stable and growing businesses that have a long history and track record of generating positive operating income and cash flows. 3M uses the discounted",
+                  "origin": [
+                    56.70000076293945,
+                    284.701171875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    277.75048828125,
+                    530.3875732421875,
+                    286.38836669921875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                277.75048828125,
+                530.3875732421875,
+                286.38836669921875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "cash flow approach for start-up, loss position and declining businesses, in addition to using for businesses where the price/earnings ratio valuation method",
+                  "origin": [
+                    56.70000076293945,
+                    293.701171875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    286.75048828125,
+                    537.5406494140625,
+                    295.38836669921875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                286.75048828125,
+                537.5406494140625,
+                295.38836669921875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "indicates additional review is warranted. 3M also uses discounted cash flow as an additional tool for businesses that may be growing at a slower rate than",
+                  "origin": [
+                    56.70000076293945,
+                    302.701171875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    295.75048828125,
+                    535.1031494140625,
+                    304.38836669921875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                295.75048828125,
+                535.1031494140625,
+                304.38836669921875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "planned due to economic or other conditions.",
+                  "origin": [
+                    56.70000076293945,
+                    311.701171875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    304.75048828125,
+                    197.65628051757812,
+                    313.38836669921875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                304.75048828125,
+                197.65628051757812,
+                313.38836669921875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    320.701171875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    313.75048828125,
+                    58.6343994140625,
+                    322.38836669921875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                313.75048828125,
+                58.6343994140625,
+                322.38836669921875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "As described in Note 18, effective in the first quarter of 2018, 3M made business segment reporting changes. For any product moves that resulted in",
+                  "origin": [
+                    56.70000076293945,
+                    329.701171875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    322.75048828125,
+                    518.921875,
+                    331.38836669921875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                322.75048828125,
+                518.921875,
+                331.38836669921875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "reporting unit changes, the Company applied the relative fair value method to determine the impact on goodwill of the associated reporting units. During the",
+                  "origin": [
+                    56.70000076293945,
+                    338.701171875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    331.75048828125,
+                    544.9320068359375,
+                    340.38836669921875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                331.75048828125,
+                544.9320068359375,
+                340.38836669921875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "first quarter of 2018, the Company completed its assessment of any potential goodwill impairment for reporting units impacted by this new structure and",
+                  "origin": [
+                    56.70000076293945,
+                    347.701171875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    340.75048828125,
+                    533.237548828125,
+                    349.38836669921875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                340.75048828125,
+                533.237548828125,
+                349.38836669921875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "determined that no impairment existed. The discussion that follows relates to the separate fourth quarter 2018 annual impairment test and is in the context of",
+                  "origin": [
+                    56.70000076293945,
+                    356.701171875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    349.75048828125,
+                    544.9083862304688,
+                    358.38836669921875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                349.75048828125,
+                544.9083862304688,
+                358.38836669921875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "the reporting unit structure that existed at that time.",
+                  "origin": [
+                    56.70000076293945,
+                    365.701171875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    358.75048828125,
+                    216.68753051757812,
+                    367.38836669921875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                358.75048828125,
+                216.68753051757812,
+                367.38836669921875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    374.701171875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    367.75048828125,
+                    58.6343994140625,
+                    376.38836669921875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                367.75048828125,
+                58.6343994140625,
+                376.38836669921875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "As of October 1, 2018, 3M had 24 primary reporting units, with ten reporting units accounting for approximately 89 percent of the goodwill. These ten",
+                  "origin": [
+                    56.70000076293945,
+                    383.701171875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    376.75048828125,
+                    527.425048828125,
+                    385.38836669921875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                376.75048828125,
+                527.425048828125,
+                385.38836669921875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "reporting units were comprised of the following divisions: Advanced Materials, Display Materials and Systems, Electronics Materials Solutions, Health",
+                  "origin": [
+                    56.70000076293945,
+                    392.701171875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    385.75048828125,
+                    530.3500366210938,
+                    394.38836669921875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                385.75048828125,
+                530.3500366210938,
+                394.38836669921875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Information Systems, Industrial Adhesives and Tapes, Infection Prevention, Oral Care Solutions, Personal Safety, Separation and Purification, and",
+                  "origin": [
+                    56.70000076293945,
+                    401.701171875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    394.75048828125,
+                    514.3563232421875,
+                    403.38836669921875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                394.75048828125,
+                514.3563232421875,
+                403.38836669921875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Transportation Safety. The estimated fair value for all reporting units was in excess of carrying value by approximately 79 percent or more. 3M’s market",
+                  "origin": [
+                    56.70000076293945,
+                    410.701171875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    403.75048828125,
+                    533.6403198242188,
+                    412.38836669921875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                403.75048828125,
+                533.6403198242188,
+                412.38836669921875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "value at both December 31, 2018, and September 30, 2018, was significantly in excess of its shareholders’ equity of approximately $10 billion.",
+                  "origin": [
+                    56.70000076293945,
+                    419.701171875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    412.75048828125,
+                    503.60003662109375,
+                    421.38836669921875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                412.75048828125,
+                503.60003662109375,
+                421.38836669921875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    428.701171875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    421.75048828125,
+                    58.6343994140625,
+                    430.38836669921875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                421.75048828125,
+                58.6343994140625,
+                430.38836669921875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "As discussed in Note 3, 3M sold its Communication Markets division in 2018, which comprised substantially all of the $272 million reduction in goodwill",
+                  "origin": [
+                    56.70000076293945,
+                    437.701171875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    430.75048828125,
+                    538.9277954101562,
+                    439.38836669921875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                430.75048828125,
+                538.9277954101562,
+                439.38836669921875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "associated with divestitures during 2018.",
+                  "origin": [
+                    56.70000076293945,
+                    446.701171875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    439.75048828125,
+                    184.21253967285156,
+                    448.38836669921875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                439.75048828125,
+                184.21253967285156,
+                448.38836669921875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    455.701171875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    448.75048828125,
+                    58.6343994140625,
+                    457.38836669921875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                448.75048828125,
+                58.6343994140625,
+                457.38836669921875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "In 2018, 3M determined fair values using either an industry price-earnings ratio approach or a discounted cash flows analysis. Where applicable, 3M used a",
+                  "origin": [
+                    56.70000076293945,
+                    464.701171875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    457.75048828125,
+                    542.4945068359375,
+                    466.38836669921875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                457.75048828125,
+                542.4945068359375,
+                466.38836669921875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "weighted-average discounted cash flow analysis for certain divisions, using projected cash flows that were",
+                  "origin": [
+                    56.70000076293945,
+                    473.701171875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    466.75048828125,
+                    388.7445068359375,
+                    475.38836669921875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                466.75048828125,
+                388.7445068359375,
+                475.38836669921875
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 2,
+          "flags": 0,
+          "bbox": [
+            293.70001220703125,
+            494.94970703125,
+            301.46881103515625,
+            503.58758544921875
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "41",
+                  "origin": [
+                    293.70001220703125,
+                    501.900390625
+                  ],
+                  "bbox": [
+                    293.70001220703125,
+                    494.94970703125,
+                    301.46881103515625,
+                    503.58758544921875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                293.70001220703125,
+                494.94970703125,
+                301.46881103515625,
+                503.58758544921875
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 3,
+          "flags": 0,
+          "bbox": [
+            56.70000076293945,
+            519.74609375,
+            59.08080291748047,
+            530.3773193359375
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 9.600000381469727,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    528.30078125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    519.74609375,
+                    59.08080291748047,
+                    530.3773193359375
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                519.74609375,
+                59.08080291748047,
+                530.3773193359375
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "extraction_flags": 195,
+    "sort": false
+  },
+  "images": {
+    "status": "ok",
+    "options": {
+      "hashes": true,
+      "xrefs": true
+    },
+    "digest_algorithm": "md5",
+    "digest_encoding": "hex",
+    "items": []
+  },
+  "render": {
+    "status": "ok",
+    "dpi": 144,
+    "dpi_rule": null,
+    "width": 1224,
+    "height": 1584,
+    "coordinate_system": "rendered_page_image_pixels",
+    "origin": "top_left",
+    "unit": "pixel",
+    "render_color_order": "RGB",
+    "input_color_order": "BGR",
+    "annotation_included": true,
+    "pixmap_origin_pixels": [
+      0,
+      0
+    ],
+    "pixel_to_pdf_matrix": [
+      0.5,
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      0.0
+    ]
+  },
+  "page_image": {
+    "path": "documents/772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36/page_00041.png",
+    "sha256": "2103909c37aa0b8cb7586aa3d0525862e15acd3f9f0bacee600a724e768e7f91"
+  },
+  "parsing": {
+    "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p41",
+    "source": "pp_structure_v3",
+    "status": "ok",
+    "raw": {
+      "res": {
+        "input_path": null,
+        "page_index": null,
+        "page_count": null,
+        "width": 1224,
+        "height": 1584,
+        "model_settings": {
+          "use_doc_preprocessor": true,
+          "use_seal_recognition": false,
+          "use_table_recognition": true,
+          "use_formula_recognition": true,
+          "use_chart_recognition": true,
+          "use_region_detection": true,
+          "format_block_content": false,
+          "markdown_ignore_labels": []
+        },
+        "parsing_res_list": [
+          {
+            "block_label": "header",
+            "block_content": "Table of Contents ",
+            "block_bbox": [
+              110,
+              39,
+              223,
+              53
+            ],
+            "block_id": 0,
+            "block_order": 1
+          },
+          {
+            "block_label": "paragraph_title",
+            "block_content": "Asset Impairments:",
+            "block_bbox": [
+              109,
+              105,
+              237,
+              120
+            ],
+            "block_id": 1,
+            "block_order": 2
+          },
+          {
+            "block_label": "text",
+            "block_content": "As of December 31, 2018, net property, plant and equipment totaled $8.7 billion and net identifiable intangible assets totaled $2.7 billion. Management makes estimates and assumptions in preparing the consolidated financial statements for which actual results will emerge over long periods of time. This includes the recoverability of long-lived assets employed in the business, including assets of acquired businesses. These estimates and assumptions are closely monitored by management and periodically adjusted as circumstances warrant. For instance, expected asset lives may be shortened or an impairment recorded based on a change in the expected use of the asset or performance of the related asset group.",
+            "block_bbox": [
+              108,
+              141,
+              1059,
+              229
+            ],
+            "block_id": 2,
+            "block_order": 3
+          },
+          {
+            "block_label": "text",
+            "block_content": "Of the $2.7 billion in net identifiable intangible assets, $0.6 billion relates to indefinite-lived tradenames, primarily Capital Safety, whose tradenames ($520million at acquisition date) have been in existence for over 55 years (refer to Note 4 for more detail). The primary valuation technique used in estimating the fair value of indefinite lived intangible assets (tradenames) is a discounted cash flow approach. Specifically, a relief of royalty rate is applied to estimated sales, with the resulting amounts then discounted using an appropriate market/technology discount rate. The relief of royalty rate is the estimated royalty rate a market participant would pay to acquire the right to market/produce the product. If the resulting discounted cash flows are less than the book value of the indefinite lived intangible asset, impairment exists, and the asset value must be written down. Based on impairment testing in the third quarter of 2018, no impairment was indicated. The discounted cash flows related to the Capital Safety tradenames exceeded its book value by more than 20 percent in aggregate.\n",
+            "block_bbox": [
+              107,
+              248,
+              1085,
+              390
+            ],
+            "block_id": 3,
+            "block_order": 4
+          },
+          {
+            "block_label": "text",
+            "block_content": "3M goodwill totaled approximately $10.1 billion as of December 31, 2018. 3M's annual goodwill impairment testing is performed in the fourth quarter of each year. Impairment testing for goodwill is done at a reporting unit level, with all goodwill assigned to a reporting unit. Reporting units are one level below the business segment level, but are required to be combined when reporting units within the same segment have similar economic characteristics. At 3M, reporting units correspond to a division. 3M did not combine any of its reporting units for impairment testing.",
+            "block_bbox": [
+              108,
+              410,
+              1080,
+              481
+            ],
+            "block_id": 4,
+            "block_order": 5
+          },
+          {
+            "block_label": "text",
+            "block_content": "An impairment loss would be recognized when the carrying amount of the reporting unit's net assets exceeds the estimated fair value of the reporting unit,and the loss would equal that difference. The estimated fair value of a reporting unit is determined using earnings for the reporting unit multiplied by a price/earnings ratio for comparable industry groups, or by using a discounted cash flow analysis. 3M typically uses the price/earnings ratio approach for stable and growing businesses that have a long history and track record of generating positive operating income and cash flows. 3M uses the discounted cash flow approach for start-up, loss position and declining businesses, in addition to using for businesses where the price/earnings ratio valuation method indicates additional review is warranted. 3M also uses discounted cash flow as an additional tool for businesses that may be growing at a slower rate than planned due to economic or other conditions.\n",
+            "block_bbox": [
+              108,
+              501,
+              1077,
+              624
+            ],
+            "block_id": 5,
+            "block_order": 6
+          },
+          {
+            "block_label": "text",
+            "block_content": "As described in Note 18, effective in the first quarter of 2018, 3M made business segment reporting changes. For any product moves that resulted in reporting unit changes, the Company applied the relative fair value method to determine the impact on goodwill of the associated reporting units. During the first quarter of 2018, the Company completed its assessment of any potential goodwill impairment for reporting units impacted by this new structure and determined that no impairment existed. The discussion that follows relates to the separate fourth quarter 2018 annual impairment test and is in the context of the reporting unit structure that existed at that time.\n",
+            "block_bbox": [
+              108,
+              644,
+              1091,
+              733
+            ],
+            "block_id": 6,
+            "block_order": 7
+          },
+          {
+            "block_label": "text",
+            "block_content": "As of October 1, 2018, 3M had 24 primary reporting units, with ten reporting units accounting for approximately 89 percent of the goodwill. These ten reporting units were comprised of the following divisions: Advanced Materials, Display Materials and Systems, Electronics Materials Solutions, Health Information Systems, Industrial Adhesives and Tapes, Infection Prevention, Oral Care Solutions, Personal Safety, Separation and Purification, and Transportation Safety. The estimated fair value for all reporting units was in excess of carrying value by approximately 79 percent or more. 3M's market value at both December 31, 2018, and September 30, 2018, was significantly in excess of its shareholders' equity of approximately $10 billion.",
+            "block_bbox": [
+              108,
+              753,
+              1068,
+              840
+            ],
+            "block_id": 7,
+            "block_order": 8
+          },
+          {
+            "block_label": "text",
+            "block_content": "As discussed in Note 3, 3M sold its Communication Markets division in 2018, which comprised substantially all of the $272 million reduction in goodwill associated with divestitures during 2018\n",
+            "block_bbox": [
+              107,
+              860,
+              1077,
+              894
+            ],
+            "block_id": 8,
+            "block_order": 9
+          },
+          {
+            "block_label": "text",
+            "block_content": "In 2018, 3M determined fair values using either an industry price-earnings ratio approach or a discounted cash flows analysis. Where applicable, 3M used a weighted-average discounted cash flow analysis for certain divisions, using projected cash flows that were ",
+            "block_bbox": [
+              108,
+              914,
+              1084,
+              949
+            ],
+            "block_id": 9,
+            "block_order": 10
+          },
+          {
+            "block_label": "number",
+            "block_content": "41",
+            "block_bbox": [
+              585,
+              992,
+              600,
+              1003
+            ],
+            "block_id": 10,
+            "block_order": 11
+          }
+        ],
+        "doc_preprocessor_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_orientation_classify": false,
+            "use_doc_unwarping": false
+          },
+          "angle": -1
+        },
+        "layout_det_res": {
+          "input_path": null,
+          "page_index": null,
+          "boxes": [
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.984795331954956,
+              "coordinate": [
+                107.917724609375,
+                248.845947265625,
+                1085.4119873046875,
+                390.942138671875
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9831607937812805,
+              "coordinate": [
+                108.0389404296875,
+                501.50677490234375,
+                1077.7327880859375,
+                624.7255249023438
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9800512790679932,
+              "coordinate": [
+                108.05734252929688,
+                644.9572143554688,
+                1091.65576171875,
+                733.2128295898438
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9797377586364746,
+              "coordinate": [
+                108.25363159179688,
+                753.5889892578125,
+                1068.69189453125,
+                840.9383544921875
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9791338443756104,
+              "coordinate": [
+                108.1097412109375,
+                141.2559814453125,
+                1059.9547119140625,
+                229.392822265625
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9753615856170654,
+              "coordinate": [
+                108.572021484375,
+                410.88995361328125,
+                1080.7919921875,
+                481.77838134765625
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9519428610801697,
+              "coordinate": [
+                107.98611450195312,
+                860.9115600585938,
+                1077.5504150390625,
+                894.3140258789062
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9509000182151794,
+              "coordinate": [
+                108.56204223632812,
+                914.8555297851562,
+                1084.5889892578125,
+                949.7144165039062
+              ]
+            },
+            {
+              "cls_id": 12,
+              "label": "header",
+              "score": 0.8897602558135986,
+              "coordinate": [
+                110.68161010742188,
+                39.570037841796875,
+                223.38919067382812,
+                53.3037109375
+              ]
+            },
+            {
+              "cls_id": 0,
+              "label": "paragraph_title",
+              "score": 0.8732600212097168,
+              "coordinate": [
+                109.80809020996094,
+                105.8802719116211,
+                237.88111877441406,
+                120.6722183227539
+              ]
+            },
+            {
+              "cls_id": 3,
+              "label": "number",
+              "score": 0.8433775901794434,
+              "coordinate": [
+                585.661865234375,
+                992.3563232421875,
+                600.005126953125,
+                1003.2623291015625
+              ]
+            }
+          ]
+        },
+        "overall_ocr_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_preprocessor": false,
+            "use_textline_orientation": true
+          },
+          "dt_polys": [
+            [
+              [
+                111,
+                40
+              ],
+              [
+                226,
+                40
+              ],
+              [
+                226,
+                56
+              ],
+              [
+                111,
+                56
+              ]
+            ],
+            [
+              [
+                112,
+                106
+              ],
+              [
+                239,
+                106
+              ],
+              [
+                239,
+                123
+              ],
+              [
+                112,
+                123
+              ]
+            ],
+            [
+              [
+                113,
+                142
+              ],
+              [
+                1058,
+                142
+              ],
+              [
+                1058,
+                158
+              ],
+              [
+                113,
+                158
+              ]
+            ],
+            [
+              [
+                113,
+                161
+              ],
+              [
+                1060,
+                161
+              ],
+              [
+                1060,
+                175
+              ],
+              [
+                113,
+                175
+              ]
+            ],
+            [
+              [
+                113,
+                179
+              ],
+              [
+                1054,
+                179
+              ],
+              [
+                1054,
+                193
+              ],
+              [
+                113,
+                193
+              ]
+            ],
+            [
+              [
+                113,
+                198
+              ],
+              [
+                1013,
+                198
+              ],
+              [
+                1013,
+                211
+              ],
+              [
+                113,
+                211
+              ]
+            ],
+            [
+              [
+                113,
+                216
+              ],
+              [
+                821,
+                216
+              ],
+              [
+                821,
+                230
+              ],
+              [
+                113,
+                230
+              ]
+            ],
+            [
+              [
+                111,
+                248
+              ],
+              [
+                1085,
+                249
+              ],
+              [
+                1085,
+                266
+              ],
+              [
+                111,
+                265
+              ]
+            ],
+            [
+              [
+                111,
+                267
+              ],
+              [
+                1068,
+                268
+              ],
+              [
+                1068,
+                285
+              ],
+              [
+                111,
+                284
+              ]
+            ],
+            [
+              [
+                113,
+                287
+              ],
+              [
+                1031,
+                287
+              ],
+              [
+                1031,
+                301
+              ],
+              [
+                113,
+                301
+              ]
+            ],
+            [
+              [
+                113,
+                306
+              ],
+              [
+                1080,
+                306
+              ],
+              [
+                1080,
+                319
+              ],
+              [
+                113,
+                319
+              ]
+            ],
+            [
+              [
+                113,
+                324
+              ],
+              [
+                1077,
+                324
+              ],
+              [
+                1077,
+                338
+              ],
+              [
+                113,
+                338
+              ]
+            ],
+            [
+              [
+                113,
+                342
+              ],
+              [
+                1077,
+                342
+              ],
+              [
+                1077,
+                355
+              ],
+              [
+                113,
+                355
+              ]
+            ],
+            [
+              [
+                113,
+                359
+              ],
+              [
+                1085,
+                359
+              ],
+              [
+                1085,
+                373
+              ],
+              [
+                113,
+                373
+              ]
+            ],
+            [
+              [
+                113,
+                378
+              ],
+              [
+                193,
+                378
+              ],
+              [
+                193,
+                392
+              ],
+              [
+                113,
+                392
+              ]
+            ],
+            [
+              [
+                113,
+                414
+              ],
+              [
+                1075,
+                414
+              ],
+              [
+                1075,
+                428
+              ],
+              [
+                113,
+                428
+              ]
+            ],
+            [
+              [
+                113,
+                432
+              ],
+              [
+                1055,
+                432
+              ],
+              [
+                1055,
+                446
+              ],
+              [
+                113,
+                446
+              ]
+            ],
+            [
+              [
+                113,
+                449
+              ],
+              [
+                1081,
+                449
+              ],
+              [
+                1081,
+                463
+              ],
+              [
+                113,
+                463
+              ]
+            ],
+            [
+              [
+                113,
+                467
+              ],
+              [
+                826,
+                467
+              ],
+              [
+                826,
+                481
+              ],
+              [
+                113,
+                481
+              ]
+            ],
+            [
+              [
+                114,
+                504
+              ],
+              [
+                1075,
+                504
+              ],
+              [
+                1075,
+                518
+              ],
+              [
+                114,
+                518
+              ]
+            ],
+            [
+              [
+                113,
+                522
+              ],
+              [
+                1054,
+                522
+              ],
+              [
+                1054,
+                536
+              ],
+              [
+                113,
+                536
+              ]
+            ],
+            [
+              [
+                113,
+                540
+              ],
+              [
+                1062,
+                540
+              ],
+              [
+                1062,
+                553
+              ],
+              [
+                113,
+                553
+              ]
+            ],
+            [
+              [
+                113,
+                557
+              ],
+              [
+                1061,
+                557
+              ],
+              [
+                1061,
+                571
+              ],
+              [
+                113,
+                571
+              ]
+            ],
+            [
+              [
+                113,
+                575
+              ],
+              [
+                1074,
+                575
+              ],
+              [
+                1074,
+                589
+              ],
+              [
+                113,
+                589
+              ]
+            ],
+            [
+              [
+                113,
+                593
+              ],
+              [
+                1070,
+                593
+              ],
+              [
+                1070,
+                607
+              ],
+              [
+                113,
+                607
+              ]
+            ],
+            [
+              [
+                113,
+                612
+              ],
+              [
+                395,
+                612
+              ],
+              [
+                395,
+                626
+              ],
+              [
+                113,
+                626
+              ]
+            ],
+            [
+              [
+                114,
+                647
+              ],
+              [
+                1038,
+                647
+              ],
+              [
+                1038,
+                661
+              ],
+              [
+                114,
+                661
+              ]
+            ],
+            [
+              [
+                113,
+                665
+              ],
+              [
+                1089,
+                665
+              ],
+              [
+                1089,
+                679
+              ],
+              [
+                113,
+                679
+              ]
+            ],
+            [
+              [
+                113,
+                683
+              ],
+              [
+                1067,
+                683
+              ],
+              [
+                1067,
+                697
+              ],
+              [
+                113,
+                697
+              ]
+            ],
+            [
+              [
+                113,
+                701
+              ],
+              [
+                1091,
+                701
+              ],
+              [
+                1091,
+                715
+              ],
+              [
+                113,
+                715
+              ]
+            ],
+            [
+              [
+                113,
+                720
+              ],
+              [
+                432,
+                720
+              ],
+              [
+                432,
+                734
+              ],
+              [
+                113,
+                734
+              ]
+            ],
+            [
+              [
+                113,
+                755
+              ],
+              [
+                1055,
+                755
+              ],
+              [
+                1055,
+                769
+              ],
+              [
+                113,
+                769
+              ]
+            ],
+            [
+              [
+                113,
+                773
+              ],
+              [
+                1060,
+                773
+              ],
+              [
+                1060,
+                787
+              ],
+              [
+                113,
+                787
+              ]
+            ],
+            [
+              [
+                113,
+                791
+              ],
+              [
+                1029,
+                791
+              ],
+              [
+                1029,
+                805
+              ],
+              [
+                113,
+                805
+              ]
+            ],
+            [
+              [
+                114,
+                810
+              ],
+              [
+                1067,
+                810
+              ],
+              [
+                1067,
+                824
+              ],
+              [
+                114,
+                824
+              ]
+            ],
+            [
+              [
+                113,
+                828
+              ],
+              [
+                1006,
+                828
+              ],
+              [
+                1006,
+                842
+              ],
+              [
+                113,
+                842
+              ]
+            ],
+            [
+              [
+                114,
+                863
+              ],
+              [
+                1077,
+                863
+              ],
+              [
+                1077,
+                877
+              ],
+              [
+                114,
+                877
+              ]
+            ],
+            [
+              [
+                113,
+                881
+              ],
+              [
+                366,
+                881
+              ],
+              [
+                366,
+                895
+              ],
+              [
+                113,
+                895
+              ]
+            ],
+            [
+              [
+                113,
+                918
+              ],
+              [
+                1085,
+                918
+              ],
+              [
+                1085,
+                932
+              ],
+              [
+                113,
+                932
+              ]
+            ],
+            [
+              [
+                114,
+                936
+              ],
+              [
+                777,
+                936
+              ],
+              [
+                777,
+                949
+              ],
+              [
+                114,
+                949
+              ]
+            ],
+            [
+              [
+                584,
+                990
+              ],
+              [
+                605,
+                990
+              ],
+              [
+                605,
+                1008
+              ],
+              [
+                584,
+                1008
+              ]
+            ]
+          ],
+          "text_det_params": {
+            "limit_side_len": 736,
+            "limit_type": "min",
+            "thresh": 0.3,
+            "max_side_limit": 4000,
+            "box_thresh": 0.6,
+            "unclip_ratio": 1.5
+          },
+          "text_type": "general",
+          "textline_orientation_angles": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "text_rec_score_thresh": 0.0,
+          "return_word_box": false,
+          "rec_texts": [
+            "Table of Contents",
+            "Asset Impairments:",
+            "As of December 31, 2018, net property, plant and equipment totaled $8.7 billion and net identifiable intangible assets totaled $2.7 billion. Management",
+            "makes estimates and assumptions in preparing the consolidated financial statements for which actual results will emerge over long periods of time. This",
+            "includes the recoverability of long-lived assets employed in the business, including assets of acquired businesses. These estimates and assumptions are",
+            "closely monitored by management and periodically adjusted as circumstances warrant. For instance, expected asset lives may be shortened or an",
+            "impairment recorded based on a change in the expected use of the asset or performance of the related asset group.",
+            "Of the $2.7 billion in net identifiable intangible assets, $0.6 billion relates to indefinite-lived tradenames, primarily Capital Safety, whose tradenames ($520",
+            "million at acquisition date) have been in existence for over 55 years (refer to Note 4 for more detail). The primary valuation technique used in estimating",
+            "the fair value of indefinite lived intangible assets (tradenames) is a discounted cash flow approach. Specifically, a relief of royalty rate is applied to",
+            "estimated sales, with the resulting amounts then discounted using an appropriate market/technology discount rate. The relief of royalty rate is the estimated",
+            "royalty rate a market participant would pay to acquire the right to market/produce the product. If the resulting discounted cash flows are less than the book",
+            "value of the indefinite lived intangible asset, impairment exists, and the asset value must be written down. Based on impairment testing in the third quarter",
+            "of 2018, no impairment was indicated. The discounted cash flows related to the Capital Safety tradenames exceeded its book value by more than 20 percent",
+            "in aggregate.",
+            "3M goodwill totaled approximately $10.1 billion as of December 31, 2018. 3M's annual goodwill impairment testing is performed in the fourth quarter of",
+            "each year. Impairment testing for goodwill is done at a reporting unit level, with all goodwill assigned to a reporting unit. Reporting units are one level",
+            "below the business segment level, but are required to be combined when reporting units within the same segment have similar economic characteristics. At",
+            "3M, reporting units correspond to a division. 3M did not combine any of its reporting units for impairment testing.",
+            "An impairment loss would be recognized when the carrying amount of the reporting unit's net assets exceeds the estimated fair value of the reporting unit,",
+            "and the loss would equal that difference. The estimated fair value of a reporting unit is determined using earnings for the reporting unit multiplied by a",
+            "price/earnings ratio for comparable industry groups, or by using a discounted cash flow analysis. 3M typically uses the price/earnings ratio approach for",
+            "stable and growing businesses that have a long history and track record of generating positive operating income and cash flows. 3M uses the discounted",
+            "cash flow approach for start-up, loss position and declining businesses, in addition to using for businesses where the price/earnings ratio valuation method",
+            "indicates additional review is warranted. 3M also uses discounted cash flow as an additional tool for businesses that may be growing at a slower rate than",
+            "planned due to economic or other conditions.",
+            "As described in Note 18, effective in the first quarter of 2018, 3M made business segment reporting changes. For any product moves that resulted in",
+            "reporting unit changes, the Company applied the relative fair value method to determine the impact on goodwill of the associated reporting units. During the",
+            "first quarter of 2018, the Company completed its assessment of any potential goodwill impairment for reporting units impacted by this new structure and",
+            "determined that no impairment existed. The discussion that follows relates to the separate fourth quarter 2018 annual impairment test and is in the context of",
+            "the reporting unit structure that existed at that time.",
+            "As of October 1, 2018, 3M had 24 primary reporting units, with ten reporting units accounting for approximately 89 percent of the goodwill. These ten",
+            "reporting units were comprised of the following divisions: Advanced Materials, Display Materials and Systems, Electronics Materials Solutions, Health",
+            "Information Systems, Industrial Adhesives and Tapes, Infection Prevention, Oral Care Solutions, Personal Safety, Separation and Purification, and",
+            "Transportation Safety. The estimated fair value for all reporting units was in excess of carrying value by approximately 79 percent or more. 3M's market",
+            "value at both December 31, 2018, and September 30, 2018, was significantly in excess of its shareholders' equity of approximately $10 billion.",
+            "As discussed in Note 3, 3M sold its Communication Markets division in 2018, which comprised substantially all of the $272 million reduction in goodwill",
+            "associated with divestitures during 2018",
+            "In 2018, 3M determined fair values using either an industry price-earnings ratio approach or a discounted cash flows analysis. Where applicable, 3M used a",
+            "weighted-average discounted cash flow analysis for certain divisions, using projected cash flows that were",
+            "41"
+          ],
+          "rec_scores": [
+            0.994766891002655,
+            0.9994640350341797,
+            0.9982671737670898,
+            0.9934716820716858,
+            0.9997609257698059,
+            0.9960256814956665,
+            0.9995457530021667,
+            0.99749755859375,
+            0.9970843195915222,
+            0.9920180439949036,
+            0.9995439648628235,
+            0.9966465830802917,
+            0.9999224543571472,
+            0.9968516826629639,
+            0.9985189437866211,
+            0.9968382716178894,
+            0.9962286949157715,
+            0.9935226440429688,
+            0.9985374808311462,
+            0.9932825565338135,
+            0.9991504549980164,
+            0.9945062398910522,
+            0.9946499466896057,
+            0.9967604279518127,
+            0.9995927810668945,
+            0.9999848008155823,
+            0.9965304136276245,
+            0.9973993301391602,
+            0.9953065514564514,
+            0.9993593096733093,
+            0.9999088644981384,
+            0.9959161877632141,
+            0.9972144961357117,
+            0.9933522343635559,
+            0.998634934425354,
+            0.9985568523406982,
+            0.9997681975364685,
+            0.9991415739059448,
+            0.9999760985374451,
+            0.9965919852256775,
+            0.9997857809066772
+          ],
+          "rec_polys": [
+            [
+              [
+                111,
+                40
+              ],
+              [
+                226,
+                40
+              ],
+              [
+                226,
+                56
+              ],
+              [
+                111,
+                56
+              ]
+            ],
+            [
+              [
+                112,
+                106
+              ],
+              [
+                239,
+                106
+              ],
+              [
+                239,
+                123
+              ],
+              [
+                112,
+                123
+              ]
+            ],
+            [
+              [
+                113,
+                142
+              ],
+              [
+                1058,
+                142
+              ],
+              [
+                1058,
+                158
+              ],
+              [
+                113,
+                158
+              ]
+            ],
+            [
+              [
+                113,
+                161
+              ],
+              [
+                1060,
+                161
+              ],
+              [
+                1060,
+                175
+              ],
+              [
+                113,
+                175
+              ]
+            ],
+            [
+              [
+                113,
+                179
+              ],
+              [
+                1054,
+                179
+              ],
+              [
+                1054,
+                193
+              ],
+              [
+                113,
+                193
+              ]
+            ],
+            [
+              [
+                113,
+                198
+              ],
+              [
+                1013,
+                198
+              ],
+              [
+                1013,
+                211
+              ],
+              [
+                113,
+                211
+              ]
+            ],
+            [
+              [
+                113,
+                216
+              ],
+              [
+                821,
+                216
+              ],
+              [
+                821,
+                230
+              ],
+              [
+                113,
+                230
+              ]
+            ],
+            [
+              [
+                111,
+                248
+              ],
+              [
+                1085,
+                249
+              ],
+              [
+                1085,
+                266
+              ],
+              [
+                111,
+                265
+              ]
+            ],
+            [
+              [
+                111,
+                267
+              ],
+              [
+                1068,
+                268
+              ],
+              [
+                1068,
+                285
+              ],
+              [
+                111,
+                284
+              ]
+            ],
+            [
+              [
+                113,
+                287
+              ],
+              [
+                1031,
+                287
+              ],
+              [
+                1031,
+                301
+              ],
+              [
+                113,
+                301
+              ]
+            ],
+            [
+              [
+                113,
+                306
+              ],
+              [
+                1080,
+                306
+              ],
+              [
+                1080,
+                319
+              ],
+              [
+                113,
+                319
+              ]
+            ],
+            [
+              [
+                113,
+                324
+              ],
+              [
+                1077,
+                324
+              ],
+              [
+                1077,
+                338
+              ],
+              [
+                113,
+                338
+              ]
+            ],
+            [
+              [
+                113,
+                342
+              ],
+              [
+                1077,
+                342
+              ],
+              [
+                1077,
+                355
+              ],
+              [
+                113,
+                355
+              ]
+            ],
+            [
+              [
+                113,
+                359
+              ],
+              [
+                1085,
+                359
+              ],
+              [
+                1085,
+                373
+              ],
+              [
+                113,
+                373
+              ]
+            ],
+            [
+              [
+                113,
+                378
+              ],
+              [
+                193,
+                378
+              ],
+              [
+                193,
+                392
+              ],
+              [
+                113,
+                392
+              ]
+            ],
+            [
+              [
+                113,
+                414
+              ],
+              [
+                1075,
+                414
+              ],
+              [
+                1075,
+                428
+              ],
+              [
+                113,
+                428
+              ]
+            ],
+            [
+              [
+                113,
+                432
+              ],
+              [
+                1055,
+                432
+              ],
+              [
+                1055,
+                446
+              ],
+              [
+                113,
+                446
+              ]
+            ],
+            [
+              [
+                113,
+                449
+              ],
+              [
+                1081,
+                449
+              ],
+              [
+                1081,
+                463
+              ],
+              [
+                113,
+                463
+              ]
+            ],
+            [
+              [
+                113,
+                467
+              ],
+              [
+                826,
+                467
+              ],
+              [
+                826,
+                481
+              ],
+              [
+                113,
+                481
+              ]
+            ],
+            [
+              [
+                114,
+                504
+              ],
+              [
+                1075,
+                504
+              ],
+              [
+                1075,
+                518
+              ],
+              [
+                114,
+                518
+              ]
+            ],
+            [
+              [
+                113,
+                522
+              ],
+              [
+                1054,
+                522
+              ],
+              [
+                1054,
+                536
+              ],
+              [
+                113,
+                536
+              ]
+            ],
+            [
+              [
+                113,
+                540
+              ],
+              [
+                1062,
+                540
+              ],
+              [
+                1062,
+                553
+              ],
+              [
+                113,
+                553
+              ]
+            ],
+            [
+              [
+                113,
+                557
+              ],
+              [
+                1061,
+                557
+              ],
+              [
+                1061,
+                571
+              ],
+              [
+                113,
+                571
+              ]
+            ],
+            [
+              [
+                113,
+                575
+              ],
+              [
+                1074,
+                575
+              ],
+              [
+                1074,
+                589
+              ],
+              [
+                113,
+                589
+              ]
+            ],
+            [
+              [
+                113,
+                593
+              ],
+              [
+                1070,
+                593
+              ],
+              [
+                1070,
+                607
+              ],
+              [
+                113,
+                607
+              ]
+            ],
+            [
+              [
+                113,
+                612
+              ],
+              [
+                395,
+                612
+              ],
+              [
+                395,
+                626
+              ],
+              [
+                113,
+                626
+              ]
+            ],
+            [
+              [
+                114,
+                647
+              ],
+              [
+                1038,
+                647
+              ],
+              [
+                1038,
+                661
+              ],
+              [
+                114,
+                661
+              ]
+            ],
+            [
+              [
+                113,
+                665
+              ],
+              [
+                1089,
+                665
+              ],
+              [
+                1089,
+                679
+              ],
+              [
+                113,
+                679
+              ]
+            ],
+            [
+              [
+                113,
+                683
+              ],
+              [
+                1067,
+                683
+              ],
+              [
+                1067,
+                697
+              ],
+              [
+                113,
+                697
+              ]
+            ],
+            [
+              [
+                113,
+                701
+              ],
+              [
+                1091,
+                701
+              ],
+              [
+                1091,
+                715
+              ],
+              [
+                113,
+                715
+              ]
+            ],
+            [
+              [
+                113,
+                720
+              ],
+              [
+                432,
+                720
+              ],
+              [
+                432,
+                734
+              ],
+              [
+                113,
+                734
+              ]
+            ],
+            [
+              [
+                113,
+                755
+              ],
+              [
+                1055,
+                755
+              ],
+              [
+                1055,
+                769
+              ],
+              [
+                113,
+                769
+              ]
+            ],
+            [
+              [
+                113,
+                773
+              ],
+              [
+                1060,
+                773
+              ],
+              [
+                1060,
+                787
+              ],
+              [
+                113,
+                787
+              ]
+            ],
+            [
+              [
+                113,
+                791
+              ],
+              [
+                1029,
+                791
+              ],
+              [
+                1029,
+                805
+              ],
+              [
+                113,
+                805
+              ]
+            ],
+            [
+              [
+                114,
+                810
+              ],
+              [
+                1067,
+                810
+              ],
+              [
+                1067,
+                824
+              ],
+              [
+                114,
+                824
+              ]
+            ],
+            [
+              [
+                113,
+                828
+              ],
+              [
+                1006,
+                828
+              ],
+              [
+                1006,
+                842
+              ],
+              [
+                113,
+                842
+              ]
+            ],
+            [
+              [
+                114,
+                863
+              ],
+              [
+                1077,
+                863
+              ],
+              [
+                1077,
+                877
+              ],
+              [
+                114,
+                877
+              ]
+            ],
+            [
+              [
+                113,
+                881
+              ],
+              [
+                366,
+                881
+              ],
+              [
+                366,
+                895
+              ],
+              [
+                113,
+                895
+              ]
+            ],
+            [
+              [
+                113,
+                918
+              ],
+              [
+                1085,
+                918
+              ],
+              [
+                1085,
+                932
+              ],
+              [
+                113,
+                932
+              ]
+            ],
+            [
+              [
+                114,
+                936
+              ],
+              [
+                777,
+                936
+              ],
+              [
+                777,
+                949
+              ],
+              [
+                114,
+                949
+              ]
+            ],
+            [
+              [
+                584,
+                990
+              ],
+              [
+                605,
+                990
+              ],
+              [
+                605,
+                1008
+              ],
+              [
+                584,
+                1008
+              ]
+            ]
+          ],
+          "rec_boxes": [
+            [
+              111,
+              40,
+              226,
+              56
+            ],
+            [
+              112,
+              106,
+              239,
+              123
+            ],
+            [
+              113,
+              142,
+              1058,
+              158
+            ],
+            [
+              113,
+              161,
+              1060,
+              175
+            ],
+            [
+              113,
+              179,
+              1054,
+              193
+            ],
+            [
+              113,
+              198,
+              1013,
+              211
+            ],
+            [
+              113,
+              216,
+              821,
+              230
+            ],
+            [
+              111,
+              248,
+              1085,
+              266
+            ],
+            [
+              111,
+              267,
+              1068,
+              285
+            ],
+            [
+              113,
+              287,
+              1031,
+              301
+            ],
+            [
+              113,
+              306,
+              1080,
+              319
+            ],
+            [
+              113,
+              324,
+              1077,
+              338
+            ],
+            [
+              113,
+              342,
+              1077,
+              355
+            ],
+            [
+              113,
+              359,
+              1085,
+              373
+            ],
+            [
+              113,
+              378,
+              193,
+              392
+            ],
+            [
+              113,
+              414,
+              1075,
+              428
+            ],
+            [
+              113,
+              432,
+              1055,
+              446
+            ],
+            [
+              113,
+              449,
+              1081,
+              463
+            ],
+            [
+              113,
+              467,
+              826,
+              481
+            ],
+            [
+              114,
+              504,
+              1075,
+              518
+            ],
+            [
+              113,
+              522,
+              1054,
+              536
+            ],
+            [
+              113,
+              540,
+              1062,
+              553
+            ],
+            [
+              113,
+              557,
+              1061,
+              571
+            ],
+            [
+              113,
+              575,
+              1074,
+              589
+            ],
+            [
+              113,
+              593,
+              1070,
+              607
+            ],
+            [
+              113,
+              612,
+              395,
+              626
+            ],
+            [
+              114,
+              647,
+              1038,
+              661
+            ],
+            [
+              113,
+              665,
+              1089,
+              679
+            ],
+            [
+              113,
+              683,
+              1067,
+              697
+            ],
+            [
+              113,
+              701,
+              1091,
+              715
+            ],
+            [
+              113,
+              720,
+              432,
+              734
+            ],
+            [
+              113,
+              755,
+              1055,
+              769
+            ],
+            [
+              113,
+              773,
+              1060,
+              787
+            ],
+            [
+              113,
+              791,
+              1029,
+              805
+            ],
+            [
+              114,
+              810,
+              1067,
+              824
+            ],
+            [
+              113,
+              828,
+              1006,
+              842
+            ],
+            [
+              114,
+              863,
+              1077,
+              877
+            ],
+            [
+              113,
+              881,
+              366,
+              895
+            ],
+            [
+              113,
+              918,
+              1085,
+              932
+            ],
+            [
+              114,
+              936,
+              777,
+              949
+            ],
+            [
+              584,
+              990,
+              605,
+              1008
+            ]
+          ]
+        }
+      }
+    },
+    "blocks": [
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p41:structure:0",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p41",
+        "source": "pp_structure_v3",
+        "source_list_index": 0,
+        "model_block_id": 0,
+        "model_block_order": 1,
+        "model_group_id": null,
+        "label": "header",
+        "content": "Table of Contents ",
+        "bbox_image_pixels": [
+          110.0,
+          39.0,
+          223.0,
+          53.0
+        ],
+        "polygon_pdf_points": [
+          [
+            55.0,
+            19.5
+          ],
+          [
+            111.5,
+            19.5
+          ],
+          [
+            111.5,
+            26.5
+          ],
+          [
+            55.0,
+            26.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          55.0,
+          19.5,
+          111.5,
+          26.5
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p41:structure:1",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p41",
+        "source": "pp_structure_v3",
+        "source_list_index": 1,
+        "model_block_id": 1,
+        "model_block_order": 2,
+        "model_group_id": null,
+        "label": "paragraph_title",
+        "content": "Asset Impairments:",
+        "bbox_image_pixels": [
+          109.0,
+          105.0,
+          237.0,
+          120.0
+        ],
+        "polygon_pdf_points": [
+          [
+            54.5,
+            52.5
+          ],
+          [
+            118.5,
+            52.5
+          ],
+          [
+            118.5,
+            60.0
+          ],
+          [
+            54.5,
+            60.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          54.5,
+          52.5,
+          118.5,
+          60.0
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p41:structure:2",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p41",
+        "source": "pp_structure_v3",
+        "source_list_index": 2,
+        "model_block_id": 2,
+        "model_block_order": 3,
+        "model_group_id": null,
+        "label": "text",
+        "content": "As of December 31, 2018, net property, plant and equipment totaled $8.7 billion and net identifiable intangible assets totaled $2.7 billion. Management makes estimates and assumptions in preparing the consolidated financial statements for which actual results will emerge over long periods of time. This includes the recoverability of long-lived assets employed in the business, including assets of acquired businesses. These estimates and assumptions are closely monitored by management and periodically adjusted as circumstances warrant. For instance, expected asset lives may be shortened or an impairment recorded based on a change in the expected use of the asset or performance of the related asset group.",
+        "bbox_image_pixels": [
+          108.0,
+          141.0,
+          1059.0,
+          229.0
+        ],
+        "polygon_pdf_points": [
+          [
+            54.0,
+            70.5
+          ],
+          [
+            529.5,
+            70.5
+          ],
+          [
+            529.5,
+            114.5
+          ],
+          [
+            54.0,
+            114.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          54.0,
+          70.5,
+          529.5,
+          114.5
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p41:structure:3",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p41",
+        "source": "pp_structure_v3",
+        "source_list_index": 3,
+        "model_block_id": 3,
+        "model_block_order": 4,
+        "model_group_id": null,
+        "label": "text",
+        "content": "Of the $2.7 billion in net identifiable intangible assets, $0.6 billion relates to indefinite-lived tradenames, primarily Capital Safety, whose tradenames ($520million at acquisition date) have been in existence for over 55 years (refer to Note 4 for more detail). The primary valuation technique used in estimating the fair value of indefinite lived intangible assets (tradenames) is a discounted cash flow approach. Specifically, a relief of royalty rate is applied to estimated sales, with the resulting amounts then discounted using an appropriate market/technology discount rate. The relief of royalty rate is the estimated royalty rate a market participant would pay to acquire the right to market/produce the product. If the resulting discounted cash flows are less than the book value of the indefinite lived intangible asset, impairment exists, and the asset value must be written down. Based on impairment testing in the third quarter of 2018, no impairment was indicated. The discounted cash flows related to the Capital Safety tradenames exceeded its book value by more than 20 percent in aggregate.\n",
+        "bbox_image_pixels": [
+          107.0,
+          248.0,
+          1085.0,
+          390.0
+        ],
+        "polygon_pdf_points": [
+          [
+            53.5,
+            124.0
+          ],
+          [
+            542.5,
+            124.0
+          ],
+          [
+            542.5,
+            195.0
+          ],
+          [
+            53.5,
+            195.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          53.5,
+          124.0,
+          542.5,
+          195.0
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p41:structure:4",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p41",
+        "source": "pp_structure_v3",
+        "source_list_index": 4,
+        "model_block_id": 4,
+        "model_block_order": 5,
+        "model_group_id": null,
+        "label": "text",
+        "content": "3M goodwill totaled approximately $10.1 billion as of December 31, 2018. 3M's annual goodwill impairment testing is performed in the fourth quarter of each year. Impairment testing for goodwill is done at a reporting unit level, with all goodwill assigned to a reporting unit. Reporting units are one level below the business segment level, but are required to be combined when reporting units within the same segment have similar economic characteristics. At 3M, reporting units correspond to a division. 3M did not combine any of its reporting units for impairment testing.",
+        "bbox_image_pixels": [
+          108.0,
+          410.0,
+          1080.0,
+          481.0
+        ],
+        "polygon_pdf_points": [
+          [
+            54.0,
+            205.0
+          ],
+          [
+            540.0,
+            205.0
+          ],
+          [
+            540.0,
+            240.5
+          ],
+          [
+            54.0,
+            240.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          54.0,
+          205.0,
+          540.0,
+          240.5
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p41:structure:5",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p41",
+        "source": "pp_structure_v3",
+        "source_list_index": 5,
+        "model_block_id": 5,
+        "model_block_order": 6,
+        "model_group_id": null,
+        "label": "text",
+        "content": "An impairment loss would be recognized when the carrying amount of the reporting unit's net assets exceeds the estimated fair value of the reporting unit,and the loss would equal that difference. The estimated fair value of a reporting unit is determined using earnings for the reporting unit multiplied by a price/earnings ratio for comparable industry groups, or by using a discounted cash flow analysis. 3M typically uses the price/earnings ratio approach for stable and growing businesses that have a long history and track record of generating positive operating income and cash flows. 3M uses the discounted cash flow approach for start-up, loss position and declining businesses, in addition to using for businesses where the price/earnings ratio valuation method indicates additional review is warranted. 3M also uses discounted cash flow as an additional tool for businesses that may be growing at a slower rate than planned due to economic or other conditions.\n",
+        "bbox_image_pixels": [
+          108.0,
+          501.0,
+          1077.0,
+          624.0
+        ],
+        "polygon_pdf_points": [
+          [
+            54.0,
+            250.5
+          ],
+          [
+            538.5,
+            250.5
+          ],
+          [
+            538.5,
+            312.0
+          ],
+          [
+            54.0,
+            312.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          54.0,
+          250.5,
+          538.5,
+          312.0
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p41:structure:6",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p41",
+        "source": "pp_structure_v3",
+        "source_list_index": 6,
+        "model_block_id": 6,
+        "model_block_order": 7,
+        "model_group_id": null,
+        "label": "text",
+        "content": "As described in Note 18, effective in the first quarter of 2018, 3M made business segment reporting changes. For any product moves that resulted in reporting unit changes, the Company applied the relative fair value method to determine the impact on goodwill of the associated reporting units. During the first quarter of 2018, the Company completed its assessment of any potential goodwill impairment for reporting units impacted by this new structure and determined that no impairment existed. The discussion that follows relates to the separate fourth quarter 2018 annual impairment test and is in the context of the reporting unit structure that existed at that time.\n",
+        "bbox_image_pixels": [
+          108.0,
+          644.0,
+          1091.0,
+          733.0
+        ],
+        "polygon_pdf_points": [
+          [
+            54.0,
+            322.0
+          ],
+          [
+            545.5,
+            322.0
+          ],
+          [
+            545.5,
+            366.5
+          ],
+          [
+            54.0,
+            366.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          54.0,
+          322.0,
+          545.5,
+          366.5
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p41:structure:7",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p41",
+        "source": "pp_structure_v3",
+        "source_list_index": 7,
+        "model_block_id": 7,
+        "model_block_order": 8,
+        "model_group_id": null,
+        "label": "text",
+        "content": "As of October 1, 2018, 3M had 24 primary reporting units, with ten reporting units accounting for approximately 89 percent of the goodwill. These ten reporting units were comprised of the following divisions: Advanced Materials, Display Materials and Systems, Electronics Materials Solutions, Health Information Systems, Industrial Adhesives and Tapes, Infection Prevention, Oral Care Solutions, Personal Safety, Separation and Purification, and Transportation Safety. The estimated fair value for all reporting units was in excess of carrying value by approximately 79 percent or more. 3M's market value at both December 31, 2018, and September 30, 2018, was significantly in excess of its shareholders' equity of approximately $10 billion.",
+        "bbox_image_pixels": [
+          108.0,
+          753.0,
+          1068.0,
+          840.0
+        ],
+        "polygon_pdf_points": [
+          [
+            54.0,
+            376.5
+          ],
+          [
+            534.0,
+            376.5
+          ],
+          [
+            534.0,
+            420.0
+          ],
+          [
+            54.0,
+            420.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          54.0,
+          376.5,
+          534.0,
+          420.0
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p41:structure:8",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p41",
+        "source": "pp_structure_v3",
+        "source_list_index": 8,
+        "model_block_id": 8,
+        "model_block_order": 9,
+        "model_group_id": null,
+        "label": "text",
+        "content": "As discussed in Note 3, 3M sold its Communication Markets division in 2018, which comprised substantially all of the $272 million reduction in goodwill associated with divestitures during 2018\n",
+        "bbox_image_pixels": [
+          107.0,
+          860.0,
+          1077.0,
+          894.0
+        ],
+        "polygon_pdf_points": [
+          [
+            53.5,
+            430.0
+          ],
+          [
+            538.5,
+            430.0
+          ],
+          [
+            538.5,
+            447.0
+          ],
+          [
+            53.5,
+            447.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          53.5,
+          430.0,
+          538.5,
+          447.0
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p41:structure:9",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p41",
+        "source": "pp_structure_v3",
+        "source_list_index": 9,
+        "model_block_id": 9,
+        "model_block_order": 10,
+        "model_group_id": null,
+        "label": "text",
+        "content": "In 2018, 3M determined fair values using either an industry price-earnings ratio approach or a discounted cash flows analysis. Where applicable, 3M used a weighted-average discounted cash flow analysis for certain divisions, using projected cash flows that were ",
+        "bbox_image_pixels": [
+          108.0,
+          914.0,
+          1084.0,
+          949.0
+        ],
+        "polygon_pdf_points": [
+          [
+            54.0,
+            457.0
+          ],
+          [
+            542.0,
+            457.0
+          ],
+          [
+            542.0,
+            474.5
+          ],
+          [
+            54.0,
+            474.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          54.0,
+          457.0,
+          542.0,
+          474.5
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p41:structure:10",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p41",
+        "source": "pp_structure_v3",
+        "source_list_index": 10,
+        "model_block_id": 10,
+        "model_block_order": 11,
+        "model_group_id": null,
+        "label": "number",
+        "content": "41",
+        "bbox_image_pixels": [
+          585.0,
+          992.0,
+          600.0,
+          1003.0
+        ],
+        "polygon_pdf_points": [
+          [
+            292.5,
+            496.0
+          ],
+          [
+            300.0,
+            496.0
+          ],
+          [
+            300.0,
+            501.5
+          ],
+          [
+            292.5,
+            501.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          292.5,
+          496.0,
+          300.0,
+          501.5
+        ]
+      }
+    ],
+    "block_count": 11,
+    "character_count": 5269,
+    "input_image": {
+      "width": 1224,
+      "height": 1584,
+      "color_order": "BGR",
+      "coordinate_system": "rendered_page_image_pixels"
+    },
+    "result_images": {
+      "status": "ok",
+      "items": []
+    },
+    "elapsed_seconds": 100.50309185299557,
+    "coordinate_status": "ok"
+  },
+  "review": {
+    "review_page_number": 41,
+    "status": "ok",
+    "drawn_count": 11,
+    "warnings": [],
+    "boundary_rounding": [],
+    "boundary_tolerance_points": 0.5,
+    "json_path": "documents/772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36/page_00041.json",
+    "path": "documents/772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36/review_structure.pdf"
+  },
+  "elapsed_seconds": 101.94237066397909,
+  "experiment": {
+    "run_id": "12963a77-bf50-4f4a-a1e6-2fb731d0c919",
+    "stage_run_id": "abe2140c-99ec-4850-90c9-d036d7fe6957"
+  }
+}

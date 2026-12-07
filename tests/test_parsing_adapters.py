@@ -62,6 +62,15 @@ def fake_parser(result):
 IMAGE = np.zeros((4, 4, 3), dtype=np.uint8)
 
 
+def ocr_core(classifier, recognizer):
+    """PaddleX _OCRPipeline 대신 쓰는 가짜 객체다. rotate_image는 받은 각도 목록을 기록하고 180도 돌린다."""
+    core = SimpleNamespace(use_textline_orientation=True, textline_orientation_model=classifier,
+                           text_rec_model=recognizer, rotated_calls=[])
+    core.rotate_image = lambda images, angles: core.rotated_calls.append(list(angles)) or [np.rot90(i, 2).copy()
+                                                                                         for i in images]
+    return core
+
+
 class OptionTests(unittest.TestCase):
     def test_merge_is_disabled_by_default_and_can_be_overridden(self):
         # cpu_threads는 이 검사와 무관해 가장 작은 유효값 1을 넘긴다.
@@ -108,6 +117,76 @@ class CorrectionTests(unittest.TestCase):
         self.assertEqual(int(received["image"].max()), 0)
         # 실행 기록이 읽는 하위 모델 속성 경로는 그대로 남는다.
         self.assertEqual(pipeline.table_recognition_pipeline.table_cls_model, "binding")
+
+    def test_180_degree_line_is_rotated_only_when_rotated_reading_scores_higher(self):
+        # 줄 이미지 세 개: 왼쪽 위 픽셀 값으로 구분한다. 분류기는 0번만 0도, 1·2번은 180도라고 한다.
+        lines = [np.full((2, 4, 3), value, dtype=np.uint8) for value in (10, 20, 30)]
+        for line in lines:
+            line[0, 0, 0] = 1  # 180도 돌리면 이 픽셀이 오른쪽 아래로 간다
+
+        def recognize(images):
+            # 1번 줄은 돌린 쪽이, 2번 줄은 그대로인 쪽이 점수가 높다고 가정한다. 경계: 같은 점수면 돌리지 않는다.
+            scores = {(20, True): 0.9, (20, False): 0.2, (30, True): 0.4, (30, False): 0.4}
+            return [{"rec_score": scores[(int(i[0, 1, 0]), bool(i[0, 0, 0] != 1))]} for i in images]
+
+        classifier = MagicMock(side_effect=lambda images: [{"class_ids": np.array([0 if i[0, 1, 0] == 10 else 1])}
+                                                            for i in images])
+        classifier.model_name = "binding"
+        batches = []
+        core = ocr_core(classifier, lambda images: batches.append(len(images)) or recognize(images))
+        log = []
+        structure_parser.apply_textline_orientation(SimpleNamespace(_pipeline=core), "recognition_score", log)
+        angles = [int(r["class_ids"][0]) for r in core.textline_orientation_model(lines)]
+        self.assertEqual(angles, [0, 1, 0])
+        self.assertEqual([d["rotated"] for d in log], [True, False])
+        self.assertEqual(core.textline_orientation_model.model_name, "binding")
+        # 돌린 이미지는 파이프라인의 rotate_image로 만들고, 두 방향을 한 번의 인식 호출에 짝으로 넣는다.
+        self.assertEqual(core.rotated_calls, [[1, 1]])
+        self.assertEqual(batches, [4])
+        # 다시 걸어도 두 번 감싸지 않는다. library_default는 아무것도 바꾸지 않는다.
+        wrapped = core.textline_orientation_model
+        structure_parser.apply_textline_orientation(SimpleNamespace(_pipeline=core), "recognition_score")
+        self.assertIs(core.textline_orientation_model, wrapped)
+        plain = ocr_core(classifier, recognize)
+        structure_parser.apply_textline_orientation(plain, "library_default")
+        self.assertIs(plain.textline_orientation_model, classifier)
+        with self.assertRaises(ValueError):
+            structure_parser.apply_textline_orientation(plain, "unknown")
+        # 경로가 바뀐 버전이면 보정을 조용히 빼지 않고 멈춘다.
+        with self.assertRaises(RuntimeError):
+            structure_parser.apply_textline_orientation(SimpleNamespace(), "recognition_score")
+
+    def test_build_parser_applies_rule_to_page_ocr_and_lazily_created_table_ocr(self):
+        page_ocr = ocr_core(MagicMock(), MagicMock())
+        later_ocr = ocr_core(MagicMock(), MagicMock())
+        table = SimpleNamespace(general_ocr_pipeline=None, create_pipeline=lambda config, **kwargs: later_ocr)
+        pipeline = SimpleNamespace(general_ocr_pipeline=SimpleNamespace(_pipeline=page_ocr),
+                                   table_recognition_pipeline=SimpleNamespace(_pipeline=table),
+                                   formula_recognition_pipeline=MagicMock())
+        fake = SimpleNamespace(PPStructureV3=lambda **kwargs: SimpleNamespace(paddlex_pipeline=SimpleNamespace(_pipeline=pipeline)))
+        with patch.dict("sys.modules", {"paddleocr": fake}):
+            parser = structure_parser.build_parser("cpu", "formula", 1)
+        self.assertIsInstance(page_ocr.textline_orientation_model, structure_parser._Delegate)
+        table.create_pipeline({"pipeline_name": "OCR"})
+        self.assertIsInstance(later_ocr.textline_orientation_model, structure_parser._Delegate)
+        # 페이지마다 기록을 비우고, 그 페이지의 판정만 결과에 남긴다.
+        parser.project_textline_orientation_log.append({"rotated": True})
+
+        def predict(*args, **kwargs):
+            parser.project_textline_orientation_log.append({"upright_score": 0.9, "rotated_score": 0.1, "rotated": False})
+            return {"status": "ok"}
+
+        with patch.object(structure_parser, "predict_page", side_effect=predict):
+            output = structure_parser.parse_image(parser, np.zeros((2, 2, 3), dtype=np.uint8), "p")
+        self.assertEqual((output["project_textline_orientation"]["classified_180"],
+                          output["project_textline_orientation"]["kept_upright"]), (1, 1))
+
+    def test_old_run_without_orientation_option_is_reproduced_as_library_default(self):
+        from parsing.render_check import parser_settings
+        recorded = {k: v for k, v in structure_parser.parser_options("cpu", "formula", 1).items()
+                    if k != "project_textline_orientation"}
+        arguments, _ = parser_settings({"parser_options": recorded, "predict_options": {}})
+        self.assertEqual(arguments["overrides"], {"project_textline_orientation": "library_default"})
 
     def test_review_tolerates_one_render_pixel_but_not_more(self):
         matrix = [0.5, 0, 0, 0.5, 0, 0]

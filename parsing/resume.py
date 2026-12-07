@@ -93,6 +93,8 @@ def restore_arguments(root: Path, *, pdf_directory: Path | None = None,
         selection=root / SELECTION_FILE, base_url=base_url, pdf_directory=pdf_directory,
         output_dir=root, parser=parser, device=options.get("device"),
         cpu_threads=options.get("cpu_threads"), dpi=metadata.get("dpi"),
+        # 이 기록이 없는 이전 실행은 규칙 없이 렌더링했으므로 None이다.
+        scan_max_dpi=metadata.get("scan_max_render_dpi"),
         formula_model=options.get("formula_recognition_model_name") if parser == "structure" else None,
         timeout=metadata.get("http_timeout_seconds"), all_pages=bool(metadata.get("all_pages")))
     return args, metadata, selection

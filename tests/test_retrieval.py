@@ -17,7 +17,8 @@ from unittest import mock
 # NumPy: 정규화 입력 배열.
 import numpy as np
 
-# 내부 모듈: 임베딩 정규화, 인덱싱 ID 규칙, 검색 집계·결합, 평가 지표.
+# 내부 모듈: 임베딩 정규화·묶음별 중간 결과(embedding.run), 인덱싱 ID 규칙, 검색 집계·결합, 평가 지표.
+from embedding import run as embedding_run
 from embedding.encoders import normalize_rows
 from evaluation.retrieval import failure_stage, final_pipeline, mrr_at, ndcg_at, recall_at
 from indexing.store import point_id, record_id
@@ -33,6 +34,38 @@ class EmbeddingAndIndexTest(unittest.TestCase):
         self.assertEqual(norms.tolist(), [5.0, 2.0])
         with self.assertRaises(ValueError):
             normalize_rows([[0.0, 0.0]])
+
+    def test_stopped_embedding_resumes_missing_batches_and_matches_an_unbroken_run(self):
+        # 둘째 묶음에서 강제 종료된 것처럼 멈춘 뒤 이어 한다. 묶음마다 따로 인코딩하므로 끊김 없는 실행과 같은 벡터가 나와야 한다.
+        items = [[3.0, 4.0], [0.0, 2.0], [1.0, 1.0], [5.0, 0.0], [2.0, 2.0]]
+        seen = []
+
+        def encode(batch, stop_at=None):
+            if stop_at is not None and len(seen) == stop_at:
+                raise KeyboardInterrupt
+            seen.append(len(batch))
+            vectors, norms = normalize_rows(batch)
+            return vectors, norms, {"calls": [len(batch)]}
+
+        record = {"config": {"batch_size": 2}, "channel": "text", "input": {"chunking_run": "c"}}
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            whole = embedding_run.start_run(root, "whole", record)
+            expected, _, _ = embedding_run.encode_in_batches(whole, items, 2, encode)
+            seen.clear()
+            stopped = embedding_run.start_run(root, "stopped", record)
+            with self.assertRaises(KeyboardInterrupt):
+                embedding_run.encode_in_batches(stopped, items, 2, lambda batch: encode(batch, stop_at=1))
+            with self.assertRaisesRegex(ValueError, r"\(config\)"):
+                embedding_run.start_run(root, "stopped", {**record, "config": {"batch_size": 3}}, resume=stopped)
+            seen.clear()
+            embedding_run.start_run(root, "stopped", record, resume=stopped)
+            vectors, norms, batches = embedding_run.encode_in_batches(stopped, items, 2, encode)
+        self.assertEqual(seen, [2, 1])
+        self.assertTrue(np.array_equal(vectors, expected))
+        # 노름은 float32로 계산한 값이라 근사로 비교한다.
+        self.assertTrue(np.allclose(norms, [5.0, 2.0, math.sqrt(2.0), 5.0, math.sqrt(8.0)]))
+        self.assertEqual([b["calls"] for b in batches], [[2], [2], [1]])
 
     def test_point_id_is_deterministic_and_distinct(self):
         self.assertEqual(point_id("doc:p1:vl:chunk:0"), point_id("doc:p1:vl:chunk:0"))
@@ -256,6 +289,27 @@ class FakeReranker:
 
 
 class RerankVariantTest(unittest.TestCase):
+    def test_saved_pair_scores_are_reused_and_the_model_loads_only_for_missing_pairs(self):
+        # 첫 실행은 쌍 점수를 파일에 남긴다. 같은 파일로 다시 부르면(이어 하기) 리랭커를 올리지 않고 같은 순위를 낸다.
+        queries = [{"query_id": "q1", "question": "?"}]
+        fused = {"rrf": [[("a", 0.3), ("bbb", 0.2), ("cc", 0.1)]]}
+        config = {"rerank": rerank_config([variant("k2", k_rerank=2)])}
+        with tempfile.TemporaryDirectory() as folder, mock.patch("retrieval.run.QwenVLReranker", FakeReranker):
+            path = Path(folder) / "rerank_scores.jsonl"
+            FakeReranker.calls = 0
+            first, _ = rerank_variants(config, queries, fused, lambda kind, page: page, path)
+            self.assertEqual(len(path.read_text().splitlines()), 2)
+            FakeReranker.calls = 0
+            again, record = rerank_variants(config, queries, fused, lambda kind, page: page, path)
+            self.assertEqual(FakeReranker.calls, 0)
+            self.assertEqual(again, first)
+            self.assertEqual(record["models"]["m"]["pairs"], 2)
+            self.assertFalse(record["models"]["m"]["loaded_this_run"])
+            # 창을 넓히면 새 쌍(cc)만 계산한다.
+            wider = {"rerank": rerank_config([variant("k2", k_rerank=3)])}
+            rerank_variants(wider, queries, fused, lambda kind, page: page, path)
+            self.assertEqual(FakeReranker.calls, 1)
+
     def test_variants_share_scores_and_keep_tail_in_fused_order(self):
         FakeReranker.calls = 0
         queries = [{"query_id": "q1", "question": "?"}]

@@ -1,0 +1,1055 @@
+{
+  "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p2",
+  "id_origin": "project_generated",
+  "document_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2",
+  "document_name": "competitiveoutcomes-091006065143-phpapp01_95",
+  "page_number": 2,
+  "page_numbering": "pdf_viewer_1_based",
+  "page_index": 1,
+  "source_sha256": "964fc4748a7698dd5af398a714f97cf430ff93f8646b75021c43bfb392fae870",
+  "status": "ok",
+  "geometry": {
+    "coordinate_system": "pymupdf_unrotated_page_points",
+    "origin": "top_left_of_unrotated_page",
+    "unit": "point_1/72_inch",
+    "rotation_degrees": 0,
+    "mediabox": [
+      0.0,
+      0.0,
+      768.0,
+      576.0
+    ],
+    "cropbox": [
+      0.0,
+      0.0,
+      768.0,
+      576.0
+    ],
+    "rotated_page_rect": [
+      0.0,
+      0.0,
+      768.0,
+      576.0
+    ]
+  },
+  "native": {
+    "status": "empty",
+    "text": "",
+    "raw": {
+      "width": 768.0,
+      "height": 576.0,
+      "blocks": []
+    },
+    "extraction_flags": 195,
+    "sort": false
+  },
+  "images": {
+    "status": "ok",
+    "options": {
+      "hashes": true,
+      "xrefs": true
+    },
+    "digest_algorithm": "md5",
+    "digest_encoding": "hex",
+    "items": [
+      {
+        "number": 0,
+        "bbox": [
+          0.0,
+          0.0,
+          768.0,
+          576.0
+        ],
+        "transform": [
+          768.0,
+          0.0,
+          -0.0,
+          576.0,
+          0.0,
+          0.0
+        ],
+        "width": 1024,
+        "height": 768,
+        "colorspace": 3,
+        "cs-name": "DeviceRGB",
+        "xres": 96,
+        "yres": 96,
+        "bpc": 8,
+        "size": 83839,
+        "digest": "a7b5bf38c895590a974349741aa1d1f9",
+        "has-mask": false,
+        "xref": 7
+      }
+    ]
+  },
+  "render": {
+    "status": "ok",
+    "dpi": 144,
+    "dpi_rule": null,
+    "width": 1536,
+    "height": 1152,
+    "coordinate_system": "rendered_page_image_pixels",
+    "origin": "top_left",
+    "unit": "pixel",
+    "render_color_order": "RGB",
+    "input_color_order": "BGR",
+    "annotation_included": true,
+    "pixmap_origin_pixels": [
+      0,
+      0
+    ],
+    "pixel_to_pdf_matrix": [
+      0.5,
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      0.0
+    ]
+  },
+  "page_image": {
+    "path": "documents/ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2/page_00002.png",
+    "sha256": "5b760ba1e2a62364212d4afdaa79a46412f30b1c283dbfc6a6fc4d92e43f0b07"
+  },
+  "parsing": {
+    "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p2",
+    "source": "pp_structure_v3",
+    "status": "ok",
+    "raw": {
+      "res": {
+        "input_path": null,
+        "page_index": null,
+        "page_count": null,
+        "width": 1536,
+        "height": 1152,
+        "model_settings": {
+          "use_doc_preprocessor": true,
+          "use_seal_recognition": false,
+          "use_table_recognition": true,
+          "use_formula_recognition": true,
+          "use_chart_recognition": true,
+          "use_region_detection": true,
+          "format_block_content": false,
+          "markdown_ignore_labels": []
+        },
+        "parsing_res_list": [
+          {
+            "block_label": "doc_title",
+            "block_content": "A special case: Competitive focus ",
+            "block_bbox": [
+              129,
+              102,
+              1395,
+              186
+            ],
+            "block_id": 0,
+            "block_order": 1
+          },
+          {
+            "block_label": "text",
+            "block_content": "Decisions dominated by the shortterm, impulsive self tend to reduce future happiness \n",
+            "block_bbox": [
+              81,
+              279,
+              1246,
+              486
+            ],
+            "block_id": 1,
+            "block_order": 2
+          },
+          {
+            "block_label": "text",
+            "block_content": "1. Excessive future discounting 2.Finding negative addictions 3.Avoiding positive addictions ",
+            "block_bbox": [
+              216,
+              512,
+              899,
+              692
+            ],
+            "block_id": 2,
+            "block_order": 3
+          },
+          {
+            "block_label": "text",
+            "block_content": "But, for some, decision training is also important because of the potential for competitive mastery resulting from focus.\n",
+            "block_bbox": [
+              82,
+              808,
+              1435,
+              1021
+            ],
+            "block_id": 3,
+            "block_order": 4
+          }
+        ],
+        "doc_preprocessor_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_orientation_classify": false,
+            "use_doc_unwarping": false
+          },
+          "angle": -1
+        },
+        "layout_det_res": {
+          "input_path": null,
+          "page_index": null,
+          "boxes": [
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.7581794857978821,
+              "coordinate": [
+                217.07403564453125,
+                580.125244140625,
+                883.5411987304688,
+                623.6827392578125
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.7390893697738647,
+              "coordinate": [
+                218.8944091796875,
+                512.1591796875,
+                900.6734619140625,
+                556.753662109375
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.7333143949508667,
+              "coordinate": [
+                217.50311279296875,
+                647.55078125,
+                893.8396606445312,
+                691.1820068359375
+              ]
+            },
+            {
+              "cls_id": 10,
+              "label": "doc_title",
+              "score": 0.6825576424598694,
+              "coordinate": [
+                129.42919921875,
+                102.4843521118164,
+                1395.938720703125,
+                186.86856079101562
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.6667492389678955,
+              "coordinate": [
+                82.221435546875,
+                808.801025390625,
+                1435.39697265625,
+                1021.270263671875
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.5468515753746033,
+              "coordinate": [
+                81.4783935546875,
+                279.40374755859375,
+                1246.09716796875,
+                486.39678955078125
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.4198891818523407,
+              "coordinate": [
+                216.3173828125,
+                512.1248779296875,
+                899.79052734375,
+                692.212890625
+              ]
+            }
+          ]
+        },
+        "overall_ocr_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_preprocessor": false,
+            "use_textline_orientation": true
+          },
+          "dt_polys": [
+            [
+              [
+                130,
+                100
+              ],
+              [
+                1404,
+                97
+              ],
+              [
+                1404,
+                189
+              ],
+              [
+                130,
+                192
+              ]
+            ],
+            [
+              [
+                89,
+                279
+              ],
+              [
+                1047,
+                279
+              ],
+              [
+                1047,
+                343
+              ],
+              [
+                89,
+                343
+              ]
+            ],
+            [
+              [
+                86,
+                354
+              ],
+              [
+                1250,
+                349
+              ],
+              [
+                1250,
+                414
+              ],
+              [
+                86,
+                419
+              ]
+            ],
+            [
+              [
+                87,
+                425
+              ],
+              [
+                377,
+                427
+              ],
+              [
+                377,
+                494
+              ],
+              [
+                87,
+                492
+              ]
+            ],
+            [
+              [
+                220,
+                507
+              ],
+              [
+                901,
+                509
+              ],
+              [
+                901,
+                563
+              ],
+              [
+                220,
+                561
+              ]
+            ],
+            [
+              [
+                223,
+                579
+              ],
+              [
+                276,
+                579
+              ],
+              [
+                276,
+                627
+              ],
+              [
+                223,
+                627
+              ]
+            ],
+            [
+              [
+                306,
+                578
+              ],
+              [
+                883,
+                578
+              ],
+              [
+                883,
+                629
+              ],
+              [
+                306,
+                629
+              ]
+            ],
+            [
+              [
+                224,
+                647
+              ],
+              [
+                269,
+                647
+              ],
+              [
+                269,
+                693
+              ],
+              [
+                224,
+                693
+              ]
+            ],
+            [
+              [
+                307,
+                647
+              ],
+              [
+                895,
+                647
+              ],
+              [
+                895,
+                695
+              ],
+              [
+                307,
+                695
+              ]
+            ],
+            [
+              [
+                87,
+                805
+              ],
+              [
+                1442,
+                809
+              ],
+              [
+                1442,
+                880
+              ],
+              [
+                87,
+                876
+              ]
+            ],
+            [
+              [
+                85,
+                878
+              ],
+              [
+                1221,
+                881
+              ],
+              [
+                1221,
+                955
+              ],
+              [
+                85,
+                952
+              ]
+            ],
+            [
+              [
+                87,
+                958
+              ],
+              [
+                911,
+                956
+              ],
+              [
+                911,
+                1024
+              ],
+              [
+                87,
+                1026
+              ]
+            ]
+          ],
+          "text_det_params": {
+            "limit_side_len": 736,
+            "limit_type": "min",
+            "thresh": 0.3,
+            "max_side_limit": 4000,
+            "box_thresh": 0.6,
+            "unclip_ratio": 1.5
+          },
+          "text_type": "general",
+          "textline_orientation_angles": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "text_rec_score_thresh": 0.0,
+          "return_word_box": false,
+          "rec_texts": [
+            "A special case: Competitive focus",
+            "Decisions dominated by the short-",
+            "term, impulsive self tend to reduce future",
+            "happiness",
+            "1. Excessive future discounting",
+            "2.",
+            "Finding negative addictions",
+            "3.",
+            "Avoiding positive addictions",
+            "But, for some, decision training is also important",
+            "because of the potential for competitive",
+            "mastery resulting from focus."
+          ],
+          "rec_scores": [
+            0.9989310503005981,
+            0.9999951720237732,
+            0.9999887347221375,
+            0.9999988079071045,
+            0.9981038570404053,
+            0.982887864112854,
+            0.9999958872795105,
+            0.9954259395599365,
+            0.9999919533729553,
+            0.9986718893051147,
+            0.9999668002128601,
+            0.99701327085495
+          ],
+          "rec_polys": [
+            [
+              [
+                130,
+                100
+              ],
+              [
+                1404,
+                97
+              ],
+              [
+                1404,
+                189
+              ],
+              [
+                130,
+                192
+              ]
+            ],
+            [
+              [
+                89,
+                279
+              ],
+              [
+                1047,
+                279
+              ],
+              [
+                1047,
+                343
+              ],
+              [
+                89,
+                343
+              ]
+            ],
+            [
+              [
+                86,
+                354
+              ],
+              [
+                1250,
+                349
+              ],
+              [
+                1250,
+                414
+              ],
+              [
+                86,
+                419
+              ]
+            ],
+            [
+              [
+                87,
+                425
+              ],
+              [
+                377,
+                427
+              ],
+              [
+                377,
+                494
+              ],
+              [
+                87,
+                492
+              ]
+            ],
+            [
+              [
+                220,
+                507
+              ],
+              [
+                901,
+                509
+              ],
+              [
+                901,
+                563
+              ],
+              [
+                220,
+                561
+              ]
+            ],
+            [
+              [
+                223,
+                579
+              ],
+              [
+                276,
+                579
+              ],
+              [
+                276,
+                627
+              ],
+              [
+                223,
+                627
+              ]
+            ],
+            [
+              [
+                306,
+                578
+              ],
+              [
+                883,
+                578
+              ],
+              [
+                883,
+                629
+              ],
+              [
+                306,
+                629
+              ]
+            ],
+            [
+              [
+                224,
+                647
+              ],
+              [
+                269,
+                647
+              ],
+              [
+                269,
+                693
+              ],
+              [
+                224,
+                693
+              ]
+            ],
+            [
+              [
+                307,
+                647
+              ],
+              [
+                895,
+                647
+              ],
+              [
+                895,
+                695
+              ],
+              [
+                307,
+                695
+              ]
+            ],
+            [
+              [
+                87,
+                805
+              ],
+              [
+                1442,
+                809
+              ],
+              [
+                1442,
+                880
+              ],
+              [
+                87,
+                876
+              ]
+            ],
+            [
+              [
+                85,
+                878
+              ],
+              [
+                1221,
+                881
+              ],
+              [
+                1221,
+                955
+              ],
+              [
+                85,
+                952
+              ]
+            ],
+            [
+              [
+                87,
+                958
+              ],
+              [
+                911,
+                956
+              ],
+              [
+                911,
+                1024
+              ],
+              [
+                87,
+                1026
+              ]
+            ]
+          ],
+          "rec_boxes": [
+            [
+              130,
+              97,
+              1404,
+              192
+            ],
+            [
+              89,
+              279,
+              1047,
+              343
+            ],
+            [
+              86,
+              349,
+              1250,
+              419
+            ],
+            [
+              87,
+              425,
+              377,
+              494
+            ],
+            [
+              220,
+              507,
+              901,
+              563
+            ],
+            [
+              223,
+              579,
+              276,
+              627
+            ],
+            [
+              306,
+              578,
+              883,
+              629
+            ],
+            [
+              224,
+              647,
+              269,
+              693
+            ],
+            [
+              307,
+              647,
+              895,
+              695
+            ],
+            [
+              87,
+              805,
+              1442,
+              880
+            ],
+            [
+              85,
+              878,
+              1221,
+              955
+            ],
+            [
+              87,
+              956,
+              911,
+              1026
+            ]
+          ]
+        }
+      }
+    },
+    "blocks": [
+      {
+        "element_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p2:structure:0",
+        "id_origin": "project_generated",
+        "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p2",
+        "source": "pp_structure_v3",
+        "source_list_index": 0,
+        "model_block_id": 0,
+        "model_block_order": 1,
+        "model_group_id": null,
+        "label": "doc_title",
+        "content": "A special case: Competitive focus ",
+        "bbox_image_pixels": [
+          129.0,
+          102.0,
+          1395.0,
+          186.0
+        ],
+        "polygon_pdf_points": [
+          [
+            64.5,
+            51.0
+          ],
+          [
+            697.5,
+            51.0
+          ],
+          [
+            697.5,
+            93.0
+          ],
+          [
+            64.5,
+            93.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          64.5,
+          51.0,
+          697.5,
+          93.0
+        ]
+      },
+      {
+        "element_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p2:structure:1",
+        "id_origin": "project_generated",
+        "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p2",
+        "source": "pp_structure_v3",
+        "source_list_index": 1,
+        "model_block_id": 1,
+        "model_block_order": 2,
+        "model_group_id": null,
+        "label": "text",
+        "content": "Decisions dominated by the shortterm, impulsive self tend to reduce future happiness \n",
+        "bbox_image_pixels": [
+          81.0,
+          279.0,
+          1246.0,
+          486.0
+        ],
+        "polygon_pdf_points": [
+          [
+            40.5,
+            139.5
+          ],
+          [
+            623.0,
+            139.5
+          ],
+          [
+            623.0,
+            243.0
+          ],
+          [
+            40.5,
+            243.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          40.5,
+          139.5,
+          623.0,
+          243.0
+        ]
+      },
+      {
+        "element_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p2:structure:2",
+        "id_origin": "project_generated",
+        "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p2",
+        "source": "pp_structure_v3",
+        "source_list_index": 2,
+        "model_block_id": 2,
+        "model_block_order": 3,
+        "model_group_id": null,
+        "label": "text",
+        "content": "1. Excessive future discounting 2.Finding negative addictions 3.Avoiding positive addictions ",
+        "bbox_image_pixels": [
+          216.0,
+          512.0,
+          899.0,
+          692.0
+        ],
+        "polygon_pdf_points": [
+          [
+            108.0,
+            256.0
+          ],
+          [
+            449.5,
+            256.0
+          ],
+          [
+            449.5,
+            346.0
+          ],
+          [
+            108.0,
+            346.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          108.0,
+          256.0,
+          449.5,
+          346.0
+        ]
+      },
+      {
+        "element_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p2:structure:3",
+        "id_origin": "project_generated",
+        "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p2",
+        "source": "pp_structure_v3",
+        "source_list_index": 3,
+        "model_block_id": 3,
+        "model_block_order": 4,
+        "model_group_id": null,
+        "label": "text",
+        "content": "But, for some, decision training is also important because of the potential for competitive mastery resulting from focus.\n",
+        "bbox_image_pixels": [
+          82.0,
+          808.0,
+          1435.0,
+          1021.0
+        ],
+        "polygon_pdf_points": [
+          [
+            41.0,
+            404.0
+          ],
+          [
+            717.5,
+            404.0
+          ],
+          [
+            717.5,
+            510.5
+          ],
+          [
+            41.0,
+            510.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          41.0,
+          404.0,
+          717.5,
+          510.5
+        ]
+      }
+    ],
+    "block_count": 4,
+    "character_count": 330,
+    "input_image": {
+      "width": 1536,
+      "height": 1152,
+      "color_order": "BGR",
+      "coordinate_system": "rendered_page_image_pixels"
+    },
+    "result_images": {
+      "status": "ok",
+      "items": []
+    },
+    "elapsed_seconds": 21.674379477044567,
+    "project_textline_orientation": {
+      "classified_180": 0,
+      "kept_upright": 0,
+      "lines": []
+    },
+    "coordinate_status": "ok"
+  },
+  "review": {
+    "review_page_number": 2,
+    "status": "ok",
+    "drawn_count": 4,
+    "warnings": [],
+    "boundary_rounding": [],
+    "boundary_tolerance_points": 0.5,
+    "json_path": "documents/ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2/page_00002.json",
+    "path": "documents/ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2/review_structure.pdf"
+  },
+  "elapsed_seconds": 23.465485595166683,
+  "experiment": {
+    "run_id": "f7ec070b-d496-4b96-996a-84a707705dc7",
+    "stage_run_id": "cb53e22a-f4c5-4f9b-b29d-599536f42f54"
+  }
+}

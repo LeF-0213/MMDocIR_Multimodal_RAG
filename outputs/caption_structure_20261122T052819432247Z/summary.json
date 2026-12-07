@@ -1,0 +1,17 @@
+{
+  "accepted": 37,
+  "blocks_jsonl_sha256": "ed502bda3957f3c7e9b77d60df89473c17ceea83932ec8a02fe9c2bcb17ad076",
+  "by_status": {
+    "accepted": 37
+  },
+  "elapsed_seconds": 831.5990701019764,
+  "finished_at_utc": "2026-11-22T05:42:11.031073+00:00",
+  "input_parser": "structure",
+  "input_run": "/home/yeeun-hwang/abs-sandbox/MMDocIR_Multimodal_RAG/outputs/parsing_structure_20261115T230635858744Z",
+  "model_seconds": 827.9782925029285,
+  "output_dir": "/home/yeeun-hwang/abs-sandbox/MMDocIR_Multimodal_RAG/outputs/caption_structure_20261122T052819432247Z",
+  "reached_max_new_tokens": 0,
+  "schema_version": "project.caption.v1",
+  "status": "completed",
+  "targets": 37
+}

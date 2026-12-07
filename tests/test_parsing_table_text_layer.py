@@ -20,6 +20,7 @@ from tests.test_parsing_enrich import REGROUP, TABLE_TEXT_LAYER, block, record, 
 
 GRID = {"row_y_tolerance": 3.0, "cell_gap": 6.0}
 YEARS = LIMITS["year_range"]
+COVERAGE = LIMITS["table_candidate_min_word_coverage"]
 
 
 def word(text, x0, y0, x1, y1):
@@ -46,7 +47,7 @@ class GridTests(unittest.TestCase):
         model = ("<table><tr><td>Item</td><td>2018</td><td>2017</td></tr>"
                  "<tr><td>Sales</td><td>$ 1.25</td><td></td></tr>"
                  "<tr><td>Cost</td><td>(0.54)</td><td>0.85 0.47</td></tr></table>")
-        assessed = table_text_layer.assess(model, 3, three_column_words(), GRID, YEARS)
+        assessed = table_text_layer.assess(model, 3, three_column_words(), GRID, YEARS, COVERAGE)
         self.assertEqual(assessed["reasons"], ["row_alignment"])
         self.assertTrue(assessed["replace"])
         self.assertIn("<th>2018</th>", assessed["grid_html"])
@@ -59,7 +60,7 @@ class GridTests(unittest.TestCase):
         model = ("<table><tr><td>Item</td><td>2018</td><td>2017</td></tr>"
                  "<tr><td>Sales</td><td>1.25</td><td rowspan=\"2\">0.85</td></tr>"
                  "<tr><td>Cost</td><td>3.10</td></tr></table>")
-        self.assertFalse(table_text_layer.assess(model, 3, words, GRID, YEARS)["replace"])
+        self.assertFalse(table_text_layer.assess(model, 3, words, GRID, YEARS, COVERAGE)["replace"])
 
     def test_text_heavy_grid_is_not_used(self):
         # 둘째 열에 여러 줄 글이 이어져 한 열만 찬 데이터 행이 생긴다. clean_grid 검사를 통과하지 못해 바꾸지 않는다.
@@ -67,7 +68,7 @@ class GridTests(unittest.TestCase):
                  word("Kim", 10, 30, 30, 40), word("12", 60, 30, 70, 40), word("long", 100, 30, 130, 40),
                  word("text", 100, 42, 130, 52)]
         model = "<table><tr><td>Name</td><td>Note</td></tr><tr><td>Kim</td><td>long text</td></tr></table>"
-        assessed = table_text_layer.assess(model, 2, words, GRID, YEARS)
+        assessed = table_text_layer.assess(model, 2, words, GRID, YEARS, COVERAGE)
         self.assertIn("missing_numbers", assessed["reasons"])
         self.assertFalse(assessed["replace"])
 

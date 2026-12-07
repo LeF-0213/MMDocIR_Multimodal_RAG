@@ -1,0 +1,87 @@
+{
+  "schema_version": "project.rerecognition.v3",
+  "input_run": "../outputs/parsing_vl_20261115T235327333287Z",
+  "output_root": "../outputs",
+  "model": {
+    "model_name": "PaddleOCR-VL-1.6-0.9B",
+    "model_dir": "~/.paddlex/official_models/PaddleOCR-VL-1.6",
+    "device": "cpu"
+  },
+  "generation_limit_tokens": 4096,
+  "limit_margin_tokens": 16,
+  "max_new_tokens": 4096,
+  "min_pixels": 112896,
+  "max_pixels": 1003520,
+  "channel_order": "rgb",
+  "targets": ["generation_limit", "truncated_text_layer_word", "cjk_in_latin_block", "table_number_recall",
+              "arithmetic_sequence_rows"],
+  "table_number_recall": {
+    "min_recall": 0.5
+  },
+  "arithmetic_sequence_rows": {
+    "labels": ["chart"],
+    "attempts": [{"engine": "text_ocr", "dpi": 288}]
+  },
+  "attempts": {
+    "default": [{"prompt": "OCR:", "dpi": 576}],
+    "by_label": {
+      "chart": [{"prompt": "Chart Recognition:", "dpi": 576}, {"prompt": "OCR:", "dpi": 576},
+                {"engine": "text_ocr", "dpi": 288}],
+      "table": [{"prompt": "Table Recognition:", "dpi": 288}]
+    }
+  },
+  "prompts": {
+    "default": "OCR:",
+    "by_label": {
+      "table": "Table Recognition:",
+      "chart": "Chart Recognition:"
+    }
+  },
+  "expand": {
+    "margin_points": 2
+  },
+  "raster": {
+    "min_ratio": 1.2,
+    "max_render_dpi": 576,
+    "max_effective_ratio": 2.0,
+    "min_coverage": 0.5
+  },
+  "tiles": {
+    "labels": ["image"],
+    "size_points": 120,
+    "overlap_ratio": 0.2,
+    "dpi": 288,
+    "min_ink_ratio": 0.01,
+    "ink_threshold": 200,
+    "max_split_depth": 1
+  },
+  "unsupported_labels": [
+    "display_formula",
+    "inline_formula",
+    "formula",
+    "seal",
+    "spotting"
+  ],
+  "rejection_rules": [
+    "dominant_token",
+    "repeated_trigrams",
+    "long_number_sequence",
+    "output_length",
+    "long_arithmetic_run"
+  ],
+  "text_ocr": {
+    "model_root": "~/.paddlex/official_models",
+    "text_detection_model_name": "PP-OCRv6_medium_det",
+    "text_recognition_model_name": "PP-OCRv6_medium_rec",
+    "use_textline_orientation": true,
+    "textline_orientation_model_name": "PP-LCNet_x1_0_textline_ori",
+    "textline_orientation_rule": "recognition_score",
+    "cpu_threads": 8,
+    "regroup": {
+      "line_overlap_ratio": 0.6,
+      "same_line_gap_ratio": 1.5,
+      "paragraph_gap_ratio": 0.8,
+      "xycut_gap_ratio": 1.0
+    }
+  }
+}

@@ -1,0 +1,4673 @@
+{
+  "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p63",
+  "id_origin": "project_generated",
+  "document_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36",
+  "document_name": "3M_2018_10K",
+  "page_number": 63,
+  "page_numbering": "pdf_viewer_1_based",
+  "page_index": 62,
+  "source_sha256": "faf10c53fc6f1a8aa346ec3db79145e3ae6fbb3753c8064924e174d0a973934d",
+  "status": "ok",
+  "geometry": {
+    "coordinate_system": "pymupdf_unrotated_page_points",
+    "origin": "top_left_of_unrotated_page",
+    "unit": "point_1/72_inch",
+    "rotation_degrees": 0,
+    "mediabox": [
+      0.0,
+      0.0,
+      612.0,
+      792.0
+    ],
+    "cropbox": [
+      0.0,
+      0.0,
+      612.0,
+      792.0
+    ],
+    "rotated_page_rect": [
+      0.0,
+      0.0,
+      612.0,
+      792.0
+    ]
+  },
+  "native": {
+    "status": "ok",
+    "text": "Table of Contents \nunits are one level below the business segment level, but are required to be combined when reporting units within the same segment have similar economic\ncharacteristics. 3M did not combine any of its reporting units for impairment testing. The impairment loss is measured as the amount by which the carrying\nvalue of the reporting unit’s net assets exceeds its estimated fair value, not to exceed the carrying value of the reporting unit’s goodwill. The estimated fair\nvalue of a reporting unit is determined using earnings for the reporting unit multiplied by a price/earnings ratio for comparable industry groups or by using a\ndiscounted cash flow analysis. Companies have the option to first assess qualitative factors to determine whether the fair value of a reporting unit is not\n“more likely than not” less than its carrying amount, which is commonly referred to as “Step 0”. 3M has chosen not to apply Step 0 for its annual goodwill\nassessments.\n \nIntangible assets: Intangible asset types include customer related, patents, other technology-based, tradenames and other intangible assets acquired from an\nindependent party. Intangible assets with a definite life are amortized over a period ranging from three to twenty years on a systematic and rational basis\n(generally straight line) that is representative of the asset’s use. The estimated useful lives vary by category, with customer-related largely between ten to\nseventeen years, patents largely between four to thirteen years, other technology-based largely between five to fifteen years, definite lived tradenames\nlargely between three and twenty years, and other intangibles largely between five to thirteen years. Intangible assets are removed from their respective\ngross asset and accumulated amortization accounts when they are no longer in use. Refer to Note 4 for additional details on the gross amount and\naccumulated amortization of the Company’s intangible assets. Costs related to internally developed intangible assets, such as patents, are expensed as\nincurred, within “Research, development and related expenses.”\n \nIntangible assets with a definite life are tested for impairment whenever events or circumstances indicate that the carrying amount of an asset (asset group)\nmay not be recoverable.  An impairment loss is recognized when the carrying amount exceeds the estimated undiscounted cash flows from the asset’s or\nasset group’s ongoing use and eventual disposition. If an impairment is identified, the amount of the impairment loss recorded is calculated by the excess of\nthe asset’s carrying value over its fair value. Fair value is generally determined using a discounted cash flow analysis.\n \nIntangible assets with an indefinite life, namely certain tradenames, are not amortized. Indefinite-lived intangible assets are tested for impairment annually,\nand are tested for impairment between annual tests if an event occurs or circumstances change that would indicate that the carrying amount may be\nimpaired. An impairment loss would be recognized when the fair value is less than the carrying value of the indefinite-lived intangible asset.\n \nRestructuring actions: Restructuring actions generally include significant actions involving employee-related severance charges, contract termination costs,\nand impairment or accelerated depreciation/amortization of assets associated with such actions. Employee-related severance charges are largely based upon\ndistributed employment policies and substantive severance plans. These charges are reflected in the quarter when the actions are probable and the amounts\nare estimable, which typically is when management approves the associated actions. Severance amounts for which affected employees were required to\nrender service in order to receive benefits at their termination dates were measured at the date such benefits were communicated to the applicable\nemployees and recognized as expense over the employees’ remaining service periods. Contract termination and other charges primarily reflect costs to\nterminate a contract before the end of its term (measured at fair value at the time the Company provided notice to the counterparty) or costs that will\ncontinue to be incurred under the contract for its remaining term without economic benefit to the Company. Asset impairment charges related to intangible\nassets and property, plant and equipment reflect the excess of the assets’ carrying values over their fair values.\n \nRevenue (sales) recognition: 3M adopted ASU No. 2014-09, Revenue from Contracts with Customers, and other related ASUs (collectively, ASC 606,\nRevenue from Contracts with Customers) on January 1, 2018 using the modified retrospective transition approach. See additional disclosure relative to\nadoption of this ASU in Note 2.\n \nThe Company sells a wide range of products to a diversified base of customers around the world and has no material concentration of credit risk or\nsignificant payment terms extended to customers. The vast majority of 3M’s customer arrangements contain a single performance obligation to transfer\nmanufactured goods as the promise to transfer the individual goods is not separately identifiable from other promises in the contracts and, therefore, not\ndistinct. However, to a limited extent 3M also enters into customer arrangements that involve intellectual property out-licensing, multiple performance\nobligations (such as equipment, installation and service), software with coterminous post-contract support, services and non-standard terms and conditions.\n \n63\n ",
+    "raw": {
+      "width": 612.0,
+      "height": 792.0,
+      "blocks": [
+        {
+          "type": 0,
+          "number": 0,
+          "flags": 0,
+          "bbox": [
+            56.70000076293945,
+            19.75244140625,
+            114.43440246582031,
+            28.390331268310547
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 353217,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Table of Contents ",
+                  "origin": [
+                    56.70000076293945,
+                    26.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    19.75244140625,
+                    114.43440246582031,
+                    28.390331268310547
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                19.75244140625,
+                114.43440246582031,
+                28.390331268310547
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 1,
+          "flags": 0,
+          "bbox": [
+            56.70000076293945,
+            52.75244140625,
+            544.5289306640625,
+            367.39031982421875
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "units are one level below the business segment level, but are required to be combined when reporting units within the same segment have similar economic",
+                  "origin": [
+                    56.70000076293945,
+                    59.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    52.75244140625,
+                    540.9945068359375,
+                    61.39033126831055
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                52.75244140625,
+                540.9945068359375,
+                61.39033126831055
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "characteristics. 3M did not combine any of its reporting units for impairment testing. The impairment loss is measured as the amount by which the carrying",
+                  "origin": [
+                    56.70000076293945,
+                    68.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    61.75244140625,
+                    541.2344360351562,
+                    70.39033508300781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                61.75244140625,
+                541.2344360351562,
+                70.39033508300781
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "value of the reporting unit’s net assets exceeds its estimated fair value, not to exceed the carrying value of the reporting unit’s goodwill. The estimated fair",
+                  "origin": [
+                    56.70000076293945,
+                    77.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    70.75244140625,
+                    538.8146362304688,
+                    79.39033508300781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                70.75244140625,
+                538.8146362304688,
+                79.39033508300781
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "value of a reporting unit is determined using earnings for the reporting unit multiplied by a price/earnings ratio for comparable industry groups or by using a",
+                  "origin": [
+                    56.70000076293945,
+                    86.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    79.75244140625,
+                    544.5289306640625,
+                    88.39033508300781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                79.75244140625,
+                544.5289306640625,
+                88.39033508300781
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "discounted cash flow analysis. Companies have the option to first assess qualitative factors to determine whether the fair value of a reporting unit is not",
+                  "origin": [
+                    56.70000076293945,
+                    95.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    88.75244140625,
+                    528.868408203125,
+                    97.39033508300781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                88.75244140625,
+                528.868408203125,
+                97.39033508300781
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "“more likely than not” less than its carrying amount, which is commonly referred to as “Step 0”. 3M has chosen not to apply Step 0 for its annual goodwill",
+                  "origin": [
+                    56.70000076293945,
+                    104.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    97.75244140625,
+                    539.5371704101562,
+                    106.39033508300781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                97.75244140625,
+                539.5371704101562,
+                106.39033508300781
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "assessments.",
+                  "origin": [
+                    56.70000076293945,
+                    113.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    106.75244140625,
+                    96.28440856933594,
+                    115.39033508300781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                106.75244140625,
+                96.28440856933594,
+                115.39033508300781
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    122.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    115.75244140625,
+                    58.6343994140625,
+                    124.39033508300781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                115.75244140625,
+                58.6343994140625,
+                124.39033508300781
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 6,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPS-ItalicMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Intangible assets: ",
+                  "origin": [
+                    56.70000076293945,
+                    131.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    124.75244140625,
+                    113.84378051757812,
+                    133.3903350830078
+                  ]
+                },
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Intangible asset types include customer related, patents, other technology-based, tradenames and other intangible assets acquired from an",
+                  "origin": [
+                    113.10000610351562,
+                    131.703125
+                  ],
+                  "bbox": [
+                    113.10000610351562,
+                    124.75244140625,
+                    540.6343994140625,
+                    133.3903350830078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                124.75244140625,
+                540.6343994140625,
+                133.3903350830078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "independent party. Intangible assets with a definite life are amortized over a period ranging from three to twenty years on a systematic and rational basis",
+                  "origin": [
+                    56.70000076293945,
+                    140.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    133.75244140625,
+                    531.8826904296875,
+                    142.3903350830078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                133.75244140625,
+                531.8826904296875,
+                142.3903350830078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "(generally straight line) that is representative of the asset’s use. The estimated useful lives vary by category, with customer-related largely between ten to",
+                  "origin": [
+                    56.70000076293945,
+                    149.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    142.75244140625,
+                    534.2125244140625,
+                    151.3903350830078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                142.75244140625,
+                534.2125244140625,
+                151.3903350830078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "seventeen years, patents largely between four to thirteen years, other technology-based largely between five to fifteen years, definite lived tradenames",
+                  "origin": [
+                    56.70000076293945,
+                    158.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    151.75244140625,
+                    524.2702026367188,
+                    160.3903350830078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                151.75244140625,
+                524.2702026367188,
+                160.3903350830078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "largely between three and twenty years, and other intangibles largely between five to thirteen years. Intangible assets are removed from their respective",
+                  "origin": [
+                    56.70000076293945,
+                    167.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    160.75244140625,
+                    528.8070068359375,
+                    169.3903350830078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                160.75244140625,
+                528.8070068359375,
+                169.3903350830078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "gross asset and accumulated amortization accounts when they are no longer in use. Refer to Note 4 for additional details on the gross amount and",
+                  "origin": [
+                    56.70000076293945,
+                    176.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    169.75244140625,
+                    509.8094482421875,
+                    178.3903350830078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                169.75244140625,
+                509.8094482421875,
+                178.3903350830078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "accumulated amortization of the Company’s intangible assets. Costs related to internally developed intangible assets, such as patents, are expensed as",
+                  "origin": [
+                    56.70000076293945,
+                    185.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    178.75244140625,
+                    523.4170532226562,
+                    187.3903350830078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                178.75244140625,
+                523.4170532226562,
+                187.3903350830078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "incurred, within “Research, development and related expenses.”",
+                  "origin": [
+                    56.70000076293945,
+                    194.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    187.75244140625,
+                    256.4726257324219,
+                    196.3903350830078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                187.75244140625,
+                256.4726257324219,
+                196.3903350830078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    203.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    196.75244140625,
+                    58.6343994140625,
+                    205.3903350830078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                196.75244140625,
+                58.6343994140625,
+                205.3903350830078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Intangible assets with a definite life are tested for impairment whenever events or circumstances indicate that the carrying amount of an asset (asset group)",
+                  "origin": [
+                    56.70000076293945,
+                    212.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    205.75244140625,
+                    539.198974609375,
+                    214.3903350830078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                205.75244140625,
+                539.198974609375,
+                214.3903350830078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "may not be recoverable.  An impairment loss is recognized when the carrying amount exceeds the estimated undiscounted cash flows from the asset’s or",
+                  "origin": [
+                    56.70000076293945,
+                    221.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    214.75244140625,
+                    531.886474609375,
+                    223.3903350830078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                214.75244140625,
+                531.886474609375,
+                223.3903350830078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "asset group’s ongoing use and eventual disposition. If an impairment is identified, the amount of the impairment loss recorded is calculated by the excess of",
+                  "origin": [
+                    56.70000076293945,
+                    230.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    223.75244140625,
+                    542.9677734375,
+                    232.3903350830078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                223.75244140625,
+                542.9677734375,
+                232.3903350830078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "the asset’s carrying value over its fair value. Fair value is generally determined using a discounted cash flow analysis.",
+                  "origin": [
+                    56.70000076293945,
+                    239.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    232.75244140625,
+                    423.8375244140625,
+                    241.3903350830078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                232.75244140625,
+                423.8375244140625,
+                241.3903350830078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    248.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    241.75244140625,
+                    58.6343994140625,
+                    250.3903350830078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                241.75244140625,
+                58.6343994140625,
+                250.3903350830078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Intangible assets with an indefinite life, namely certain tradenames, are not amortized. Indefinite-lived intangible assets are tested for impairment annually,",
+                  "origin": [
+                    56.70000076293945,
+                    257.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    250.75244140625,
+                    540.5281372070312,
+                    259.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                250.75244140625,
+                540.5281372070312,
+                259.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "and are tested for impairment between annual tests if an event occurs or circumstances change that would indicate that the carrying amount may be",
+                  "origin": [
+                    56.70000076293945,
+                    266.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    259.75244140625,
+                    515.41015625,
+                    268.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                259.75244140625,
+                515.41015625,
+                268.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "impaired. An impairment loss would be recognized when the fair value is less than the carrying value of the indefinite-lived intangible asset.",
+                  "origin": [
+                    56.70000076293945,
+                    275.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    268.75244140625,
+                    495.0968933105469,
+                    277.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                268.75244140625,
+                495.0968933105469,
+                277.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    284.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    277.75244140625,
+                    58.6343994140625,
+                    286.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                277.75244140625,
+                58.6343994140625,
+                286.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 6,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPS-ItalicMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Restructuring actions:",
+                  "origin": [
+                    56.70000076293945,
+                    293.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    286.75244140625,
+                    126.60525512695312,
+                    295.39031982421875
+                  ]
+                },
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " Restructuring actions generally include significant actions involving employee-related severance charges, contract termination costs,",
+                  "origin": [
+                    126.30000305175781,
+                    293.703125
+                  ],
+                  "bbox": [
+                    126.30000305175781,
+                    286.75244140625,
+                    542.1500244140625,
+                    295.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                286.75244140625,
+                542.1500244140625,
+                295.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "and impairment or accelerated depreciation/amortization of assets associated with such actions. Employee-related severance charges are largely based upon",
+                  "origin": [
+                    56.70000076293945,
+                    302.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    295.75244140625,
+                    541.9750366210938,
+                    304.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                295.75244140625,
+                541.9750366210938,
+                304.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "distributed employment policies and substantive severance plans. These charges are reflected in the quarter when the actions are probable and the amounts",
+                  "origin": [
+                    56.70000076293945,
+                    311.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    304.75244140625,
+                    539.0076904296875,
+                    313.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                304.75244140625,
+                539.0076904296875,
+                313.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "are estimable, which typically is when management approves the associated actions. Severance amounts for which affected employees were required to",
+                  "origin": [
+                    56.70000076293945,
+                    320.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    313.75244140625,
+                    529.2250366210938,
+                    322.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                313.75244140625,
+                529.2250366210938,
+                322.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "render service in order to receive benefits at their termination dates were measured at the date such benefits were communicated to the applicable",
+                  "origin": [
+                    56.70000076293945,
+                    329.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    322.75244140625,
+                    509.9538879394531,
+                    331.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                322.75244140625,
+                509.9538879394531,
+                331.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "employees and recognized as expense over the employees’ remaining service periods. Contract termination and other charges primarily reflect costs to",
+                  "origin": [
+                    56.70000076293945,
+                    338.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    331.75244140625,
+                    526.440673828125,
+                    340.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                331.75244140625,
+                526.440673828125,
+                340.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "terminate a contract before the end of its term (measured at fair value at the time the Company provided notice to the counterparty) or costs that will",
+                  "origin": [
+                    56.70000076293945,
+                    347.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    340.75244140625,
+                    519.1277465820312,
+                    349.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                340.75244140625,
+                519.1277465820312,
+                349.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "continue to be incurred under the contract for its remaining term without economic benefit to the Company. Asset impairment charges related to intangible",
+                  "origin": [
+                    56.70000076293945,
+                    356.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    349.75244140625,
+                    539.7101440429688,
+                    358.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                349.75244140625,
+                539.7101440429688,
+                358.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "assets and property, plant and equipment reflect the excess of the assets’ carrying values over their fair values.",
+                  "origin": [
+                    56.70000076293945,
+                    365.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    358.75244140625,
+                    400.66253662109375,
+                    367.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                358.75244140625,
+                400.66253662109375,
+                367.39031982421875
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 2,
+          "flags": 0,
+          "bbox": [
+            56.70000076293945,
+            367.75244140625,
+            540.5750122070312,
+            466.99188232421875
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    299.4000244140625,
+                    374.703125
+                  ],
+                  "bbox": [
+                    299.4000244140625,
+                    367.75244140625,
+                    301.33441162109375,
+                    376.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                299.4000244140625,
+                367.75244140625,
+                301.33441162109375,
+                376.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 6,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPS-ItalicMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Revenue (sales) recognition:",
+                  "origin": [
+                    56.70000076293945,
+                    383.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    376.75244140625,
+                    146.29275512695312,
+                    385.39031982421875
+                  ]
+                },
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " 3M adopted ASU No. 2014-09, ",
+                  "origin": [
+                    146.10000610351562,
+                    383.703125
+                  ],
+                  "bbox": [
+                    146.10000610351562,
+                    376.75244140625,
+                    248.15003967285156,
+                    385.39031982421875
+                  ]
+                },
+                {
+                  "size": 7.800000190734863,
+                  "flags": 6,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPS-ItalicMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Revenue from Contracts with Customers",
+                  "origin": [
+                    246.90000915527344,
+                    383.703125
+                  ],
+                  "bbox": [
+                    246.90000915527344,
+                    376.75244140625,
+                    373.2951965332031,
+                    385.39031982421875
+                  ]
+                },
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": ", and other related ASUs (collectively, ASC 606,",
+                  "origin": [
+                    372.9000244140625,
+                    383.703125
+                  ],
+                  "bbox": [
+                    372.9000244140625,
+                    376.75244140625,
+                    525.2937622070312,
+                    385.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                376.75244140625,
+                525.2937622070312,
+                385.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 6,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPS-ItalicMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Revenue from Contracts with Customers",
+                  "origin": [
+                    56.70000076293945,
+                    392.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    385.75244140625,
+                    183.09518432617188,
+                    394.39031982421875
+                  ]
+                },
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": ") on January 1, 2018 using the modified retrospective transition approach. See additional disclosure relative to",
+                  "origin": [
+                    182.70001220703125,
+                    392.703125
+                  ],
+                  "bbox": [
+                    182.70001220703125,
+                    385.75244140625,
+                    526.28125,
+                    394.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                385.75244140625,
+                526.28125,
+                394.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "adoption of this ASU in Note 2.",
+                  "origin": [
+                    56.70000076293945,
+                    401.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    394.75244140625,
+                    156.07815551757812,
+                    403.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                394.75244140625,
+                156.07815551757812,
+                403.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    410.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    403.75244140625,
+                    58.6343994140625,
+                    412.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                403.75244140625,
+                58.6343994140625,
+                412.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "The Company sells a wide range of products to a diversified base of customers around the world and has no material concentration of credit risk or",
+                  "origin": [
+                    56.70000076293945,
+                    419.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    412.75244140625,
+                    515.011474609375,
+                    421.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                412.75244140625,
+                515.011474609375,
+                421.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "significant payment terms extended to customers. The vast majority of 3M’s customer arrangements contain a single performance obligation to transfer",
+                  "origin": [
+                    56.70000076293945,
+                    428.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    421.75244140625,
+                    529.0833740234375,
+                    430.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                421.75244140625,
+                529.0833740234375,
+                430.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "manufactured goods as the promise to transfer the individual goods is not separately identifiable from other promises in the contracts and, therefore, not",
+                  "origin": [
+                    56.70000076293945,
+                    437.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    430.75244140625,
+                    530.415283203125,
+                    439.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                430.75244140625,
+                530.415283203125,
+                439.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "distinct.",
+                  "origin": [
+                    56.70000076293945,
+                    447.3046875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    440.35400390625,
+                    81.58440399169922,
+                    448.99188232421875
+                  ]
+                },
+                {
+                  "size": 8.40000057220459,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 4473924,
+                  "alpha": 255,
+                  "ascender": 0.9052734375,
+                  "descender": -0.2119140625,
+                  "text": " ",
+                  "origin": [
+                    81.9000015258789,
+                    447.3046875
+                  ],
+                  "bbox": [
+                    81.9000015258789,
+                    439.70037841796875,
+                    84.21839904785156,
+                    449.08477783203125
+                  ]
+                },
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "However, to a limited extent 3M also enters into customer arrangements that involve intellectual property out-licensing, multiple performance",
+                  "origin": [
+                    84.30000305175781,
+                    447.3046875
+                  ],
+                  "bbox": [
+                    84.30000305175781,
+                    440.35400390625,
+                    527.45703125,
+                    448.99188232421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                439.70037841796875,
+                527.45703125,
+                449.08477783203125
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "obligations (such as equipment, installation and service), software with coterminous post-contract support, services and non-standard terms and conditions.",
+                  "origin": [
+                    56.70000076293945,
+                    456.3046875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    449.35400390625,
+                    540.5750122070312,
+                    457.99188232421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                449.35400390625,
+                540.5750122070312,
+                457.99188232421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    465.3046875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    458.35400390625,
+                    58.6343994140625,
+                    466.99188232421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                458.35400390625,
+                58.6343994140625,
+                466.99188232421875
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 3,
+          "flags": 0,
+          "bbox": [
+            293.70001220703125,
+            486.55322265625,
+            301.46881103515625,
+            495.19110107421875
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "63",
+                  "origin": [
+                    293.70001220703125,
+                    493.50390625
+                  ],
+                  "bbox": [
+                    293.70001220703125,
+                    486.55322265625,
+                    301.46881103515625,
+                    495.19110107421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                293.70001220703125,
+                486.55322265625,
+                301.46881103515625,
+                495.19110107421875
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 4,
+          "flags": 0,
+          "bbox": [
+            56.70000076293945,
+            511.34765625,
+            59.08080291748047,
+            521.9788818359375
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 9.600000381469727,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    519.90234375
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    511.34765625,
+                    59.08080291748047,
+                    521.9788818359375
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                511.34765625,
+                59.08080291748047,
+                521.9788818359375
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "extraction_flags": 195,
+    "sort": false
+  },
+  "images": {
+    "status": "ok",
+    "options": {
+      "hashes": true,
+      "xrefs": true
+    },
+    "digest_algorithm": "md5",
+    "digest_encoding": "hex",
+    "items": []
+  },
+  "render": {
+    "status": "ok",
+    "dpi": 144,
+    "dpi_rule": null,
+    "width": 1224,
+    "height": 1584,
+    "coordinate_system": "rendered_page_image_pixels",
+    "origin": "top_left",
+    "unit": "pixel",
+    "render_color_order": "RGB",
+    "input_color_order": "BGR",
+    "annotation_included": true,
+    "pixmap_origin_pixels": [
+      0,
+      0
+    ],
+    "pixel_to_pdf_matrix": [
+      0.5,
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      0.0
+    ]
+  },
+  "page_image": {
+    "path": "documents/772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36/page_00063.png",
+    "sha256": "0f945363f830621d332f8b153e4669c89a37fdd5e4895f2f7bafd914cb875040"
+  },
+  "parsing": {
+    "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p63",
+    "source": "pp_structure_v3",
+    "status": "ok",
+    "raw": {
+      "res": {
+        "input_path": null,
+        "page_index": null,
+        "page_count": null,
+        "width": 1224,
+        "height": 1584,
+        "model_settings": {
+          "use_doc_preprocessor": true,
+          "use_seal_recognition": false,
+          "use_table_recognition": true,
+          "use_formula_recognition": true,
+          "use_chart_recognition": true,
+          "use_region_detection": true,
+          "format_block_content": false,
+          "markdown_ignore_labels": []
+        },
+        "parsing_res_list": [
+          {
+            "block_label": "header",
+            "block_content": "Table of Contents ",
+            "block_bbox": [
+              110,
+              39,
+              223,
+              53
+            ],
+            "block_id": 0,
+            "block_order": 1
+          },
+          {
+            "block_label": "text",
+            "block_content": "units are one level below the business segment level, but are required to be combined when reporting units within the same segment have similar economic characteristics. 3M did not combine any of its reporting units for impairment testing. The impairment loss is measured as the amount by which the carrying value of the reporting unit's net assets exceeds its estimated fair value, not to exceed the carrying value of the reporting unit's goodwill. The estimated fair value of a reporting unit is determined using earnings for the reporting unit multiplied by a price/earnings ratio for comparable industry groups or by using a discounted cash flow analysis. Companies have the option to first assess qualitative factors to determine whether the fair value of a reporting unit is not \"more likely than not\" less than its carrying amount, which is commonly referred to as \"Step 0\". 3M has chosen not to apply Step 0 for its annual goodwill assessments.\n",
+            "block_bbox": [
+              108,
+              105,
+              1087,
+              227
+            ],
+            "block_id": 1,
+            "block_order": 2
+          },
+          {
+            "block_label": "text",
+            "block_content": "Intangible assets: Intangible asset types include customer related, patents, other technology-based, tradenames and other intangible assets acquired from an independent party. Intangible assets with a definite life are amortized over a period ranging from three to twenty years on a systematic and rational basis (generally straight line) that is representative of the asset's use. The estimated useful lives vary by category, with customer-related largely between ten to seventeen years, patents largely between four to thirteen years, other technology-based largely between five to fifteen years, definite lived tradenames largely between three and twenty years, and other intangibles largely between five to thirteen years. Intangible assets are removed from their respective gross asset and accumulated amortization accounts when they are no longer in use. Refer to Note 4 for additional details on the gross amount and accumulated amortization of the Company's intangible assets. Costs related to internally developed intangible assets, such as patents, are expensed as incurred, within \"Research, development and related expenses.\"",
+            "block_bbox": [
+              107,
+              248,
+              1081,
+              390
+            ],
+            "block_id": 2,
+            "block_order": 3
+          },
+          {
+            "block_label": "text",
+            "block_content": "Intangible assets with a definite life are tested for impairment whenever events or circumstances indicate that the carrying amount of an asset (asset group)may not be recoverable. An impairment loss is recognized when the carrying amount exceeds the estimated undiscounted cash flows from the asset's or asset group's ongoing use and eventual disposition. If an impairment is identified, the amount of the impairment loss recorded is calculated by the excess of the asset's carrying value over its fair value. Fair value is generally determined using a discounted cash flow analysis.",
+            "block_bbox": [
+              108,
+              411,
+              1086,
+              481
+            ],
+            "block_id": 3,
+            "block_order": 4
+          },
+          {
+            "block_label": "text",
+            "block_content": "Intangible assets with an indefinite life, namely certain tradenames, are not amortized. Indefinite-lived intangible assets are tested for impairment annually,and are tested for impairment between annual tests if an event occurs or circumstances change that would indicate that the carrying amount may be impaired. An impairment loss would be recognized when the fair value is less than the carrying value of the indefinite-lived intangible asset.",
+            "block_bbox": [
+              108,
+              501,
+              1080,
+              552
+            ],
+            "block_id": 4,
+            "block_order": 5
+          },
+          {
+            "block_label": "text",
+            "block_content": "Restructuring actions: Restructuring actions generally include significant actions involving employee-related severance charges, contract termination costs,and impairment or accelerated depreciation/amortization of assets associated with such actions. Employee-related severance charges are largely based upon distributed employment policies and substantive severance plans. These charges are reflected in the quarter when the actions are probable and the amounts are estimable, which typically is when management approves the associated actions. Severance amounts for which affected employees were required to render service in order to receive benefits at their termination dates were measured at the date such benefits were communicated to the applicable employees and recognized as expense over the employees' remaining service periods. Contract termination and other charges primarily reflect costs to terminate a contract before the end of its term (measured at fair value at the time the Company provided notice to the counterparty) or costs that will continue to be incurred under the contract for its remaining term without economic benefit to the Company. Asset impairment charges related to intangible assets and property, plant and equipment reflect the excess of the assets' carrying values over their fair values.",
+            "block_bbox": [
+              107,
+              573,
+              1082,
+              733
+            ],
+            "block_id": 5,
+            "block_order": 6
+          },
+          {
+            "block_label": "text",
+            "block_content": "Revenue (sales) recognition: 3M adopted ASU No. 2014-09,Revenue from Contracts with Customers, and other related ASUs (collectively, ASC 606.Revenue from Contracts with Customers) on January 1, 2018 using the modified retrospective transition approach. See additional disclosure relative to adoption of this ASU in Note 2\n",
+            "block_bbox": [
+              107,
+              753,
+              1053,
+              804
+            ],
+            "block_id": 6,
+            "block_order": 7
+          },
+          {
+            "block_label": "text",
+            "block_content": "The Company sells a wide range of products to a diversified base of customers around the world and has no material concentration of credit risk or significant payment terms extended to customers. The vast majority of 3M's customer arrangements contain a single performance obligation to transfer manufactured goods as the promise to transfer the individual goods is not separately identifiable from other promises in the contracts and, therefore, not distinct. However, to a limited extent 3M also enters into customer arrangements that involve intellectual property out-licensing, multiple performance obligations (such as equipment, installation and service), software with coterminous post-contract support, services and non-standard terms and conditions.",
+            "block_bbox": [
+              107,
+              825,
+              1079,
+              915
+            ],
+            "block_id": 7,
+            "block_order": 8
+          },
+          {
+            "block_label": "number",
+            "block_content": "63",
+            "block_bbox": [
+              585,
+              974,
+              601,
+              986
+            ],
+            "block_id": 8,
+            "block_order": 9
+          }
+        ],
+        "doc_preprocessor_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_orientation_classify": false,
+            "use_doc_unwarping": false
+          },
+          "angle": -1
+        },
+        "layout_det_res": {
+          "input_path": null,
+          "page_index": null,
+          "boxes": [
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9863241314888,
+              "coordinate": [
+                107.6734619140625,
+                573.6204833984375,
+                1082.959228515625,
+                733.46533203125
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9851301908493042,
+              "coordinate": [
+                107.73416137695312,
+                248.71810913085938,
+                1081.1640625,
+                390.6133117675781
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9841312766075134,
+              "coordinate": [
+                108.01315307617188,
+                105.23719787597656,
+                1087.536865234375,
+                227.9655303955078
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9793638586997986,
+              "coordinate": [
+                107.8658447265625,
+                825.2966918945312,
+                1079.9033203125,
+                915.5322875976562
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9779666662216187,
+              "coordinate": [
+                108.27069091796875,
+                411.2159423828125,
+                1086.669677734375,
+                481.18560791015625
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9711430072784424,
+              "coordinate": [
+                108.00643920898438,
+                501.352294921875,
+                1080.2137451171875,
+                552.9461669921875
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9706055521965027,
+              "coordinate": [
+                107.9676513671875,
+                753.4795532226562,
+                1053.5347900390625,
+                804.4164428710938
+              ]
+            },
+            {
+              "cls_id": 12,
+              "label": "header",
+              "score": 0.8918130993843079,
+              "coordinate": [
+                110.60501098632812,
+                39.257259368896484,
+                223.10714721679688,
+                53.20816421508789
+              ]
+            },
+            {
+              "cls_id": 3,
+              "label": "number",
+              "score": 0.8540664315223694,
+              "coordinate": [
+                585.8485717773438,
+                974.520751953125,
+                601.3141479492188,
+                986.10009765625
+              ]
+            }
+          ]
+        },
+        "overall_ocr_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_preprocessor": false,
+            "use_textline_orientation": true
+          },
+          "dt_polys": [
+            [
+              [
+                111,
+                40
+              ],
+              [
+                226,
+                40
+              ],
+              [
+                226,
+                56
+              ],
+              [
+                111,
+                56
+              ]
+            ],
+            [
+              [
+                113,
+                107
+              ],
+              [
+                1080,
+                107
+              ],
+              [
+                1080,
+                121
+              ],
+              [
+                113,
+                121
+              ]
+            ],
+            [
+              [
+                111,
+                123
+              ],
+              [
+                1083,
+                124
+              ],
+              [
+                1083,
+                141
+              ],
+              [
+                111,
+                140
+              ]
+            ],
+            [
+              [
+                113,
+                144
+              ],
+              [
+                1078,
+                144
+              ],
+              [
+                1078,
+                157
+              ],
+              [
+                113,
+                157
+              ]
+            ],
+            [
+              [
+                113,
+                160
+              ],
+              [
+                1088,
+                160
+              ],
+              [
+                1088,
+                174
+              ],
+              [
+                113,
+                174
+              ]
+            ],
+            [
+              [
+                114,
+                179
+              ],
+              [
+                1058,
+                179
+              ],
+              [
+                1058,
+                193
+              ],
+              [
+                114,
+                193
+              ]
+            ],
+            [
+              [
+                114,
+                197
+              ],
+              [
+                1077,
+                197
+              ],
+              [
+                1077,
+                211
+              ],
+              [
+                114,
+                211
+              ]
+            ],
+            [
+              [
+                112,
+                216
+              ],
+              [
+                192,
+                216
+              ],
+              [
+                192,
+                230
+              ],
+              [
+                112,
+                230
+              ]
+            ],
+            [
+              [
+                113,
+                251
+              ],
+              [
+                1081,
+                251
+              ],
+              [
+                1081,
+                265
+              ],
+              [
+                113,
+                265
+              ]
+            ],
+            [
+              [
+                113,
+                268
+              ],
+              [
+                1063,
+                268
+              ],
+              [
+                1063,
+                282
+              ],
+              [
+                113,
+                282
+              ]
+            ],
+            [
+              [
+                112,
+                286
+              ],
+              [
+                1069,
+                285
+              ],
+              [
+                1069,
+                302
+              ],
+              [
+                112,
+                303
+              ]
+            ],
+            [
+              [
+                113,
+                306
+              ],
+              [
+                1049,
+                306
+              ],
+              [
+                1049,
+                320
+              ],
+              [
+                113,
+                320
+              ]
+            ],
+            [
+              [
+                113,
+                324
+              ],
+              [
+                1057,
+                324
+              ],
+              [
+                1057,
+                338
+              ],
+              [
+                113,
+                338
+              ]
+            ],
+            [
+              [
+                113,
+                342
+              ],
+              [
+                1021,
+                342
+              ],
+              [
+                1021,
+                355
+              ],
+              [
+                113,
+                355
+              ]
+            ],
+            [
+              [
+                113,
+                359
+              ],
+              [
+                1047,
+                359
+              ],
+              [
+                1047,
+                373
+              ],
+              [
+                113,
+                373
+              ]
+            ],
+            [
+              [
+                113,
+                377
+              ],
+              [
+                511,
+                377
+              ],
+              [
+                511,
+                391
+              ],
+              [
+                113,
+                391
+              ]
+            ],
+            [
+              [
+                113,
+                414
+              ],
+              [
+                1075,
+                414
+              ],
+              [
+                1075,
+                428
+              ],
+              [
+                113,
+                428
+              ]
+            ],
+            [
+              [
+                113,
+                432
+              ],
+              [
+                1063,
+                432
+              ],
+              [
+                1063,
+                446
+              ],
+              [
+                113,
+                446
+              ]
+            ],
+            [
+              [
+                113,
+                449
+              ],
+              [
+                1087,
+                449
+              ],
+              [
+                1087,
+                463
+              ],
+              [
+                113,
+                463
+              ]
+            ],
+            [
+              [
+                113,
+                467
+              ],
+              [
+                847,
+                467
+              ],
+              [
+                847,
+                481
+              ],
+              [
+                113,
+                481
+              ]
+            ],
+            [
+              [
+                113,
+                504
+              ],
+              [
+                1080,
+                504
+              ],
+              [
+                1080,
+                518
+              ],
+              [
+                113,
+                518
+              ]
+            ],
+            [
+              [
+                113,
+                522
+              ],
+              [
+                1031,
+                522
+              ],
+              [
+                1031,
+                536
+              ],
+              [
+                113,
+                536
+              ]
+            ],
+            [
+              [
+                113,
+                540
+              ],
+              [
+                989,
+                540
+              ],
+              [
+                989,
+                553
+              ],
+              [
+                113,
+                553
+              ]
+            ],
+            [
+              [
+                113,
+                575
+              ],
+              [
+                1083,
+                575
+              ],
+              [
+                1083,
+                589
+              ],
+              [
+                113,
+                589
+              ]
+            ],
+            [
+              [
+                111,
+                591
+              ],
+              [
+                1084,
+                592
+              ],
+              [
+                1084,
+                609
+              ],
+              [
+                111,
+                608
+              ]
+            ],
+            [
+              [
+                113,
+                611
+              ],
+              [
+                1077,
+                611
+              ],
+              [
+                1077,
+                624
+              ],
+              [
+                113,
+                624
+              ]
+            ],
+            [
+              [
+                113,
+                630
+              ],
+              [
+                1058,
+                630
+              ],
+              [
+                1058,
+                644
+              ],
+              [
+                113,
+                644
+              ]
+            ],
+            [
+              [
+                112,
+                647
+              ],
+              [
+                1020,
+                647
+              ],
+              [
+                1020,
+                661
+              ],
+              [
+                112,
+                661
+              ]
+            ],
+            [
+              [
+                113,
+                665
+              ],
+              [
+                1053,
+                665
+              ],
+              [
+                1053,
+                679
+              ],
+              [
+                113,
+                679
+              ]
+            ],
+            [
+              [
+                113,
+                683
+              ],
+              [
+                1038,
+                683
+              ],
+              [
+                1038,
+                697
+              ],
+              [
+                113,
+                697
+              ]
+            ],
+            [
+              [
+                113,
+                702
+              ],
+              [
+                1078,
+                702
+              ],
+              [
+                1078,
+                716
+              ],
+              [
+                113,
+                716
+              ]
+            ],
+            [
+              [
+                113,
+                720
+              ],
+              [
+                800,
+                720
+              ],
+              [
+                800,
+                734
+              ],
+              [
+                113,
+                734
+              ]
+            ],
+            [
+              [
+                113,
+                754
+              ],
+              [
+                1049,
+                754
+              ],
+              [
+                1049,
+                768
+              ],
+              [
+                113,
+                768
+              ]
+            ],
+            [
+              [
+                113,
+                773
+              ],
+              [
+                1052,
+                773
+              ],
+              [
+                1052,
+                787
+              ],
+              [
+                113,
+                787
+              ]
+            ],
+            [
+              [
+                113,
+                791
+              ],
+              [
+                310,
+                791
+              ],
+              [
+                310,
+                805
+              ],
+              [
+                113,
+                805
+              ]
+            ],
+            [
+              [
+                114,
+                828
+              ],
+              [
+                1030,
+                828
+              ],
+              [
+                1030,
+                842
+              ],
+              [
+                114,
+                842
+              ]
+            ],
+            [
+              [
+                114,
+                845
+              ],
+              [
+                1057,
+                845
+              ],
+              [
+                1057,
+                859
+              ],
+              [
+                114,
+                859
+              ]
+            ],
+            [
+              [
+                113,
+                863
+              ],
+              [
+                1060,
+                863
+              ],
+              [
+                1060,
+                877
+              ],
+              [
+                113,
+                877
+              ]
+            ],
+            [
+              [
+                113,
+                883
+              ],
+              [
+                1054,
+                883
+              ],
+              [
+                1054,
+                897
+              ],
+              [
+                113,
+                897
+              ]
+            ],
+            [
+              [
+                114,
+                902
+              ],
+              [
+                1079,
+                902
+              ],
+              [
+                1079,
+                916
+              ],
+              [
+                114,
+                916
+              ]
+            ],
+            [
+              [
+                584,
+                972
+              ],
+              [
+                605,
+                972
+              ],
+              [
+                605,
+                991
+              ],
+              [
+                584,
+                991
+              ]
+            ]
+          ],
+          "text_det_params": {
+            "limit_side_len": 736,
+            "limit_type": "min",
+            "thresh": 0.3,
+            "max_side_limit": 4000,
+            "box_thresh": 0.6,
+            "unclip_ratio": 1.5
+          },
+          "text_type": "general",
+          "textline_orientation_angles": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "text_rec_score_thresh": 0.0,
+          "return_word_box": false,
+          "rec_texts": [
+            "Table of Contents",
+            "units are one level below the business segment level, but are required to be combined when reporting units within the same segment have similar economic",
+            "characteristics. 3M did not combine any of its reporting units for impairment testing. The impairment loss is measured as the amount by which the carrying",
+            "value of the reporting unit's net assets exceeds its estimated fair value, not to exceed the carrying value of the reporting unit's goodwill. The estimated fair",
+            "value of a reporting unit is determined using earnings for the reporting unit multiplied by a price/earnings ratio for comparable industry groups or by using a",
+            "discounted cash flow analysis. Companies have the option to first assess qualitative factors to determine whether the fair value of a reporting unit is not",
+            "\"more likely than not\" less than its carrying amount, which is commonly referred to as \"Step 0\". 3M has chosen not to apply Step 0 for its annual goodwill",
+            "assessments.",
+            "Intangible assets: Intangible asset types include customer related, patents, other technology-based, tradenames and other intangible assets acquired from an",
+            "independent party. Intangible assets with a definite life are amortized over a period ranging from three to twenty years on a systematic and rational basis",
+            "(generally straight line) that is representative of the asset's use. The estimated useful lives vary by category, with customer-related largely between ten to",
+            "seventeen years, patents largely between four to thirteen years, other technology-based largely between five to fifteen years, definite lived tradenames",
+            "largely between three and twenty years, and other intangibles largely between five to thirteen years. Intangible assets are removed from their respective",
+            "gross asset and accumulated amortization accounts when they are no longer in use. Refer to Note 4 for additional details on the gross amount and",
+            "accumulated amortization of the Company's intangible assets. Costs related to internally developed intangible assets, such as patents, are expensed as",
+            "incurred, within \"Research, development and related expenses.\"",
+            "Intangible assets with a definite life are tested for impairment whenever events or circumstances indicate that the carrying amount of an asset (asset group)",
+            "may not be recoverable. An impairment loss is recognized when the carrying amount exceeds the estimated undiscounted cash flows from the asset's or",
+            "asset group's ongoing use and eventual disposition. If an impairment is identified, the amount of the impairment loss recorded is calculated by the excess of",
+            "the asset's carrying value over its fair value. Fair value is generally determined using a discounted cash flow analysis.",
+            "Intangible assets with an indefinite life, namely certain tradenames, are not amortized. Indefinite-lived intangible assets are tested for impairment annually,",
+            "and are tested for impairment between annual tests if an event occurs or circumstances change that would indicate that the carrying amount may be",
+            "impaired. An impairment loss would be recognized when the fair value is less than the carrying value of the indefinite-lived intangible asset.",
+            "Restructuring actions: Restructuring actions generally include significant actions involving employee-related severance charges, contract termination costs,",
+            "and impairment or accelerated depreciation/amortization of assets associated with such actions. Employee-related severance charges are largely based upon",
+            "distributed employment policies and substantive severance plans. These charges are reflected in the quarter when the actions are probable and the amounts",
+            "are estimable, which typically is when management approves the associated actions. Severance amounts for which affected employees were required to",
+            "render service in order to receive benefits at their termination dates were measured at the date such benefits were communicated to the applicable",
+            "employees and recognized as expense over the employees' remaining service periods. Contract termination and other charges primarily reflect costs to",
+            "terminate a contract before the end of its term (measured at fair value at the time the Company provided notice to the counterparty) or costs that will",
+            "continue to be incurred under the contract for its remaining term without economic benefit to the Company. Asset impairment charges related to intangible",
+            "assets and property, plant and equipment reflect the excess of the assets' carrying values over their fair values.",
+            "Revenue (sales) recognition: 3M adopted ASU No. 2014-09,Revenue from Contracts with Customers, and other related ASUs (collectively, ASC 606.",
+            "Revenue from Contracts with Customers) on January 1, 2018 using the modified retrospective transition approach. See additional disclosure relative to",
+            "adoption of this ASU in Note 2",
+            "The Company sells a wide range of products to a diversified base of customers around the world and has no material concentration of credit risk or",
+            "significant payment terms extended to customers. The vast majority of 3M's customer arrangements contain a single performance obligation to transfer",
+            "manufactured goods as the promise to transfer the individual goods is not separately identifiable from other promises in the contracts and, therefore, not",
+            "distinct. However, to a limited extent 3M also enters into customer arrangements that involve intellectual property out-licensing, multiple performance",
+            "obligations (such as equipment, installation and service), software with coterminous post-contract support, services and non-standard terms and conditions.",
+            "63"
+          ],
+          "rec_scores": [
+            0.9914360046386719,
+            0.9999658465385437,
+            0.997934103012085,
+            0.9996379613876343,
+            0.99755859375,
+            0.9995115399360657,
+            0.9915825128555298,
+            0.9999532103538513,
+            0.9968701004981995,
+            0.9940974116325378,
+            0.9953464269638062,
+            0.9998313784599304,
+            0.9979329705238342,
+            0.9928271174430847,
+            0.995871365070343,
+            0.997750461101532,
+            0.9972088932991028,
+            0.9985708594322205,
+            0.9948515892028809,
+            0.9926169514656067,
+            0.9997572302818298,
+            0.9981493949890137,
+            0.996350884437561,
+            0.9953756332397461,
+            0.9996909499168396,
+            0.9999779462814331,
+            0.9987772107124329,
+            0.9940261840820312,
+            0.9977467656135559,
+            0.9985701441764832,
+            0.9975550770759583,
+            0.9998940825462341,
+            0.9984747767448425,
+            0.9905837178230286,
+            0.9990758895874023,
+            0.9976784586906433,
+            0.9953703880310059,
+            0.9999873042106628,
+            0.9967241287231445,
+            0.9919559359550476,
+            0.9996476173400879
+          ],
+          "rec_polys": [
+            [
+              [
+                111,
+                40
+              ],
+              [
+                226,
+                40
+              ],
+              [
+                226,
+                56
+              ],
+              [
+                111,
+                56
+              ]
+            ],
+            [
+              [
+                113,
+                107
+              ],
+              [
+                1080,
+                107
+              ],
+              [
+                1080,
+                121
+              ],
+              [
+                113,
+                121
+              ]
+            ],
+            [
+              [
+                111,
+                123
+              ],
+              [
+                1083,
+                124
+              ],
+              [
+                1083,
+                141
+              ],
+              [
+                111,
+                140
+              ]
+            ],
+            [
+              [
+                113,
+                144
+              ],
+              [
+                1078,
+                144
+              ],
+              [
+                1078,
+                157
+              ],
+              [
+                113,
+                157
+              ]
+            ],
+            [
+              [
+                113,
+                160
+              ],
+              [
+                1088,
+                160
+              ],
+              [
+                1088,
+                174
+              ],
+              [
+                113,
+                174
+              ]
+            ],
+            [
+              [
+                114,
+                179
+              ],
+              [
+                1058,
+                179
+              ],
+              [
+                1058,
+                193
+              ],
+              [
+                114,
+                193
+              ]
+            ],
+            [
+              [
+                114,
+                197
+              ],
+              [
+                1077,
+                197
+              ],
+              [
+                1077,
+                211
+              ],
+              [
+                114,
+                211
+              ]
+            ],
+            [
+              [
+                112,
+                216
+              ],
+              [
+                192,
+                216
+              ],
+              [
+                192,
+                230
+              ],
+              [
+                112,
+                230
+              ]
+            ],
+            [
+              [
+                113,
+                251
+              ],
+              [
+                1081,
+                251
+              ],
+              [
+                1081,
+                265
+              ],
+              [
+                113,
+                265
+              ]
+            ],
+            [
+              [
+                113,
+                268
+              ],
+              [
+                1063,
+                268
+              ],
+              [
+                1063,
+                282
+              ],
+              [
+                113,
+                282
+              ]
+            ],
+            [
+              [
+                112,
+                286
+              ],
+              [
+                1069,
+                285
+              ],
+              [
+                1069,
+                302
+              ],
+              [
+                112,
+                303
+              ]
+            ],
+            [
+              [
+                113,
+                306
+              ],
+              [
+                1049,
+                306
+              ],
+              [
+                1049,
+                320
+              ],
+              [
+                113,
+                320
+              ]
+            ],
+            [
+              [
+                113,
+                324
+              ],
+              [
+                1057,
+                324
+              ],
+              [
+                1057,
+                338
+              ],
+              [
+                113,
+                338
+              ]
+            ],
+            [
+              [
+                113,
+                342
+              ],
+              [
+                1021,
+                342
+              ],
+              [
+                1021,
+                355
+              ],
+              [
+                113,
+                355
+              ]
+            ],
+            [
+              [
+                113,
+                359
+              ],
+              [
+                1047,
+                359
+              ],
+              [
+                1047,
+                373
+              ],
+              [
+                113,
+                373
+              ]
+            ],
+            [
+              [
+                113,
+                377
+              ],
+              [
+                511,
+                377
+              ],
+              [
+                511,
+                391
+              ],
+              [
+                113,
+                391
+              ]
+            ],
+            [
+              [
+                113,
+                414
+              ],
+              [
+                1075,
+                414
+              ],
+              [
+                1075,
+                428
+              ],
+              [
+                113,
+                428
+              ]
+            ],
+            [
+              [
+                113,
+                432
+              ],
+              [
+                1063,
+                432
+              ],
+              [
+                1063,
+                446
+              ],
+              [
+                113,
+                446
+              ]
+            ],
+            [
+              [
+                113,
+                449
+              ],
+              [
+                1087,
+                449
+              ],
+              [
+                1087,
+                463
+              ],
+              [
+                113,
+                463
+              ]
+            ],
+            [
+              [
+                113,
+                467
+              ],
+              [
+                847,
+                467
+              ],
+              [
+                847,
+                481
+              ],
+              [
+                113,
+                481
+              ]
+            ],
+            [
+              [
+                113,
+                504
+              ],
+              [
+                1080,
+                504
+              ],
+              [
+                1080,
+                518
+              ],
+              [
+                113,
+                518
+              ]
+            ],
+            [
+              [
+                113,
+                522
+              ],
+              [
+                1031,
+                522
+              ],
+              [
+                1031,
+                536
+              ],
+              [
+                113,
+                536
+              ]
+            ],
+            [
+              [
+                113,
+                540
+              ],
+              [
+                989,
+                540
+              ],
+              [
+                989,
+                553
+              ],
+              [
+                113,
+                553
+              ]
+            ],
+            [
+              [
+                113,
+                575
+              ],
+              [
+                1083,
+                575
+              ],
+              [
+                1083,
+                589
+              ],
+              [
+                113,
+                589
+              ]
+            ],
+            [
+              [
+                111,
+                591
+              ],
+              [
+                1084,
+                592
+              ],
+              [
+                1084,
+                609
+              ],
+              [
+                111,
+                608
+              ]
+            ],
+            [
+              [
+                113,
+                611
+              ],
+              [
+                1077,
+                611
+              ],
+              [
+                1077,
+                624
+              ],
+              [
+                113,
+                624
+              ]
+            ],
+            [
+              [
+                113,
+                630
+              ],
+              [
+                1058,
+                630
+              ],
+              [
+                1058,
+                644
+              ],
+              [
+                113,
+                644
+              ]
+            ],
+            [
+              [
+                112,
+                647
+              ],
+              [
+                1020,
+                647
+              ],
+              [
+                1020,
+                661
+              ],
+              [
+                112,
+                661
+              ]
+            ],
+            [
+              [
+                113,
+                665
+              ],
+              [
+                1053,
+                665
+              ],
+              [
+                1053,
+                679
+              ],
+              [
+                113,
+                679
+              ]
+            ],
+            [
+              [
+                113,
+                683
+              ],
+              [
+                1038,
+                683
+              ],
+              [
+                1038,
+                697
+              ],
+              [
+                113,
+                697
+              ]
+            ],
+            [
+              [
+                113,
+                702
+              ],
+              [
+                1078,
+                702
+              ],
+              [
+                1078,
+                716
+              ],
+              [
+                113,
+                716
+              ]
+            ],
+            [
+              [
+                113,
+                720
+              ],
+              [
+                800,
+                720
+              ],
+              [
+                800,
+                734
+              ],
+              [
+                113,
+                734
+              ]
+            ],
+            [
+              [
+                113,
+                754
+              ],
+              [
+                1049,
+                754
+              ],
+              [
+                1049,
+                768
+              ],
+              [
+                113,
+                768
+              ]
+            ],
+            [
+              [
+                113,
+                773
+              ],
+              [
+                1052,
+                773
+              ],
+              [
+                1052,
+                787
+              ],
+              [
+                113,
+                787
+              ]
+            ],
+            [
+              [
+                113,
+                791
+              ],
+              [
+                310,
+                791
+              ],
+              [
+                310,
+                805
+              ],
+              [
+                113,
+                805
+              ]
+            ],
+            [
+              [
+                114,
+                828
+              ],
+              [
+                1030,
+                828
+              ],
+              [
+                1030,
+                842
+              ],
+              [
+                114,
+                842
+              ]
+            ],
+            [
+              [
+                114,
+                845
+              ],
+              [
+                1057,
+                845
+              ],
+              [
+                1057,
+                859
+              ],
+              [
+                114,
+                859
+              ]
+            ],
+            [
+              [
+                113,
+                863
+              ],
+              [
+                1060,
+                863
+              ],
+              [
+                1060,
+                877
+              ],
+              [
+                113,
+                877
+              ]
+            ],
+            [
+              [
+                113,
+                883
+              ],
+              [
+                1054,
+                883
+              ],
+              [
+                1054,
+                897
+              ],
+              [
+                113,
+                897
+              ]
+            ],
+            [
+              [
+                114,
+                902
+              ],
+              [
+                1079,
+                902
+              ],
+              [
+                1079,
+                916
+              ],
+              [
+                114,
+                916
+              ]
+            ],
+            [
+              [
+                584,
+                972
+              ],
+              [
+                605,
+                972
+              ],
+              [
+                605,
+                991
+              ],
+              [
+                584,
+                991
+              ]
+            ]
+          ],
+          "rec_boxes": [
+            [
+              111,
+              40,
+              226,
+              56
+            ],
+            [
+              113,
+              107,
+              1080,
+              121
+            ],
+            [
+              111,
+              123,
+              1083,
+              141
+            ],
+            [
+              113,
+              144,
+              1078,
+              157
+            ],
+            [
+              113,
+              160,
+              1088,
+              174
+            ],
+            [
+              114,
+              179,
+              1058,
+              193
+            ],
+            [
+              114,
+              197,
+              1077,
+              211
+            ],
+            [
+              112,
+              216,
+              192,
+              230
+            ],
+            [
+              113,
+              251,
+              1081,
+              265
+            ],
+            [
+              113,
+              268,
+              1063,
+              282
+            ],
+            [
+              112,
+              285,
+              1069,
+              303
+            ],
+            [
+              113,
+              306,
+              1049,
+              320
+            ],
+            [
+              113,
+              324,
+              1057,
+              338
+            ],
+            [
+              113,
+              342,
+              1021,
+              355
+            ],
+            [
+              113,
+              359,
+              1047,
+              373
+            ],
+            [
+              113,
+              377,
+              511,
+              391
+            ],
+            [
+              113,
+              414,
+              1075,
+              428
+            ],
+            [
+              113,
+              432,
+              1063,
+              446
+            ],
+            [
+              113,
+              449,
+              1087,
+              463
+            ],
+            [
+              113,
+              467,
+              847,
+              481
+            ],
+            [
+              113,
+              504,
+              1080,
+              518
+            ],
+            [
+              113,
+              522,
+              1031,
+              536
+            ],
+            [
+              113,
+              540,
+              989,
+              553
+            ],
+            [
+              113,
+              575,
+              1083,
+              589
+            ],
+            [
+              111,
+              591,
+              1084,
+              609
+            ],
+            [
+              113,
+              611,
+              1077,
+              624
+            ],
+            [
+              113,
+              630,
+              1058,
+              644
+            ],
+            [
+              112,
+              647,
+              1020,
+              661
+            ],
+            [
+              113,
+              665,
+              1053,
+              679
+            ],
+            [
+              113,
+              683,
+              1038,
+              697
+            ],
+            [
+              113,
+              702,
+              1078,
+              716
+            ],
+            [
+              113,
+              720,
+              800,
+              734
+            ],
+            [
+              113,
+              754,
+              1049,
+              768
+            ],
+            [
+              113,
+              773,
+              1052,
+              787
+            ],
+            [
+              113,
+              791,
+              310,
+              805
+            ],
+            [
+              114,
+              828,
+              1030,
+              842
+            ],
+            [
+              114,
+              845,
+              1057,
+              859
+            ],
+            [
+              113,
+              863,
+              1060,
+              877
+            ],
+            [
+              113,
+              883,
+              1054,
+              897
+            ],
+            [
+              114,
+              902,
+              1079,
+              916
+            ],
+            [
+              584,
+              972,
+              605,
+              991
+            ]
+          ]
+        }
+      }
+    },
+    "blocks": [
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p63:structure:0",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p63",
+        "source": "pp_structure_v3",
+        "source_list_index": 0,
+        "model_block_id": 0,
+        "model_block_order": 1,
+        "model_group_id": null,
+        "label": "header",
+        "content": "Table of Contents ",
+        "bbox_image_pixels": [
+          110.0,
+          39.0,
+          223.0,
+          53.0
+        ],
+        "polygon_pdf_points": [
+          [
+            55.0,
+            19.5
+          ],
+          [
+            111.5,
+            19.5
+          ],
+          [
+            111.5,
+            26.5
+          ],
+          [
+            55.0,
+            26.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          55.0,
+          19.5,
+          111.5,
+          26.5
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p63:structure:1",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p63",
+        "source": "pp_structure_v3",
+        "source_list_index": 1,
+        "model_block_id": 1,
+        "model_block_order": 2,
+        "model_group_id": null,
+        "label": "text",
+        "content": "units are one level below the business segment level, but are required to be combined when reporting units within the same segment have similar economic characteristics. 3M did not combine any of its reporting units for impairment testing. The impairment loss is measured as the amount by which the carrying value of the reporting unit's net assets exceeds its estimated fair value, not to exceed the carrying value of the reporting unit's goodwill. The estimated fair value of a reporting unit is determined using earnings for the reporting unit multiplied by a price/earnings ratio for comparable industry groups or by using a discounted cash flow analysis. Companies have the option to first assess qualitative factors to determine whether the fair value of a reporting unit is not \"more likely than not\" less than its carrying amount, which is commonly referred to as \"Step 0\". 3M has chosen not to apply Step 0 for its annual goodwill assessments.\n",
+        "bbox_image_pixels": [
+          108.0,
+          105.0,
+          1087.0,
+          227.0
+        ],
+        "polygon_pdf_points": [
+          [
+            54.0,
+            52.5
+          ],
+          [
+            543.5,
+            52.5
+          ],
+          [
+            543.5,
+            113.5
+          ],
+          [
+            54.0,
+            113.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          54.0,
+          52.5,
+          543.5,
+          113.5
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p63:structure:2",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p63",
+        "source": "pp_structure_v3",
+        "source_list_index": 2,
+        "model_block_id": 2,
+        "model_block_order": 3,
+        "model_group_id": null,
+        "label": "text",
+        "content": "Intangible assets: Intangible asset types include customer related, patents, other technology-based, tradenames and other intangible assets acquired from an independent party. Intangible assets with a definite life are amortized over a period ranging from three to twenty years on a systematic and rational basis (generally straight line) that is representative of the asset's use. The estimated useful lives vary by category, with customer-related largely between ten to seventeen years, patents largely between four to thirteen years, other technology-based largely between five to fifteen years, definite lived tradenames largely between three and twenty years, and other intangibles largely between five to thirteen years. Intangible assets are removed from their respective gross asset and accumulated amortization accounts when they are no longer in use. Refer to Note 4 for additional details on the gross amount and accumulated amortization of the Company's intangible assets. Costs related to internally developed intangible assets, such as patents, are expensed as incurred, within \"Research, development and related expenses.\"",
+        "bbox_image_pixels": [
+          107.0,
+          248.0,
+          1081.0,
+          390.0
+        ],
+        "polygon_pdf_points": [
+          [
+            53.5,
+            124.0
+          ],
+          [
+            540.5,
+            124.0
+          ],
+          [
+            540.5,
+            195.0
+          ],
+          [
+            53.5,
+            195.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          53.5,
+          124.0,
+          540.5,
+          195.0
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p63:structure:3",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p63",
+        "source": "pp_structure_v3",
+        "source_list_index": 3,
+        "model_block_id": 3,
+        "model_block_order": 4,
+        "model_group_id": null,
+        "label": "text",
+        "content": "Intangible assets with a definite life are tested for impairment whenever events or circumstances indicate that the carrying amount of an asset (asset group)may not be recoverable. An impairment loss is recognized when the carrying amount exceeds the estimated undiscounted cash flows from the asset's or asset group's ongoing use and eventual disposition. If an impairment is identified, the amount of the impairment loss recorded is calculated by the excess of the asset's carrying value over its fair value. Fair value is generally determined using a discounted cash flow analysis.",
+        "bbox_image_pixels": [
+          108.0,
+          411.0,
+          1086.0,
+          481.0
+        ],
+        "polygon_pdf_points": [
+          [
+            54.0,
+            205.5
+          ],
+          [
+            543.0,
+            205.5
+          ],
+          [
+            543.0,
+            240.5
+          ],
+          [
+            54.0,
+            240.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          54.0,
+          205.5,
+          543.0,
+          240.5
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p63:structure:4",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p63",
+        "source": "pp_structure_v3",
+        "source_list_index": 4,
+        "model_block_id": 4,
+        "model_block_order": 5,
+        "model_group_id": null,
+        "label": "text",
+        "content": "Intangible assets with an indefinite life, namely certain tradenames, are not amortized. Indefinite-lived intangible assets are tested for impairment annually,and are tested for impairment between annual tests if an event occurs or circumstances change that would indicate that the carrying amount may be impaired. An impairment loss would be recognized when the fair value is less than the carrying value of the indefinite-lived intangible asset.",
+        "bbox_image_pixels": [
+          108.0,
+          501.0,
+          1080.0,
+          552.0
+        ],
+        "polygon_pdf_points": [
+          [
+            54.0,
+            250.5
+          ],
+          [
+            540.0,
+            250.5
+          ],
+          [
+            540.0,
+            276.0
+          ],
+          [
+            54.0,
+            276.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          54.0,
+          250.5,
+          540.0,
+          276.0
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p63:structure:5",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p63",
+        "source": "pp_structure_v3",
+        "source_list_index": 5,
+        "model_block_id": 5,
+        "model_block_order": 6,
+        "model_group_id": null,
+        "label": "text",
+        "content": "Restructuring actions: Restructuring actions generally include significant actions involving employee-related severance charges, contract termination costs,and impairment or accelerated depreciation/amortization of assets associated with such actions. Employee-related severance charges are largely based upon distributed employment policies and substantive severance plans. These charges are reflected in the quarter when the actions are probable and the amounts are estimable, which typically is when management approves the associated actions. Severance amounts for which affected employees were required to render service in order to receive benefits at their termination dates were measured at the date such benefits were communicated to the applicable employees and recognized as expense over the employees' remaining service periods. Contract termination and other charges primarily reflect costs to terminate a contract before the end of its term (measured at fair value at the time the Company provided notice to the counterparty) or costs that will continue to be incurred under the contract for its remaining term without economic benefit to the Company. Asset impairment charges related to intangible assets and property, plant and equipment reflect the excess of the assets' carrying values over their fair values.",
+        "bbox_image_pixels": [
+          107.0,
+          573.0,
+          1082.0,
+          733.0
+        ],
+        "polygon_pdf_points": [
+          [
+            53.5,
+            286.5
+          ],
+          [
+            541.0,
+            286.5
+          ],
+          [
+            541.0,
+            366.5
+          ],
+          [
+            53.5,
+            366.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          53.5,
+          286.5,
+          541.0,
+          366.5
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p63:structure:6",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p63",
+        "source": "pp_structure_v3",
+        "source_list_index": 6,
+        "model_block_id": 6,
+        "model_block_order": 7,
+        "model_group_id": null,
+        "label": "text",
+        "content": "Revenue (sales) recognition: 3M adopted ASU No. 2014-09,Revenue from Contracts with Customers, and other related ASUs (collectively, ASC 606.Revenue from Contracts with Customers) on January 1, 2018 using the modified retrospective transition approach. See additional disclosure relative to adoption of this ASU in Note 2\n",
+        "bbox_image_pixels": [
+          107.0,
+          753.0,
+          1053.0,
+          804.0
+        ],
+        "polygon_pdf_points": [
+          [
+            53.5,
+            376.5
+          ],
+          [
+            526.5,
+            376.5
+          ],
+          [
+            526.5,
+            402.0
+          ],
+          [
+            53.5,
+            402.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          53.5,
+          376.5,
+          526.5,
+          402.0
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p63:structure:7",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p63",
+        "source": "pp_structure_v3",
+        "source_list_index": 7,
+        "model_block_id": 7,
+        "model_block_order": 8,
+        "model_group_id": null,
+        "label": "text",
+        "content": "The Company sells a wide range of products to a diversified base of customers around the world and has no material concentration of credit risk or significant payment terms extended to customers. The vast majority of 3M's customer arrangements contain a single performance obligation to transfer manufactured goods as the promise to transfer the individual goods is not separately identifiable from other promises in the contracts and, therefore, not distinct. However, to a limited extent 3M also enters into customer arrangements that involve intellectual property out-licensing, multiple performance obligations (such as equipment, installation and service), software with coterminous post-contract support, services and non-standard terms and conditions.",
+        "bbox_image_pixels": [
+          107.0,
+          825.0,
+          1079.0,
+          915.0
+        ],
+        "polygon_pdf_points": [
+          [
+            53.5,
+            412.5
+          ],
+          [
+            539.5,
+            412.5
+          ],
+          [
+            539.5,
+            457.5
+          ],
+          [
+            53.5,
+            457.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          53.5,
+          412.5,
+          539.5,
+          457.5
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p63:structure:8",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p63",
+        "source": "pp_structure_v3",
+        "source_list_index": 8,
+        "model_block_id": 8,
+        "model_block_order": 9,
+        "model_group_id": null,
+        "label": "number",
+        "content": "63",
+        "bbox_image_pixels": [
+          585.0,
+          974.0,
+          601.0,
+          986.0
+        ],
+        "polygon_pdf_points": [
+          [
+            292.5,
+            487.0
+          ],
+          [
+            300.5,
+            487.0
+          ],
+          [
+            300.5,
+            493.0
+          ],
+          [
+            292.5,
+            493.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          292.5,
+          487.0,
+          300.5,
+          493.0
+        ]
+      }
+    ],
+    "block_count": 9,
+    "character_count": 5545,
+    "input_image": {
+      "width": 1224,
+      "height": 1584,
+      "color_order": "BGR",
+      "coordinate_system": "rendered_page_image_pixels"
+    },
+    "result_images": {
+      "status": "ok",
+      "items": []
+    },
+    "elapsed_seconds": 101.72791353496723,
+    "coordinate_status": "ok"
+  },
+  "review": {
+    "review_page_number": 63,
+    "status": "ok",
+    "drawn_count": 9,
+    "warnings": [],
+    "boundary_rounding": [],
+    "boundary_tolerance_points": 0.5,
+    "json_path": "documents/772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36/page_00063.json",
+    "path": "documents/772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36/review_structure.pdf"
+  },
+  "elapsed_seconds": 103.1707486929372,
+  "experiment": {
+    "run_id": "12963a77-bf50-4f4a-a1e6-2fb731d0c919",
+    "stage_run_id": "abe2140c-99ec-4850-90c9-d036d7fe6957"
+  }
+}

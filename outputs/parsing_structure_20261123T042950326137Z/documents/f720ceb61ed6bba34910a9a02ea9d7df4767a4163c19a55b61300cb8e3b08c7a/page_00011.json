@@ -1,0 +1,4751 @@
+{
+  "page_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p11",
+  "id_origin": "project_generated",
+  "document_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a",
+  "document_name": "91521110100M_4K_UHD_Display_User_Manual_V1.1",
+  "page_number": 11,
+  "page_numbering": "pdf_viewer_1_based",
+  "page_index": 10,
+  "source_sha256": "a3dfbac95e5c99ea9aa9fb830bd5f338d3278c7df28a775bc314acedc22b20d5",
+  "status": "ok",
+  "geometry": {
+    "coordinate_system": "pymupdf_unrotated_page_points",
+    "origin": "top_left_of_unrotated_page",
+    "unit": "point_1/72_inch",
+    "rotation_degrees": 0,
+    "mediabox": [
+      0.0,
+      0.0,
+      612.0,
+      792.0
+    ],
+    "cropbox": [
+      0.0,
+      0.0,
+      612.0,
+      792.0
+    ],
+    "rotated_page_rect": [
+      0.0,
+      0.0,
+      612.0,
+      792.0
+    ]
+  },
+  "native": {
+    "status": "ok",
+    "text": " \n10 \nChapter 2: Operating the Device \n2.6 Basic OSD Menu Options: Display \nThe OSD offers a variety of monitor adjustment capabilities.  Below is a description of a few common functions \nused.   \nUnder SCHEME ADJUST, the HUE and Saturation of each primary and secondary color can be changed.  \nThese changes are stored under the SCHEME currently activated. (Found under the Quick Menu) \n \nUnder COLOR CONTROL, the RED, GREEN, and BLUE colors of the current image are changed. \nThese adjustments DO NOT over write the setting of SCHEME or PROFILE. \n \nRegion allows the user to select the “region(s)” / input(s) to adjust with a feature. \nExample: Monitor has four inputs signals activated on a quad screen.  There are nine (9) possible region \ncombinations that can be adjusted. In the picture below, only quadrant “1” will receive adjustment. ",
+    "raw": {
+      "width": 612.0,
+      "height": 792.0,
+      "blocks": [
+        {
+          "type": 0,
+          "number": 0,
+          "flags": 0,
+          "bbox": [
+            36.0,
+            10.733786582946777,
+            598.5014038085938,
+            31.78801155090332
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": " ",
+                  "origin": [
+                    36.0,
+                    28.20001220703125
+                  ],
+                  "bbox": [
+                    36.0,
+                    17.093772888183594,
+                    39.06911849975586,
+                    31.78801155090332
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                36.0,
+                17.093772888183594,
+                39.06911849975586,
+                31.78801155090332
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 16777215,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "10 ",
+                  "origin": [
+                    583.2000122070312,
+                    21.84002685546875
+                  ],
+                  "bbox": [
+                    583.2000122070312,
+                    10.733786582946777,
+                    598.5014038085938,
+                    25.42802619934082
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                583.2000122070312,
+                10.733786582946777,
+                598.5014038085938,
+                25.42802619934082
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "Chapter 2: Operating the Device ",
+                  "origin": [
+                    411.0,
+                    21.84002685546875
+                  ],
+                  "bbox": [
+                    411.0,
+                    10.733786582946777,
+                    571.8638305664062,
+                    25.42802619934082
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                411.0,
+                10.733786582946777,
+                571.8638305664062,
+                25.42802619934082
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 1,
+          "flags": 0,
+          "bbox": [
+            36.0,
+            34.77962112426758,
+            290.4609375,
+            54.23906326293945
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 14.039999961853027,
+                  "flags": 16,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "Arial-BoldMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.0099999904632568,
+                  "descender": -0.37599998712539673,
+                  "text": "2.6 Basic OSD Menu Options: Display ",
+                  "origin": [
+                    36.0,
+                    48.96002197265625
+                  ],
+                  "bbox": [
+                    36.0,
+                    34.77962112426758,
+                    290.4609375,
+                    54.23906326293945
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                36.0,
+                34.77962112426758,
+                290.4609375,
+                54.23906326293945
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 2,
+          "flags": 0,
+          "bbox": [
+            36.0,
+            63.173789978027344,
+            575.9287719726562,
+            77.86802673339844
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "The OSD offers a variety of monitor adjustment capabilities.  Below is a description of a few common functions ",
+                  "origin": [
+                    36.0,
+                    74.280029296875
+                  ],
+                  "bbox": [
+                    36.0,
+                    63.173789978027344,
+                    575.9287719726562,
+                    77.86802673339844
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                36.0,
+                63.173789978027344,
+                575.9287719726562,
+                77.86802673339844
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 3,
+          "flags": 0,
+          "bbox": [
+            36.0,
+            82.12947845458984,
+            72.06769561767578,
+            96.82371520996094
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "used.   ",
+                  "origin": [
+                    36.0,
+                    93.2357177734375
+                  ],
+                  "bbox": [
+                    36.0,
+                    82.12947845458984,
+                    72.06769561767578,
+                    96.82371520996094
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                36.0,
+                82.12947845458984,
+                72.06769561767578,
+                96.82371520996094
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 4,
+          "flags": 0,
+          "bbox": [
+            36.0,
+            113.08565521240234,
+            555.6161499023438,
+            127.77989196777344
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "Under SCHEME ADJUST, the HUE and Saturation of each primary and secondary color can be changed.  ",
+                  "origin": [
+                    36.0,
+                    124.19189453125
+                  ],
+                  "bbox": [
+                    36.0,
+                    113.08565521240234,
+                    555.6161499023438,
+                    127.77989196777344
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                36.0,
+                113.08565521240234,
+                555.6161499023438,
+                127.77989196777344
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 5,
+          "flags": 0,
+          "bbox": [
+            36.0,
+            132.0413360595703,
+            514.7495727539062,
+            146.73558044433594
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "These changes are stored under the SCHEME currently activated. (Found under the Quick Menu) ",
+                  "origin": [
+                    36.0,
+                    143.1475830078125
+                  ],
+                  "bbox": [
+                    36.0,
+                    132.0413360595703,
+                    514.7495727539062,
+                    146.73558044433594
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                36.0,
+                132.0413360595703,
+                514.7495727539062,
+                146.73558044433594
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 6,
+          "flags": 0,
+          "bbox": [
+            310.443359375,
+            319.3570251464844,
+            313.5124816894531,
+            334.05126953125
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": " ",
+                  "origin": [
+                    310.443359375,
+                    330.4632568359375
+                  ],
+                  "bbox": [
+                    310.443359375,
+                    319.3570251464844,
+                    313.5124816894531,
+                    334.05126953125
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                310.443359375,
+                319.3570251464844,
+                313.5124816894531,
+                334.05126953125
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 7,
+          "flags": 0,
+          "bbox": [
+            36.0,
+            343.35797119140625,
+            517.8739013671875,
+            358.0522155761719
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "Under COLOR CONTROL, the RED, GREEN, and BLUE colors of the current image are changed. ",
+                  "origin": [
+                    36.0,
+                    354.4642028808594
+                  ],
+                  "bbox": [
+                    36.0,
+                    343.35797119140625,
+                    517.8739013671875,
+                    358.0522155761719
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                36.0,
+                343.35797119140625,
+                517.8739013671875,
+                358.0522155761719
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 8,
+          "flags": 0,
+          "bbox": [
+            36.000030517578125,
+            362.4350891113281,
+            410.8301086425781,
+            377.12933349609375
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "These adjustments DO NOT over write the setting of SCHEME or PROFILE. ",
+                  "origin": [
+                    36.000030517578125,
+                    373.54132080078125
+                  ],
+                  "bbox": [
+                    36.000030517578125,
+                    362.4350891113281,
+                    410.8301086425781,
+                    377.12933349609375
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                36.000030517578125,
+                362.4350891113281,
+                410.8301086425781,
+                377.12933349609375
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 9,
+          "flags": 0,
+          "bbox": [
+            310.4433898925781,
+            536.0722045898438,
+            313.51251220703125,
+            550.7664794921875
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": " ",
+                  "origin": [
+                    310.4433898925781,
+                    547.178466796875
+                  ],
+                  "bbox": [
+                    310.4433898925781,
+                    536.0722045898438,
+                    313.51251220703125,
+                    550.7664794921875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                310.4433898925781,
+                536.0722045898438,
+                313.51251220703125,
+                550.7664794921875
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 10,
+          "flags": 0,
+          "bbox": [
+            36.000030517578125,
+            552.7536010742188,
+            429.06817626953125,
+            567.4478759765625
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "Region allows the user to select the “region(s)” / input(s) to adjust with a feature. ",
+                  "origin": [
+                    36.000030517578125,
+                    563.85986328125
+                  ],
+                  "bbox": [
+                    36.000030517578125,
+                    552.7536010742188,
+                    429.06817626953125,
+                    567.4478759765625
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                36.000030517578125,
+                552.7536010742188,
+                429.06817626953125,
+                567.4478759765625
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 11,
+          "flags": 0,
+          "bbox": [
+            36.0,
+            583.7760620117188,
+            549.567138671875,
+            598.9671020507812
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 18,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "Arial-BoldItalicMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.0,
+                  "descender": -0.37599998712539673,
+                  "text": "Example: ",
+                  "origin": [
+                    36.0,
+                    594.8160400390625
+                  ],
+                  "bbox": [
+                    36.0,
+                    583.7760620117188,
+                    88.02049255371094,
+                    598.9671020507812
+                  ]
+                },
+                {
+                  "size": 11.039999961853027,
+                  "flags": 2,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "Arial-ItalicMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9980000257492065,
+                  "descender": -0.32499998807907104,
+                  "text": "Monitor has four inputs signals activated on a quad screen.  There are nine (9) possible region ",
+                  "origin": [
+                    88.07568359375,
+                    594.8160400390625
+                  ],
+                  "bbox": [
+                    88.07568359375,
+                    583.798095703125,
+                    549.567138671875,
+                    598.404052734375
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                36.0,
+                583.7760620117188,
+                549.567138671875,
+                598.9671020507812
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 12,
+          "flags": 0,
+          "bbox": [
+            36.000003814697266,
+            602.6654663085938,
+            513.5462036132812,
+            617.3597412109375
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 2,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "Arial-ItalicMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9980000257492065,
+                  "descender": -0.32499998807907104,
+                  "text": "combinations that can be adjusted. In the picture below, only quadrant “1” will receive adjustment.",
+                  "origin": [
+                    36.000003814697266,
+                    613.771728515625
+                  ],
+                  "bbox": [
+                    36.000003814697266,
+                    602.7537841796875,
+                    510.4481201171875,
+                    617.3597412109375
+                  ]
+                },
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": " ",
+                  "origin": [
+                    510.47711181640625,
+                    613.771728515625
+                  ],
+                  "bbox": [
+                    510.47711181640625,
+                    602.6654663085938,
+                    513.5462036132812,
+                    617.3597412109375
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                36.000003814697266,
+                602.6654663085938,
+                513.5462036132812,
+                617.3597412109375
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "extraction_flags": 195,
+    "sort": false
+  },
+  "images": {
+    "status": "ok",
+    "options": {
+      "hashes": true,
+      "xrefs": true
+    },
+    "digest_algorithm": "md5",
+    "digest_encoding": "hex",
+    "items": [
+      {
+        "number": 1,
+        "bbox": [
+          576.0,
+          11.759986877441406,
+          612.0,
+          24.3599853515625
+        ],
+        "transform": [
+          35.999996185302734,
+          0.0,
+          -0.0,
+          12.599998474121094,
+          576.0,
+          11.759986877441406
+        ],
+        "width": 150,
+        "height": 53,
+        "colorspace": 1,
+        "cs-name": "Indexed(0,DeviceRGB)",
+        "xres": 96,
+        "yres": 96,
+        "bpc": 8,
+        "size": 1081,
+        "digest": "f06240d1790d875718676b782a1cfd1d",
+        "has-mask": true,
+        "xref": 260
+      },
+      {
+        "number": 3,
+        "bbox": [
+          36.0,
+          11.639991760253906,
+          575.9999389648438,
+          24.239990234375
+        ],
+        "transform": [
+          539.9999389648438,
+          0.0,
+          -0.0,
+          12.599998474121094,
+          36.0,
+          11.639991760253906
+        ],
+        "width": 2250,
+        "height": 53,
+        "colorspace": 1,
+        "cs-name": "Indexed(0,DeviceRGB)",
+        "xres": 96,
+        "yres": 96,
+        "bpc": 8,
+        "size": 1081,
+        "digest": "268e97b71bd914070480d75b481cc474",
+        "has-mask": true,
+        "xref": 262
+      },
+      {
+        "number": 17,
+        "bbox": [
+          36.0,
+          163.9921875,
+          309.7781982421875,
+          330.6206970214844
+        ],
+        "transform": [
+          273.7781982421875,
+          0.0,
+          -0.0,
+          166.62850952148438,
+          36.0,
+          163.9921875
+        ],
+        "width": 684,
+        "height": 417,
+        "colorspace": 3,
+        "cs-name": "DeviceRGB",
+        "xres": 96,
+        "yres": 96,
+        "bpc": 8,
+        "size": 95007,
+        "digest": "6fe1d3d85ce3f5d5e9a42074262ab7a7",
+        "has-mask": false,
+        "xref": 81
+      },
+      {
+        "number": 18,
+        "bbox": [
+          36.000003814697266,
+          382.33648681640625,
+          309.9535217285156,
+          547.4845581054688
+        ],
+        "transform": [
+          273.9535217285156,
+          0.0,
+          -0.0,
+          165.14808654785156,
+          36.000003814697266,
+          382.33648681640625
+        ],
+        "width": 687,
+        "height": 415,
+        "colorspace": 3,
+        "cs-name": "DeviceRGB",
+        "xres": 96,
+        "yres": 96,
+        "bpc": 8,
+        "size": 73230,
+        "digest": "16fc916217c61cebfab3afa280e69a38",
+        "has-mask": false,
+        "xref": 82
+      }
+    ]
+  },
+  "render": {
+    "status": "ok",
+    "dpi": 144,
+    "dpi_rule": null,
+    "width": 1224,
+    "height": 1584,
+    "coordinate_system": "rendered_page_image_pixels",
+    "origin": "top_left",
+    "unit": "pixel",
+    "render_color_order": "RGB",
+    "input_color_order": "BGR",
+    "annotation_included": true,
+    "pixmap_origin_pixels": [
+      0,
+      0
+    ],
+    "pixel_to_pdf_matrix": [
+      0.5,
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      0.0
+    ]
+  },
+  "page_image": {
+    "path": "documents/f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a/page_00011.png",
+    "sha256": "5e31105e24effd5a52d46475132d70847235497722bce670078c64c775d284d3"
+  },
+  "parsing": {
+    "page_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p11",
+    "source": "pp_structure_v3",
+    "status": "ok",
+    "raw": {
+      "res": {
+        "input_path": null,
+        "page_index": null,
+        "page_count": null,
+        "width": 1224,
+        "height": 1584,
+        "model_settings": {
+          "use_doc_preprocessor": true,
+          "use_seal_recognition": false,
+          "use_table_recognition": true,
+          "use_formula_recognition": true,
+          "use_chart_recognition": true,
+          "use_region_detection": true,
+          "format_block_content": false,
+          "markdown_ignore_labels": []
+        },
+        "parsing_res_list": [
+          {
+            "block_label": "header",
+            "block_content": "Chapter 2: Operating the Device ",
+            "block_bbox": [
+              818,
+              23,
+              1135,
+              46
+            ],
+            "block_id": 0,
+            "block_order": 1
+          },
+          {
+            "block_label": "number",
+            "block_content": "10",
+            "block_bbox": [
+              1165,
+              25,
+              1191,
+              43
+            ],
+            "block_id": 1,
+            "block_order": 2
+          },
+          {
+            "block_label": "paragraph_title",
+            "block_content": "2.6 Basic OSD Menu Options: Display ",
+            "block_bbox": [
+              67,
+              72,
+              573,
+              101
+            ],
+            "block_id": 2,
+            "block_order": 3
+          },
+          {
+            "block_label": "text",
+            "block_content": "The OSD offers a variety of monitor adjustment capabilities. Below is a description of a few common functions used.\n",
+            "block_bbox": [
+              66,
+              128,
+              1143,
+              185
+            ],
+            "block_id": 3,
+            "block_order": 4
+          },
+          {
+            "block_label": "text",
+            "block_content": "Under SCHEME ADJUST, the HUE and Saturation of each primary and secondary color can be changed.These changes are stored under the SCHEME currently activated. (Found under the Quick Menu)",
+            "block_bbox": [
+              66,
+              227,
+              1096,
+              288
+            ],
+            "block_id": 4,
+            "block_order": 5
+          },
+          {
+            "block_label": "image",
+            "block_content": "PRO \nADJUST AUDIO MULTI-DISP OSD ADVANCED QUICK \nDISPLAY \n\nBRIGHTNESS SCHEME RED \nCONTRAST SCHEME GREEN \nSHARPNESS SCHEME BLUE \nADC BRIGHTNESS SCHEME YELLOW \nTEMPERATURE SCHEME MAGENTA \nCOLOR CONTROL SCHEME CYAN \nGAMMA \n\nSCHEME ADJUST HUE \nHUE 80\nSATURATION SATURATION \nREGION + 80\n",
+            "block_bbox": [
+              71,
+              327,
+              618,
+              660
+            ],
+            "block_id": 5,
+            "block_order": null
+          },
+          {
+            "block_label": "text",
+            "block_content": "Under COLOR CONTROL, the RED, GREEN, and BLUE colors of the current image are changed.These adjustments DO NOT over write the setting of SCHEME or PROFILE.",
+            "block_bbox": [
+              67,
+              688,
+              1026,
+              749
+            ],
+            "block_id": 6,
+            "block_order": 6
+          },
+          {
+            "block_label": "image",
+            "block_content": "PRO \nADJUST AUDIO MULTI-DISP OSD ADVANCED QUICK \nDISPLAY \n\nBRIGHTNESS \n\nCONTRAST \n\nSHARPNESS \n\nADC BRIGHTNESS RED \nTEMPERATURE 80\nCOLOR CONTROL GREEN \nGAMMA + 80\nSCHEME ADJUST BLUE \nHUE +80\nSATURATION \n\nREGION \n\n",
+            "block_bbox": [
+              72,
+              764,
+              618,
+              1092
+            ],
+            "block_id": 7,
+            "block_order": null
+          },
+          {
+            "block_label": "figure_title",
+            "block_content": "Region allows the user to select the “region(s)\" / input(s) to adjust with a feature.",
+            "block_bbox": [
+              67,
+              1108,
+              849,
+              1130
+            ],
+            "block_id": 8,
+            "block_order": null
+          },
+          {
+            "block_label": "text",
+            "block_content": "Example: Monitor has four inputs signals activated on a quad screen. There are nine (9) possible region combinations that can be adjusted. In the picture below, only quadrant “1” will receive adjustment.",
+            "block_bbox": [
+              66,
+              1170,
+              1091,
+              1231
+            ],
+            "block_id": 9,
+            "block_order": 7
+          }
+        ],
+        "doc_preprocessor_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_orientation_classify": false,
+            "use_doc_unwarping": false
+          },
+          "angle": -1
+        },
+        "layout_det_res": {
+          "input_path": null,
+          "page_index": null,
+          "boxes": [
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9687284231185913,
+              "coordinate": [
+                66.34234619140625,
+                128.46737670898438,
+                1143.97705078125,
+                185.57730102539062
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9623319506645203,
+              "coordinate": [
+                66.7301025390625,
+                227.025146484375,
+                1096.2589111328125,
+                288.49713134765625
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9605415463447571,
+              "coordinate": [
+                66.79156494140625,
+                1170.037353515625,
+                1091.90087890625,
+                1231.201904296875
+              ]
+            },
+            {
+              "cls_id": 1,
+              "label": "image",
+              "score": 0.9418673515319824,
+              "coordinate": [
+                71.95098876953125,
+                327.17413330078125,
+                618.6017456054688,
+                660.5588989257812
+              ]
+            },
+            {
+              "cls_id": 0,
+              "label": "paragraph_title",
+              "score": 0.9223330616950989,
+              "coordinate": [
+                67.45521545410156,
+                72.99882507324219,
+                573.5081787109375,
+                101.55592346191406
+              ]
+            },
+            {
+              "cls_id": 12,
+              "label": "header",
+              "score": 0.9072359204292297,
+              "coordinate": [
+                818.7781982421875,
+                23.69174575805664,
+                1135.7852783203125,
+                46.2351188659668
+              ]
+            },
+            {
+              "cls_id": 1,
+              "label": "image",
+              "score": 0.8773377537727356,
+              "coordinate": [
+                72.62576293945312,
+                764.859130859375,
+                618.3756103515625,
+                1092.995849609375
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.8447673320770264,
+              "coordinate": [
+                67.03878784179688,
+                688.3401489257812,
+                1026.47705078125,
+                749.4109497070312
+              ]
+            },
+            {
+              "cls_id": 6,
+              "label": "figure_title",
+              "score": 0.8205321431159973,
+              "coordinate": [
+                67.89654541015625,
+                1108.2261962890625,
+                849.9674072265625,
+                1130.5828857421875
+              ]
+            },
+            {
+              "cls_id": 3,
+              "label": "number",
+              "score": 0.8194178938865662,
+              "coordinate": [
+                1165.69482421875,
+                25.583358764648438,
+                1191.01806640625,
+                43.572364807128906
+              ]
+            }
+          ]
+        },
+        "overall_ocr_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_preprocessor": false,
+            "use_textline_orientation": true
+          },
+          "dt_polys": [
+            [
+              [
+                820,
+                25
+              ],
+              [
+                1138,
+                25
+              ],
+              [
+                1138,
+                48
+              ],
+              [
+                820,
+                48
+              ]
+            ],
+            [
+              [
+                1162,
+                21
+              ],
+              [
+                1197,
+                21
+              ],
+              [
+                1197,
+                50
+              ],
+              [
+                1162,
+                50
+              ]
+            ],
+            [
+              [
+                68,
+                71
+              ],
+              [
+                574,
+                74
+              ],
+              [
+                574,
+                104
+              ],
+              [
+                67,
+                101
+              ]
+            ],
+            [
+              [
+                67,
+                128
+              ],
+              [
+                1147,
+                129
+              ],
+              [
+                1146,
+                152
+              ],
+              [
+                67,
+                151
+              ]
+            ],
+            [
+              [
+                63,
+                161
+              ],
+              [
+                131,
+                161
+              ],
+              [
+                131,
+                194
+              ],
+              [
+                63,
+                194
+              ]
+            ],
+            [
+              [
+                67,
+                227
+              ],
+              [
+                1098,
+                228
+              ],
+              [
+                1098,
+                251
+              ],
+              [
+                67,
+                250
+              ]
+            ],
+            [
+              [
+                69,
+                266
+              ],
+              [
+                1024,
+                266
+              ],
+              [
+                1024,
+                290
+              ],
+              [
+                69,
+                290
+              ]
+            ],
+            [
+              [
+                321,
+                365
+              ],
+              [
+                346,
+                365
+              ],
+              [
+                346,
+                381
+              ],
+              [
+                321,
+                381
+              ]
+            ],
+            [
+              [
+                136,
+                383
+              ],
+              [
+                169,
+                383
+              ],
+              [
+                169,
+                394
+              ],
+              [
+                136,
+                394
+              ]
+            ],
+            [
+              [
+                177,
+                383
+              ],
+              [
+                205,
+                383
+              ],
+              [
+                205,
+                394
+              ],
+              [
+                177,
+                394
+              ]
+            ],
+            [
+              [
+                214,
+                383
+              ],
+              [
+                259,
+                383
+              ],
+              [
+                259,
+                394
+              ],
+              [
+                214,
+                394
+              ]
+            ],
+            [
+              [
+                274,
+                383
+              ],
+              [
+                294,
+                383
+              ],
+              [
+                294,
+                394
+              ],
+              [
+                274,
+                394
+              ]
+            ],
+            [
+              [
+                313,
+                383
+              ],
+              [
+                357,
+                383
+              ],
+              [
+                357,
+                394
+              ],
+              [
+                313,
+                394
+              ]
+            ],
+            [
+              [
+                369,
+                381
+              ],
+              [
+                400,
+                381
+              ],
+              [
+                400,
+                395
+              ],
+              [
+                369,
+                395
+              ]
+            ],
+            [
+              [
+                86,
+                393
+              ],
+              [
+                162,
+                393
+              ],
+              [
+                162,
+                414
+              ],
+              [
+                86,
+                414
+              ]
+            ],
+            [
+              [
+                87,
+                424
+              ],
+              [
+                197,
+                424
+              ],
+              [
+                197,
+                444
+              ],
+              [
+                87,
+                444
+              ]
+            ],
+            [
+              [
+                349,
+                421
+              ],
+              [
+                464,
+                421
+              ],
+              [
+                464,
+                441
+              ],
+              [
+                349,
+                441
+              ]
+            ],
+            [
+              [
+                85,
+                444
+              ],
+              [
+                182,
+                441
+              ],
+              [
+                182,
+                462
+              ],
+              [
+                86,
+                464
+              ]
+            ],
+            [
+              [
+                350,
+                442
+              ],
+              [
+                485,
+                442
+              ],
+              [
+                485,
+                458
+              ],
+              [
+                350,
+                458
+              ]
+            ],
+            [
+              [
+                87,
+                462
+              ],
+              [
+                192,
+                462
+              ],
+              [
+                192,
+                482
+              ],
+              [
+                87,
+                482
+              ]
+            ],
+            [
+              [
+                351,
+                461
+              ],
+              [
+                473,
+                461
+              ],
+              [
+                473,
+                478
+              ],
+              [
+                351,
+                478
+              ]
+            ],
+            [
+              [
+                87,
+                483
+              ],
+              [
+                236,
+                483
+              ],
+              [
+                236,
+                500
+              ],
+              [
+                87,
+                500
+              ]
+            ],
+            [
+              [
+                351,
+                480
+              ],
+              [
+                498,
+                480
+              ],
+              [
+                498,
+                497
+              ],
+              [
+                351,
+                497
+              ]
+            ],
+            [
+              [
+                87,
+                501
+              ],
+              [
+                214,
+                501
+              ],
+              [
+                214,
+                521
+              ],
+              [
+                87,
+                521
+              ]
+            ],
+            [
+              [
+                352,
+                500
+              ],
+              [
+                510,
+                500
+              ],
+              [
+                510,
+                517
+              ],
+              [
+                352,
+                517
+              ]
+            ],
+            [
+              [
+                88,
+                522
+              ],
+              [
+                233,
+                522
+              ],
+              [
+                233,
+                539
+              ],
+              [
+                88,
+                539
+              ]
+            ],
+            [
+              [
+                352,
+                519
+              ],
+              [
+                475,
+                519
+              ],
+              [
+                475,
+                536
+              ],
+              [
+                352,
+                536
+              ]
+            ],
+            [
+              [
+                87,
+                541
+              ],
+              [
+                154,
+                541
+              ],
+              [
+                154,
+                558
+              ],
+              [
+                87,
+                558
+              ]
+            ],
+            [
+              [
+                325,
+                550
+              ],
+              [
+                369,
+                550
+              ],
+              [
+                369,
+                573
+              ],
+              [
+                325,
+                573
+              ]
+            ],
+            [
+              [
+                87,
+                560
+              ],
+              [
+                230,
+                560
+              ],
+              [
+                230,
+                577
+              ],
+              [
+                87,
+                577
+              ]
+            ],
+            [
+              [
+                85,
+                577
+              ],
+              [
+                128,
+                577
+              ],
+              [
+                128,
+                599
+              ],
+              [
+                85,
+                599
+              ]
+            ],
+            [
+              [
+                585,
+                571
+              ],
+              [
+                611,
+                571
+              ],
+              [
+                611,
+                591
+              ],
+              [
+                585,
+                591
+              ]
+            ],
+            [
+              [
+                86,
+                597
+              ],
+              [
+                197,
+                597
+              ],
+              [
+                197,
+                617
+              ],
+              [
+                86,
+                617
+              ]
+            ],
+            [
+              [
+                327,
+                590
+              ],
+              [
+                438,
+                590
+              ],
+              [
+                438,
+                610
+              ],
+              [
+                327,
+                610
+              ]
+            ],
+            [
+              [
+                85,
+                616
+              ],
+              [
+                157,
+                616
+              ],
+              [
+                157,
+                638
+              ],
+              [
+                85,
+                638
+              ]
+            ],
+            [
+              [
+                565,
+                609
+              ],
+              [
+                610,
+                609
+              ],
+              [
+                610,
+                631
+              ],
+              [
+                565,
+                631
+              ]
+            ],
+            [
+              [
+                67,
+                688
+              ],
+              [
+                1029,
+                689
+              ],
+              [
+                1029,
+                713
+              ],
+              [
+                67,
+                712
+              ]
+            ],
+            [
+              [
+                67,
+                727
+              ],
+              [
+                816,
+                726
+              ],
+              [
+                816,
+                749
+              ],
+              [
+                67,
+                750
+              ]
+            ],
+            [
+              [
+                320,
+                802
+              ],
+              [
+                345,
+                802
+              ],
+              [
+                345,
+                818
+              ],
+              [
+                320,
+                818
+              ]
+            ],
+            [
+              [
+                137,
+                820
+              ],
+              [
+                168,
+                820
+              ],
+              [
+                168,
+                831
+              ],
+              [
+                137,
+                831
+              ]
+            ],
+            [
+              [
+                177,
+                820
+              ],
+              [
+                205,
+                820
+              ],
+              [
+                205,
+                831
+              ],
+              [
+                177,
+                831
+              ]
+            ],
+            [
+              [
+                213,
+                820
+              ],
+              [
+                258,
+                820
+              ],
+              [
+                258,
+                831
+              ],
+              [
+                213,
+                831
+              ]
+            ],
+            [
+              [
+                274,
+                820
+              ],
+              [
+                294,
+                820
+              ],
+              [
+                294,
+                832
+              ],
+              [
+                274,
+                832
+              ]
+            ],
+            [
+              [
+                313,
+                820
+              ],
+              [
+                356,
+                820
+              ],
+              [
+                356,
+                831
+              ],
+              [
+                313,
+                831
+              ]
+            ],
+            [
+              [
+                368,
+                816
+              ],
+              [
+                398,
+                819
+              ],
+              [
+                397,
+                833
+              ],
+              [
+                367,
+                830
+              ]
+            ],
+            [
+              [
+                86,
+                829
+              ],
+              [
+                162,
+                829
+              ],
+              [
+                162,
+                850
+              ],
+              [
+                86,
+                850
+              ]
+            ],
+            [
+              [
+                87,
+                860
+              ],
+              [
+                197,
+                860
+              ],
+              [
+                197,
+                880
+              ],
+              [
+                87,
+                880
+              ]
+            ],
+            [
+              [
+                88,
+                880
+              ],
+              [
+                181,
+                880
+              ],
+              [
+                181,
+                898
+              ],
+              [
+                88,
+                898
+              ]
+            ],
+            [
+              [
+                87,
+                898
+              ],
+              [
+                192,
+                898
+              ],
+              [
+                192,
+                918
+              ],
+              [
+                87,
+                918
+              ]
+            ],
+            [
+              [
+                87,
+                918
+              ],
+              [
+                237,
+                918
+              ],
+              [
+                237,
+                938
+              ],
+              [
+                87,
+                938
+              ]
+            ],
+            [
+              [
+                335,
+                921
+              ],
+              [
+                378,
+                921
+              ],
+              [
+                378,
+                944
+              ],
+              [
+                335,
+                944
+              ]
+            ],
+            [
+              [
+                88,
+                939
+              ],
+              [
+                213,
+                939
+              ],
+              [
+                213,
+                955
+              ],
+              [
+                88,
+                955
+              ]
+            ],
+            [
+              [
+                595,
+                940
+              ],
+              [
+                619,
+                940
+              ],
+              [
+                619,
+                959
+              ],
+              [
+                595,
+                959
+              ]
+            ],
+            [
+              [
+                88,
+                957
+              ],
+              [
+                233,
+                957
+              ],
+              [
+                233,
+                974
+              ],
+              [
+                88,
+                974
+              ]
+            ],
+            [
+              [
+                335,
+                959
+              ],
+              [
+                401,
+                959
+              ],
+              [
+                401,
+                981
+              ],
+              [
+                335,
+                981
+              ]
+            ],
+            [
+              [
+                87,
+                976
+              ],
+              [
+                153,
+                976
+              ],
+              [
+                153,
+                994
+              ],
+              [
+                87,
+                994
+              ]
+            ],
+            [
+              [
+                574,
+                977
+              ],
+              [
+                619,
+                977
+              ],
+              [
+                619,
+                999
+              ],
+              [
+                574,
+                999
+              ]
+            ],
+            [
+              [
+                86,
+                994
+              ],
+              [
+                231,
+                994
+              ],
+              [
+                231,
+                1014
+              ],
+              [
+                86,
+                1014
+              ]
+            ],
+            [
+              [
+                335,
+                998
+              ],
+              [
+                388,
+                998
+              ],
+              [
+                388,
+                1020
+              ],
+              [
+                335,
+                1020
+              ]
+            ],
+            [
+              [
+                85,
+                1012
+              ],
+              [
+                128,
+                1012
+              ],
+              [
+                128,
+                1035
+              ],
+              [
+                85,
+                1035
+              ]
+            ],
+            [
+              [
+                575,
+                1026
+              ],
+              [
+                585,
+                1026
+              ],
+              [
+                585,
+                1036
+              ],
+              [
+                575,
+                1036
+              ]
+            ],
+            [
+              [
+                594,
+                1020
+              ],
+              [
+                619,
+                1020
+              ],
+              [
+                619,
+                1040
+              ],
+              [
+                594,
+                1040
+              ]
+            ],
+            [
+              [
+                85,
+                1032
+              ],
+              [
+                196,
+                1032
+              ],
+              [
+                196,
+                1051
+              ],
+              [
+                85,
+                1051
+              ]
+            ],
+            [
+              [
+                86,
+                1050
+              ],
+              [
+                158,
+                1050
+              ],
+              [
+                158,
+                1072
+              ],
+              [
+                86,
+                1072
+              ]
+            ],
+            [
+              [
+                69,
+                1109
+              ],
+              [
+                853,
+                1109
+              ],
+              [
+                853,
+                1132
+              ],
+              [
+                69,
+                1132
+              ]
+            ],
+            [
+              [
+                70,
+                1171
+              ],
+              [
+                1093,
+                1171
+              ],
+              [
+                1093,
+                1194
+              ],
+              [
+                70,
+                1194
+              ]
+            ],
+            [
+              [
+                69,
+                1209
+              ],
+              [
+                1021,
+                1209
+              ],
+              [
+                1021,
+                1232
+              ],
+              [
+                69,
+                1232
+              ]
+            ]
+          ],
+          "text_det_params": {
+            "limit_side_len": 736,
+            "limit_type": "min",
+            "thresh": 0.3,
+            "max_side_limit": 4000,
+            "box_thresh": 0.6,
+            "unclip_ratio": 1.5
+          },
+          "text_type": "general",
+          "textline_orientation_angles": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "text_rec_score_thresh": 0.0,
+          "return_word_box": false,
+          "rec_texts": [
+            "Chapter 2: Operating the Device",
+            "10",
+            "2.6 Basic OSD Menu Options: Display",
+            "The OSD offers a variety of monitor adjustment capabilities. Below is a description of a few common functions",
+            "used.",
+            "Under SCHEME ADJUST, the HUE and Saturation of each primary and secondary color can be changed.",
+            "These changes are stored under the SCHEME currently activated. (Found under the Quick Menu)",
+            "PRO",
+            "ADJUST",
+            "AUDIO",
+            "MULTI-DISP",
+            "OSD",
+            "ADVANCED",
+            "QUICK",
+            "DISPLAY",
+            "BRIGHTNESS",
+            "SCHEME RED",
+            "CONTRAST",
+            "SCHEME GREEN",
+            "SHARPNESS",
+            "SCHEME BLUE",
+            "ADC BRIGHTNESS",
+            "SCHEME YELLOW",
+            "TEMPERATURE",
+            "SCHEME MAGENTA",
+            "COLOR CONTROL",
+            "SCHEME CYAN",
+            "GAMMA",
+            "HUE",
+            "SCHEME ADJUST",
+            "HUE",
+            "80",
+            "SATURATION",
+            "SATURATION",
+            "REGION",
+            "+ 80",
+            "Under COLOR CONTROL, the RED, GREEN, and BLUE colors of the current image are changed.",
+            "These adjustments DO NOT over write the setting of SCHEME or PROFILE.",
+            "PRO",
+            "ADJUST",
+            "AUDIO",
+            "MULTI-DISP",
+            "OSD",
+            "ADVANCED",
+            "QUICK",
+            "DISPLAY",
+            "BRIGHTNESS",
+            "CONTRAST",
+            "SHARPNESS",
+            "ADC BRIGHTNESS",
+            "RED",
+            "TEMPERATURE",
+            "80",
+            "COLOR CONTROL",
+            "GREEN",
+            "GAMMA",
+            "+ 80",
+            "SCHEME ADJUST",
+            "BLUE",
+            "HUE",
+            "+",
+            "80",
+            "SATURATION",
+            "REGION",
+            "Region allows the user to select the “region(s)\" / input(s) to adjust with a feature.",
+            "Example: Monitor has four inputs signals activated on a quad screen. There are nine (9) possible region",
+            "combinations that can be adjusted. In the picture below, only quadrant “1” will receive adjustment."
+          ],
+          "rec_scores": [
+            0.9995255470275879,
+            0.9999838471412659,
+            0.9854757189750671,
+            0.9998868107795715,
+            0.9999953508377075,
+            0.9995695352554321,
+            0.9988712668418884,
+            0.9999896883964539,
+            0.9998579621315002,
+            0.9996858835220337,
+            0.9997049570083618,
+            0.9972088932991028,
+            0.9994734525680542,
+            0.9972168207168579,
+            0.999989926815033,
+            0.9999863505363464,
+            0.9999076128005981,
+            0.9999789595603943,
+            0.9994730353355408,
+            0.9999711513519287,
+            0.9996219277381897,
+            0.9999465942382812,
+            0.9998709559440613,
+            0.9999698996543884,
+            0.9996978044509888,
+            0.9996618628501892,
+            0.9998071789741516,
+            0.9999164342880249,
+            0.999925434589386,
+            0.9999250173568726,
+            0.9999425411224365,
+            0.9999977946281433,
+            0.9998316764831543,
+            0.9998504519462585,
+            0.9996582865715027,
+            0.9950738549232483,
+            0.9997351169586182,
+            0.995738685131073,
+            0.9999828934669495,
+            0.9998106360435486,
+            0.9998220205307007,
+            0.9996865391731262,
+            0.9900354743003845,
+            0.9997742176055908,
+            0.9973041415214539,
+            0.9999927878379822,
+            0.9999858736991882,
+            0.9999505281448364,
+            0.9999740123748779,
+            0.9999626278877258,
+            0.9999833106994629,
+            0.9999451041221619,
+            0.9999949336051941,
+            0.9998388290405273,
+            0.9999750852584839,
+            0.9999445080757141,
+            0.985601544380188,
+            0.9999314546585083,
+            0.9999809265136719,
+            0.9999148845672607,
+            0.9551839828491211,
+            0.999997615814209,
+            0.9997709393501282,
+            0.999591588973999,
+            0.9875420928001404,
+            0.9992556571960449,
+            0.9908144474029541
+          ],
+          "rec_polys": [
+            [
+              [
+                820,
+                25
+              ],
+              [
+                1138,
+                25
+              ],
+              [
+                1138,
+                48
+              ],
+              [
+                820,
+                48
+              ]
+            ],
+            [
+              [
+                1162,
+                21
+              ],
+              [
+                1197,
+                21
+              ],
+              [
+                1197,
+                50
+              ],
+              [
+                1162,
+                50
+              ]
+            ],
+            [
+              [
+                68,
+                71
+              ],
+              [
+                574,
+                74
+              ],
+              [
+                574,
+                104
+              ],
+              [
+                67,
+                101
+              ]
+            ],
+            [
+              [
+                67,
+                128
+              ],
+              [
+                1147,
+                129
+              ],
+              [
+                1146,
+                152
+              ],
+              [
+                67,
+                151
+              ]
+            ],
+            [
+              [
+                63,
+                161
+              ],
+              [
+                131,
+                161
+              ],
+              [
+                131,
+                194
+              ],
+              [
+                63,
+                194
+              ]
+            ],
+            [
+              [
+                67,
+                227
+              ],
+              [
+                1098,
+                228
+              ],
+              [
+                1098,
+                251
+              ],
+              [
+                67,
+                250
+              ]
+            ],
+            [
+              [
+                69,
+                266
+              ],
+              [
+                1024,
+                266
+              ],
+              [
+                1024,
+                290
+              ],
+              [
+                69,
+                290
+              ]
+            ],
+            [
+              [
+                321,
+                365
+              ],
+              [
+                346,
+                365
+              ],
+              [
+                346,
+                381
+              ],
+              [
+                321,
+                381
+              ]
+            ],
+            [
+              [
+                136,
+                383
+              ],
+              [
+                169,
+                383
+              ],
+              [
+                169,
+                394
+              ],
+              [
+                136,
+                394
+              ]
+            ],
+            [
+              [
+                177,
+                383
+              ],
+              [
+                205,
+                383
+              ],
+              [
+                205,
+                394
+              ],
+              [
+                177,
+                394
+              ]
+            ],
+            [
+              [
+                214,
+                383
+              ],
+              [
+                259,
+                383
+              ],
+              [
+                259,
+                394
+              ],
+              [
+                214,
+                394
+              ]
+            ],
+            [
+              [
+                274,
+                383
+              ],
+              [
+                294,
+                383
+              ],
+              [
+                294,
+                394
+              ],
+              [
+                274,
+                394
+              ]
+            ],
+            [
+              [
+                313,
+                383
+              ],
+              [
+                357,
+                383
+              ],
+              [
+                357,
+                394
+              ],
+              [
+                313,
+                394
+              ]
+            ],
+            [
+              [
+                369,
+                381
+              ],
+              [
+                400,
+                381
+              ],
+              [
+                400,
+                395
+              ],
+              [
+                369,
+                395
+              ]
+            ],
+            [
+              [
+                86,
+                393
+              ],
+              [
+                162,
+                393
+              ],
+              [
+                162,
+                414
+              ],
+              [
+                86,
+                414
+              ]
+            ],
+            [
+              [
+                87,
+                424
+              ],
+              [
+                197,
+                424
+              ],
+              [
+                197,
+                444
+              ],
+              [
+                87,
+                444
+              ]
+            ],
+            [
+              [
+                349,
+                421
+              ],
+              [
+                464,
+                421
+              ],
+              [
+                464,
+                441
+              ],
+              [
+                349,
+                441
+              ]
+            ],
+            [
+              [
+                85,
+                444
+              ],
+              [
+                182,
+                441
+              ],
+              [
+                182,
+                462
+              ],
+              [
+                86,
+                464
+              ]
+            ],
+            [
+              [
+                350,
+                442
+              ],
+              [
+                485,
+                442
+              ],
+              [
+                485,
+                458
+              ],
+              [
+                350,
+                458
+              ]
+            ],
+            [
+              [
+                87,
+                462
+              ],
+              [
+                192,
+                462
+              ],
+              [
+                192,
+                482
+              ],
+              [
+                87,
+                482
+              ]
+            ],
+            [
+              [
+                351,
+                461
+              ],
+              [
+                473,
+                461
+              ],
+              [
+                473,
+                478
+              ],
+              [
+                351,
+                478
+              ]
+            ],
+            [
+              [
+                87,
+                483
+              ],
+              [
+                236,
+                483
+              ],
+              [
+                236,
+                500
+              ],
+              [
+                87,
+                500
+              ]
+            ],
+            [
+              [
+                351,
+                480
+              ],
+              [
+                498,
+                480
+              ],
+              [
+                498,
+                497
+              ],
+              [
+                351,
+                497
+              ]
+            ],
+            [
+              [
+                87,
+                501
+              ],
+              [
+                214,
+                501
+              ],
+              [
+                214,
+                521
+              ],
+              [
+                87,
+                521
+              ]
+            ],
+            [
+              [
+                352,
+                500
+              ],
+              [
+                510,
+                500
+              ],
+              [
+                510,
+                517
+              ],
+              [
+                352,
+                517
+              ]
+            ],
+            [
+              [
+                88,
+                522
+              ],
+              [
+                233,
+                522
+              ],
+              [
+                233,
+                539
+              ],
+              [
+                88,
+                539
+              ]
+            ],
+            [
+              [
+                352,
+                519
+              ],
+              [
+                475,
+                519
+              ],
+              [
+                475,
+                536
+              ],
+              [
+                352,
+                536
+              ]
+            ],
+            [
+              [
+                87,
+                541
+              ],
+              [
+                154,
+                541
+              ],
+              [
+                154,
+                558
+              ],
+              [
+                87,
+                558
+              ]
+            ],
+            [
+              [
+                325,
+                550
+              ],
+              [
+                369,
+                550
+              ],
+              [
+                369,
+                573
+              ],
+              [
+                325,
+                573
+              ]
+            ],
+            [
+              [
+                87,
+                560
+              ],
+              [
+                230,
+                560
+              ],
+              [
+                230,
+                577
+              ],
+              [
+                87,
+                577
+              ]
+            ],
+            [
+              [
+                85,
+                577
+              ],
+              [
+                128,
+                577
+              ],
+              [
+                128,
+                599
+              ],
+              [
+                85,
+                599
+              ]
+            ],
+            [
+              [
+                585,
+                571
+              ],
+              [
+                611,
+                571
+              ],
+              [
+                611,
+                591
+              ],
+              [
+                585,
+                591
+              ]
+            ],
+            [
+              [
+                86,
+                597
+              ],
+              [
+                197,
+                597
+              ],
+              [
+                197,
+                617
+              ],
+              [
+                86,
+                617
+              ]
+            ],
+            [
+              [
+                327,
+                590
+              ],
+              [
+                438,
+                590
+              ],
+              [
+                438,
+                610
+              ],
+              [
+                327,
+                610
+              ]
+            ],
+            [
+              [
+                85,
+                616
+              ],
+              [
+                157,
+                616
+              ],
+              [
+                157,
+                638
+              ],
+              [
+                85,
+                638
+              ]
+            ],
+            [
+              [
+                565,
+                609
+              ],
+              [
+                610,
+                609
+              ],
+              [
+                610,
+                631
+              ],
+              [
+                565,
+                631
+              ]
+            ],
+            [
+              [
+                67,
+                688
+              ],
+              [
+                1029,
+                689
+              ],
+              [
+                1029,
+                713
+              ],
+              [
+                67,
+                712
+              ]
+            ],
+            [
+              [
+                67,
+                727
+              ],
+              [
+                816,
+                726
+              ],
+              [
+                816,
+                749
+              ],
+              [
+                67,
+                750
+              ]
+            ],
+            [
+              [
+                320,
+                802
+              ],
+              [
+                345,
+                802
+              ],
+              [
+                345,
+                818
+              ],
+              [
+                320,
+                818
+              ]
+            ],
+            [
+              [
+                137,
+                820
+              ],
+              [
+                168,
+                820
+              ],
+              [
+                168,
+                831
+              ],
+              [
+                137,
+                831
+              ]
+            ],
+            [
+              [
+                177,
+                820
+              ],
+              [
+                205,
+                820
+              ],
+              [
+                205,
+                831
+              ],
+              [
+                177,
+                831
+              ]
+            ],
+            [
+              [
+                213,
+                820
+              ],
+              [
+                258,
+                820
+              ],
+              [
+                258,
+                831
+              ],
+              [
+                213,
+                831
+              ]
+            ],
+            [
+              [
+                274,
+                820
+              ],
+              [
+                294,
+                820
+              ],
+              [
+                294,
+                832
+              ],
+              [
+                274,
+                832
+              ]
+            ],
+            [
+              [
+                313,
+                820
+              ],
+              [
+                356,
+                820
+              ],
+              [
+                356,
+                831
+              ],
+              [
+                313,
+                831
+              ]
+            ],
+            [
+              [
+                368,
+                816
+              ],
+              [
+                398,
+                819
+              ],
+              [
+                397,
+                833
+              ],
+              [
+                367,
+                830
+              ]
+            ],
+            [
+              [
+                86,
+                829
+              ],
+              [
+                162,
+                829
+              ],
+              [
+                162,
+                850
+              ],
+              [
+                86,
+                850
+              ]
+            ],
+            [
+              [
+                87,
+                860
+              ],
+              [
+                197,
+                860
+              ],
+              [
+                197,
+                880
+              ],
+              [
+                87,
+                880
+              ]
+            ],
+            [
+              [
+                88,
+                880
+              ],
+              [
+                181,
+                880
+              ],
+              [
+                181,
+                898
+              ],
+              [
+                88,
+                898
+              ]
+            ],
+            [
+              [
+                87,
+                898
+              ],
+              [
+                192,
+                898
+              ],
+              [
+                192,
+                918
+              ],
+              [
+                87,
+                918
+              ]
+            ],
+            [
+              [
+                87,
+                918
+              ],
+              [
+                237,
+                918
+              ],
+              [
+                237,
+                938
+              ],
+              [
+                87,
+                938
+              ]
+            ],
+            [
+              [
+                335,
+                921
+              ],
+              [
+                378,
+                921
+              ],
+              [
+                378,
+                944
+              ],
+              [
+                335,
+                944
+              ]
+            ],
+            [
+              [
+                88,
+                939
+              ],
+              [
+                213,
+                939
+              ],
+              [
+                213,
+                955
+              ],
+              [
+                88,
+                955
+              ]
+            ],
+            [
+              [
+                595,
+                940
+              ],
+              [
+                619,
+                940
+              ],
+              [
+                619,
+                959
+              ],
+              [
+                595,
+                959
+              ]
+            ],
+            [
+              [
+                88,
+                957
+              ],
+              [
+                233,
+                957
+              ],
+              [
+                233,
+                974
+              ],
+              [
+                88,
+                974
+              ]
+            ],
+            [
+              [
+                335,
+                959
+              ],
+              [
+                401,
+                959
+              ],
+              [
+                401,
+                981
+              ],
+              [
+                335,
+                981
+              ]
+            ],
+            [
+              [
+                87,
+                976
+              ],
+              [
+                153,
+                976
+              ],
+              [
+                153,
+                994
+              ],
+              [
+                87,
+                994
+              ]
+            ],
+            [
+              [
+                574,
+                977
+              ],
+              [
+                619,
+                977
+              ],
+              [
+                619,
+                999
+              ],
+              [
+                574,
+                999
+              ]
+            ],
+            [
+              [
+                86,
+                994
+              ],
+              [
+                231,
+                994
+              ],
+              [
+                231,
+                1014
+              ],
+              [
+                86,
+                1014
+              ]
+            ],
+            [
+              [
+                335,
+                998
+              ],
+              [
+                388,
+                998
+              ],
+              [
+                388,
+                1020
+              ],
+              [
+                335,
+                1020
+              ]
+            ],
+            [
+              [
+                85,
+                1012
+              ],
+              [
+                128,
+                1012
+              ],
+              [
+                128,
+                1035
+              ],
+              [
+                85,
+                1035
+              ]
+            ],
+            [
+              [
+                575,
+                1026
+              ],
+              [
+                585,
+                1026
+              ],
+              [
+                585,
+                1036
+              ],
+              [
+                575,
+                1036
+              ]
+            ],
+            [
+              [
+                594,
+                1020
+              ],
+              [
+                619,
+                1020
+              ],
+              [
+                619,
+                1040
+              ],
+              [
+                594,
+                1040
+              ]
+            ],
+            [
+              [
+                85,
+                1032
+              ],
+              [
+                196,
+                1032
+              ],
+              [
+                196,
+                1051
+              ],
+              [
+                85,
+                1051
+              ]
+            ],
+            [
+              [
+                86,
+                1050
+              ],
+              [
+                158,
+                1050
+              ],
+              [
+                158,
+                1072
+              ],
+              [
+                86,
+                1072
+              ]
+            ],
+            [
+              [
+                69,
+                1109
+              ],
+              [
+                853,
+                1109
+              ],
+              [
+                853,
+                1132
+              ],
+              [
+                69,
+                1132
+              ]
+            ],
+            [
+              [
+                70,
+                1171
+              ],
+              [
+                1093,
+                1171
+              ],
+              [
+                1093,
+                1194
+              ],
+              [
+                70,
+                1194
+              ]
+            ],
+            [
+              [
+                69,
+                1209
+              ],
+              [
+                1021,
+                1209
+              ],
+              [
+                1021,
+                1232
+              ],
+              [
+                69,
+                1232
+              ]
+            ]
+          ],
+          "rec_boxes": [
+            [
+              820,
+              25,
+              1138,
+              48
+            ],
+            [
+              1162,
+              21,
+              1197,
+              50
+            ],
+            [
+              67,
+              71,
+              574,
+              104
+            ],
+            [
+              67,
+              128,
+              1147,
+              152
+            ],
+            [
+              63,
+              161,
+              131,
+              194
+            ],
+            [
+              67,
+              227,
+              1098,
+              251
+            ],
+            [
+              69,
+              266,
+              1024,
+              290
+            ],
+            [
+              321,
+              365,
+              346,
+              381
+            ],
+            [
+              136,
+              383,
+              169,
+              394
+            ],
+            [
+              177,
+              383,
+              205,
+              394
+            ],
+            [
+              214,
+              383,
+              259,
+              394
+            ],
+            [
+              274,
+              383,
+              294,
+              394
+            ],
+            [
+              313,
+              383,
+              357,
+              394
+            ],
+            [
+              369,
+              381,
+              400,
+              395
+            ],
+            [
+              86,
+              393,
+              162,
+              414
+            ],
+            [
+              87,
+              424,
+              197,
+              444
+            ],
+            [
+              349,
+              421,
+              464,
+              441
+            ],
+            [
+              85,
+              441,
+              182,
+              464
+            ],
+            [
+              350,
+              442,
+              485,
+              458
+            ],
+            [
+              87,
+              462,
+              192,
+              482
+            ],
+            [
+              351,
+              461,
+              473,
+              478
+            ],
+            [
+              87,
+              483,
+              236,
+              500
+            ],
+            [
+              351,
+              480,
+              498,
+              497
+            ],
+            [
+              87,
+              501,
+              214,
+              521
+            ],
+            [
+              352,
+              500,
+              510,
+              517
+            ],
+            [
+              88,
+              522,
+              233,
+              539
+            ],
+            [
+              352,
+              519,
+              475,
+              536
+            ],
+            [
+              87,
+              541,
+              154,
+              558
+            ],
+            [
+              325,
+              550,
+              369,
+              573
+            ],
+            [
+              87,
+              560,
+              230,
+              577
+            ],
+            [
+              85,
+              577,
+              128,
+              599
+            ],
+            [
+              585,
+              571,
+              611,
+              591
+            ],
+            [
+              86,
+              597,
+              197,
+              617
+            ],
+            [
+              327,
+              590,
+              438,
+              610
+            ],
+            [
+              85,
+              616,
+              157,
+              638
+            ],
+            [
+              565,
+              609,
+              610,
+              631
+            ],
+            [
+              67,
+              688,
+              1029,
+              713
+            ],
+            [
+              67,
+              726,
+              816,
+              750
+            ],
+            [
+              320,
+              802,
+              345,
+              818
+            ],
+            [
+              137,
+              820,
+              168,
+              831
+            ],
+            [
+              177,
+              820,
+              205,
+              831
+            ],
+            [
+              213,
+              820,
+              258,
+              831
+            ],
+            [
+              274,
+              820,
+              294,
+              832
+            ],
+            [
+              313,
+              820,
+              356,
+              831
+            ],
+            [
+              367,
+              816,
+              398,
+              833
+            ],
+            [
+              86,
+              829,
+              162,
+              850
+            ],
+            [
+              87,
+              860,
+              197,
+              880
+            ],
+            [
+              88,
+              880,
+              181,
+              898
+            ],
+            [
+              87,
+              898,
+              192,
+              918
+            ],
+            [
+              87,
+              918,
+              237,
+              938
+            ],
+            [
+              335,
+              921,
+              378,
+              944
+            ],
+            [
+              88,
+              939,
+              213,
+              955
+            ],
+            [
+              595,
+              940,
+              619,
+              959
+            ],
+            [
+              88,
+              957,
+              233,
+              974
+            ],
+            [
+              335,
+              959,
+              401,
+              981
+            ],
+            [
+              87,
+              976,
+              153,
+              994
+            ],
+            [
+              574,
+              977,
+              619,
+              999
+            ],
+            [
+              86,
+              994,
+              231,
+              1014
+            ],
+            [
+              335,
+              998,
+              388,
+              1020
+            ],
+            [
+              85,
+              1012,
+              128,
+              1035
+            ],
+            [
+              575,
+              1026,
+              585,
+              1036
+            ],
+            [
+              594,
+              1020,
+              619,
+              1040
+            ],
+            [
+              85,
+              1032,
+              196,
+              1051
+            ],
+            [
+              86,
+              1050,
+              158,
+              1072
+            ],
+            [
+              69,
+              1109,
+              853,
+              1132
+            ],
+            [
+              70,
+              1171,
+              1093,
+              1194
+            ],
+            [
+              69,
+              1209,
+              1021,
+              1232
+            ]
+          ]
+        }
+      }
+    },
+    "blocks": [
+      {
+        "element_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p11:structure:0",
+        "id_origin": "project_generated",
+        "page_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p11",
+        "source": "pp_structure_v3",
+        "source_list_index": 0,
+        "model_block_id": 0,
+        "model_block_order": 1,
+        "model_group_id": null,
+        "label": "header",
+        "content": "Chapter 2: Operating the Device ",
+        "bbox_image_pixels": [
+          818.0,
+          23.0,
+          1135.0,
+          46.0
+        ],
+        "polygon_pdf_points": [
+          [
+            409.0,
+            11.5
+          ],
+          [
+            567.5,
+            11.5
+          ],
+          [
+            567.5,
+            23.0
+          ],
+          [
+            409.0,
+            23.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          409.0,
+          11.5,
+          567.5,
+          23.0
+        ]
+      },
+      {
+        "element_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p11:structure:1",
+        "id_origin": "project_generated",
+        "page_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p11",
+        "source": "pp_structure_v3",
+        "source_list_index": 1,
+        "model_block_id": 1,
+        "model_block_order": 2,
+        "model_group_id": null,
+        "label": "number",
+        "content": "10",
+        "bbox_image_pixels": [
+          1165.0,
+          25.0,
+          1191.0,
+          43.0
+        ],
+        "polygon_pdf_points": [
+          [
+            582.5,
+            12.5
+          ],
+          [
+            595.5,
+            12.5
+          ],
+          [
+            595.5,
+            21.5
+          ],
+          [
+            582.5,
+            21.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          582.5,
+          12.5,
+          595.5,
+          21.5
+        ]
+      },
+      {
+        "element_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p11:structure:2",
+        "id_origin": "project_generated",
+        "page_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p11",
+        "source": "pp_structure_v3",
+        "source_list_index": 2,
+        "model_block_id": 2,
+        "model_block_order": 3,
+        "model_group_id": null,
+        "label": "paragraph_title",
+        "content": "2.6 Basic OSD Menu Options: Display ",
+        "bbox_image_pixels": [
+          67.0,
+          72.0,
+          573.0,
+          101.0
+        ],
+        "polygon_pdf_points": [
+          [
+            33.5,
+            36.0
+          ],
+          [
+            286.5,
+            36.0
+          ],
+          [
+            286.5,
+            50.5
+          ],
+          [
+            33.5,
+            50.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          33.5,
+          36.0,
+          286.5,
+          50.5
+        ]
+      },
+      {
+        "element_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p11:structure:3",
+        "id_origin": "project_generated",
+        "page_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p11",
+        "source": "pp_structure_v3",
+        "source_list_index": 3,
+        "model_block_id": 3,
+        "model_block_order": 4,
+        "model_group_id": null,
+        "label": "text",
+        "content": "The OSD offers a variety of monitor adjustment capabilities. Below is a description of a few common functions used.\n",
+        "bbox_image_pixels": [
+          66.0,
+          128.0,
+          1143.0,
+          185.0
+        ],
+        "polygon_pdf_points": [
+          [
+            33.0,
+            64.0
+          ],
+          [
+            571.5,
+            64.0
+          ],
+          [
+            571.5,
+            92.5
+          ],
+          [
+            33.0,
+            92.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          33.0,
+          64.0,
+          571.5,
+          92.5
+        ]
+      },
+      {
+        "element_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p11:structure:4",
+        "id_origin": "project_generated",
+        "page_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p11",
+        "source": "pp_structure_v3",
+        "source_list_index": 4,
+        "model_block_id": 4,
+        "model_block_order": 5,
+        "model_group_id": null,
+        "label": "text",
+        "content": "Under SCHEME ADJUST, the HUE and Saturation of each primary and secondary color can be changed.These changes are stored under the SCHEME currently activated. (Found under the Quick Menu)",
+        "bbox_image_pixels": [
+          66.0,
+          227.0,
+          1096.0,
+          288.0
+        ],
+        "polygon_pdf_points": [
+          [
+            33.0,
+            113.5
+          ],
+          [
+            548.0,
+            113.5
+          ],
+          [
+            548.0,
+            144.0
+          ],
+          [
+            33.0,
+            144.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          33.0,
+          113.5,
+          548.0,
+          144.0
+        ]
+      },
+      {
+        "element_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p11:structure:5",
+        "id_origin": "project_generated",
+        "page_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p11",
+        "source": "pp_structure_v3",
+        "source_list_index": 5,
+        "model_block_id": 5,
+        "model_block_order": null,
+        "model_group_id": null,
+        "label": "image",
+        "content": "PRO \nADJUST AUDIO MULTI-DISP OSD ADVANCED QUICK \nDISPLAY \n\nBRIGHTNESS SCHEME RED \nCONTRAST SCHEME GREEN \nSHARPNESS SCHEME BLUE \nADC BRIGHTNESS SCHEME YELLOW \nTEMPERATURE SCHEME MAGENTA \nCOLOR CONTROL SCHEME CYAN \nGAMMA \n\nSCHEME ADJUST HUE \nHUE 80\nSATURATION SATURATION \nREGION + 80\n",
+        "bbox_image_pixels": [
+          71.0,
+          327.0,
+          618.0,
+          660.0
+        ],
+        "polygon_pdf_points": [
+          [
+            35.5,
+            163.5
+          ],
+          [
+            309.0,
+            163.5
+          ],
+          [
+            309.0,
+            330.0
+          ],
+          [
+            35.5,
+            330.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          35.5,
+          163.5,
+          309.0,
+          330.0
+        ]
+      },
+      {
+        "element_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p11:structure:6",
+        "id_origin": "project_generated",
+        "page_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p11",
+        "source": "pp_structure_v3",
+        "source_list_index": 6,
+        "model_block_id": 6,
+        "model_block_order": 6,
+        "model_group_id": null,
+        "label": "text",
+        "content": "Under COLOR CONTROL, the RED, GREEN, and BLUE colors of the current image are changed.These adjustments DO NOT over write the setting of SCHEME or PROFILE.",
+        "bbox_image_pixels": [
+          67.0,
+          688.0,
+          1026.0,
+          749.0
+        ],
+        "polygon_pdf_points": [
+          [
+            33.5,
+            344.0
+          ],
+          [
+            513.0,
+            344.0
+          ],
+          [
+            513.0,
+            374.5
+          ],
+          [
+            33.5,
+            374.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          33.5,
+          344.0,
+          513.0,
+          374.5
+        ]
+      },
+      {
+        "element_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p11:structure:7",
+        "id_origin": "project_generated",
+        "page_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p11",
+        "source": "pp_structure_v3",
+        "source_list_index": 7,
+        "model_block_id": 7,
+        "model_block_order": null,
+        "model_group_id": null,
+        "label": "image",
+        "content": "PRO \nADJUST AUDIO MULTI-DISP OSD ADVANCED QUICK \nDISPLAY \n\nBRIGHTNESS \n\nCONTRAST \n\nSHARPNESS \n\nADC BRIGHTNESS RED \nTEMPERATURE 80\nCOLOR CONTROL GREEN \nGAMMA + 80\nSCHEME ADJUST BLUE \nHUE +80\nSATURATION \n\nREGION \n\n",
+        "bbox_image_pixels": [
+          72.0,
+          764.0,
+          618.0,
+          1092.0
+        ],
+        "polygon_pdf_points": [
+          [
+            36.0,
+            382.0
+          ],
+          [
+            309.0,
+            382.0
+          ],
+          [
+            309.0,
+            546.0
+          ],
+          [
+            36.0,
+            546.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          36.0,
+          382.0,
+          309.0,
+          546.0
+        ]
+      },
+      {
+        "element_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p11:structure:8",
+        "id_origin": "project_generated",
+        "page_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p11",
+        "source": "pp_structure_v3",
+        "source_list_index": 8,
+        "model_block_id": 8,
+        "model_block_order": null,
+        "model_group_id": null,
+        "label": "figure_title",
+        "content": "Region allows the user to select the “region(s)\" / input(s) to adjust with a feature.",
+        "bbox_image_pixels": [
+          67.0,
+          1108.0,
+          849.0,
+          1130.0
+        ],
+        "polygon_pdf_points": [
+          [
+            33.5,
+            554.0
+          ],
+          [
+            424.5,
+            554.0
+          ],
+          [
+            424.5,
+            565.0
+          ],
+          [
+            33.5,
+            565.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          33.5,
+          554.0,
+          424.5,
+          565.0
+        ]
+      },
+      {
+        "element_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p11:structure:9",
+        "id_origin": "project_generated",
+        "page_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p11",
+        "source": "pp_structure_v3",
+        "source_list_index": 9,
+        "model_block_id": 9,
+        "model_block_order": 7,
+        "model_group_id": null,
+        "label": "text",
+        "content": "Example: Monitor has four inputs signals activated on a quad screen. There are nine (9) possible region combinations that can be adjusted. In the picture below, only quadrant “1” will receive adjustment.",
+        "bbox_image_pixels": [
+          66.0,
+          1170.0,
+          1091.0,
+          1231.0
+        ],
+        "polygon_pdf_points": [
+          [
+            33.0,
+            585.0
+          ],
+          [
+            545.5,
+            585.0
+          ],
+          [
+            545.5,
+            615.5
+          ],
+          [
+            33.0,
+            615.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          33.0,
+          585.0,
+          545.5,
+          615.5
+        ]
+      }
+    ],
+    "block_count": 10,
+    "character_count": 1302,
+    "input_image": {
+      "width": 1224,
+      "height": 1584,
+      "color_order": "BGR",
+      "coordinate_system": "rendered_page_image_pixels"
+    },
+    "result_images": {
+      "status": "ok",
+      "items": [
+        {
+          "reference": "imgs/img_in_image_box_71_327_618_660.jpg",
+          "path": "documents/f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a/page_00011/imgs/img_in_image_box_71_327_618_660.jpg",
+          "sha256": "aaaad8fde9b49be8ef61b26a4ff82207e3ff42b3301af9e5754990c78dd892ec"
+        },
+        {
+          "reference": "imgs/img_in_image_box_72_764_618_1092.jpg",
+          "path": "documents/f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a/page_00011/imgs/img_in_image_box_72_764_618_1092.jpg",
+          "sha256": "d52ef09763a15c16a0c606045d675da4904d34e8706e23d20a13aa92c18b4aae"
+        }
+      ]
+    },
+    "elapsed_seconds": 44.04490166180767,
+    "project_textline_orientation": {
+      "classified_180": 0,
+      "kept_upright": 0,
+      "lines": []
+    },
+    "coordinate_status": "ok"
+  },
+  "review": {
+    "review_page_number": 11,
+    "status": "ok",
+    "drawn_count": 10,
+    "warnings": [],
+    "boundary_rounding": [],
+    "boundary_tolerance_points": 0.5,
+    "json_path": "documents/f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a/page_00011.json",
+    "path": "documents/f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a/review_structure.pdf"
+  },
+  "elapsed_seconds": 45.72973685385659,
+  "experiment": {
+    "run_id": "f7ec070b-d496-4b96-996a-84a707705dc7",
+    "stage_run_id": "cb53e22a-f4c5-4f9b-b29d-599536f42f54"
+  }
+}

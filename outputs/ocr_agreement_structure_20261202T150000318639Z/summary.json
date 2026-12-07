@@ -1,0 +1,32 @@
+{
+  "elapsed_seconds": 893.1458181338385,
+  "finished_at_utc": "2026-12-03T15:14:53.473963+00:00",
+  "input_run": "/home/yeeun-hwang/abs-sandbox/MMDocIR_Multimodal_RAG/outputs/parsing_structure_20261123T004101886702Z",
+  "lines": 730,
+  "lines_jsonl_sha256": "fada398c7f5312e0e2c8c1a197887f26b2c210bde499835b19987746552e2549",
+  "output_dir": "/home/yeeun-hwang/abs-sandbox/MMDocIR_Multimodal_RAG/outputs/ocr_agreement_structure_20261202T150000318639Z",
+  "pages": 20,
+  "partial_regions": {
+    "text_ocr": {
+      "reached_max_new_tokens": 0,
+      "stopped_by_repetition": 0
+    },
+    "vlm": {
+      "reached_max_new_tokens": 7,
+      "stopped_by_repetition": 12
+    }
+  },
+  "reader_peak_rss_kib": {
+    "text_ocr": 4344956,
+    "vlm": 8500404
+  },
+  "reader_seconds": {
+    "text_ocr": 529.6666260766797,
+    "vlm": 827.7701972369105
+  },
+  "regions": 32,
+  "resumed": true,
+  "schema_version": "project.ocr_agreement.v1",
+  "status": "completed",
+  "text_layer_lines": 215
+}

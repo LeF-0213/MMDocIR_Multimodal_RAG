@@ -1,0 +1,1253 @@
+{
+  "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p37",
+  "id_origin": "project_generated",
+  "document_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2",
+  "document_name": "competitiveoutcomes-091006065143-phpapp01_95",
+  "page_number": 37,
+  "page_numbering": "pdf_viewer_1_based",
+  "page_index": 36,
+  "source_sha256": "964fc4748a7698dd5af398a714f97cf430ff93f8646b75021c43bfb392fae870",
+  "status": "ok",
+  "geometry": {
+    "coordinate_system": "pymupdf_unrotated_page_points",
+    "origin": "top_left_of_unrotated_page",
+    "unit": "point_1/72_inch",
+    "rotation_degrees": 0,
+    "mediabox": [
+      0.0,
+      0.0,
+      768.0,
+      576.0
+    ],
+    "cropbox": [
+      0.0,
+      0.0,
+      768.0,
+      576.0
+    ],
+    "rotated_page_rect": [
+      0.0,
+      0.0,
+      768.0,
+      576.0
+    ]
+  },
+  "native": {
+    "status": "empty",
+    "text": "",
+    "raw": {
+      "width": 768.0,
+      "height": 576.0,
+      "blocks": []
+    },
+    "extraction_flags": 195,
+    "sort": false
+  },
+  "images": {
+    "status": "ok",
+    "options": {
+      "hashes": true,
+      "xrefs": true
+    },
+    "digest_algorithm": "md5",
+    "digest_encoding": "hex",
+    "items": [
+      {
+        "number": 0,
+        "bbox": [
+          0.0,
+          0.0,
+          768.0,
+          576.0
+        ],
+        "transform": [
+          768.0,
+          0.0,
+          -0.0,
+          576.0,
+          0.0,
+          0.0
+        ],
+        "width": 1024,
+        "height": 768,
+        "colorspace": 3,
+        "cs-name": "DeviceRGB",
+        "xres": 96,
+        "yres": 96,
+        "bpc": 8,
+        "size": 111834,
+        "digest": "461c997a8f10625ec7acbdc0ae9d295c",
+        "has-mask": false,
+        "xref": 112
+      }
+    ]
+  },
+  "render": {
+    "status": "ok",
+    "dpi": 144,
+    "dpi_rule": null,
+    "width": 1536,
+    "height": 1152,
+    "coordinate_system": "rendered_page_image_pixels",
+    "origin": "top_left",
+    "unit": "pixel",
+    "render_color_order": "RGB",
+    "input_color_order": "BGR",
+    "annotation_included": true,
+    "pixmap_origin_pixels": [
+      0,
+      0
+    ],
+    "pixel_to_pdf_matrix": [
+      0.5,
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      0.0
+    ]
+  },
+  "page_image": {
+    "path": "documents/ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2/page_00037.png",
+    "sha256": "039e542c4ff6105c95f7fb77d103a51cdf776bae030868fffc555a6a2f3b51eb"
+  },
+  "parsing": {
+    "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p37",
+    "source": "pp_structure_v3",
+    "status": "ok",
+    "raw": {
+      "res": {
+        "input_path": null,
+        "page_index": null,
+        "page_count": null,
+        "width": 1536,
+        "height": 1152,
+        "model_settings": {
+          "use_doc_preprocessor": true,
+          "use_seal_recognition": false,
+          "use_table_recognition": true,
+          "use_formula_recognition": true,
+          "use_chart_recognition": true,
+          "use_region_detection": true,
+          "format_block_content": false,
+          "markdown_ignore_labels": []
+        },
+        "parsing_res_list": [
+          {
+            "block_label": "doc_title",
+            "block_content": "Examples of hours accumulation ",
+            "block_bbox": [
+              148,
+              100,
+              1382,
+              185
+            ],
+            "block_id": 0,
+            "block_order": 1
+          },
+          {
+            "block_label": "text",
+            "block_content": "Sinclair Lewis – First American to receive the Nobel Prize in Literature ",
+            "block_bbox": [
+              85,
+              272,
+              775,
+              447
+            ],
+            "block_id": 1,
+            "block_order": 2
+          },
+          {
+            "block_label": "text",
+            "block_content": "Booked to give a lecture at Columbia University on writing. He started by asking, \"How many of you here are really serious about being writers?\"",
+            "block_bbox": [
+              84,
+              472,
+              767,
+              907
+            ],
+            "block_id": 2,
+            "block_order": 3
+          },
+          {
+            "block_label": "image",
+            "block_content": "",
+            "block_bbox": [
+              765,
+              761,
+              1536,
+              1151
+            ],
+            "block_id": 3,
+            "block_order": null
+          },
+          {
+            "block_label": "text",
+            "block_content": "Most of the audience raised their hands,then...\n",
+            "block_bbox": [
+              84,
+              934,
+              704,
+              1107
+            ],
+            "block_id": 4,
+            "block_order": 4
+          },
+          {
+            "block_label": "image",
+            "block_content": "",
+            "block_bbox": [
+              1188,
+              266,
+              1476,
+              666
+            ],
+            "block_id": 5,
+            "block_order": null
+          }
+        ],
+        "doc_preprocessor_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_orientation_classify": false,
+            "use_doc_unwarping": false
+          },
+          "angle": -1
+        },
+        "layout_det_res": {
+          "input_path": null,
+          "page_index": null,
+          "boxes": [
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9391903877258301,
+              "coordinate": [
+                84.3958740234375,
+                472.6319580078125,
+                767.8553466796875,
+                907.100341796875
+              ]
+            },
+            {
+              "cls_id": 1,
+              "label": "image",
+              "score": 0.9372249841690063,
+              "coordinate": [
+                1188.618896484375,
+                266.85748291015625,
+                1476.315185546875,
+                666.851806640625
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9296253323554993,
+              "coordinate": [
+                84.20669555664062,
+                934.3280029296875,
+                704.8260498046875,
+                1107.62158203125
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.8878058791160583,
+              "coordinate": [
+                85.54193115234375,
+                272.61151123046875,
+                775.2640380859375,
+                447.63275146484375
+              ]
+            },
+            {
+              "cls_id": 1,
+              "label": "image",
+              "score": 0.8773114085197449,
+              "coordinate": [
+                765.8461303710938,
+                761.012451171875,
+                1536,
+                1151.7301025390625
+              ]
+            },
+            {
+              "cls_id": 10,
+              "label": "doc_title",
+              "score": 0.6936196088790894,
+              "coordinate": [
+                148.65582275390625,
+                100.99943542480469,
+                1382.453369140625,
+                185.16465759277344
+              ]
+            }
+          ]
+        },
+        "overall_ocr_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_preprocessor": false,
+            "use_textline_orientation": true
+          },
+          "dt_polys": [
+            [
+              [
+                143,
+                98
+              ],
+              [
+                1390,
+                91
+              ],
+              [
+                1390,
+                192
+              ],
+              [
+                143,
+                199
+              ]
+            ],
+            [
+              [
+                141,
+                272
+              ],
+              [
+                670,
+                272
+              ],
+              [
+                670,
+                330
+              ],
+              [
+                141,
+                330
+              ]
+            ],
+            [
+              [
+                146,
+                335
+              ],
+              [
+                770,
+                335
+              ],
+              [
+                770,
+                392
+              ],
+              [
+                146,
+                392
+              ]
+            ],
+            [
+              [
+                145,
+                395
+              ],
+              [
+                778,
+                397
+              ],
+              [
+                778,
+                455
+              ],
+              [
+                145,
+                453
+              ]
+            ],
+            [
+              [
+                145,
+                470
+              ],
+              [
+                778,
+                470
+              ],
+              [
+                778,
+                534
+              ],
+              [
+                145,
+                534
+              ]
+            ],
+            [
+              [
+                144,
+                531
+              ],
+              [
+                741,
+                535
+              ],
+              [
+                741,
+                597
+              ],
+              [
+                144,
+                593
+              ]
+            ],
+            [
+              [
+                143,
+                593
+              ],
+              [
+                722,
+                595
+              ],
+              [
+                722,
+                659
+              ],
+              [
+                143,
+                657
+              ]
+            ],
+            [
+              [
+                144,
+                656
+              ],
+              [
+                760,
+                656
+              ],
+              [
+                760,
+                727
+              ],
+              [
+                144,
+                727
+              ]
+            ],
+            [
+              [
+                144,
+                721
+              ],
+              [
+                757,
+                723
+              ],
+              [
+                757,
+                790
+              ],
+              [
+                144,
+                788
+              ]
+            ],
+            [
+              [
+                142,
+                785
+              ],
+              [
+                713,
+                789
+              ],
+              [
+                713,
+                857
+              ],
+              [
+                142,
+                853
+              ]
+            ],
+            [
+              [
+                142,
+                851
+              ],
+              [
+                417,
+                849
+              ],
+              [
+                417,
+                915
+              ],
+              [
+                142,
+                917
+              ]
+            ],
+            [
+              [
+                145,
+                934
+              ],
+              [
+                705,
+                934
+              ],
+              [
+                705,
+                992
+              ],
+              [
+                145,
+                992
+              ]
+            ],
+            [
+              [
+                144,
+                995
+              ],
+              [
+                631,
+                997
+              ],
+              [
+                631,
+                1059
+              ],
+              [
+                144,
+                1057
+              ]
+            ],
+            [
+              [
+                142,
+                1054
+              ],
+              [
+                317,
+                1056
+              ],
+              [
+                316,
+                1121
+              ],
+              [
+                141,
+                1119
+              ]
+            ]
+          ],
+          "text_det_params": {
+            "limit_side_len": 736,
+            "limit_type": "min",
+            "thresh": 0.3,
+            "max_side_limit": 4000,
+            "box_thresh": 0.6,
+            "unclip_ratio": 1.5
+          },
+          "text_type": "general",
+          "textline_orientation_angles": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "text_rec_score_thresh": 0.0,
+          "return_word_box": false,
+          "rec_texts": [
+            "Examples of hours accumulation",
+            "Sinclair Lewis – First",
+            "American to receive the",
+            "Nobel Prize in Literature",
+            "Booked to give a lecture",
+            "at Columbia University",
+            "on writing. He started",
+            "by asking, \"How many",
+            "of you here are really",
+            "serious about being",
+            "writers?\"",
+            "Most of the audience",
+            "raised their hands,",
+            "then..."
+          ],
+          "rec_scores": [
+            0.9991512894630432,
+            0.9761394262313843,
+            0.9999886155128479,
+            0.994350790977478,
+            0.9999482035636902,
+            0.9999628663063049,
+            0.999872624874115,
+            0.9859119653701782,
+            0.9997667670249939,
+            0.9999960064888,
+            0.9998197555541992,
+            0.9999855756759644,
+            0.9999969601631165,
+            0.9970547556877136
+          ],
+          "rec_polys": [
+            [
+              [
+                143,
+                98
+              ],
+              [
+                1390,
+                91
+              ],
+              [
+                1390,
+                192
+              ],
+              [
+                143,
+                199
+              ]
+            ],
+            [
+              [
+                141,
+                272
+              ],
+              [
+                670,
+                272
+              ],
+              [
+                670,
+                330
+              ],
+              [
+                141,
+                330
+              ]
+            ],
+            [
+              [
+                146,
+                335
+              ],
+              [
+                770,
+                335
+              ],
+              [
+                770,
+                392
+              ],
+              [
+                146,
+                392
+              ]
+            ],
+            [
+              [
+                145,
+                395
+              ],
+              [
+                778,
+                397
+              ],
+              [
+                778,
+                455
+              ],
+              [
+                145,
+                453
+              ]
+            ],
+            [
+              [
+                145,
+                470
+              ],
+              [
+                778,
+                470
+              ],
+              [
+                778,
+                534
+              ],
+              [
+                145,
+                534
+              ]
+            ],
+            [
+              [
+                144,
+                531
+              ],
+              [
+                741,
+                535
+              ],
+              [
+                741,
+                597
+              ],
+              [
+                144,
+                593
+              ]
+            ],
+            [
+              [
+                143,
+                593
+              ],
+              [
+                722,
+                595
+              ],
+              [
+                722,
+                659
+              ],
+              [
+                143,
+                657
+              ]
+            ],
+            [
+              [
+                144,
+                656
+              ],
+              [
+                760,
+                656
+              ],
+              [
+                760,
+                727
+              ],
+              [
+                144,
+                727
+              ]
+            ],
+            [
+              [
+                144,
+                721
+              ],
+              [
+                757,
+                723
+              ],
+              [
+                757,
+                790
+              ],
+              [
+                144,
+                788
+              ]
+            ],
+            [
+              [
+                142,
+                785
+              ],
+              [
+                713,
+                789
+              ],
+              [
+                713,
+                857
+              ],
+              [
+                142,
+                853
+              ]
+            ],
+            [
+              [
+                142,
+                851
+              ],
+              [
+                417,
+                849
+              ],
+              [
+                417,
+                915
+              ],
+              [
+                142,
+                917
+              ]
+            ],
+            [
+              [
+                145,
+                934
+              ],
+              [
+                705,
+                934
+              ],
+              [
+                705,
+                992
+              ],
+              [
+                145,
+                992
+              ]
+            ],
+            [
+              [
+                144,
+                995
+              ],
+              [
+                631,
+                997
+              ],
+              [
+                631,
+                1059
+              ],
+              [
+                144,
+                1057
+              ]
+            ],
+            [
+              [
+                142,
+                1054
+              ],
+              [
+                317,
+                1056
+              ],
+              [
+                316,
+                1121
+              ],
+              [
+                141,
+                1119
+              ]
+            ]
+          ],
+          "rec_boxes": [
+            [
+              143,
+              91,
+              1390,
+              199
+            ],
+            [
+              141,
+              272,
+              670,
+              330
+            ],
+            [
+              146,
+              335,
+              770,
+              392
+            ],
+            [
+              145,
+              395,
+              778,
+              455
+            ],
+            [
+              145,
+              470,
+              778,
+              534
+            ],
+            [
+              144,
+              531,
+              741,
+              597
+            ],
+            [
+              143,
+              593,
+              722,
+              659
+            ],
+            [
+              144,
+              656,
+              760,
+              727
+            ],
+            [
+              144,
+              721,
+              757,
+              790
+            ],
+            [
+              142,
+              785,
+              713,
+              857
+            ],
+            [
+              142,
+              849,
+              417,
+              917
+            ],
+            [
+              145,
+              934,
+              705,
+              992
+            ],
+            [
+              144,
+              995,
+              631,
+              1059
+            ],
+            [
+              141,
+              1054,
+              317,
+              1121
+            ]
+          ]
+        }
+      }
+    },
+    "blocks": [
+      {
+        "element_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p37:structure:0",
+        "id_origin": "project_generated",
+        "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p37",
+        "source": "pp_structure_v3",
+        "source_list_index": 0,
+        "model_block_id": 0,
+        "model_block_order": 1,
+        "model_group_id": null,
+        "label": "doc_title",
+        "content": "Examples of hours accumulation ",
+        "bbox_image_pixels": [
+          148.0,
+          100.0,
+          1382.0,
+          185.0
+        ],
+        "polygon_pdf_points": [
+          [
+            74.0,
+            50.0
+          ],
+          [
+            691.0,
+            50.0
+          ],
+          [
+            691.0,
+            92.5
+          ],
+          [
+            74.0,
+            92.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          74.0,
+          50.0,
+          691.0,
+          92.5
+        ]
+      },
+      {
+        "element_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p37:structure:1",
+        "id_origin": "project_generated",
+        "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p37",
+        "source": "pp_structure_v3",
+        "source_list_index": 1,
+        "model_block_id": 1,
+        "model_block_order": 2,
+        "model_group_id": null,
+        "label": "text",
+        "content": "Sinclair Lewis – First American to receive the Nobel Prize in Literature ",
+        "bbox_image_pixels": [
+          85.0,
+          272.0,
+          775.0,
+          447.0
+        ],
+        "polygon_pdf_points": [
+          [
+            42.5,
+            136.0
+          ],
+          [
+            387.5,
+            136.0
+          ],
+          [
+            387.5,
+            223.5
+          ],
+          [
+            42.5,
+            223.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          42.5,
+          136.0,
+          387.5,
+          223.5
+        ]
+      },
+      {
+        "element_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p37:structure:2",
+        "id_origin": "project_generated",
+        "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p37",
+        "source": "pp_structure_v3",
+        "source_list_index": 2,
+        "model_block_id": 2,
+        "model_block_order": 3,
+        "model_group_id": null,
+        "label": "text",
+        "content": "Booked to give a lecture at Columbia University on writing. He started by asking, \"How many of you here are really serious about being writers?\"",
+        "bbox_image_pixels": [
+          84.0,
+          472.0,
+          767.0,
+          907.0
+        ],
+        "polygon_pdf_points": [
+          [
+            42.0,
+            236.0
+          ],
+          [
+            383.5,
+            236.0
+          ],
+          [
+            383.5,
+            453.5
+          ],
+          [
+            42.0,
+            453.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          42.0,
+          236.0,
+          383.5,
+          453.5
+        ]
+      },
+      {
+        "element_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p37:structure:3",
+        "id_origin": "project_generated",
+        "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p37",
+        "source": "pp_structure_v3",
+        "source_list_index": 3,
+        "model_block_id": 3,
+        "model_block_order": null,
+        "model_group_id": null,
+        "label": "image",
+        "content": "",
+        "bbox_image_pixels": [
+          765.0,
+          761.0,
+          1536.0,
+          1151.0
+        ],
+        "polygon_pdf_points": [
+          [
+            382.5,
+            380.5
+          ],
+          [
+            768.0,
+            380.5
+          ],
+          [
+            768.0,
+            575.5
+          ],
+          [
+            382.5,
+            575.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          382.5,
+          380.5,
+          768.0,
+          575.5
+        ]
+      },
+      {
+        "element_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p37:structure:4",
+        "id_origin": "project_generated",
+        "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p37",
+        "source": "pp_structure_v3",
+        "source_list_index": 4,
+        "model_block_id": 4,
+        "model_block_order": 4,
+        "model_group_id": null,
+        "label": "text",
+        "content": "Most of the audience raised their hands,then...\n",
+        "bbox_image_pixels": [
+          84.0,
+          934.0,
+          704.0,
+          1107.0
+        ],
+        "polygon_pdf_points": [
+          [
+            42.0,
+            467.0
+          ],
+          [
+            352.0,
+            467.0
+          ],
+          [
+            352.0,
+            553.5
+          ],
+          [
+            42.0,
+            553.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          42.0,
+          467.0,
+          352.0,
+          553.5
+        ]
+      },
+      {
+        "element_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p37:structure:5",
+        "id_origin": "project_generated",
+        "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p37",
+        "source": "pp_structure_v3",
+        "source_list_index": 5,
+        "model_block_id": 5,
+        "model_block_order": null,
+        "model_group_id": null,
+        "label": "image",
+        "content": "",
+        "bbox_image_pixels": [
+          1188.0,
+          266.0,
+          1476.0,
+          666.0
+        ],
+        "polygon_pdf_points": [
+          [
+            594.0,
+            133.0
+          ],
+          [
+            738.0,
+            133.0
+          ],
+          [
+            738.0,
+            333.0
+          ],
+          [
+            594.0,
+            333.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          594.0,
+          133.0,
+          738.0,
+          333.0
+        ]
+      }
+    ],
+    "block_count": 6,
+    "character_count": 293,
+    "input_image": {
+      "width": 1536,
+      "height": 1152,
+      "color_order": "BGR",
+      "coordinate_system": "rendered_page_image_pixels"
+    },
+    "result_images": {
+      "status": "ok",
+      "items": [
+        {
+          "reference": "imgs/img_in_image_box_1188_266_1476_666.jpg",
+          "path": "documents/ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2/page_00037/imgs/img_in_image_box_1188_266_1476_666.jpg",
+          "sha256": "05aad0fa02b424a6a83c6a0a91042ca6212323b84be25a23b66b49a383fe7255"
+        },
+        {
+          "reference": "imgs/img_in_image_box_765_761_1536_1151.jpg",
+          "path": "documents/ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2/page_00037/imgs/img_in_image_box_765_761_1536_1151.jpg",
+          "sha256": "4333a0e3677dc5c9a01cc53ba5430c6c860b1f61df749ef6b72938442c6073b2"
+        }
+      ]
+    },
+    "elapsed_seconds": 20.98984329495579,
+    "project_textline_orientation": {
+      "classified_180": 0,
+      "kept_upright": 0,
+      "lines": []
+    },
+    "coordinate_status": "ok"
+  },
+  "review": {
+    "review_page_number": 37,
+    "status": "ok",
+    "drawn_count": 6,
+    "warnings": [],
+    "boundary_rounding": [],
+    "boundary_tolerance_points": 0.5,
+    "json_path": "documents/ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2/page_00037.json",
+    "path": "documents/ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2/review_structure.pdf"
+  },
+  "elapsed_seconds": 22.84482397302054,
+  "experiment": {
+    "run_id": "f7ec070b-d496-4b96-996a-84a707705dc7",
+    "stage_run_id": "cb53e22a-f4c5-4f9b-b29d-599536f42f54"
+  }
+}

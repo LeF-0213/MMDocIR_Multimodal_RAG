@@ -54,7 +54,12 @@ class TableRows:
     reason: str | None = None
 
     def row_texts(self) -> list[str]:
-        """행마다 "열 제목: 값" 쌍을 이은 문자열이다. 값이 빈 칸은 쌍을 만들지 않는다."""
+        """행마다 "열 제목: 값" 쌍을 이은 문자열이다. 값이 빈 칸은 쌍을 만들지 않는다.
+
+        열 제목은 그 열에 값이 있을 때만 쌍 앞에 붙어 나온다. 값이 하나도 없는 열의 제목은 맨 끝에 한 줄로 따로 남긴다.
+        머리글 규칙이 본문 행을 머리글로 잘못 보면(여러 행을 덮는 빈 칸이 첫 행에 있는 표 등) 그 행의 글이 값 없는
+        열 제목이 되는데, 이 줄이 없으면 청크에서 조용히 사라진다(2026-11-23, 표 재분할 조각에서 텍스트층 단어 90개 손실).
+        """
         texts = []
         for row in self.rows:
             pairs = []
@@ -65,6 +70,10 @@ class TableRows:
                 pairs.append(f"{header}: {value}" if header and header != value else value)
             if pairs:
                 texts.append(PAIR_SEPARATOR.join(pairs))
+        unused_headers = [header for index, header in enumerate(self.headers)
+                          if header and not any(index < len(row) and row[index] for row in self.rows)]
+        if unused_headers:
+            texts.append(PAIR_SEPARATOR.join(unused_headers))
         return texts
 
 

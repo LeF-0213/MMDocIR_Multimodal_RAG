@@ -1,0 +1,1471 @@
+{
+  "page_id": "670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82:p11",
+  "id_origin": "project_generated",
+  "document_id": "670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82",
+  "document_name": "0e94b4197b10096b1f4c699701570fbf",
+  "page_number": 11,
+  "page_numbering": "pdf_viewer_1_based",
+  "page_index": 10,
+  "source_sha256": "13ff22623b747d1facbb405369001c6d3793322b24a56365bb8cef89db2f903e",
+  "status": "ok",
+  "geometry": {
+    "coordinate_system": "pymupdf_unrotated_page_points",
+    "origin": "top_left_of_unrotated_page",
+    "unit": "point_1/72_inch",
+    "rotation_degrees": 0,
+    "mediabox": [
+      0.0,
+      0.0,
+      720.0,
+      405.0
+    ],
+    "cropbox": [
+      0.0,
+      0.0,
+      720.0,
+      405.0
+    ],
+    "rotated_page_rect": [
+      0.0,
+      0.0,
+      720.0,
+      405.0
+    ]
+  },
+  "native": {
+    "status": "ok",
+    "text": "Gestalt Principles of Visual Perception\nLaw of good Gestalt. Elements of objects tend to be \nperceptually grouped together if they form a pattern that is regular, \nsimple, and orderly. This law implies that as individuals perceive the \nworld, they eliminate complexity and unfamiliarity so they can \nobserve a reality in its most simplistic form. Eliminating extraneous \nstimuli helps the mind create meaning. \nThis meaning created by perception implies a global regularity, \nwhich is often mentally prioritized over spatial relations. The law of \ngood gestalt focuses on the idea of conciseness, which is what all of \ngestalt theory is based on. ",
+    "raw": {
+      "width": 720.0,
+      "height": 405.0,
+      "blocks": [
+        {
+          "type": 0,
+          "number": 0,
+          "flags": 0,
+          "bbox": [
+            31.29330825805664,
+            33.66095733642578,
+            598.3975219726562,
+            76.28495788574219
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 32.0,
+                  "flags": 20,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "PlayfairDisplay-Bold",
+                  "color": 16080481,
+                  "alpha": 255,
+                  "ascender": 1.0820000171661377,
+                  "descender": -0.25,
+                  "text": "Gestalt Principles of Visual Perception",
+                  "origin": [
+                    31.29330825805664,
+                    68.28495788574219
+                  ],
+                  "bbox": [
+                    31.29330825805664,
+                    33.66095733642578,
+                    598.3975219726562,
+                    76.28495788574219
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                31.29330825805664,
+                33.66095733642578,
+                598.3975219726562,
+                76.28495788574219
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 1,
+          "flags": 0,
+          "bbox": [
+            31.29330825805664,
+            100.28606414794922,
+            340.5614318847656,
+            118.28606414794922
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 18.0,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "Lato-Regular",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.8050000071525574,
+                  "descender": -0.19499999284744263,
+                  "text": "Law of good Gestalt. ",
+                  "origin": [
+                    31.29330825805664,
+                    114.77606201171875
+                  ],
+                  "bbox": [
+                    31.29330825805664,
+                    100.28606414794922,
+                    194.13929748535156,
+                    118.28606414794922
+                  ]
+                },
+                {
+                  "size": 11.0,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "Lato-Regular",
+                  "color": 6187372,
+                  "alpha": 255,
+                  "ascender": 0.8050000071525574,
+                  "descender": -0.19499999284744263,
+                  "text": "Elements of objects tend to be ",
+                  "origin": [
+                    194.14047241210938,
+                    114.77606201171875
+                  ],
+                  "bbox": [
+                    194.14047241210938,
+                    105.92105865478516,
+                    340.5614318847656,
+                    116.92105865478516
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                31.29330825805664,
+                100.28606414794922,
+                340.5614318847656,
+                118.28606414794922
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 2,
+          "flags": 0,
+          "bbox": [
+            31.29330825805664,
+            123.95105743408203,
+            354.9903869628906,
+            194.95106506347656
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.0,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "Lato-Regular",
+                  "color": 6187372,
+                  "alpha": 255,
+                  "ascender": 0.8050000071525574,
+                  "descender": -0.19499999284744263,
+                  "text": "perceptually grouped together if they form a pattern that is regular, ",
+                  "origin": [
+                    31.29330825805664,
+                    132.80606079101562
+                  ],
+                  "bbox": [
+                    31.29330825805664,
+                    123.95105743408203,
+                    354.9903869628906,
+                    134.95106506347656
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                31.29330825805664,
+                123.95105743408203,
+                354.9903869628906,
+                134.95106506347656
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 11.0,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "Lato-Regular",
+                  "color": 6187372,
+                  "alpha": 255,
+                  "ascender": 0.8050000071525574,
+                  "descender": -0.19499999284744263,
+                  "text": "simple, and orderly. This law implies that as individuals perceive the ",
+                  "origin": [
+                    31.29330825805664,
+                    147.80606079101562
+                  ],
+                  "bbox": [
+                    31.29330825805664,
+                    138.95106506347656,
+                    354.26434326171875,
+                    149.95106506347656
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                31.29330825805664,
+                138.95106506347656,
+                354.26434326171875,
+                149.95106506347656
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 11.0,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "Lato-Regular",
+                  "color": 6187372,
+                  "alpha": 255,
+                  "ascender": 0.8050000071525574,
+                  "descender": -0.19499999284744263,
+                  "text": "world, they eliminate complexity and unfamiliarity so they can ",
+                  "origin": [
+                    31.29330825805664,
+                    162.80606079101562
+                  ],
+                  "bbox": [
+                    31.29330825805664,
+                    153.95106506347656,
+                    328.8543395996094,
+                    164.95106506347656
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                31.29330825805664,
+                153.95106506347656,
+                328.8543395996094,
+                164.95106506347656
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 11.0,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "Lato-Regular",
+                  "color": 6187372,
+                  "alpha": 255,
+                  "ascender": 0.8050000071525574,
+                  "descender": -0.19499999284744263,
+                  "text": "observe a reality in its most simplistic form. Eliminating extraneous ",
+                  "origin": [
+                    31.29330825805664,
+                    177.80606079101562
+                  ],
+                  "bbox": [
+                    31.29330825805664,
+                    168.95106506347656,
+                    351.82232666015625,
+                    179.95106506347656
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                31.29330825805664,
+                168.95106506347656,
+                351.82232666015625,
+                179.95106506347656
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 11.0,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "Lato-Regular",
+                  "color": 6187372,
+                  "alpha": 255,
+                  "ascender": 0.8050000071525574,
+                  "descender": -0.19499999284744263,
+                  "text": "stimuli helps the mind create meaning. ",
+                  "origin": [
+                    31.29330825805664,
+                    192.80606079101562
+                  ],
+                  "bbox": [
+                    31.29330825805664,
+                    183.95106506347656,
+                    216.2913360595703,
+                    194.95106506347656
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                31.29330825805664,
+                183.95106506347656,
+                216.2913360595703,
+                194.95106506347656
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 3,
+          "flags": 0,
+          "bbox": [
+            31.29330825805664,
+            213.95106506347656,
+            352.6473388671875,
+            269.9510498046875
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.0,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "Lato-Regular",
+                  "color": 6187372,
+                  "alpha": 255,
+                  "ascender": 0.8050000071525574,
+                  "descender": -0.19499999284744263,
+                  "text": "This meaning created by perception implies a global regularity, ",
+                  "origin": [
+                    31.29330825805664,
+                    222.80606079101562
+                  ],
+                  "bbox": [
+                    31.29330825805664,
+                    213.95106506347656,
+                    331.1423645019531,
+                    224.95106506347656
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                31.29330825805664,
+                213.95106506347656,
+                331.1423645019531,
+                224.95106506347656
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 11.0,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "Lato-Regular",
+                  "color": 6187372,
+                  "alpha": 255,
+                  "ascender": 0.8050000071525574,
+                  "descender": -0.19499999284744263,
+                  "text": "which is often mentally prioritized over spatial relations. The law of ",
+                  "origin": [
+                    31.29330825805664,
+                    237.80606079101562
+                  ],
+                  "bbox": [
+                    31.29330825805664,
+                    228.95106506347656,
+                    352.6473388671875,
+                    239.95106506347656
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                31.29330825805664,
+                228.95106506347656,
+                352.6473388671875,
+                239.95106506347656
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 11.0,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "Lato-Regular",
+                  "color": 6187372,
+                  "alpha": 255,
+                  "ascender": 0.8050000071525574,
+                  "descender": -0.19499999284744263,
+                  "text": "good gestalt focuses on the idea of conciseness, which is what all of ",
+                  "origin": [
+                    31.29330825805664,
+                    252.80606079101562
+                  ],
+                  "bbox": [
+                    31.29330825805664,
+                    243.95106506347656,
+                    351.45928955078125,
+                    254.95106506347656
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                31.29330825805664,
+                243.95106506347656,
+                351.45928955078125,
+                254.95106506347656
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 11.0,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "Lato-Regular",
+                  "color": 6187372,
+                  "alpha": 255,
+                  "ascender": 0.8050000071525574,
+                  "descender": -0.19499999284744263,
+                  "text": "gestalt theory is based on. ",
+                  "origin": [
+                    31.29330825805664,
+                    267.8060607910156
+                  ],
+                  "bbox": [
+                    31.29330825805664,
+                    258.9510498046875,
+                    157.39732360839844,
+                    269.9510498046875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                31.29330825805664,
+                258.9510498046875,
+                157.39732360839844,
+                269.9510498046875
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "extraction_flags": 195,
+    "sort": false
+  },
+  "images": {
+    "status": "ok",
+    "options": {
+      "hashes": true,
+      "xrefs": true
+    },
+    "digest_algorithm": "md5",
+    "digest_encoding": "hex",
+    "items": [
+      {
+        "number": 4,
+        "bbox": [
+          477.8700866699219,
+          90.74606323242188,
+          654.4921264648438,
+          363.26971435546875
+        ],
+        "transform": [
+          176.62205505371094,
+          0.0,
+          -0.0,
+          272.5236511230469,
+          477.8700866699219,
+          90.74606323242188
+        ],
+        "width": 256,
+        "height": 395,
+        "colorspace": 3,
+        "cs-name": "DeviceRGB",
+        "xres": 96,
+        "yres": 96,
+        "bpc": 8,
+        "size": 9743,
+        "digest": "2ef7b461992d5550b9eae123b0e912a5",
+        "has-mask": false,
+        "xref": 78
+      }
+    ]
+  },
+  "render": {
+    "status": "ok",
+    "dpi": 144,
+    "dpi_rule": null,
+    "width": 1440,
+    "height": 810,
+    "coordinate_system": "rendered_page_image_pixels",
+    "origin": "top_left",
+    "unit": "pixel",
+    "render_color_order": "RGB",
+    "input_color_order": "BGR",
+    "annotation_included": true,
+    "pixmap_origin_pixels": [
+      0,
+      0
+    ],
+    "pixel_to_pdf_matrix": [
+      0.5,
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      0.0
+    ]
+  },
+  "page_image": {
+    "path": "documents/670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82/page_00011.png",
+    "sha256": "75edc7159f28023eaa87511c4854c140997dfb3355c558cf83f59155d49739eb"
+  },
+  "parsing": {
+    "page_id": "670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82:p11",
+    "source": "pp_structure_v3",
+    "status": "ok",
+    "raw": {
+      "res": {
+        "input_path": null,
+        "page_index": null,
+        "page_count": null,
+        "width": 1440,
+        "height": 810,
+        "model_settings": {
+          "use_doc_preprocessor": true,
+          "use_seal_recognition": false,
+          "use_table_recognition": true,
+          "use_formula_recognition": true,
+          "use_chart_recognition": true,
+          "use_region_detection": true,
+          "format_block_content": false,
+          "markdown_ignore_labels": []
+        },
+        "parsing_res_list": [
+          {
+            "block_label": "doc_title",
+            "block_content": "Gestalt Principles of Visual Perception ",
+            "block_bbox": [
+              58,
+              81,
+              1197,
+              147
+            ],
+            "block_id": 0,
+            "block_order": 1
+          },
+          {
+            "block_label": "text",
+            "block_content": "Law of good Gestalt. Elements of objects tend to be perceptually grouped together if they form a pattern that is regular,simple, and orderly. This law implies that as individuals perceive the world, they eliminate complexity and unfamiliarity so they can observe a reality in its most simplistic form. Eliminating extraneous stimuli helps the mind create meaning.\n",
+            "block_bbox": [
+              55,
+              200,
+              705,
+              389
+            ],
+            "block_id": 1,
+            "block_order": 2
+          },
+          {
+            "block_label": "text",
+            "block_content": "This meaning created by perception implies a global regularity,which is often mentally prioritized over spatial relations. The law of good gestalt focuses on the idea of conciseness, which is what all of gestalt theory is based on.\n",
+            "block_bbox": [
+              56,
+              426,
+              701,
+              538
+            ],
+            "block_id": 2,
+            "block_order": 3
+          },
+          {
+            "block_label": "image",
+            "block_content": "",
+            "block_bbox": [
+              989,
+              177,
+              1255,
+              731
+            ],
+            "block_id": 3,
+            "block_order": null
+          }
+        ],
+        "doc_preprocessor_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_orientation_classify": false,
+            "use_doc_unwarping": false
+          },
+          "angle": -1
+        },
+        "layout_det_res": {
+          "input_path": null,
+          "page_index": null,
+          "boxes": [
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9704181551933289,
+              "coordinate": [
+                56.210693359375,
+                426.13580322265625,
+                701.8385620117188,
+                538.3606567382812
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9520872831344604,
+              "coordinate": [
+                55.561248779296875,
+                200.78924560546875,
+                705.070068359375,
+                389.0467529296875
+              ]
+            },
+            {
+              "cls_id": 0,
+              "label": "paragraph_title",
+              "score": 0.5917481184005737,
+              "coordinate": [
+                58.14581298828125,
+                81.54850769042969,
+                1197.808837890625,
+                147.51063537597656
+              ]
+            },
+            {
+              "cls_id": 1,
+              "label": "image",
+              "score": 0.5325294733047485,
+              "coordinate": [
+                989.970947265625,
+                177.96978759765625,
+                1255.842529296875,
+                731.1998901367188
+              ]
+            },
+            {
+              "cls_id": 0,
+              "label": "paragraph_title",
+              "score": 0.3481045961380005,
+              "coordinate": [
+                58.20306396484375,
+                199.73390197753906,
+                683.0535888671875,
+                235.9706268310547
+              ]
+            }
+          ]
+        },
+        "overall_ocr_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_preprocessor": false,
+            "use_textline_orientation": true
+          },
+          "dt_polys": [
+            [
+              [
+                58,
+                80
+              ],
+              [
+                1199,
+                82
+              ],
+              [
+                1199,
+                150
+              ],
+              [
+                58,
+                148
+              ]
+            ],
+            [
+              [
+                59,
+                198
+              ],
+              [
+                682,
+                199
+              ],
+              [
+                682,
+                237
+              ],
+              [
+                59,
+                236
+              ]
+            ],
+            [
+              [
+                61,
+                247
+              ],
+              [
+                706,
+                247
+              ],
+              [
+                706,
+                270
+              ],
+              [
+                61,
+                270
+              ]
+            ],
+            [
+              [
+                60,
+                276
+              ],
+              [
+                705,
+                276
+              ],
+              [
+                705,
+                300
+              ],
+              [
+                60,
+                300
+              ]
+            ],
+            [
+              [
+                60,
+                307
+              ],
+              [
+                654,
+                307
+              ],
+              [
+                654,
+                330
+              ],
+              [
+                60,
+                330
+              ]
+            ],
+            [
+              [
+                61,
+                338
+              ],
+              [
+                699,
+                338
+              ],
+              [
+                699,
+                358
+              ],
+              [
+                61,
+                358
+              ]
+            ],
+            [
+              [
+                59,
+                365
+              ],
+              [
+                429,
+                367
+              ],
+              [
+                429,
+                391
+              ],
+              [
+                59,
+                390
+              ]
+            ],
+            [
+              [
+                59,
+                425
+              ],
+              [
+                658,
+                426
+              ],
+              [
+                658,
+                451
+              ],
+              [
+                59,
+                450
+              ]
+            ],
+            [
+              [
+                61,
+                458
+              ],
+              [
+                702,
+                458
+              ],
+              [
+                702,
+                478
+              ],
+              [
+                61,
+                478
+              ]
+            ],
+            [
+              [
+                59,
+                487
+              ],
+              [
+                701,
+                485
+              ],
+              [
+                701,
+                509
+              ],
+              [
+                59,
+                511
+              ]
+            ],
+            [
+              [
+                60,
+                517
+              ],
+              [
+                311,
+                517
+              ],
+              [
+                311,
+                541
+              ],
+              [
+                60,
+                541
+              ]
+            ]
+          ],
+          "text_det_params": {
+            "limit_side_len": 736,
+            "limit_type": "min",
+            "thresh": 0.3,
+            "max_side_limit": 4000,
+            "box_thresh": 0.6,
+            "unclip_ratio": 1.5
+          },
+          "text_type": "general",
+          "textline_orientation_angles": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "text_rec_score_thresh": 0.0,
+          "return_word_box": false,
+          "rec_texts": [
+            "Gestalt Principles of Visual Perception",
+            "Law of good Gestalt. Elements of objects tend to be",
+            "perceptually grouped together if they form a pattern that is regular,",
+            "simple, and orderly. This law implies that as individuals perceive the",
+            "world, they eliminate complexity and unfamiliarity so they can",
+            "observe a reality in its most simplistic form. Eliminating extraneous",
+            "stimuli helps the mind create meaning.",
+            "This meaning created by perception implies a global regularity,",
+            "which is often mentally prioritized over spatial relations. The law of",
+            "good gestalt focuses on the idea of conciseness, which is what all of",
+            "gestalt theory is based on."
+          ],
+          "rec_scores": [
+            0.998967707157135,
+            0.9964648485183716,
+            0.9946576356887817,
+            0.9880766868591309,
+            0.9997838139533997,
+            0.9942914247512817,
+            0.9981561899185181,
+            0.991948127746582,
+            0.9990097880363464,
+            0.9999710321426392,
+            0.9978858828544617
+          ],
+          "rec_polys": [
+            [
+              [
+                58,
+                80
+              ],
+              [
+                1199,
+                82
+              ],
+              [
+                1199,
+                150
+              ],
+              [
+                58,
+                148
+              ]
+            ],
+            [
+              [
+                59,
+                198
+              ],
+              [
+                682,
+                199
+              ],
+              [
+                682,
+                237
+              ],
+              [
+                59,
+                236
+              ]
+            ],
+            [
+              [
+                61,
+                247
+              ],
+              [
+                706,
+                247
+              ],
+              [
+                706,
+                270
+              ],
+              [
+                61,
+                270
+              ]
+            ],
+            [
+              [
+                60,
+                276
+              ],
+              [
+                705,
+                276
+              ],
+              [
+                705,
+                300
+              ],
+              [
+                60,
+                300
+              ]
+            ],
+            [
+              [
+                60,
+                307
+              ],
+              [
+                654,
+                307
+              ],
+              [
+                654,
+                330
+              ],
+              [
+                60,
+                330
+              ]
+            ],
+            [
+              [
+                61,
+                338
+              ],
+              [
+                699,
+                338
+              ],
+              [
+                699,
+                358
+              ],
+              [
+                61,
+                358
+              ]
+            ],
+            [
+              [
+                59,
+                365
+              ],
+              [
+                429,
+                367
+              ],
+              [
+                429,
+                391
+              ],
+              [
+                59,
+                390
+              ]
+            ],
+            [
+              [
+                59,
+                425
+              ],
+              [
+                658,
+                426
+              ],
+              [
+                658,
+                451
+              ],
+              [
+                59,
+                450
+              ]
+            ],
+            [
+              [
+                61,
+                458
+              ],
+              [
+                702,
+                458
+              ],
+              [
+                702,
+                478
+              ],
+              [
+                61,
+                478
+              ]
+            ],
+            [
+              [
+                59,
+                487
+              ],
+              [
+                701,
+                485
+              ],
+              [
+                701,
+                509
+              ],
+              [
+                59,
+                511
+              ]
+            ],
+            [
+              [
+                60,
+                517
+              ],
+              [
+                311,
+                517
+              ],
+              [
+                311,
+                541
+              ],
+              [
+                60,
+                541
+              ]
+            ]
+          ],
+          "rec_boxes": [
+            [
+              58,
+              80,
+              1199,
+              150
+            ],
+            [
+              59,
+              198,
+              682,
+              237
+            ],
+            [
+              61,
+              247,
+              706,
+              270
+            ],
+            [
+              60,
+              276,
+              705,
+              300
+            ],
+            [
+              60,
+              307,
+              654,
+              330
+            ],
+            [
+              61,
+              338,
+              699,
+              358
+            ],
+            [
+              59,
+              365,
+              429,
+              391
+            ],
+            [
+              59,
+              425,
+              658,
+              451
+            ],
+            [
+              61,
+              458,
+              702,
+              478
+            ],
+            [
+              59,
+              485,
+              701,
+              511
+            ],
+            [
+              60,
+              517,
+              311,
+              541
+            ]
+          ]
+        }
+      }
+    },
+    "blocks": [
+      {
+        "element_id": "670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82:p11:structure:0",
+        "id_origin": "project_generated",
+        "page_id": "670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82:p11",
+        "source": "pp_structure_v3",
+        "source_list_index": 0,
+        "model_block_id": 0,
+        "model_block_order": 1,
+        "model_group_id": null,
+        "label": "doc_title",
+        "content": "Gestalt Principles of Visual Perception ",
+        "bbox_image_pixels": [
+          58.0,
+          81.0,
+          1197.0,
+          147.0
+        ],
+        "polygon_pdf_points": [
+          [
+            29.0,
+            40.5
+          ],
+          [
+            598.5,
+            40.5
+          ],
+          [
+            598.5,
+            73.5
+          ],
+          [
+            29.0,
+            73.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          29.0,
+          40.5,
+          598.5,
+          73.5
+        ]
+      },
+      {
+        "element_id": "670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82:p11:structure:1",
+        "id_origin": "project_generated",
+        "page_id": "670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82:p11",
+        "source": "pp_structure_v3",
+        "source_list_index": 1,
+        "model_block_id": 1,
+        "model_block_order": 2,
+        "model_group_id": null,
+        "label": "text",
+        "content": "Law of good Gestalt. Elements of objects tend to be perceptually grouped together if they form a pattern that is regular,simple, and orderly. This law implies that as individuals perceive the world, they eliminate complexity and unfamiliarity so they can observe a reality in its most simplistic form. Eliminating extraneous stimuli helps the mind create meaning.\n",
+        "bbox_image_pixels": [
+          55.0,
+          200.0,
+          705.0,
+          389.0
+        ],
+        "polygon_pdf_points": [
+          [
+            27.5,
+            100.0
+          ],
+          [
+            352.5,
+            100.0
+          ],
+          [
+            352.5,
+            194.5
+          ],
+          [
+            27.5,
+            194.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          27.5,
+          100.0,
+          352.5,
+          194.5
+        ]
+      },
+      {
+        "element_id": "670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82:p11:structure:2",
+        "id_origin": "project_generated",
+        "page_id": "670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82:p11",
+        "source": "pp_structure_v3",
+        "source_list_index": 2,
+        "model_block_id": 2,
+        "model_block_order": 3,
+        "model_group_id": null,
+        "label": "text",
+        "content": "This meaning created by perception implies a global regularity,which is often mentally prioritized over spatial relations. The law of good gestalt focuses on the idea of conciseness, which is what all of gestalt theory is based on.\n",
+        "bbox_image_pixels": [
+          56.0,
+          426.0,
+          701.0,
+          538.0
+        ],
+        "polygon_pdf_points": [
+          [
+            28.0,
+            213.0
+          ],
+          [
+            350.5,
+            213.0
+          ],
+          [
+            350.5,
+            269.0
+          ],
+          [
+            28.0,
+            269.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          28.0,
+          213.0,
+          350.5,
+          269.0
+        ]
+      },
+      {
+        "element_id": "670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82:p11:structure:3",
+        "id_origin": "project_generated",
+        "page_id": "670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82:p11",
+        "source": "pp_structure_v3",
+        "source_list_index": 3,
+        "model_block_id": 3,
+        "model_block_order": null,
+        "model_group_id": null,
+        "label": "image",
+        "content": "",
+        "bbox_image_pixels": [
+          989.0,
+          177.0,
+          1255.0,
+          731.0
+        ],
+        "polygon_pdf_points": [
+          [
+            494.5,
+            88.5
+          ],
+          [
+            627.5,
+            88.5
+          ],
+          [
+            627.5,
+            365.5
+          ],
+          [
+            494.5,
+            365.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          494.5,
+          88.5,
+          627.5,
+          365.5
+        ]
+      }
+    ],
+    "block_count": 4,
+    "character_count": 633,
+    "input_image": {
+      "width": 1440,
+      "height": 810,
+      "color_order": "BGR",
+      "coordinate_system": "rendered_page_image_pixels"
+    },
+    "result_images": {
+      "status": "ok",
+      "items": [
+        {
+          "reference": "imgs/img_in_image_box_989_177_1255_731.jpg",
+          "path": "documents/670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82/page_00011/imgs/img_in_image_box_989_177_1255_731.jpg",
+          "sha256": "829e21ca0491202b4d784fe4b65a716d4412ff787019709b738d73e49243a323"
+        }
+      ]
+    },
+    "elapsed_seconds": 20.15711927600205,
+    "coordinate_status": "ok"
+  },
+  "review": {
+    "review_page_number": 11,
+    "status": "ok",
+    "drawn_count": 4,
+    "warnings": [],
+    "boundary_rounding": [],
+    "boundary_tolerance_points": 0.5,
+    "json_path": "documents/670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82/page_00011.json",
+    "path": "documents/670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82/review_structure.pdf"
+  },
+  "elapsed_seconds": 21.597719512996264,
+  "experiment": {
+    "run_id": "12963a77-bf50-4f4a-a1e6-2fb731d0c919",
+    "stage_run_id": "abe2140c-99ec-4850-90c9-d036d7fe6957"
+  }
+}

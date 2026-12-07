@@ -8,8 +8,9 @@
 대조 기준으로 쓰되, 이미지 속 글자가 없고 단어 좌표가 어림값이라 신호는 검토 후보일 뿐이다.
 """
 
-# 표준 라이브러리: math는 좌표·기준값의 유한성을, re는 출력의 단어를 검사한다.
+# 표준 라이브러리: html은 표 HTML의 문자 참조 복원, math는 좌표·기준값의 유한성을, re는 출력의 단어를 검사한다.
 # Counter는 반복 횟수를 집계하고 HTMLParser는 표 태그와 병합 범위를 읽는다. Path는 기준값 설정 파일 경로다.
+import html
 import math
 import re
 from collections import Counter
@@ -35,7 +36,9 @@ from . import table_text_layer, text_layer
 # 0.6.0: 텍스트층 단어를 공백 없이 붙은 span끼리 잇고(작은 대문자), 같은 span 안은 칸을 나누지 않는다. 표 열 수는 텍스트층으로 다시 만든 표가 clean_grid 검사를 통과할 때만 그 표로 센다.
 #        그림 단어 재현율도 글꼴 하한 미만 글자를 뺀다. 글 블록의 텍스트층 단어 재현율 신호(text_block_text_layer_recall) 추가.
 #        근거: docs/planning/PARSING_SIGNAL_FOLLOWUP_PLAN.md 2.2·3.1~3.4절
-RULE_VERSION = "0.6.0"
+# 0.7.0: 낮은 점수 OCR 줄 신호(low_ocr_score) 추가. 기존 규칙의 판정은 0.6.0과 같다. 표 칸 글자 교정·후보 검사·아이콘 글자
+#        거르기 기준값(보강이 읽는다)도 이 설정 파일에 더했다. 근거: docs/planning/PARSING_PARTIAL_ISSUES_PLAN.md 2·4·5절
+RULE_VERSION = "0.7.0"
 # 아래 수치는 개발용 초기값이며 환각 확정 기준이 아니다. 신호는 원본과 대조할 후보를 고를 뿐이다.
 # 반복·길이 수치를 처음 정한 이유는 커밋·문서 어디에도 기록되지 않았다. 그래서 값마다 단위·역할과
 # 저장된 실행에서 잰 분포만 적는다. 측정은 tools/limits_distribution.py로 2026-11-12에 했고, 대상은
@@ -121,6 +124,27 @@ LIMIT_KEYS = (
     # 단위: 글 블록 안 텍스트층 단어 중 출력에도 있는 비율. 이 미만이면 OCR이 글을 깨뜨린 후보로 본다.
     # 측정: Structure 글 블록 248개 중 최솟값 0.0(Toyota p34 각주 `No une t.`), 하위 2% 0.6, 중앙값 1.0. 0.5~0.8은 숫자·단어가 붙은 출력이 대부분이다.
     "text_block_text_layer_recall",
+
+    # 아래는 0.7.0에서 더한 값이다. 근거는 docs/planning/PARSING_PARTIAL_ISSUES_PLAN.md이고 개발 표본(선정 27페이지)에서 정했다.
+    # 단위: 단어 수. 표 칸 글자 교정(보강)이 다른 구간을 텍스트층 단어로 바꾸려면 옆에 있어야 하는 일치 단어 수다(계획 2.5절).
+    # Toyota p34의 세 군데는 앞쪽 일치 단어가 모두 2개 이상이다. 1이면 흔한 단어 하나로 엉뚱한 구간을 붙일 수 있다.
+    "table_cell_fix_min_match_tokens",
+    # 단위: difflib 글자 비율(0~1). 칸 시작·끝에 붙어 한쪽만 일치 단어로 고정된 구간을 바꿀 때 모델 글자와 텍스트층 글자의 하한이다.
+    # 측정(27쪽 개발 표본): 맞게 고칠 구간 Toyota p34 `81en`↔`18,917 yen` 0.57, `ar ues`↔`year as reference values` 0.40,
+    # 이웃 구조의 줄을 끌어온 Toyota p32 `in their`↔다음 글머리 항목 0.13. 두 무리 사이 값이다.
+    "table_cell_fix_min_edge_similarity",
+    # 단위: 표 영역 텍스트층 단어(다중집합) 중 후보 표에 든 비율. 텍스트층으로 다시 만든 표·선 기준 표 후보의 채택 하한이다(계획 2.4절).
+    # 숫자 없는 열이 통째로 빠진 후보를 숫자 검사로는 못 잡아 더했다. 값을 정한 측정은 docs/parsing/README.md "보강"에 적었다.
+    "table_candidate_min_word_coverage",
+    # 아이콘으로 보이는 OCR 글자 거르기(P-24, 계획 4.2절). 글자 수 이하이고 OCR 점수 미만이며, 텍스트층 단어 없는 그림 영역에 있고,
+    # 문서 텍스트층에 없는 문자 체계인 OCR 줄을 검색 글에서 뺀다. RAG p4의 圆 0.176·园 0.344·次 0.092가 대상이고,
+    # Toyota p7 붓글씨 일본어 줄(여러 글자)은 글자 수 조건에서 빠진다.
+    "icon_token_max_chars",
+    "icon_token_max_score",
+    # 단위: OCR 인식 점수(rec_scores, 0~1). 이 미만인 OCR 줄 글자가 블록 내용에 남아 있으면 low_ocr_score 신호를 낸다(계획 5.3절).
+    # 고치지 못하는 스캔 페이지 오인식을 평가에서 실패 원인별로 나누기 위한 표시다.
+    # 측정: 27쪽 Structure OCR 줄 3,119개 중 0.5 미만 35개이고 대부분 깨진 글자였다(계획 4.1절).
+    "ocr_line_min_score",
 )
 
 # 기준값 설정 파일과 그 스키마다. 저장소 루트의 configs/ 아래에 있고, 값을 바꿀 때는 이 파일만 고친다.
@@ -621,6 +645,38 @@ def visual_lines(record, box):
             and (line["size"] is None or line["size"] >= LIMITS["visual_text_layer_min_font_points"])]
 
 
+def low_score_lines(raw, blocks):
+    """블록 안 OCR 줄 중 점수가 ocr_line_min_score 미만이고 그 글자가 아직 블록 내용에 남은 줄이다(0.7.0).
+
+    줄 중심이 블록 상자(렌더링 픽셀) 안에 있는 줄을 본다. 보강이 블록 내용을 텍스트층 글자로 바꿔 그 줄 글자가 사라졌으면
+    신호를 내지 않는다. 반환: [(요소 ID, {"lines": [{"text", "score"}]})].
+    """
+    ocr = raw.get("overall_ocr_res") or {}
+    lines = [{"text": t, "score": float(s), "box": list(map(float, b))}
+             for t, s, b in zip(ocr.get("rec_texts", []), ocr.get("rec_scores", []), ocr.get("rec_boxes", []))
+             if t.strip() and float(s) < LIMITS["ocr_line_min_score"]]
+    found = []
+    for block in blocks:
+        box = block.get("bbox_image_pixels")
+        if not isinstance(box, list) or len(box) != 4:
+            continue
+        # 표 HTML은 태그를 지우고 문자 참조(&amp;)를 풀어 단어 흐름을 만든다(table_text_layer.table_tokens).
+        plain = html.unescape(re.sub(r"<[^>]*>", " ", block["content"]))
+        stream = table_text_layer.table_tokens(block["content"])
+        kept = []
+        for line in lines:
+            if not text_layer.center_inside(line["box"], box):
+                continue
+            tokens = text_layer.word_tokens(line["text"])
+            present = (table_text_layer.contains_sequence(stream, tokens) if tokens
+                       else line["text"].strip() in plain)
+            if present:
+                kept.append({"text": line["text"], "score": round(line["score"], 3)})
+        if kept:
+            found.append((block["element_id"], {"lines": kept}))
+    return found
+
+
 def review_status(findings):
     """의심·확정 오류가 있으면 검토 필요, 확인하지 못한 항목만 있으면 미해결로 나눈다.
 
@@ -767,6 +823,10 @@ def inspect_page(record):
                 if tokens_used >= LIMITS["table_structure_tokens"]:
                     add("table_structure_limit", "suspected", eid,
                         {"structure_tokens": tokens_used, "limit": LIMITS["table_structure_tokens"]})
+
+    if parsing.get("source") == STRUCTURE_TABLE_SOURCE:
+        for eid, evidence in low_score_lines(raw, blocks):
+            add("low_ocr_score", "suspected", eid, evidence)
 
     for gid, members in groups.items():
         if len(members) > 1 and any(not filled for _, filled in members):

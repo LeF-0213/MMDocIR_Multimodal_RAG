@@ -1,0 +1,527 @@
+{
+  "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p35",
+  "id_origin": "project_generated",
+  "document_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2",
+  "document_name": "competitiveoutcomes-091006065143-phpapp01_95",
+  "page_number": 35,
+  "page_numbering": "pdf_viewer_1_based",
+  "page_index": 34,
+  "source_sha256": "964fc4748a7698dd5af398a714f97cf430ff93f8646b75021c43bfb392fae870",
+  "status": "ok",
+  "geometry": {
+    "coordinate_system": "pymupdf_unrotated_page_points",
+    "origin": "top_left_of_unrotated_page",
+    "unit": "point_1/72_inch",
+    "rotation_degrees": 0,
+    "mediabox": [
+      0.0,
+      0.0,
+      768.0,
+      576.0
+    ],
+    "cropbox": [
+      0.0,
+      0.0,
+      768.0,
+      576.0
+    ],
+    "rotated_page_rect": [
+      0.0,
+      0.0,
+      768.0,
+      576.0
+    ]
+  },
+  "native": {
+    "status": "empty",
+    "text": "",
+    "raw": {
+      "width": 768.0,
+      "height": 576.0,
+      "blocks": []
+    },
+    "extraction_flags": 195,
+    "sort": false
+  },
+  "images": {
+    "status": "ok",
+    "options": {
+      "hashes": true,
+      "xrefs": true
+    },
+    "digest_algorithm": "md5",
+    "digest_encoding": "hex",
+    "items": [
+      {
+        "number": 0,
+        "bbox": [
+          0.0,
+          0.0,
+          768.0,
+          576.0
+        ],
+        "transform": [
+          768.0,
+          0.0,
+          -0.0,
+          576.0,
+          0.0,
+          0.0
+        ],
+        "width": 1024,
+        "height": 768,
+        "colorspace": 3,
+        "cs-name": "DeviceRGB",
+        "xres": 96,
+        "yres": 96,
+        "bpc": 8,
+        "size": 53808,
+        "digest": "4b529f70f5843813ef050c9adcf2fdfe",
+        "has-mask": false,
+        "xref": 106
+      }
+    ]
+  },
+  "render": {
+    "status": "ok",
+    "dpi": 144,
+    "dpi_rule": null,
+    "width": 1536,
+    "height": 1152,
+    "coordinate_system": "rendered_page_image_pixels",
+    "origin": "top_left",
+    "unit": "pixel",
+    "render_color_order": "RGB",
+    "input_color_order": "BGR",
+    "annotation_included": true,
+    "pixmap_origin_pixels": [
+      0,
+      0
+    ],
+    "pixel_to_pdf_matrix": [
+      0.5,
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      0.0
+    ]
+  },
+  "page_image": {
+    "path": "documents/ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2/page_00035.png",
+    "sha256": "316ab564397916bc040e05ce739f9e1767fd51ae76a9d6012d9d570b14a6cb8b"
+  },
+  "parsing": {
+    "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p35",
+    "source": "pp_structure_v3",
+    "status": "ok",
+    "raw": {
+      "res": {
+        "input_path": null,
+        "page_index": null,
+        "page_count": null,
+        "width": 1536,
+        "height": 1152,
+        "model_settings": {
+          "use_doc_preprocessor": true,
+          "use_seal_recognition": false,
+          "use_table_recognition": true,
+          "use_formula_recognition": true,
+          "use_chart_recognition": true,
+          "use_region_detection": true,
+          "format_block_content": false,
+          "markdown_ignore_labels": []
+        },
+        "parsing_res_list": [
+          {
+            "block_label": "doc_title",
+            "block_content": "Examples of hours accumulation ",
+            "block_bbox": [
+              145,
+              101,
+              1384,
+              183
+            ],
+            "block_id": 0,
+            "block_order": 1
+          },
+          {
+            "block_label": "text",
+            "block_content": "Who said that after he became a professional football player, “The first 10 years, my wife and I didn't take a vacation\"?\n",
+            "block_bbox": [
+              79,
+              285,
+              1425,
+              506
+            ],
+            "block_id": 1,
+            "block_order": 2
+          }
+        ],
+        "doc_preprocessor_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_orientation_classify": false,
+            "use_doc_unwarping": false
+          },
+          "angle": -1
+        },
+        "layout_det_res": {
+          "input_path": null,
+          "page_index": null,
+          "boxes": [
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9571077227592468,
+              "coordinate": [
+                79.403076171875,
+                285.392822265625,
+                1425.514404296875,
+                506.9674072265625
+              ]
+            },
+            {
+              "cls_id": 0,
+              "label": "paragraph_title",
+              "score": 0.7727329134941101,
+              "coordinate": [
+                145.65582275390625,
+                101.12332153320312,
+                1384.349609375,
+                183.61553955078125
+              ]
+            }
+          ]
+        },
+        "overall_ocr_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_preprocessor": false,
+            "use_textline_orientation": true
+          },
+          "dt_polys": [
+            [
+              [
+                145,
+                99
+              ],
+              [
+                1389,
+                93
+              ],
+              [
+                1389,
+                188
+              ],
+              [
+                145,
+                194
+              ]
+            ],
+            [
+              [
+                88,
+                285
+              ],
+              [
+                1355,
+                285
+              ],
+              [
+                1355,
+                352
+              ],
+              [
+                88,
+                352
+              ]
+            ],
+            [
+              [
+                86,
+                367
+              ],
+              [
+                1429,
+                367
+              ],
+              [
+                1429,
+                437
+              ],
+              [
+                86,
+                437
+              ]
+            ],
+            [
+              [
+                90,
+                451
+              ],
+              [
+                745,
+                451
+              ],
+              [
+                745,
+                512
+              ],
+              [
+                90,
+                512
+              ]
+            ]
+          ],
+          "text_det_params": {
+            "limit_side_len": 736,
+            "limit_type": "min",
+            "thresh": 0.3,
+            "max_side_limit": 4000,
+            "box_thresh": 0.6,
+            "unclip_ratio": 1.5
+          },
+          "text_type": "general",
+          "textline_orientation_angles": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "text_rec_score_thresh": 0.0,
+          "return_word_box": false,
+          "rec_texts": [
+            "Examples of hours accumulation",
+            "Who said that after he became a professional",
+            "football player, “The first 10 years, my wife and I",
+            "didn't take a vacation\"?"
+          ],
+          "rec_scores": [
+            0.9989296197891235,
+            0.9967982769012451,
+            0.9903813600540161,
+            0.9974566102027893
+          ],
+          "rec_polys": [
+            [
+              [
+                145,
+                99
+              ],
+              [
+                1389,
+                93
+              ],
+              [
+                1389,
+                188
+              ],
+              [
+                145,
+                194
+              ]
+            ],
+            [
+              [
+                88,
+                285
+              ],
+              [
+                1355,
+                285
+              ],
+              [
+                1355,
+                352
+              ],
+              [
+                88,
+                352
+              ]
+            ],
+            [
+              [
+                86,
+                367
+              ],
+              [
+                1429,
+                367
+              ],
+              [
+                1429,
+                437
+              ],
+              [
+                86,
+                437
+              ]
+            ],
+            [
+              [
+                90,
+                451
+              ],
+              [
+                745,
+                451
+              ],
+              [
+                745,
+                512
+              ],
+              [
+                90,
+                512
+              ]
+            ]
+          ],
+          "rec_boxes": [
+            [
+              145,
+              93,
+              1389,
+              194
+            ],
+            [
+              88,
+              285,
+              1355,
+              352
+            ],
+            [
+              86,
+              367,
+              1429,
+              437
+            ],
+            [
+              90,
+              451,
+              745,
+              512
+            ]
+          ]
+        }
+      }
+    },
+    "blocks": [
+      {
+        "element_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p35:structure:0",
+        "id_origin": "project_generated",
+        "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p35",
+        "source": "pp_structure_v3",
+        "source_list_index": 0,
+        "model_block_id": 0,
+        "model_block_order": 1,
+        "model_group_id": null,
+        "label": "doc_title",
+        "content": "Examples of hours accumulation ",
+        "bbox_image_pixels": [
+          145.0,
+          101.0,
+          1384.0,
+          183.0
+        ],
+        "polygon_pdf_points": [
+          [
+            72.5,
+            50.5
+          ],
+          [
+            692.0,
+            50.5
+          ],
+          [
+            692.0,
+            91.5
+          ],
+          [
+            72.5,
+            91.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          72.5,
+          50.5,
+          692.0,
+          91.5
+        ]
+      },
+      {
+        "element_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p35:structure:1",
+        "id_origin": "project_generated",
+        "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p35",
+        "source": "pp_structure_v3",
+        "source_list_index": 1,
+        "model_block_id": 1,
+        "model_block_order": 2,
+        "model_group_id": null,
+        "label": "text",
+        "content": "Who said that after he became a professional football player, “The first 10 years, my wife and I didn't take a vacation\"?\n",
+        "bbox_image_pixels": [
+          79.0,
+          285.0,
+          1425.0,
+          506.0
+        ],
+        "polygon_pdf_points": [
+          [
+            39.5,
+            142.5
+          ],
+          [
+            712.5,
+            142.5
+          ],
+          [
+            712.5,
+            253.0
+          ],
+          [
+            39.5,
+            253.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          39.5,
+          142.5,
+          712.5,
+          253.0
+        ]
+      }
+    ],
+    "block_count": 2,
+    "character_count": 151,
+    "input_image": {
+      "width": 1536,
+      "height": 1152,
+      "color_order": "BGR",
+      "coordinate_system": "rendered_page_image_pixels"
+    },
+    "result_images": {
+      "status": "ok",
+      "items": []
+    },
+    "elapsed_seconds": 18.677198215969838,
+    "coordinate_status": "ok"
+  },
+  "review": {
+    "review_page_number": 35,
+    "status": "ok",
+    "drawn_count": 2,
+    "warnings": [],
+    "boundary_rounding": [],
+    "boundary_tolerance_points": 0.5,
+    "json_path": "documents/ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2/page_00035.json",
+    "path": "documents/ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2/review_structure.pdf"
+  },
+  "elapsed_seconds": 20.20531078998465,
+  "experiment": {
+    "run_id": "12963a77-bf50-4f4a-a1e6-2fb731d0c919",
+    "stage_run_id": "abe2140c-99ec-4850-90c9-d036d7fe6957"
+  }
+}

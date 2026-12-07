@@ -1,0 +1,2955 @@
+{
+  "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p91",
+  "id_origin": "project_generated",
+  "document_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36",
+  "document_name": "3M_2018_10K",
+  "page_number": 91,
+  "page_numbering": "pdf_viewer_1_based",
+  "page_index": 90,
+  "source_sha256": "faf10c53fc6f1a8aa346ec3db79145e3ae6fbb3753c8064924e174d0a973934d",
+  "status": "ok",
+  "geometry": {
+    "coordinate_system": "pymupdf_unrotated_page_points",
+    "origin": "top_left_of_unrotated_page",
+    "unit": "point_1/72_inch",
+    "rotation_degrees": 0,
+    "mediabox": [
+      0.0,
+      0.0,
+      612.0,
+      792.0
+    ],
+    "cropbox": [
+      0.0,
+      0.0,
+      612.0,
+      792.0
+    ],
+    "rotated_page_rect": [
+      0.0,
+      0.0,
+      612.0,
+      792.0
+    ]
+  },
+  "native": {
+    "status": "ok",
+    "text": "Table of Contents \nThe Company has made deposits for its defined benefit plans with independent trustees. Trust funds and deposits with insurance companies are maintained\nto provide pension benefits to plan participants and their beneficiaries. There are no plan assets in the non-qualified plan due to its nature. For its U.S.\npostretirement health care and life insurance benefit plans, the Company has set aside amounts at least equal to annual benefit payments with an\nindependent trustee.\n \nThe Company also sponsors employee savings plans under Section 401(k) of the Internal Revenue Code. These plans are offered to substantially all regular\nU.S. employees. For eligible employees hired prior to January 1, 2009, employee 401(k) contributions of up to 5% of eligible compensation matched in\ncash at rates of 45% or 60%, depending on the plan in which the employee participates. Employees hired on or after January 1, 2009, receive a cash match\nof 100% for employee 401(k) contributions of up to 5% of eligible compensation and receive an employer retirement income account cash contribution of\n3% of the participant’s total eligible compensation. All contributions are invested in a number of investment funds pursuant to the employees’ elections.\nEmployer contributions to the U.S. defined contribution plans were $173 million, $159 million and $139 million for 2018, 2017 and 2016, respectively. 3M\nsubsidiaries in various international countries also participate in defined contribution plans. Employer contributions to the international defined contribution\nplans were $99 million, $88 million and $87 million for 2018, 2017 and 2016, respectively.\n \nThe Company adopted ASU No. 2017-07, Improving the Presentation of Net Periodic Pension Cost and Net Periodic Postretirement Benefit Cost ,\neffective January 1, 2018 on a retrospective basis. This ASU changed how employers that sponsor defined benefit pension and/or other postretirement\nbenefit plans present the net periodic benefit cost in the income statement. Under the new standard, only the service cost component of net periodic benefit\ncost is included in operating expenses and only the service cost component is eligible for capitalization into assets such as inventory. All other net periodic\nbenefit costs components (such as interest, expected return on plan assets, prior service cost amortization and actuarial gain/loss amortization) are reported\noutside of operating income. See Note 1 for additional details.\n \nThe following tables include a reconciliation of the beginning and ending balances of the benefit obligation and the fair value of plan assets as well as a\nsummary of the related amounts recognized in the Company’s consolidated balance sheet as of December 31 of the respective years. 3M also has certain\nnon-qualified unfunded pension and postretirement benefit plans, inclusive of plans related to supplement/excess benefits for employees impacted by\nparticular relocations and other matters, that individually and in the aggregate are not significant and which are not included in the tables that follow. The\nobligations for these plans are included within other liabilities in the Company’s consolidated balance sheet and aggregated less than $40 million as of\nDecember 31, 2018 and 2017.\n91\n ",
+    "raw": {
+      "width": 612.0,
+      "height": 792.0,
+      "blocks": [
+        {
+          "type": 0,
+          "number": 0,
+          "flags": 0,
+          "bbox": [
+            56.70000076293945,
+            19.75244140625,
+            114.43440246582031,
+            28.390331268310547
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 353217,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Table of Contents ",
+                  "origin": [
+                    56.70000076293945,
+                    26.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    19.75244140625,
+                    114.43440246582031,
+                    28.390331268310547
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                19.75244140625,
+                114.43440246582031,
+                28.390331268310547
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 1,
+          "flags": 0,
+          "bbox": [
+            56.70000076293945,
+            52.75244140625,
+            543.4188232421875,
+            295.39031982421875
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "The Company has made deposits for its defined benefit plans with independent trustees. Trust funds and deposits with insurance companies are maintained",
+                  "origin": [
+                    56.70000076293945,
+                    59.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    52.75244140625,
+                    540.3344116210938,
+                    61.39033126831055
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                52.75244140625,
+                540.3344116210938,
+                61.39033126831055
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "to provide pension benefits to plan participants and their beneficiaries. There are no plan assets in the non-qualified plan due to its nature. For its U.S.",
+                  "origin": [
+                    56.70000076293945,
+                    68.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    61.75244140625,
+                    523.6906127929688,
+                    70.39033508300781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                61.75244140625,
+                523.6906127929688,
+                70.39033508300781
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "postretirement health care and life insurance benefit plans, the Company has set aside amounts at least equal to annual benefit payments with an",
+                  "origin": [
+                    56.70000076293945,
+                    77.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    70.75244140625,
+                    505.8813171386719,
+                    79.39033508300781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                70.75244140625,
+                505.8813171386719,
+                79.39033508300781
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "independent trustee.",
+                  "origin": [
+                    56.70000076293945,
+                    86.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    79.75244140625,
+                    119.46878051757812,
+                    88.39033508300781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                79.75244140625,
+                119.46878051757812,
+                88.39033508300781
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    95.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    88.75244140625,
+                    58.6343994140625,
+                    97.39033508300781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                88.75244140625,
+                58.6343994140625,
+                97.39033508300781
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "The Company also sponsors employee savings plans under Section 401(k) of the Internal Revenue Code. These plans are offered to substantially all regular",
+                  "origin": [
+                    56.70000076293945,
+                    104.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    97.75244140625,
+                    542.292724609375,
+                    106.39033508300781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                97.75244140625,
+                542.292724609375,
+                106.39033508300781
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "U.S. employees. For eligible employees hired prior to January 1, 2009, employee 401(k) contributions of up to 5% of eligible compensation matched in",
+                  "origin": [
+                    56.70000076293945,
+                    113.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    106.75244140625,
+                    529.815673828125,
+                    115.39033508300781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                106.75244140625,
+                529.815673828125,
+                115.39033508300781
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "cash at rates of 45% or 60%, depending on the plan in which the employee participates. Employees hired on or after January 1, 2009, receive a cash match",
+                  "origin": [
+                    56.70000076293945,
+                    122.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    115.75244140625,
+                    538.8344116210938,
+                    124.39033508300781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                115.75244140625,
+                538.8344116210938,
+                124.39033508300781
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "of 100% for employee 401(k) contributions of up to 5% of eligible compensation and receive an employer retirement income account cash contribution of",
+                  "origin": [
+                    56.70000076293945,
+                    131.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    124.75244140625,
+                    537.8115234375,
+                    133.3903350830078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                124.75244140625,
+                537.8115234375,
+                133.3903350830078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "3% of the participant’s total eligible compensation. All contributions are invested in a number of investment funds pursuant to the employees’ elections.",
+                  "origin": [
+                    56.70000076293945,
+                    140.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    133.75244140625,
+                    531.5093994140625,
+                    142.3903350830078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                133.75244140625,
+                531.5093994140625,
+                142.3903350830078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Employer contributions to the U.S. defined contribution plans were $173 million, $159 million and $139 million for 2018, 2017 and 2016, respectively. 3M",
+                  "origin": [
+                    56.70000076293945,
+                    149.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    142.75244140625,
+                    543.0733642578125,
+                    151.3903350830078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                142.75244140625,
+                543.0733642578125,
+                151.3903350830078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "subsidiaries in various international countries also participate in defined contribution plans. Employer contributions to the international defined contribution",
+                  "origin": [
+                    56.70000076293945,
+                    158.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    151.75244140625,
+                    543.4188232421875,
+                    160.3903350830078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                151.75244140625,
+                543.4188232421875,
+                160.3903350830078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "plans were $99 million, $88 million and $87 million for 2018, 2017 and 2016, respectively.",
+                  "origin": [
+                    56.70000076293945,
+                    167.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    160.75244140625,
+                    342.1343994140625,
+                    169.3903350830078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                160.75244140625,
+                342.1343994140625,
+                169.3903350830078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    176.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    169.75244140625,
+                    58.6343994140625,
+                    178.3903350830078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                169.75244140625,
+                58.6343994140625,
+                178.3903350830078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "The Company adopted ASU No. 2017-07, ",
+                  "origin": [
+                    56.70000076293945,
+                    185.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    178.75244140625,
+                    190.5125274658203,
+                    187.3903350830078
+                  ]
+                },
+                {
+                  "size": 7.800000190734863,
+                  "flags": 6,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPS-ItalicMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Improving the Presentation of Net Periodic Pension Cost and Net Periodic Postretirement Benefit Cost",
+                  "origin": [
+                    189.3000030517578,
+                    185.703125
+                  ],
+                  "bbox": [
+                    189.3000030517578,
+                    178.75244140625,
+                    511.63720703125,
+                    187.3903350830078
+                  ]
+                },
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ,",
+                  "origin": [
+                    510.3000183105469,
+                    185.703125
+                  ],
+                  "bbox": [
+                    510.3000183105469,
+                    178.75244140625,
+                    514.1843872070312,
+                    187.3903350830078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                178.75244140625,
+                514.1843872070312,
+                187.3903350830078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "effective January 1, 2018 on a retrospective basis. This ASU changed how employers that sponsor defined benefit pension and/or other postretirement",
+                  "origin": [
+                    56.70000076293945,
+                    194.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    187.75244140625,
+                    525.2028198242188,
+                    196.3903350830078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                187.75244140625,
+                525.2028198242188,
+                196.3903350830078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "benefit plans present the net periodic benefit cost in the income statement. Under the new standard, only the service cost component of net periodic benefit",
+                  "origin": [
+                    56.70000076293945,
+                    203.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    196.75244140625,
+                    539.4808959960938,
+                    205.3903350830078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                196.75244140625,
+                539.4808959960938,
+                205.3903350830078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "cost is included in operating expenses and only the service cost component is eligible for capitalization into assets such as inventory. All other net periodic",
+                  "origin": [
+                    56.70000076293945,
+                    212.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    205.75244140625,
+                    539.2601318359375,
+                    214.3903350830078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                205.75244140625,
+                539.2601318359375,
+                214.3903350830078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "benefit costs components (such as interest, expected return on plan assets, prior service cost amortization and actuarial gain/loss amortization) are reported",
+                  "origin": [
+                    56.70000076293945,
+                    221.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    214.75244140625,
+                    538.9844360351562,
+                    223.3903350830078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                214.75244140625,
+                538.9844360351562,
+                223.3903350830078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "outside of operating income. See Note 1 for additional details.",
+                  "origin": [
+                    56.70000076293945,
+                    230.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    223.75244140625,
+                    250.46566772460938,
+                    232.3903350830078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                223.75244140625,
+                250.46566772460938,
+                232.3903350830078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    239.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    232.75244140625,
+                    58.6343994140625,
+                    241.3903350830078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                232.75244140625,
+                58.6343994140625,
+                241.3903350830078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "The following tables include a reconciliation of the beginning and ending balances of the benefit obligation and the fair value of plan assets as well as a",
+                  "origin": [
+                    56.70000076293945,
+                    248.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    241.75244140625,
+                    529.5101318359375,
+                    250.3903350830078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                241.75244140625,
+                529.5101318359375,
+                250.3903350830078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "summary of the related amounts recognized in the Company’s consolidated balance sheet as of December 31 of the respective years. 3M also has certain",
+                  "origin": [
+                    56.70000076293945,
+                    257.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    250.75244140625,
+                    532.9281616210938,
+                    259.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                250.75244140625,
+                532.9281616210938,
+                259.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "non-qualified unfunded pension and postretirement benefit plans, inclusive of plans related to supplement/excess benefits for employees impacted by",
+                  "origin": [
+                    56.70000076293945,
+                    266.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    259.75244140625,
+                    522.1656494140625,
+                    268.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                259.75244140625,
+                522.1656494140625,
+                268.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "particular relocations and other matters, that individually and in the aggregate are not significant and which are not included in the tables that follow. The",
+                  "origin": [
+                    56.70000076293945,
+                    275.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    268.75244140625,
+                    535.1539306640625,
+                    277.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                268.75244140625,
+                535.1539306640625,
+                277.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "obligations for these plans are included within other liabilities in the Company’s consolidated balance sheet and aggregated less than $40 million as of",
+                  "origin": [
+                    56.70000076293945,
+                    284.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    277.75244140625,
+                    525.6333618164062,
+                    286.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                277.75244140625,
+                525.6333618164062,
+                286.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "December 31, 2018 and 2017.",
+                  "origin": [
+                    56.70000076293945,
+                    293.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    286.75244140625,
+                    150.6687774658203,
+                    295.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                286.75244140625,
+                150.6687774658203,
+                295.39031982421875
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 2,
+          "flags": 0,
+          "bbox": [
+            293.70001220703125,
+            314.95556640625,
+            301.46881103515625,
+            323.59344482421875
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "91",
+                  "origin": [
+                    293.70001220703125,
+                    321.90625
+                  ],
+                  "bbox": [
+                    293.70001220703125,
+                    314.95556640625,
+                    301.46881103515625,
+                    323.59344482421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                293.70001220703125,
+                314.95556640625,
+                301.46881103515625,
+                323.59344482421875
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 3,
+          "flags": 0,
+          "bbox": [
+            56.70000076293945,
+            339.75,
+            59.08080291748047,
+            350.3812561035156
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 9.600000381469727,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    348.3046875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    339.75,
+                    59.08080291748047,
+                    350.3812561035156
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                339.75,
+                59.08080291748047,
+                350.3812561035156
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "extraction_flags": 195,
+    "sort": false
+  },
+  "images": {
+    "status": "ok",
+    "options": {
+      "hashes": true,
+      "xrefs": true
+    },
+    "digest_algorithm": "md5",
+    "digest_encoding": "hex",
+    "items": []
+  },
+  "render": {
+    "status": "ok",
+    "dpi": 144,
+    "dpi_rule": null,
+    "width": 1224,
+    "height": 1584,
+    "coordinate_system": "rendered_page_image_pixels",
+    "origin": "top_left",
+    "unit": "pixel",
+    "render_color_order": "RGB",
+    "input_color_order": "BGR",
+    "annotation_included": true,
+    "pixmap_origin_pixels": [
+      0,
+      0
+    ],
+    "pixel_to_pdf_matrix": [
+      0.5,
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      0.0
+    ]
+  },
+  "page_image": {
+    "path": "documents/772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36/page_00091.png",
+    "sha256": "04d4e10d7dc4d0e3a45af4c0a8584c84e29cb0f7d118caa63c17bf5a98da4ee4"
+  },
+  "parsing": {
+    "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p91",
+    "source": "pp_structure_v3",
+    "status": "ok",
+    "raw": {
+      "res": {
+        "input_path": null,
+        "page_index": null,
+        "page_count": null,
+        "width": 1224,
+        "height": 1584,
+        "model_settings": {
+          "use_doc_preprocessor": true,
+          "use_seal_recognition": false,
+          "use_table_recognition": true,
+          "use_formula_recognition": true,
+          "use_chart_recognition": true,
+          "use_region_detection": true,
+          "format_block_content": false,
+          "markdown_ignore_labels": []
+        },
+        "parsing_res_list": [
+          {
+            "block_label": "header",
+            "block_content": "Table of Contents ",
+            "block_bbox": [
+              110,
+              39,
+              223,
+              53
+            ],
+            "block_id": 0,
+            "block_order": 1
+          },
+          {
+            "block_label": "text",
+            "block_content": "The Company has made deposits for its defined benefit plans with independent trustees. Trust funds and deposits with insurance companies are maintained to provide pension benefits to plan participants and their beneficiaries. There are no plan assets in the non-qualified plan due to its nature. For its U.S.postretirement health care and life insurance benefit plans, the Company has set aside amounts at least equal to annual benefit payments with an independent trustee.\n",
+            "block_bbox": [
+              107,
+              105,
+              1080,
+              174
+            ],
+            "block_id": 1,
+            "block_order": 2
+          },
+          {
+            "block_label": "text",
+            "block_content": "The Company also sponsors employee savings plans under Section 401(k) of the Internal Revenue Code. These plans are offered to substantially all regular U.S. employees. For eligible employees hired prior to January 1, 2009, employee 401(k) contributions of up to 5% of eligible compensation matched in cash at rates of 45% or 60%, depending on the plan in which the employee participates. Employees hired on or after January 1, 2009, receive a cash match of 100% for employee 401(k) contributions of up to 5% of eligible compensation and receive an employer retirement income account cash contribution of 3% of the participant's total eligible compensation. All contributions are invested in a number of investment funds pursuant to the employees' elections.Employer contributions to the U.S. defined contribution plans were $173 million, $159 million and $139 million for 2018, 2017 and 2016, respectively. 3M subsidiaries in various international countries also participate in defined contribution plans. Employer contributions to the international defined contribution plans were $99 million, $88 million and $87 million for 2018, 2017 and 2016, respectively.\n",
+            "block_bbox": [
+              108,
+              195,
+              1086,
+              336
+            ],
+            "block_id": 2,
+            "block_order": 3
+          },
+          {
+            "block_label": "text",
+            "block_content": "The Company adopted ASU No. 2017-07,Improving the Presentation of Net Periodic Pension Cost and Net Periodic Postretirement Benefit Cost,effective January 1, 2018 on a retrospective basis. This ASU changed how employers that sponsor defined benefit pension and/or other postretirement benefit plans present the net periodic benefit cost in the income statement. Under the new standard, only the service cost component of net periodic benefit cost is included in operating expenses and only the service cost component is eligible for capitalization into assets such as inventory. All other net periodic benefit costs components (such as interest, expected return on plan assets, prior service cost amortization and actuarial gain/loss amortization) are reported outside of operating income. See Note 1 for additional details.\n",
+            "block_bbox": [
+              108,
+              357,
+              1079,
+              463
+            ],
+            "block_id": 3,
+            "block_order": 4
+          },
+          {
+            "block_label": "text",
+            "block_content": "The following tables include a reconciliation of the beginning and ending balances of the benefit obligation and the fair value of plan assets as well as a summary of the related amounts recognized in the Company's consolidated balance sheet as of December 31 of the respective years. 3M also has certain non-qualified unfunded pension and postretirement benefit plans, inclusive of plans related to supplement/excess benefits for employees impacted by particular relocations and other matters, that individually and in the aggregate are not significant and which are not included in the tables that follow. The obligations for these plans are included within other liabilities in the Company's consolidated balance sheet and aggregated less than $40 million as of December 31, 2018 and 2017.\n",
+            "block_bbox": [
+              108,
+              483,
+              1070,
+              588
+            ],
+            "block_id": 4,
+            "block_order": 5
+          },
+          {
+            "block_label": "number",
+            "block_content": "91",
+            "block_bbox": [
+              585,
+              631,
+              599,
+              642
+            ],
+            "block_id": 5,
+            "block_order": 6
+          }
+        ],
+        "doc_preprocessor_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_orientation_classify": false,
+            "use_doc_unwarping": false
+          },
+          "angle": -1
+        },
+        "layout_det_res": {
+          "input_path": null,
+          "page_index": null,
+          "boxes": [
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.985136091709137,
+              "coordinate": [
+                108.09912109375,
+                195.15451049804688,
+                1086.7364501953125,
+                336.9892272949219
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9800822138786316,
+              "coordinate": [
+                108.01986694335938,
+                357.48406982421875,
+                1079.0325927734375,
+                463.18878173828125
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9798636436462402,
+              "coordinate": [
+                108.087646484375,
+                483.0469055175781,
+                1070.4429931640625,
+                588.591796875
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9733071327209473,
+              "coordinate": [
+                107.78411865234375,
+                105.06935119628906,
+                1080.8740234375,
+                174.26844787597656
+              ]
+            },
+            {
+              "cls_id": 12,
+              "label": "header",
+              "score": 0.8697839975357056,
+              "coordinate": [
+                110.603515625,
+                39.53837585449219,
+                223.27880859375,
+                53.395057678222656
+              ]
+            },
+            {
+              "cls_id": 3,
+              "label": "number",
+              "score": 0.8374548554420471,
+              "coordinate": [
+                585.5906982421875,
+                631.7212524414062,
+                599.9705810546875,
+                642.4226684570312
+              ]
+            }
+          ]
+        },
+        "overall_ocr_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_preprocessor": false,
+            "use_textline_orientation": true
+          },
+          "dt_polys": [
+            [
+              [
+                111,
+                40
+              ],
+              [
+                226,
+                40
+              ],
+              [
+                226,
+                56
+              ],
+              [
+                111,
+                56
+              ]
+            ],
+            [
+              [
+                114,
+                107
+              ],
+              [
+                1079,
+                107
+              ],
+              [
+                1079,
+                121
+              ],
+              [
+                114,
+                121
+              ]
+            ],
+            [
+              [
+                111,
+                124
+              ],
+              [
+                1047,
+                123
+              ],
+              [
+                1047,
+                140
+              ],
+              [
+                111,
+                141
+              ]
+            ],
+            [
+              [
+                113,
+                144
+              ],
+              [
+                1012,
+                144
+              ],
+              [
+                1012,
+                157
+              ],
+              [
+                113,
+                157
+              ]
+            ],
+            [
+              [
+                113,
+                161
+              ],
+              [
+                239,
+                161
+              ],
+              [
+                239,
+                175
+              ],
+              [
+                113,
+                175
+              ]
+            ],
+            [
+              [
+                113,
+                197
+              ],
+              [
+                1084,
+                197
+              ],
+              [
+                1084,
+                211
+              ],
+              [
+                113,
+                211
+              ]
+            ],
+            [
+              [
+                113,
+                215
+              ],
+              [
+                1060,
+                215
+              ],
+              [
+                1060,
+                229
+              ],
+              [
+                113,
+                229
+              ]
+            ],
+            [
+              [
+                112,
+                232
+              ],
+              [
+                1078,
+                232
+              ],
+              [
+                1078,
+                248
+              ],
+              [
+                112,
+                248
+              ]
+            ],
+            [
+              [
+                111,
+                249
+              ],
+              [
+                1078,
+                248
+              ],
+              [
+                1078,
+                265
+              ],
+              [
+                111,
+                266
+              ]
+            ],
+            [
+              [
+                113,
+                269
+              ],
+              [
+                1062,
+                269
+              ],
+              [
+                1062,
+                283
+              ],
+              [
+                113,
+                283
+              ]
+            ],
+            [
+              [
+                113,
+                287
+              ],
+              [
+                1086,
+                287
+              ],
+              [
+                1086,
+                301
+              ],
+              [
+                113,
+                301
+              ]
+            ],
+            [
+              [
+                113,
+                304
+              ],
+              [
+                1085,
+                304
+              ],
+              [
+                1085,
+                318
+              ],
+              [
+                113,
+                318
+              ]
+            ],
+            [
+              [
+                112,
+                322
+              ],
+              [
+                684,
+                322
+              ],
+              [
+                684,
+                339
+              ],
+              [
+                112,
+                339
+              ]
+            ],
+            [
+              [
+                114,
+                359
+              ],
+              [
+                1028,
+                359
+              ],
+              [
+                1028,
+                373
+              ],
+              [
+                114,
+                373
+              ]
+            ],
+            [
+              [
+                113,
+                377
+              ],
+              [
+                1051,
+                377
+              ],
+              [
+                1051,
+                391
+              ],
+              [
+                113,
+                391
+              ]
+            ],
+            [
+              [
+                113,
+                395
+              ],
+              [
+                1078,
+                395
+              ],
+              [
+                1078,
+                409
+              ],
+              [
+                113,
+                409
+              ]
+            ],
+            [
+              [
+                113,
+                413
+              ],
+              [
+                1076,
+                413
+              ],
+              [
+                1076,
+                427
+              ],
+              [
+                113,
+                427
+              ]
+            ],
+            [
+              [
+                113,
+                432
+              ],
+              [
+                1078,
+                432
+              ],
+              [
+                1078,
+                446
+              ],
+              [
+                113,
+                446
+              ]
+            ],
+            [
+              [
+                112,
+                447
+              ],
+              [
+                500,
+                446
+              ],
+              [
+                500,
+                463
+              ],
+              [
+                112,
+                464
+              ]
+            ],
+            [
+              [
+                114,
+                485
+              ],
+              [
+                1060,
+                485
+              ],
+              [
+                1060,
+                499
+              ],
+              [
+                114,
+                499
+              ]
+            ],
+            [
+              [
+                113,
+                503
+              ],
+              [
+                1065,
+                503
+              ],
+              [
+                1065,
+                517
+              ],
+              [
+                113,
+                517
+              ]
+            ],
+            [
+              [
+                112,
+                521
+              ],
+              [
+                1043,
+                521
+              ],
+              [
+                1043,
+                535
+              ],
+              [
+                112,
+                535
+              ]
+            ],
+            [
+              [
+                111,
+                538
+              ],
+              [
+                1071,
+                537
+              ],
+              [
+                1071,
+                553
+              ],
+              [
+                111,
+                554
+              ]
+            ],
+            [
+              [
+                111,
+                555
+              ],
+              [
+                1054,
+                554
+              ],
+              [
+                1054,
+                571
+              ],
+              [
+                111,
+                572
+              ]
+            ],
+            [
+              [
+                113,
+                575
+              ],
+              [
+                300,
+                575
+              ],
+              [
+                300,
+                589
+              ],
+              [
+                113,
+                589
+              ]
+            ],
+            [
+              [
+                584,
+                629
+              ],
+              [
+                605,
+                629
+              ],
+              [
+                605,
+                647
+              ],
+              [
+                584,
+                647
+              ]
+            ]
+          ],
+          "text_det_params": {
+            "limit_side_len": 736,
+            "limit_type": "min",
+            "thresh": 0.3,
+            "max_side_limit": 4000,
+            "box_thresh": 0.6,
+            "unclip_ratio": 1.5
+          },
+          "text_type": "general",
+          "textline_orientation_angles": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "text_rec_score_thresh": 0.0,
+          "return_word_box": false,
+          "rec_texts": [
+            "Table of Contents",
+            "The Company has made deposits for its defined benefit plans with independent trustees. Trust funds and deposits with insurance companies are maintained",
+            "to provide pension benefits to plan participants and their beneficiaries. There are no plan assets in the non-qualified plan due to its nature. For its U.S.",
+            "postretirement health care and life insurance benefit plans, the Company has set aside amounts at least equal to annual benefit payments with an",
+            "independent trustee.",
+            "The Company also sponsors employee savings plans under Section 401(k) of the Internal Revenue Code. These plans are offered to substantially all regular",
+            "U.S. employees. For eligible employees hired prior to January 1, 2009, employee 401(k) contributions of up to 5% of eligible compensation matched in",
+            "cash at rates of 45% or 60%, depending on the plan in which the employee participates. Employees hired on or after January 1, 2009, receive a cash match",
+            "of 100% for employee 401(k) contributions of up to 5% of eligible compensation and receive an employer retirement income account cash contribution of",
+            "3% of the participant's total eligible compensation. All contributions are invested in a number of investment funds pursuant to the employees' elections.",
+            "Employer contributions to the U.S. defined contribution plans were $173 million, $159 million and $139 million for 2018, 2017 and 2016, respectively. 3M",
+            "subsidiaries in various international countries also participate in defined contribution plans. Employer contributions to the international defined contribution",
+            "plans were $99 million, $88 million and $87 million for 2018, 2017 and 2016, respectively.",
+            "The Company adopted ASU No. 2017-07,Improving the Presentation of Net Periodic Pension Cost and Net Periodic Postretirement Benefit Cost,",
+            "effective January 1, 2018 on a retrospective basis. This ASU changed how employers that sponsor defined benefit pension and/or other postretirement",
+            "benefit plans present the net periodic benefit cost in the income statement. Under the new standard, only the service cost component of net periodic benefit",
+            "cost is included in operating expenses and only the service cost component is eligible for capitalization into assets such as inventory. All other net periodic",
+            "benefit costs components (such as interest, expected return on plan assets, prior service cost amortization and actuarial gain/loss amortization) are reported",
+            "outside of operating income. See Note 1 for additional details.",
+            "The following tables include a reconciliation of the beginning and ending balances of the benefit obligation and the fair value of plan assets as well as a",
+            "summary of the related amounts recognized in the Company's consolidated balance sheet as of December 31 of the respective years. 3M also has certain",
+            "non-qualified unfunded pension and postretirement benefit plans, inclusive of plans related to supplement/excess benefits for employees impacted by",
+            "particular relocations and other matters, that individually and in the aggregate are not significant and which are not included in the tables that follow. The",
+            "obligations for these plans are included within other liabilities in the Company's consolidated balance sheet and aggregated less than $40 million as of",
+            "December 31, 2018 and 2017.",
+            "91"
+          ],
+          "rec_scores": [
+            0.990246593952179,
+            0.9996668100357056,
+            0.9979394674301147,
+            0.9967601299285889,
+            0.9999833106994629,
+            0.9999510049819946,
+            0.999131977558136,
+            0.9983497262001038,
+            0.995062530040741,
+            0.9927278161048889,
+            0.9962543845176697,
+            0.9974228143692017,
+            0.9981012344360352,
+            0.9958701133728027,
+            0.9969289302825928,
+            0.9992434978485107,
+            0.9953454732894897,
+            0.9982048869132996,
+            0.9992464184761047,
+            0.9961093068122864,
+            0.9998828768730164,
+            0.9978883862495422,
+            0.99695885181427,
+            0.9941319823265076,
+            0.9824199080467224,
+            0.9998921155929565
+          ],
+          "rec_polys": [
+            [
+              [
+                111,
+                40
+              ],
+              [
+                226,
+                40
+              ],
+              [
+                226,
+                56
+              ],
+              [
+                111,
+                56
+              ]
+            ],
+            [
+              [
+                114,
+                107
+              ],
+              [
+                1079,
+                107
+              ],
+              [
+                1079,
+                121
+              ],
+              [
+                114,
+                121
+              ]
+            ],
+            [
+              [
+                111,
+                124
+              ],
+              [
+                1047,
+                123
+              ],
+              [
+                1047,
+                140
+              ],
+              [
+                111,
+                141
+              ]
+            ],
+            [
+              [
+                113,
+                144
+              ],
+              [
+                1012,
+                144
+              ],
+              [
+                1012,
+                157
+              ],
+              [
+                113,
+                157
+              ]
+            ],
+            [
+              [
+                113,
+                161
+              ],
+              [
+                239,
+                161
+              ],
+              [
+                239,
+                175
+              ],
+              [
+                113,
+                175
+              ]
+            ],
+            [
+              [
+                113,
+                197
+              ],
+              [
+                1084,
+                197
+              ],
+              [
+                1084,
+                211
+              ],
+              [
+                113,
+                211
+              ]
+            ],
+            [
+              [
+                113,
+                215
+              ],
+              [
+                1060,
+                215
+              ],
+              [
+                1060,
+                229
+              ],
+              [
+                113,
+                229
+              ]
+            ],
+            [
+              [
+                112,
+                232
+              ],
+              [
+                1078,
+                232
+              ],
+              [
+                1078,
+                248
+              ],
+              [
+                112,
+                248
+              ]
+            ],
+            [
+              [
+                111,
+                249
+              ],
+              [
+                1078,
+                248
+              ],
+              [
+                1078,
+                265
+              ],
+              [
+                111,
+                266
+              ]
+            ],
+            [
+              [
+                113,
+                269
+              ],
+              [
+                1062,
+                269
+              ],
+              [
+                1062,
+                283
+              ],
+              [
+                113,
+                283
+              ]
+            ],
+            [
+              [
+                113,
+                287
+              ],
+              [
+                1086,
+                287
+              ],
+              [
+                1086,
+                301
+              ],
+              [
+                113,
+                301
+              ]
+            ],
+            [
+              [
+                113,
+                304
+              ],
+              [
+                1085,
+                304
+              ],
+              [
+                1085,
+                318
+              ],
+              [
+                113,
+                318
+              ]
+            ],
+            [
+              [
+                112,
+                322
+              ],
+              [
+                684,
+                322
+              ],
+              [
+                684,
+                339
+              ],
+              [
+                112,
+                339
+              ]
+            ],
+            [
+              [
+                114,
+                359
+              ],
+              [
+                1028,
+                359
+              ],
+              [
+                1028,
+                373
+              ],
+              [
+                114,
+                373
+              ]
+            ],
+            [
+              [
+                113,
+                377
+              ],
+              [
+                1051,
+                377
+              ],
+              [
+                1051,
+                391
+              ],
+              [
+                113,
+                391
+              ]
+            ],
+            [
+              [
+                113,
+                395
+              ],
+              [
+                1078,
+                395
+              ],
+              [
+                1078,
+                409
+              ],
+              [
+                113,
+                409
+              ]
+            ],
+            [
+              [
+                113,
+                413
+              ],
+              [
+                1076,
+                413
+              ],
+              [
+                1076,
+                427
+              ],
+              [
+                113,
+                427
+              ]
+            ],
+            [
+              [
+                113,
+                432
+              ],
+              [
+                1078,
+                432
+              ],
+              [
+                1078,
+                446
+              ],
+              [
+                113,
+                446
+              ]
+            ],
+            [
+              [
+                112,
+                447
+              ],
+              [
+                500,
+                446
+              ],
+              [
+                500,
+                463
+              ],
+              [
+                112,
+                464
+              ]
+            ],
+            [
+              [
+                114,
+                485
+              ],
+              [
+                1060,
+                485
+              ],
+              [
+                1060,
+                499
+              ],
+              [
+                114,
+                499
+              ]
+            ],
+            [
+              [
+                113,
+                503
+              ],
+              [
+                1065,
+                503
+              ],
+              [
+                1065,
+                517
+              ],
+              [
+                113,
+                517
+              ]
+            ],
+            [
+              [
+                112,
+                521
+              ],
+              [
+                1043,
+                521
+              ],
+              [
+                1043,
+                535
+              ],
+              [
+                112,
+                535
+              ]
+            ],
+            [
+              [
+                111,
+                538
+              ],
+              [
+                1071,
+                537
+              ],
+              [
+                1071,
+                553
+              ],
+              [
+                111,
+                554
+              ]
+            ],
+            [
+              [
+                111,
+                555
+              ],
+              [
+                1054,
+                554
+              ],
+              [
+                1054,
+                571
+              ],
+              [
+                111,
+                572
+              ]
+            ],
+            [
+              [
+                113,
+                575
+              ],
+              [
+                300,
+                575
+              ],
+              [
+                300,
+                589
+              ],
+              [
+                113,
+                589
+              ]
+            ],
+            [
+              [
+                584,
+                629
+              ],
+              [
+                605,
+                629
+              ],
+              [
+                605,
+                647
+              ],
+              [
+                584,
+                647
+              ]
+            ]
+          ],
+          "rec_boxes": [
+            [
+              111,
+              40,
+              226,
+              56
+            ],
+            [
+              114,
+              107,
+              1079,
+              121
+            ],
+            [
+              111,
+              123,
+              1047,
+              141
+            ],
+            [
+              113,
+              144,
+              1012,
+              157
+            ],
+            [
+              113,
+              161,
+              239,
+              175
+            ],
+            [
+              113,
+              197,
+              1084,
+              211
+            ],
+            [
+              113,
+              215,
+              1060,
+              229
+            ],
+            [
+              112,
+              232,
+              1078,
+              248
+            ],
+            [
+              111,
+              248,
+              1078,
+              266
+            ],
+            [
+              113,
+              269,
+              1062,
+              283
+            ],
+            [
+              113,
+              287,
+              1086,
+              301
+            ],
+            [
+              113,
+              304,
+              1085,
+              318
+            ],
+            [
+              112,
+              322,
+              684,
+              339
+            ],
+            [
+              114,
+              359,
+              1028,
+              373
+            ],
+            [
+              113,
+              377,
+              1051,
+              391
+            ],
+            [
+              113,
+              395,
+              1078,
+              409
+            ],
+            [
+              113,
+              413,
+              1076,
+              427
+            ],
+            [
+              113,
+              432,
+              1078,
+              446
+            ],
+            [
+              112,
+              446,
+              500,
+              464
+            ],
+            [
+              114,
+              485,
+              1060,
+              499
+            ],
+            [
+              113,
+              503,
+              1065,
+              517
+            ],
+            [
+              112,
+              521,
+              1043,
+              535
+            ],
+            [
+              111,
+              537,
+              1071,
+              554
+            ],
+            [
+              111,
+              554,
+              1054,
+              572
+            ],
+            [
+              113,
+              575,
+              300,
+              589
+            ],
+            [
+              584,
+              629,
+              605,
+              647
+            ]
+          ]
+        }
+      }
+    },
+    "blocks": [
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p91:structure:0",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p91",
+        "source": "pp_structure_v3",
+        "source_list_index": 0,
+        "model_block_id": 0,
+        "model_block_order": 1,
+        "model_group_id": null,
+        "label": "header",
+        "content": "Table of Contents ",
+        "bbox_image_pixels": [
+          110.0,
+          39.0,
+          223.0,
+          53.0
+        ],
+        "polygon_pdf_points": [
+          [
+            55.0,
+            19.5
+          ],
+          [
+            111.5,
+            19.5
+          ],
+          [
+            111.5,
+            26.5
+          ],
+          [
+            55.0,
+            26.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          55.0,
+          19.5,
+          111.5,
+          26.5
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p91:structure:1",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p91",
+        "source": "pp_structure_v3",
+        "source_list_index": 1,
+        "model_block_id": 1,
+        "model_block_order": 2,
+        "model_group_id": null,
+        "label": "text",
+        "content": "The Company has made deposits for its defined benefit plans with independent trustees. Trust funds and deposits with insurance companies are maintained to provide pension benefits to plan participants and their beneficiaries. There are no plan assets in the non-qualified plan due to its nature. For its U.S.postretirement health care and life insurance benefit plans, the Company has set aside amounts at least equal to annual benefit payments with an independent trustee.\n",
+        "bbox_image_pixels": [
+          107.0,
+          105.0,
+          1080.0,
+          174.0
+        ],
+        "polygon_pdf_points": [
+          [
+            53.5,
+            52.5
+          ],
+          [
+            540.0,
+            52.5
+          ],
+          [
+            540.0,
+            87.0
+          ],
+          [
+            53.5,
+            87.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          53.5,
+          52.5,
+          540.0,
+          87.0
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p91:structure:2",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p91",
+        "source": "pp_structure_v3",
+        "source_list_index": 2,
+        "model_block_id": 2,
+        "model_block_order": 3,
+        "model_group_id": null,
+        "label": "text",
+        "content": "The Company also sponsors employee savings plans under Section 401(k) of the Internal Revenue Code. These plans are offered to substantially all regular U.S. employees. For eligible employees hired prior to January 1, 2009, employee 401(k) contributions of up to 5% of eligible compensation matched in cash at rates of 45% or 60%, depending on the plan in which the employee participates. Employees hired on or after January 1, 2009, receive a cash match of 100% for employee 401(k) contributions of up to 5% of eligible compensation and receive an employer retirement income account cash contribution of 3% of the participant's total eligible compensation. All contributions are invested in a number of investment funds pursuant to the employees' elections.Employer contributions to the U.S. defined contribution plans were $173 million, $159 million and $139 million for 2018, 2017 and 2016, respectively. 3M subsidiaries in various international countries also participate in defined contribution plans. Employer contributions to the international defined contribution plans were $99 million, $88 million and $87 million for 2018, 2017 and 2016, respectively.\n",
+        "bbox_image_pixels": [
+          108.0,
+          195.0,
+          1086.0,
+          336.0
+        ],
+        "polygon_pdf_points": [
+          [
+            54.0,
+            97.5
+          ],
+          [
+            543.0,
+            97.5
+          ],
+          [
+            543.0,
+            168.0
+          ],
+          [
+            54.0,
+            168.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          54.0,
+          97.5,
+          543.0,
+          168.0
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p91:structure:3",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p91",
+        "source": "pp_structure_v3",
+        "source_list_index": 3,
+        "model_block_id": 3,
+        "model_block_order": 4,
+        "model_group_id": null,
+        "label": "text",
+        "content": "The Company adopted ASU No. 2017-07,Improving the Presentation of Net Periodic Pension Cost and Net Periodic Postretirement Benefit Cost,effective January 1, 2018 on a retrospective basis. This ASU changed how employers that sponsor defined benefit pension and/or other postretirement benefit plans present the net periodic benefit cost in the income statement. Under the new standard, only the service cost component of net periodic benefit cost is included in operating expenses and only the service cost component is eligible for capitalization into assets such as inventory. All other net periodic benefit costs components (such as interest, expected return on plan assets, prior service cost amortization and actuarial gain/loss amortization) are reported outside of operating income. See Note 1 for additional details.\n",
+        "bbox_image_pixels": [
+          108.0,
+          357.0,
+          1079.0,
+          463.0
+        ],
+        "polygon_pdf_points": [
+          [
+            54.0,
+            178.5
+          ],
+          [
+            539.5,
+            178.5
+          ],
+          [
+            539.5,
+            231.5
+          ],
+          [
+            54.0,
+            231.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          54.0,
+          178.5,
+          539.5,
+          231.5
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p91:structure:4",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p91",
+        "source": "pp_structure_v3",
+        "source_list_index": 4,
+        "model_block_id": 4,
+        "model_block_order": 5,
+        "model_group_id": null,
+        "label": "text",
+        "content": "The following tables include a reconciliation of the beginning and ending balances of the benefit obligation and the fair value of plan assets as well as a summary of the related amounts recognized in the Company's consolidated balance sheet as of December 31 of the respective years. 3M also has certain non-qualified unfunded pension and postretirement benefit plans, inclusive of plans related to supplement/excess benefits for employees impacted by particular relocations and other matters, that individually and in the aggregate are not significant and which are not included in the tables that follow. The obligations for these plans are included within other liabilities in the Company's consolidated balance sheet and aggregated less than $40 million as of December 31, 2018 and 2017.\n",
+        "bbox_image_pixels": [
+          108.0,
+          483.0,
+          1070.0,
+          588.0
+        ],
+        "polygon_pdf_points": [
+          [
+            54.0,
+            241.5
+          ],
+          [
+            535.0,
+            241.5
+          ],
+          [
+            535.0,
+            294.0
+          ],
+          [
+            54.0,
+            294.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          54.0,
+          241.5,
+          535.0,
+          294.0
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p91:structure:5",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p91",
+        "source": "pp_structure_v3",
+        "source_list_index": 5,
+        "model_block_id": 5,
+        "model_block_order": 6,
+        "model_group_id": null,
+        "label": "number",
+        "content": "91",
+        "bbox_image_pixels": [
+          585.0,
+          631.0,
+          599.0,
+          642.0
+        ],
+        "polygon_pdf_points": [
+          [
+            292.5,
+            315.5
+          ],
+          [
+            299.5,
+            315.5
+          ],
+          [
+            299.5,
+            321.0
+          ],
+          [
+            292.5,
+            321.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          292.5,
+          315.5,
+          299.5,
+          321.0
+        ]
+      }
+    ],
+    "block_count": 6,
+    "character_count": 3270,
+    "input_image": {
+      "width": 1224,
+      "height": 1584,
+      "color_order": "BGR",
+      "coordinate_system": "rendered_page_image_pixels"
+    },
+    "result_images": {
+      "status": "ok",
+      "items": []
+    },
+    "elapsed_seconds": 72.01958219800144,
+    "coordinate_status": "ok"
+  },
+  "review": {
+    "review_page_number": 91,
+    "status": "ok",
+    "drawn_count": 6,
+    "warnings": [],
+    "boundary_rounding": [],
+    "boundary_tolerance_points": 0.5,
+    "json_path": "documents/772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36/page_00091.json",
+    "path": "documents/772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36/review_structure.pdf"
+  },
+  "elapsed_seconds": 73.39408154902048,
+  "experiment": {
+    "run_id": "12963a77-bf50-4f4a-a1e6-2fb731d0c919",
+    "stage_run_id": "abe2140c-99ec-4850-90c9-d036d7fe6957"
+  }
+}

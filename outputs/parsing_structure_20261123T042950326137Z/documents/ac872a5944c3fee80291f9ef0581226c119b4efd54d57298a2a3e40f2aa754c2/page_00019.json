@@ -1,0 +1,847 @@
+{
+  "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p19",
+  "id_origin": "project_generated",
+  "document_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2",
+  "document_name": "competitiveoutcomes-091006065143-phpapp01_95",
+  "page_number": 19,
+  "page_numbering": "pdf_viewer_1_based",
+  "page_index": 18,
+  "source_sha256": "964fc4748a7698dd5af398a714f97cf430ff93f8646b75021c43bfb392fae870",
+  "status": "ok",
+  "geometry": {
+    "coordinate_system": "pymupdf_unrotated_page_points",
+    "origin": "top_left_of_unrotated_page",
+    "unit": "point_1/72_inch",
+    "rotation_degrees": 0,
+    "mediabox": [
+      0.0,
+      0.0,
+      768.0,
+      576.0
+    ],
+    "cropbox": [
+      0.0,
+      0.0,
+      768.0,
+      576.0
+    ],
+    "rotated_page_rect": [
+      0.0,
+      0.0,
+      768.0,
+      576.0
+    ]
+  },
+  "native": {
+    "status": "empty",
+    "text": "",
+    "raw": {
+      "width": 768.0,
+      "height": 576.0,
+      "blocks": []
+    },
+    "extraction_flags": 195,
+    "sort": false
+  },
+  "images": {
+    "status": "ok",
+    "options": {
+      "hashes": true,
+      "xrefs": true
+    },
+    "digest_algorithm": "md5",
+    "digest_encoding": "hex",
+    "items": [
+      {
+        "number": 0,
+        "bbox": [
+          0.0,
+          0.0,
+          768.0,
+          576.0
+        ],
+        "transform": [
+          768.0,
+          0.0,
+          -0.0,
+          576.0,
+          0.0,
+          0.0
+        ],
+        "width": 1024,
+        "height": 768,
+        "colorspace": 3,
+        "cs-name": "DeviceRGB",
+        "xres": 96,
+        "yres": 96,
+        "bpc": 8,
+        "size": 116193,
+        "digest": "8e6210798099570ae378e2debac1385f",
+        "has-mask": false,
+        "xref": 58
+      }
+    ]
+  },
+  "render": {
+    "status": "ok",
+    "dpi": 144,
+    "dpi_rule": null,
+    "width": 1536,
+    "height": 1152,
+    "coordinate_system": "rendered_page_image_pixels",
+    "origin": "top_left",
+    "unit": "pixel",
+    "render_color_order": "RGB",
+    "input_color_order": "BGR",
+    "annotation_included": true,
+    "pixmap_origin_pixels": [
+      0,
+      0
+    ],
+    "pixel_to_pdf_matrix": [
+      0.5,
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      0.0
+    ]
+  },
+  "page_image": {
+    "path": "documents/ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2/page_00019.png",
+    "sha256": "c6e8089fd7893f1ce04d9e9f6ad6616ca00a46fe8739ca6d147760329c020dbe"
+  },
+  "parsing": {
+    "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p19",
+    "source": "pp_structure_v3",
+    "status": "ok",
+    "raw": {
+      "res": {
+        "input_path": null,
+        "page_index": null,
+        "page_count": null,
+        "width": 1536,
+        "height": 1152,
+        "model_settings": {
+          "use_doc_preprocessor": true,
+          "use_seal_recognition": false,
+          "use_table_recognition": true,
+          "use_formula_recognition": true,
+          "use_chart_recognition": true,
+          "use_region_detection": true,
+          "format_block_content": false,
+          "markdown_ignore_labels": []
+        },
+        "parsing_res_list": [
+          {
+            "block_label": "text",
+            "block_content": "A study of soccer players in the UK age 9-18.\n",
+            "block_bbox": [
+              5,
+              14,
+              320,
+              405
+            ],
+            "block_id": 0,
+            "block_order": 1
+          },
+          {
+            "block_label": "text",
+            "block_content": "Differences between nationallevel players and local-level players in playing OTHER SPORTS.",
+            "block_bbox": [
+              1004,
+              15,
+              1514,
+              489
+            ],
+            "block_id": 1,
+            "block_order": 2
+          }
+        ],
+        "doc_preprocessor_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_orientation_classify": false,
+            "use_doc_unwarping": false
+          },
+          "angle": -1
+        },
+        "layout_det_res": {
+          "input_path": null,
+          "page_index": null,
+          "boxes": [
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.6486399173736572,
+              "coordinate": [
+                1004.3976440429688,
+                15.243621826171875,
+                1514.906982421875,
+                489.1898193359375
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.551074206829071,
+              "coordinate": [
+                5.057464599609375,
+                14.238113403320312,
+                320.1208801269531,
+                405.32171630859375
+              ]
+            }
+          ]
+        },
+        "overall_ocr_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_preprocessor": false,
+            "use_textline_orientation": true
+          },
+          "dt_polys": [
+            [
+              [
+                6,
+                15
+              ],
+              [
+                302,
+                15
+              ],
+              [
+                302,
+                88
+              ],
+              [
+                6,
+                88
+              ]
+            ],
+            [
+              [
+                1102,
+                17
+              ],
+              [
+                1419,
+                17
+              ],
+              [
+                1419,
+                80
+              ],
+              [
+                1102,
+                80
+              ]
+            ],
+            [
+              [
+                8,
+                101
+              ],
+              [
+                198,
+                101
+              ],
+              [
+                198,
+                162
+              ],
+              [
+                8,
+                162
+              ]
+            ],
+            [
+              [
+                1005,
+                100
+              ],
+              [
+                1516,
+                100
+              ],
+              [
+                1516,
+                161
+              ],
+              [
+                1005,
+                161
+              ]
+            ],
+            [
+              [
+                6,
+                177
+              ],
+              [
+                285,
+                179
+              ],
+              [
+                285,
+                253
+              ],
+              [
+                6,
+                251
+              ]
+            ],
+            [
+              [
+                1026,
+                180
+              ],
+              [
+                1495,
+                180
+              ],
+              [
+                1495,
+                249
+              ],
+              [
+                1026,
+                249
+              ]
+            ],
+            [
+              [
+                6,
+                260
+              ],
+              [
+                320,
+                263
+              ],
+              [
+                319,
+                336
+              ],
+              [
+                5,
+                333
+              ]
+            ],
+            [
+              [
+                1009,
+                261
+              ],
+              [
+                1509,
+                264
+              ],
+              [
+                1509,
+                333
+              ],
+              [
+                1009,
+                330
+              ]
+            ],
+            [
+              [
+                8,
+                343
+              ],
+              [
+                161,
+                343
+              ],
+              [
+                161,
+                410
+              ],
+              [
+                8,
+                410
+              ]
+            ],
+            [
+              [
+                1018,
+                345
+              ],
+              [
+                1503,
+                345
+              ],
+              [
+                1503,
+                414
+              ],
+              [
+                1018,
+                414
+              ]
+            ],
+            [
+              [
+                1135,
+                419
+              ],
+              [
+                1384,
+                421
+              ],
+              [
+                1384,
+                492
+              ],
+              [
+                1135,
+                490
+              ]
+            ]
+          ],
+          "text_det_params": {
+            "limit_side_len": 736,
+            "limit_type": "min",
+            "thresh": 0.3,
+            "max_side_limit": 4000,
+            "box_thresh": 0.6,
+            "unclip_ratio": 1.5
+          },
+          "text_type": "general",
+          "textline_orientation_angles": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "text_rec_score_thresh": 0.0,
+          "return_word_box": false,
+          "rec_texts": [
+            "A study of",
+            "Differences",
+            "soccer",
+            "between national-",
+            "players in",
+            "level players and",
+            "the UK age",
+            "local-level players",
+            "9-18.",
+            "in playing OTHER",
+            "SPORTS."
+          ],
+          "rec_scores": [
+            0.999925971031189,
+            0.9999984502792358,
+            0.9999845027923584,
+            0.9999955296516418,
+            0.9999961853027344,
+            0.9996268153190613,
+            0.9999675750732422,
+            0.9999274015426636,
+            0.9998749494552612,
+            0.9999452829360962,
+            0.9999862909317017
+          ],
+          "rec_polys": [
+            [
+              [
+                6,
+                15
+              ],
+              [
+                302,
+                15
+              ],
+              [
+                302,
+                88
+              ],
+              [
+                6,
+                88
+              ]
+            ],
+            [
+              [
+                1102,
+                17
+              ],
+              [
+                1419,
+                17
+              ],
+              [
+                1419,
+                80
+              ],
+              [
+                1102,
+                80
+              ]
+            ],
+            [
+              [
+                8,
+                101
+              ],
+              [
+                198,
+                101
+              ],
+              [
+                198,
+                162
+              ],
+              [
+                8,
+                162
+              ]
+            ],
+            [
+              [
+                1005,
+                100
+              ],
+              [
+                1516,
+                100
+              ],
+              [
+                1516,
+                161
+              ],
+              [
+                1005,
+                161
+              ]
+            ],
+            [
+              [
+                6,
+                177
+              ],
+              [
+                285,
+                179
+              ],
+              [
+                285,
+                253
+              ],
+              [
+                6,
+                251
+              ]
+            ],
+            [
+              [
+                1026,
+                180
+              ],
+              [
+                1495,
+                180
+              ],
+              [
+                1495,
+                249
+              ],
+              [
+                1026,
+                249
+              ]
+            ],
+            [
+              [
+                6,
+                260
+              ],
+              [
+                320,
+                263
+              ],
+              [
+                319,
+                336
+              ],
+              [
+                5,
+                333
+              ]
+            ],
+            [
+              [
+                1009,
+                261
+              ],
+              [
+                1509,
+                264
+              ],
+              [
+                1509,
+                333
+              ],
+              [
+                1009,
+                330
+              ]
+            ],
+            [
+              [
+                8,
+                343
+              ],
+              [
+                161,
+                343
+              ],
+              [
+                161,
+                410
+              ],
+              [
+                8,
+                410
+              ]
+            ],
+            [
+              [
+                1018,
+                345
+              ],
+              [
+                1503,
+                345
+              ],
+              [
+                1503,
+                414
+              ],
+              [
+                1018,
+                414
+              ]
+            ],
+            [
+              [
+                1135,
+                419
+              ],
+              [
+                1384,
+                421
+              ],
+              [
+                1384,
+                492
+              ],
+              [
+                1135,
+                490
+              ]
+            ]
+          ],
+          "rec_boxes": [
+            [
+              6,
+              15,
+              302,
+              88
+            ],
+            [
+              1102,
+              17,
+              1419,
+              80
+            ],
+            [
+              8,
+              101,
+              198,
+              162
+            ],
+            [
+              1005,
+              100,
+              1516,
+              161
+            ],
+            [
+              6,
+              177,
+              285,
+              253
+            ],
+            [
+              1026,
+              180,
+              1495,
+              249
+            ],
+            [
+              5,
+              260,
+              320,
+              336
+            ],
+            [
+              1009,
+              261,
+              1509,
+              333
+            ],
+            [
+              8,
+              343,
+              161,
+              410
+            ],
+            [
+              1018,
+              345,
+              1503,
+              414
+            ],
+            [
+              1135,
+              419,
+              1384,
+              492
+            ]
+          ]
+        }
+      }
+    },
+    "blocks": [
+      {
+        "element_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p19:structure:0",
+        "id_origin": "project_generated",
+        "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p19",
+        "source": "pp_structure_v3",
+        "source_list_index": 0,
+        "model_block_id": 0,
+        "model_block_order": 1,
+        "model_group_id": null,
+        "label": "text",
+        "content": "A study of soccer players in the UK age 9-18.\n",
+        "bbox_image_pixels": [
+          5.0,
+          14.0,
+          320.0,
+          405.0
+        ],
+        "polygon_pdf_points": [
+          [
+            2.5,
+            7.0
+          ],
+          [
+            160.0,
+            7.0
+          ],
+          [
+            160.0,
+            202.5
+          ],
+          [
+            2.5,
+            202.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          2.5,
+          7.0,
+          160.0,
+          202.5
+        ]
+      },
+      {
+        "element_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p19:structure:1",
+        "id_origin": "project_generated",
+        "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p19",
+        "source": "pp_structure_v3",
+        "source_list_index": 1,
+        "model_block_id": 1,
+        "model_block_order": 2,
+        "model_group_id": null,
+        "label": "text",
+        "content": "Differences between nationallevel players and local-level players in playing OTHER SPORTS.",
+        "bbox_image_pixels": [
+          1004.0,
+          15.0,
+          1514.0,
+          489.0
+        ],
+        "polygon_pdf_points": [
+          [
+            502.0,
+            7.5
+          ],
+          [
+            757.0,
+            7.5
+          ],
+          [
+            757.0,
+            244.5
+          ],
+          [
+            502.0,
+            244.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          502.0,
+          7.5,
+          757.0,
+          244.5
+        ]
+      }
+    ],
+    "block_count": 2,
+    "character_count": 135,
+    "input_image": {
+      "width": 1536,
+      "height": 1152,
+      "color_order": "BGR",
+      "coordinate_system": "rendered_page_image_pixels"
+    },
+    "result_images": {
+      "status": "ok",
+      "items": []
+    },
+    "elapsed_seconds": 18.87618749216199,
+    "project_textline_orientation": {
+      "classified_180": 0,
+      "kept_upright": 0,
+      "lines": []
+    },
+    "coordinate_status": "ok"
+  },
+  "review": {
+    "review_page_number": 19,
+    "status": "ok",
+    "drawn_count": 2,
+    "warnings": [],
+    "boundary_rounding": [],
+    "boundary_tolerance_points": 0.5,
+    "json_path": "documents/ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2/page_00019.json",
+    "path": "documents/ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2/review_structure.pdf"
+  },
+  "elapsed_seconds": 20.787269497057423,
+  "experiment": {
+    "run_id": "f7ec070b-d496-4b96-996a-84a707705dc7",
+    "stage_run_id": "cb53e22a-f4c5-4f9b-b29d-599536f42f54"
+  }
+}

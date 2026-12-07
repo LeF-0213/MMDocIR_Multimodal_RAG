@@ -1,0 +1,80 @@
+{
+  "base_blocks": 2,
+  "blocks_jsonl_sha256": "9d37a2858875f89298b27b20e257b57a45ba197890ffcadf8612a564d23d810a",
+  "by_rule": {
+    "dropped_layout": {
+      "add": 1
+    },
+    "region_ocr": {
+      "replace": 30
+    },
+    "table_pdf_images": {
+      "annotate": 1
+    },
+    "table_text_layer": {
+      "replace": 7
+    },
+    "table_unplaced_ocr": {
+      "add": 1
+    },
+    "uncovered_text_layer": {
+      "add": 2
+    },
+    "visual_text_layer_lines": {
+      "add": 2
+    }
+  },
+  "document_scripts": {
+    "0b85477387a9d0cc33fca0f4becaa0e5": [
+      "LATIN"
+    ],
+    "0e94b4197b10096b1f4c699701570fbf": [
+      "LATIN"
+    ],
+    "2005.12872v3": [
+      "GREEK",
+      "LATIN"
+    ],
+    "2312.10997v5": [
+      "LATIN"
+    ],
+    "3M_2018_10K": [
+      "LATIN"
+    ],
+    "91521110100M_4K_UHD_Display_User_Manual_V1.1": [
+      "LATIN"
+    ],
+    "NUS-Business-School-BBA-Brochure-2024": [
+      "LATIN"
+    ],
+    "NYSE_TM_2021": [
+      "LATIN"
+    ],
+    "competitiveoutcomes-091006065143-phpapp01_95": []
+  },
+  "elapsed_seconds": 0.8418919621035457,
+  "finished_at_utc": "2026-11-23T04:02:16.710265+00:00",
+  "input_parser": "structure",
+  "input_run": "/home/yeeun-hwang/abs-sandbox/MMDocIR_Multimodal_RAG/outputs/parsing_structure_20261123T004101886702Z",
+  "missing_pages": [],
+  "ocr_agreement_check": {
+    "judged_lines": 730,
+    "text_layer_icon_rule_dropped": 0,
+    "text_layer_lines": 215,
+    "text_layer_unsupported": 0,
+    "unsupported": 54
+  },
+  "ocr_agreement_dropped": 54,
+  "ocr_agreement_run": {
+    "lines_jsonl_sha256": "b25e8b51d24efbc8a8b734872eceb7b303cde0f7b8f808f3583ac357aa37de9c",
+    "path": "/home/yeeun-hwang/abs-sandbox/MMDocIR_Multimodal_RAG/outputs/ocr_agreement_structure_20261123T031434034333Z",
+    "run_json_sha256": "e98ee1689fb412af03015c9e8dbcea9112cd9460fb74ad1c7810fe0ea50837c1"
+  },
+  "ocr_agreement_unjudged": 0,
+  "output_dir": "/home/yeeun-hwang/abs-sandbox/MMDocIR_Multimodal_RAG/outputs/enrichment_structure_20261123T040215868602Z",
+  "replaced_on_base": 0,
+  "rows": 44,
+  "schema_version": "project.enrichment.v2",
+  "status": "completed",
+  "vector_source_failures": {}
+}

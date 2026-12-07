@@ -1,0 +1,29 @@
+{
+  "schema_version": "project.parsing_run.v1",
+  "selection": "selection.json",
+  "input": {
+    "kind": "local",
+    "pdf_directory": "../data/doc_pdfs",
+    "base_url": null
+  },
+  "output_root": "../outputs",
+  "parser": "structure",
+  "device": "cpu",
+  "cpu_threads": 4,
+  "dpi": 144,
+  "scan_max_render_dpi": null,
+  "http_timeout_seconds": 30,
+  "formula_model": "PP-FormulaNet_plus-L",
+  "all_pages": false,
+  "recording": {
+    "enabled": true,
+    "config": "experiment_recording.json"
+  },
+  "comparison": {
+    "enabled": true,
+    "baseline": null,
+    "output_directory": null,
+    "gold": null,
+    "evaluation_config": "experiment_evaluation.json"
+  }
+}

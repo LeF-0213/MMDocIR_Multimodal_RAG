@@ -1,0 +1,1055 @@
+{
+  "page_id": "2eaa8902b6ea6415e13186080fa7b9f310e6c49a358438097677c2f91deb4298:p1",
+  "id_origin": "project_generated",
+  "document_id": "2eaa8902b6ea6415e13186080fa7b9f310e6c49a358438097677c2f91deb4298",
+  "document_name": "NYSE_TM_2021",
+  "page_number": 1,
+  "page_numbering": "pdf_viewer_1_based",
+  "page_index": 0,
+  "source_sha256": "8d5aa53f0299e7994d1e18c1e89e5f564151ebfdb571e983f7d42894c48f06c0",
+  "status": "ok",
+  "geometry": {
+    "coordinate_system": "pymupdf_unrotated_page_points",
+    "origin": "top_left_of_unrotated_page",
+    "unit": "point_1/72_inch",
+    "rotation_degrees": 0,
+    "mediabox": [
+      0.0,
+      0.0,
+      841.8900146484375,
+      595.2760009765625
+    ],
+    "cropbox": [
+      0.0,
+      0.0,
+      841.8900146484375,
+      595.2760009765625
+    ],
+    "rotated_page_rect": [
+      0.0,
+      0.0,
+      841.8900146484375,
+      595.2760009765625
+    ]
+  },
+  "native": {
+    "status": "ok",
+    "text": "Integrated \nReport 2021\nIntegrated Report 2021\nFiscal year ended March 31, 2021",
+    "raw": {
+      "width": 841.8900146484375,
+      "height": 595.2760009765625,
+      "blocks": [
+        {
+          "type": 0,
+          "number": 0,
+          "flags": 0,
+          "bbox": [
+            292.3114929199219,
+            54.13139343261719,
+            856.2218627929688,
+            218.15138244628906
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 57.0,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "HelveticaNeueLTPro-Md",
+                  "color": 2301728,
+                  "alpha": 255,
+                  "ascender": 0.9570000171661377,
+                  "descender": -0.22300000488758087,
+                  "text": "I",
+                  "origin": [
+                    292.3114929199219,
+                    131.70620727539062
+                  ],
+                  "bbox": [
+                    292.3114929199219,
+                    77.15721130371094,
+                    308.1575012207031,
+                    144.41720581054688
+                  ]
+                },
+                {
+                  "size": 57.0,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "HelveticaNeueLTPro-Md",
+                  "color": 16777215,
+                  "alpha": 255,
+                  "ascender": 0.9570000171661377,
+                  "descender": -0.22300000488758087,
+                  "text": "ntegrated ",
+                  "origin": [
+                    307.3765869140625,
+                    131.70620727539062
+                  ],
+                  "bbox": [
+                    307.3765869140625,
+                    77.15721130371094,
+                    574.700927734375,
+                    144.41720581054688
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                292.3114929199219,
+                77.15721130371094,
+                574.700927734375,
+                144.41720581054688
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 57.0,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "HelveticaNeueLTPro-Md",
+                  "color": 2301728,
+                  "alpha": 255,
+                  "ascender": 0.9570000171661377,
+                  "descender": -0.22300000488758087,
+                  "text": "R",
+                  "origin": [
+                    292.3114929199219,
+                    187.70620727539062
+                  ],
+                  "bbox": [
+                    292.3114929199219,
+                    133.15721130371094,
+                    332.4394836425781,
+                    200.41720581054688
+                  ]
+                },
+                {
+                  "size": 57.0,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "HelveticaNeueLTPro-Md",
+                  "color": 16777215,
+                  "alpha": 255,
+                  "ascender": 0.9570000171661377,
+                  "descender": -0.22300000488758087,
+                  "text": "eport ",
+                  "origin": [
+                    332.1029052734375,
+                    187.70620727539062
+                  ],
+                  "bbox": [
+                    332.1029052734375,
+                    133.15721130371094,
+                    485.7406921386719,
+                    200.41720581054688
+                  ]
+                },
+                {
+                  "size": 139.0,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "HelveticaNeueLTPro-Md",
+                  "color": 10934994,
+                  "alpha": 255,
+                  "ascender": 0.9570000171661377,
+                  "descender": -0.22300000488758087,
+                  "text": "20",
+                  "origin": [
+                    562.9180297851562,
+                    187.15438842773438
+                  ],
+                  "bbox": [
+                    562.9180297851562,
+                    54.13139343261719,
+                    712.343017578125,
+                    218.15138244628906
+                  ]
+                },
+                {
+                  "size": 139.0,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "HelveticaNeueLTPro-Md",
+                  "color": 2301728,
+                  "alpha": 255,
+                  "ascender": 0.9570000171661377,
+                  "descender": -0.22300000488758087,
+                  "text": "21",
+                  "origin": [
+                    707.0748291015625,
+                    187.15438842773438
+                  ],
+                  "bbox": [
+                    707.0748291015625,
+                    54.13139343261719,
+                    856.2218627929688,
+                    218.15138244628906
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                292.3114929199219,
+                54.13139343261719,
+                856.2218627929688,
+                218.15138244628906
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 1,
+          "flags": 0,
+          "bbox": [
+            33.875701904296875,
+            294.0460205078125,
+            273.2577209472656,
+            320.0060119628906
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 22.0,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "HelveticaNeueLTPro-Md",
+                  "color": 16777215,
+                  "alpha": 255,
+                  "ascender": 0.9570000171661377,
+                  "descender": -0.22300000488758087,
+                  "text": "Integrated Report 2021",
+                  "origin": [
+                    33.875701904296875,
+                    315.1000061035156
+                  ],
+                  "bbox": [
+                    33.875701904296875,
+                    294.0460205078125,
+                    273.2577209472656,
+                    320.0060119628906
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                33.875701904296875,
+                294.0460205078125,
+                273.2577209472656,
+                320.0060119628906
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 2,
+          "flags": 0,
+          "bbox": [
+            33.875701904296875,
+            324.48699951171875,
+            176.25656127929688,
+            335.10699462890625
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 9.0,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "HelveticaNeueLTPro-Md",
+                  "color": 16777215,
+                  "alpha": 255,
+                  "ascender": 0.9570000171661377,
+                  "descender": -0.22300000488758087,
+                  "text": "Fiscal year ended March 31, 2021",
+                  "origin": [
+                    33.875701904296875,
+                    333.1000061035156
+                  ],
+                  "bbox": [
+                    33.875701904296875,
+                    324.48699951171875,
+                    176.25656127929688,
+                    335.10699462890625
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                33.875701904296875,
+                324.48699951171875,
+                176.25656127929688,
+                335.10699462890625
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "extraction_flags": 195,
+    "sort": false
+  },
+  "images": {
+    "status": "ok",
+    "options": {
+      "hashes": true,
+      "xrefs": true
+    },
+    "digest_algorithm": "md5",
+    "digest_encoding": "hex",
+    "items": []
+  },
+  "render": {
+    "status": "ok",
+    "dpi": 144,
+    "dpi_rule": null,
+    "width": 1684,
+    "height": 1191,
+    "coordinate_system": "rendered_page_image_pixels",
+    "origin": "top_left",
+    "unit": "pixel",
+    "render_color_order": "RGB",
+    "input_color_order": "BGR",
+    "annotation_included": true,
+    "pixmap_origin_pixels": [
+      0,
+      0
+    ],
+    "pixel_to_pdf_matrix": [
+      0.5,
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      0.0
+    ]
+  },
+  "page_image": {
+    "path": "documents/2eaa8902b6ea6415e13186080fa7b9f310e6c49a358438097677c2f91deb4298/page_00001.png",
+    "sha256": "ed0515e96dfce1b1615df7acfc30266b61b4201fc6c3f9a09ed279c4b013e91a"
+  },
+  "parsing": {
+    "page_id": "2eaa8902b6ea6415e13186080fa7b9f310e6c49a358438097677c2f91deb4298:p1",
+    "source": "pp_structure_v3",
+    "status": "ok",
+    "raw": {
+      "res": {
+        "input_path": null,
+        "page_index": null,
+        "page_count": null,
+        "width": 1684,
+        "height": 1191,
+        "model_settings": {
+          "use_doc_preprocessor": true,
+          "use_seal_recognition": false,
+          "use_table_recognition": true,
+          "use_formula_recognition": true,
+          "use_chart_recognition": true,
+          "use_region_detection": true,
+          "format_block_content": false,
+          "markdown_ignore_labels": []
+        },
+        "parsing_res_list": [
+          {
+            "block_label": "header",
+            "block_content": "TOYOTA ",
+            "block_bbox": [
+              62,
+              57,
+              234,
+              90
+            ],
+            "block_id": 0,
+            "block_order": 1
+          },
+          {
+            "block_label": "header",
+            "block_content": "TOYOTA MOTOR CORPORATION ",
+            "block_bbox": [
+              1180,
+              62,
+              1617,
+              85
+            ],
+            "block_id": 1,
+            "block_order": 2
+          },
+          {
+            "block_label": "doc_title",
+            "block_content": "Integrated Report 2021",
+            "block_bbox": [
+              583,
+              169,
+              1664,
+              394
+            ],
+            "block_id": 2,
+            "block_order": 3
+          },
+          {
+            "block_label": "text",
+            "block_content": "Integrated Report 2021Fiscal year ended March 31, 2021",
+            "block_bbox": [
+              62,
+              592,
+              542,
+              669
+            ],
+            "block_id": 3,
+            "block_order": 4
+          }
+        ],
+        "doc_preprocessor_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_orientation_classify": false,
+            "use_doc_unwarping": false
+          },
+          "angle": -1
+        },
+        "layout_det_res": {
+          "input_path": null,
+          "page_index": null,
+          "boxes": [
+            {
+              "cls_id": 12,
+              "label": "header",
+              "score": 0.7633126378059387,
+              "coordinate": [
+                62.331748962402344,
+                57.75103759765625,
+                234.92620849609375,
+                90.15238952636719
+              ]
+            },
+            {
+              "cls_id": 12,
+              "label": "header",
+              "score": 0.7509006261825562,
+              "coordinate": [
+                1180.57763671875,
+                62.365055084228516,
+                1617.51416015625,
+                85.3365478515625
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.7459728717803955,
+              "coordinate": [
+                62.4287109375,
+                592.5933837890625,
+                542.7144775390625,
+                669.3753662109375
+              ]
+            },
+            {
+              "cls_id": 0,
+              "label": "paragraph_title",
+              "score": 0.5837758779525757,
+              "coordinate": [
+                583.749267578125,
+                169.55014038085938,
+                1664.305908203125,
+                394.3368835449219
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.4200601577758789,
+              "coordinate": [
+                63.53993225097656,
+                648.556396484375,
+                353.02423095703125,
+                669.680419921875
+              ]
+            }
+          ]
+        },
+        "overall_ocr_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_preprocessor": false,
+            "use_textline_orientation": true
+          },
+          "dt_polys": [
+            [
+              [
+                59,
+                49
+              ],
+              [
+                237,
+                51
+              ],
+              [
+                237,
+                98
+              ],
+              [
+                58,
+                95
+              ]
+            ],
+            [
+              [
+                1184,
+                61
+              ],
+              [
+                1617,
+                61
+              ],
+              [
+                1617,
+                89
+              ],
+              [
+                1184,
+                89
+              ]
+            ],
+            [
+              [
+                1088,
+                131
+              ],
+              [
+                1684,
+                134
+              ],
+              [
+                1684,
+                422
+              ],
+              [
+                1087,
+                419
+              ]
+            ],
+            [
+              [
+                567,
+                162
+              ],
+              [
+                1140,
+                162
+              ],
+              [
+                1140,
+                310
+              ],
+              [
+                567,
+                310
+              ]
+            ],
+            [
+              [
+                573,
+                278
+              ],
+              [
+                957,
+                278
+              ],
+              [
+                957,
+                410
+              ],
+              [
+                573,
+                410
+              ]
+            ],
+            [
+              [
+                65,
+                591
+              ],
+              [
+                543,
+                591
+              ],
+              [
+                543,
+                640
+              ],
+              [
+                65,
+                640
+              ]
+            ],
+            [
+              [
+                65,
+                648
+              ],
+              [
+                352,
+                649
+              ],
+              [
+                351,
+                670
+              ],
+              [
+                65,
+                669
+              ]
+            ]
+          ],
+          "text_det_params": {
+            "limit_side_len": 736,
+            "limit_type": "min",
+            "thresh": 0.3,
+            "max_side_limit": 4000,
+            "box_thresh": 0.6,
+            "unclip_ratio": 1.5
+          },
+          "text_type": "general",
+          "textline_orientation_angles": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "text_rec_score_thresh": 0.0,
+          "return_word_box": false,
+          "rec_texts": [
+            "TOYOTA",
+            "TOYOTA MOTOR CORPORATION",
+            "2021",
+            "Integrated",
+            "Report",
+            "Integrated Report 2021",
+            "Fiscal year ended March 31, 2021"
+          ],
+          "rec_scores": [
+            0.999984085559845,
+            0.9990622401237488,
+            0.9999954700469971,
+            0.9970194101333618,
+            0.9999895691871643,
+            0.9999887347221375,
+            0.9838706254959106
+          ],
+          "rec_polys": [
+            [
+              [
+                59,
+                49
+              ],
+              [
+                237,
+                51
+              ],
+              [
+                237,
+                98
+              ],
+              [
+                58,
+                95
+              ]
+            ],
+            [
+              [
+                1184,
+                61
+              ],
+              [
+                1617,
+                61
+              ],
+              [
+                1617,
+                89
+              ],
+              [
+                1184,
+                89
+              ]
+            ],
+            [
+              [
+                1088,
+                131
+              ],
+              [
+                1684,
+                134
+              ],
+              [
+                1684,
+                422
+              ],
+              [
+                1087,
+                419
+              ]
+            ],
+            [
+              [
+                567,
+                162
+              ],
+              [
+                1140,
+                162
+              ],
+              [
+                1140,
+                310
+              ],
+              [
+                567,
+                310
+              ]
+            ],
+            [
+              [
+                573,
+                278
+              ],
+              [
+                957,
+                278
+              ],
+              [
+                957,
+                410
+              ],
+              [
+                573,
+                410
+              ]
+            ],
+            [
+              [
+                65,
+                591
+              ],
+              [
+                543,
+                591
+              ],
+              [
+                543,
+                640
+              ],
+              [
+                65,
+                640
+              ]
+            ],
+            [
+              [
+                65,
+                648
+              ],
+              [
+                352,
+                649
+              ],
+              [
+                351,
+                670
+              ],
+              [
+                65,
+                669
+              ]
+            ]
+          ],
+          "rec_boxes": [
+            [
+              58,
+              49,
+              237,
+              98
+            ],
+            [
+              1184,
+              61,
+              1617,
+              89
+            ],
+            [
+              1087,
+              131,
+              1684,
+              422
+            ],
+            [
+              567,
+              162,
+              1140,
+              310
+            ],
+            [
+              573,
+              278,
+              957,
+              410
+            ],
+            [
+              65,
+              591,
+              543,
+              640
+            ],
+            [
+              65,
+              648,
+              352,
+              670
+            ]
+          ]
+        }
+      }
+    },
+    "blocks": [
+      {
+        "element_id": "2eaa8902b6ea6415e13186080fa7b9f310e6c49a358438097677c2f91deb4298:p1:structure:0",
+        "id_origin": "project_generated",
+        "page_id": "2eaa8902b6ea6415e13186080fa7b9f310e6c49a358438097677c2f91deb4298:p1",
+        "source": "pp_structure_v3",
+        "source_list_index": 0,
+        "model_block_id": 0,
+        "model_block_order": 1,
+        "model_group_id": null,
+        "label": "header",
+        "content": "TOYOTA ",
+        "bbox_image_pixels": [
+          62.0,
+          57.0,
+          234.0,
+          90.0
+        ],
+        "polygon_pdf_points": [
+          [
+            31.0,
+            28.5
+          ],
+          [
+            117.0,
+            28.5
+          ],
+          [
+            117.0,
+            45.0
+          ],
+          [
+            31.0,
+            45.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          31.0,
+          28.5,
+          117.0,
+          45.0
+        ]
+      },
+      {
+        "element_id": "2eaa8902b6ea6415e13186080fa7b9f310e6c49a358438097677c2f91deb4298:p1:structure:1",
+        "id_origin": "project_generated",
+        "page_id": "2eaa8902b6ea6415e13186080fa7b9f310e6c49a358438097677c2f91deb4298:p1",
+        "source": "pp_structure_v3",
+        "source_list_index": 1,
+        "model_block_id": 1,
+        "model_block_order": 2,
+        "model_group_id": null,
+        "label": "header",
+        "content": "TOYOTA MOTOR CORPORATION ",
+        "bbox_image_pixels": [
+          1180.0,
+          62.0,
+          1617.0,
+          85.0
+        ],
+        "polygon_pdf_points": [
+          [
+            590.0,
+            31.0
+          ],
+          [
+            808.5,
+            31.0
+          ],
+          [
+            808.5,
+            42.5
+          ],
+          [
+            590.0,
+            42.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          590.0,
+          31.0,
+          808.5,
+          42.5
+        ]
+      },
+      {
+        "element_id": "2eaa8902b6ea6415e13186080fa7b9f310e6c49a358438097677c2f91deb4298:p1:structure:2",
+        "id_origin": "project_generated",
+        "page_id": "2eaa8902b6ea6415e13186080fa7b9f310e6c49a358438097677c2f91deb4298:p1",
+        "source": "pp_structure_v3",
+        "source_list_index": 2,
+        "model_block_id": 2,
+        "model_block_order": 3,
+        "model_group_id": null,
+        "label": "doc_title",
+        "content": "Integrated Report 2021",
+        "bbox_image_pixels": [
+          583.0,
+          169.0,
+          1664.0,
+          394.0
+        ],
+        "polygon_pdf_points": [
+          [
+            291.5,
+            84.5
+          ],
+          [
+            832.0,
+            84.5
+          ],
+          [
+            832.0,
+            197.0
+          ],
+          [
+            291.5,
+            197.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          291.5,
+          84.5,
+          832.0,
+          197.0
+        ]
+      },
+      {
+        "element_id": "2eaa8902b6ea6415e13186080fa7b9f310e6c49a358438097677c2f91deb4298:p1:structure:3",
+        "id_origin": "project_generated",
+        "page_id": "2eaa8902b6ea6415e13186080fa7b9f310e6c49a358438097677c2f91deb4298:p1",
+        "source": "pp_structure_v3",
+        "source_list_index": 3,
+        "model_block_id": 3,
+        "model_block_order": 4,
+        "model_group_id": null,
+        "label": "text",
+        "content": "Integrated Report 2021Fiscal year ended March 31, 2021",
+        "bbox_image_pixels": [
+          62.0,
+          592.0,
+          542.0,
+          669.0
+        ],
+        "polygon_pdf_points": [
+          [
+            31.0,
+            296.0
+          ],
+          [
+            271.0,
+            296.0
+          ],
+          [
+            271.0,
+            334.5
+          ],
+          [
+            31.0,
+            334.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          31.0,
+          296.0,
+          271.0,
+          334.5
+        ]
+      }
+    ],
+    "block_count": 4,
+    "character_count": 106,
+    "input_image": {
+      "width": 1684,
+      "height": 1191,
+      "color_order": "BGR",
+      "coordinate_system": "rendered_page_image_pixels"
+    },
+    "result_images": {
+      "status": "ok",
+      "items": []
+    },
+    "elapsed_seconds": 20.410480757942423,
+    "project_textline_orientation": {
+      "classified_180": 0,
+      "kept_upright": 0,
+      "lines": []
+    },
+    "coordinate_status": "ok"
+  },
+  "review": {
+    "review_page_number": 1,
+    "status": "ok",
+    "drawn_count": 4,
+    "warnings": [],
+    "boundary_rounding": [],
+    "boundary_tolerance_points": 0.5,
+    "json_path": "documents/2eaa8902b6ea6415e13186080fa7b9f310e6c49a358438097677c2f91deb4298/page_00001.json",
+    "path": "documents/2eaa8902b6ea6415e13186080fa7b9f310e6c49a358438097677c2f91deb4298/review_structure.pdf"
+  },
+  "elapsed_seconds": 21.988434593891725,
+  "experiment": {
+    "run_id": "f7ec070b-d496-4b96-996a-84a707705dc7",
+    "stage_run_id": "cb53e22a-f4c5-4f9b-b29d-599536f42f54"
+  }
+}

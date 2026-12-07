@@ -8,7 +8,8 @@ PDF → 파싱 → 청킹 → 임베딩 → 인덱싱 → 검색·평가〔현�
 
 - 구현 코드: [retrieval/run.py](../../retrieval/run.py)(검색 진입점), [fusion.py](../../retrieval/fusion.py)(페이지 집계·결합 방식),
   [rerank.py](../../retrieval/rerank.py)(리랭커), [evaluation/retrieval.py](../../evaluation/retrieval.py)(검색 점수)
-- 설정 파일: `configs/retrieval.json`, `configs/evaluation_retrieval.json`(질문 파일이 준비되면 만든다. 아직 없음)
+- 설정 파일: `configs/retrieval.json`, `configs/evaluation_retrieval.json`(질문 파일이 준비되면 만든다. 아직 없음),
+  [configs/questions.json](../../configs/questions.json)(MMDocIR 정답 파일 → 질의·정답 파일 변환, [evaluation/mmdocir_questions.py](../../evaluation/mmdocir_questions.py))
 
 질문마다 채널별로 Qdrant를 검색하고, 페이지 단위로 모아 결합한 뒤 리랭커로 다시 정렬한다.
 결합과 리랭킹은 설정을 여러 개 둘 수 있다. 한 번의 검색 결과로 방식마다 순위를 만들고, 평가가 방식마다 점수를 낸다(2026-11-21 추가).
@@ -28,6 +29,8 @@ PDF → 파싱 → 청킹 → 임베딩 → 인덱싱 → 검색·평가〔현�
 | 글이 없는 페이지 | 청크가 하나도 없는 페이지(모든 블록 제외)는 글 입력에서 판정하지 않고 점수 받은 페이지 뒤에 결합 순서대로 둔다. 이미지+글 입력은 이미지만 넘긴다 | 빈 글로 매긴 점수는 뜻이 없다. 해당 페이지 목록과 판정하지 않은 쌍 수를 요약에 남긴다 |
 | 모델 적재 | 한 번에 하나씩 올리고 내림 | 컨테이너 메모리 한도가 16GiB이고 2B float32 모델 하나가 약 13GB를 쓴다 |
 | 질의와 라벨 분리 | 질문 파일은 `query_id`·`document_name`·`question`만 허용, 정답은 `qrels.jsonl`로 따로 | 정답이 검색 입력에 섞이지 않게 한다. 다른 필드가 있으면 실행을 거부한다 |
+| 개발용·평가용 분할 | 문서 단위. 문서 ID(문서명 SHA-256) 순 앞 `dev_documents`(3)개 문서가 개발용, 나머지가 평가용(2026-11-22 결정). 9개 문서에서 개발용 26문항, 평가용 28문항([questions_20261122T114951364834Z](../../outputs/questions_20261122T114951364834Z/)) | 결합 가중치·리랭킹 설정 개선은 개발용 질문으로만 하고 평가용 점수는 한 번만 잰다. 같은 문서의 질문이 양쪽에 있으면 문서에 맞춘 설정이 평가 점수를 부풀린다. 결과를 보고 고르지 않으려고 해시 순 규칙으로 나눴다. 3개는 9개 문서의 1/3이고 측정해 고른 값이 아니다. 문항이 적어 점수 차이의 신뢰 구간이 넓다 |
+| 정답 페이지 번호 | MMDocIR `page_id`를 문서 안 0부터 센 위치로 보고 프로젝트 페이지 ID `<문서 ID>:p<page_id + 1>`로 바꿈 | 공식 평가 코드(github.com/MMDocRAG/MMDocIR `search.py`·`metric_eval.py`, main 브랜치, commit 미확인)가 page_id를 문서 페이지 목록의 0부터 세는 위치와 바로 비교한다. 규칙이 문서에 적혀 있지는 않아, 변환할 때 문서마다 `page_indices` 범위 쪽수가 PDF 쪽수와 같고 page_id가 0 이상 쪽수 미만인지 확인한다(9개 문서 모두 통과). 공식 지표는 Recall@1·3·5(질문 평균, 여러 정답 페이지는 부분 점수)다 |
 
 ### 결합 방식
 

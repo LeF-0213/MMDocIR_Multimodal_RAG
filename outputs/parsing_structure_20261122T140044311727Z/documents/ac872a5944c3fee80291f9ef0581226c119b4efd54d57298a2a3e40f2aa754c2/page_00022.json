@@ -1,0 +1,598 @@
+{
+  "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p22",
+  "id_origin": "project_generated",
+  "document_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2",
+  "document_name": "competitiveoutcomes-091006065143-phpapp01_95",
+  "page_number": 22,
+  "page_numbering": "pdf_viewer_1_based",
+  "page_index": 21,
+  "source_sha256": "964fc4748a7698dd5af398a714f97cf430ff93f8646b75021c43bfb392fae870",
+  "status": "ok",
+  "geometry": {
+    "coordinate_system": "pymupdf_unrotated_page_points",
+    "origin": "top_left_of_unrotated_page",
+    "unit": "point_1/72_inch",
+    "rotation_degrees": 0,
+    "mediabox": [
+      0.0,
+      0.0,
+      768.0,
+      576.0
+    ],
+    "cropbox": [
+      0.0,
+      0.0,
+      768.0,
+      576.0
+    ],
+    "rotated_page_rect": [
+      0.0,
+      0.0,
+      768.0,
+      576.0
+    ]
+  },
+  "native": {
+    "status": "empty",
+    "text": "",
+    "raw": {
+      "width": 768.0,
+      "height": 576.0,
+      "blocks": []
+    },
+    "extraction_flags": 195,
+    "sort": false
+  },
+  "images": {
+    "status": "ok",
+    "options": {
+      "hashes": true,
+      "xrefs": true
+    },
+    "digest_algorithm": "md5",
+    "digest_encoding": "hex",
+    "items": [
+      {
+        "number": 0,
+        "bbox": [
+          0.0,
+          0.0,
+          768.0,
+          576.0
+        ],
+        "transform": [
+          768.0,
+          0.0,
+          -0.0,
+          576.0,
+          0.0,
+          0.0
+        ],
+        "width": 1024,
+        "height": 768,
+        "colorspace": 3,
+        "cs-name": "DeviceRGB",
+        "xres": 96,
+        "yres": 96,
+        "bpc": 8,
+        "size": 94729,
+        "digest": "8e84a554d3410265f7d34360fee9435c",
+        "has-mask": false,
+        "xref": 67
+      }
+    ]
+  },
+  "render": {
+    "status": "ok",
+    "dpi": 144,
+    "dpi_rule": null,
+    "width": 1536,
+    "height": 1152,
+    "coordinate_system": "rendered_page_image_pixels",
+    "origin": "top_left",
+    "unit": "pixel",
+    "render_color_order": "RGB",
+    "input_color_order": "BGR",
+    "annotation_included": true,
+    "pixmap_origin_pixels": [
+      0,
+      0
+    ],
+    "pixel_to_pdf_matrix": [
+      0.5,
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      0.0
+    ]
+  },
+  "page_image": {
+    "path": "documents/ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2/page_00022.png",
+    "sha256": "bf027bd8ff8faba62181378b782b9bfbe94e2c93beb72124dde25faa7717d656"
+  },
+  "parsing": {
+    "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p22",
+    "source": "pp_structure_v3",
+    "status": "ok",
+    "raw": {
+      "res": {
+        "input_path": null,
+        "page_index": null,
+        "page_count": null,
+        "width": 1536,
+        "height": 1152,
+        "model_settings": {
+          "use_doc_preprocessor": true,
+          "use_seal_recognition": false,
+          "use_table_recognition": true,
+          "use_formula_recognition": true,
+          "use_chart_recognition": true,
+          "use_region_detection": true,
+          "format_block_content": false,
+          "markdown_ignore_labels": []
+        },
+        "parsing_res_list": [
+          {
+            "block_label": "text",
+            "block_content": "Accumulated hours of playing or practicing soccer matters.\n",
+            "block_bbox": [
+              5,
+              19,
+              1346,
+              179
+            ],
+            "block_id": 0,
+            "block_order": 1
+          },
+          {
+            "block_label": "image",
+            "block_content": "",
+            "block_bbox": [
+              273,
+              284,
+              680,
+              1152
+            ],
+            "block_id": 1,
+            "block_order": null
+          },
+          {
+            "block_label": "text",
+            "block_content": "Does the type of playing or practicing matter?",
+            "block_bbox": [
+              764,
+              377,
+              1523,
+              547
+            ],
+            "block_id": 2,
+            "block_order": 2
+          }
+        ],
+        "doc_preprocessor_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_orientation_classify": false,
+            "use_doc_unwarping": false
+          },
+          "angle": -1
+        },
+        "layout_det_res": {
+          "input_path": null,
+          "page_index": null,
+          "boxes": [
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.7240675091743469,
+              "coordinate": [
+                764.3228149414062,
+                377.54571533203125,
+                1523.55419921875,
+                547.4508666992188
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.6524092555046082,
+              "coordinate": [
+                5.84564208984375,
+                19.24823760986328,
+                1346.472412109375,
+                179.34051513671875
+              ]
+            },
+            {
+              "cls_id": 1,
+              "label": "image",
+              "score": 0.5031697154045105,
+              "coordinate": [
+                273.5345458984375,
+                284.75689697265625,
+                680.08251953125,
+                1152
+              ]
+            }
+          ]
+        },
+        "overall_ocr_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_preprocessor": false,
+            "use_textline_orientation": true
+          },
+          "dt_polys": [
+            [
+              [
+                5,
+                14
+              ],
+              [
+                1349,
+                20
+              ],
+              [
+                1349,
+                100
+              ],
+              [
+                5,
+                94
+              ]
+            ],
+            [
+              [
+                10,
+                114
+              ],
+              [
+                495,
+                114
+              ],
+              [
+                495,
+                183
+              ],
+              [
+                10,
+                183
+              ]
+            ],
+            [
+              [
+                761,
+                375
+              ],
+              [
+                1527,
+                379
+              ],
+              [
+                1527,
+                457
+              ],
+              [
+                761,
+                453
+              ]
+            ],
+            [
+              [
+                860,
+                474
+              ],
+              [
+                1523,
+                471
+              ],
+              [
+                1523,
+                547
+              ],
+              [
+                860,
+                550
+              ]
+            ]
+          ],
+          "text_det_params": {
+            "limit_side_len": 736,
+            "limit_type": "min",
+            "thresh": 0.3,
+            "max_side_limit": 4000,
+            "box_thresh": 0.6,
+            "unclip_ratio": 1.5
+          },
+          "text_type": "general",
+          "textline_orientation_angles": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "text_rec_score_thresh": 0.0,
+          "return_word_box": false,
+          "rec_texts": [
+            "Accumulated hours of playing or practicing",
+            "soccer matters.",
+            "Does the type of playing",
+            "or practicing matter?"
+          ],
+          "rec_scores": [
+            0.9999920725822449,
+            0.9994732141494751,
+            0.9878792762756348,
+            0.9775786399841309
+          ],
+          "rec_polys": [
+            [
+              [
+                5,
+                14
+              ],
+              [
+                1349,
+                20
+              ],
+              [
+                1349,
+                100
+              ],
+              [
+                5,
+                94
+              ]
+            ],
+            [
+              [
+                10,
+                114
+              ],
+              [
+                495,
+                114
+              ],
+              [
+                495,
+                183
+              ],
+              [
+                10,
+                183
+              ]
+            ],
+            [
+              [
+                761,
+                375
+              ],
+              [
+                1527,
+                379
+              ],
+              [
+                1527,
+                457
+              ],
+              [
+                761,
+                453
+              ]
+            ],
+            [
+              [
+                860,
+                474
+              ],
+              [
+                1523,
+                471
+              ],
+              [
+                1523,
+                547
+              ],
+              [
+                860,
+                550
+              ]
+            ]
+          ],
+          "rec_boxes": [
+            [
+              5,
+              14,
+              1349,
+              100
+            ],
+            [
+              10,
+              114,
+              495,
+              183
+            ],
+            [
+              761,
+              375,
+              1527,
+              457
+            ],
+            [
+              860,
+              471,
+              1523,
+              550
+            ]
+          ]
+        }
+      }
+    },
+    "blocks": [
+      {
+        "element_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p22:structure:0",
+        "id_origin": "project_generated",
+        "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p22",
+        "source": "pp_structure_v3",
+        "source_list_index": 0,
+        "model_block_id": 0,
+        "model_block_order": 1,
+        "model_group_id": null,
+        "label": "text",
+        "content": "Accumulated hours of playing or practicing soccer matters.\n",
+        "bbox_image_pixels": [
+          5.0,
+          19.0,
+          1346.0,
+          179.0
+        ],
+        "polygon_pdf_points": [
+          [
+            2.5,
+            9.5
+          ],
+          [
+            673.0,
+            9.5
+          ],
+          [
+            673.0,
+            89.5
+          ],
+          [
+            2.5,
+            89.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          2.5,
+          9.5,
+          673.0,
+          89.5
+        ]
+      },
+      {
+        "element_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p22:structure:1",
+        "id_origin": "project_generated",
+        "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p22",
+        "source": "pp_structure_v3",
+        "source_list_index": 1,
+        "model_block_id": 1,
+        "model_block_order": null,
+        "model_group_id": null,
+        "label": "image",
+        "content": "",
+        "bbox_image_pixels": [
+          273.0,
+          284.0,
+          680.0,
+          1152.0
+        ],
+        "polygon_pdf_points": [
+          [
+            136.5,
+            142.0
+          ],
+          [
+            340.0,
+            142.0
+          ],
+          [
+            340.0,
+            576.0
+          ],
+          [
+            136.5,
+            576.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          136.5,
+          142.0,
+          340.0,
+          576.0
+        ]
+      },
+      {
+        "element_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p22:structure:2",
+        "id_origin": "project_generated",
+        "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p22",
+        "source": "pp_structure_v3",
+        "source_list_index": 2,
+        "model_block_id": 2,
+        "model_block_order": 2,
+        "model_group_id": null,
+        "label": "text",
+        "content": "Does the type of playing or practicing matter?",
+        "bbox_image_pixels": [
+          764.0,
+          377.0,
+          1523.0,
+          547.0
+        ],
+        "polygon_pdf_points": [
+          [
+            382.0,
+            188.5
+          ],
+          [
+            761.5,
+            188.5
+          ],
+          [
+            761.5,
+            273.5
+          ],
+          [
+            382.0,
+            273.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          382.0,
+          188.5,
+          761.5,
+          273.5
+        ]
+      }
+    ],
+    "block_count": 3,
+    "character_count": 104,
+    "input_image": {
+      "width": 1536,
+      "height": 1152,
+      "color_order": "BGR",
+      "coordinate_system": "rendered_page_image_pixels"
+    },
+    "result_images": {
+      "status": "ok",
+      "items": [
+        {
+          "reference": "imgs/img_in_image_box_273_284_680_1152.jpg",
+          "path": "documents/ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2/page_00022/imgs/img_in_image_box_273_284_680_1152.jpg",
+          "sha256": "5c0a64e1decf133e3638c7ac9dcd03081ad461ab604eee8a05429fb15291aace"
+        }
+      ]
+    },
+    "elapsed_seconds": 18.34055258810986,
+    "coordinate_status": "ok"
+  },
+  "review": {
+    "review_page_number": 22,
+    "status": "ok",
+    "drawn_count": 3,
+    "warnings": [],
+    "boundary_rounding": [],
+    "boundary_tolerance_points": 0.5,
+    "json_path": "documents/ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2/page_00022.json",
+    "path": "documents/ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2/review_structure.pdf"
+  },
+  "elapsed_seconds": 20.035354390041903,
+  "experiment": {
+    "run_id": "12963a77-bf50-4f4a-a1e6-2fb731d0c919",
+    "stage_run_id": "abe2140c-99ec-4850-90c9-d036d7fe6957"
+  }
+}

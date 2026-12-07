@@ -1,0 +1,738 @@
+{
+  "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p30",
+  "id_origin": "project_generated",
+  "document_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2",
+  "document_name": "competitiveoutcomes-091006065143-phpapp01_95",
+  "page_number": 30,
+  "page_numbering": "pdf_viewer_1_based",
+  "page_index": 29,
+  "source_sha256": "964fc4748a7698dd5af398a714f97cf430ff93f8646b75021c43bfb392fae870",
+  "status": "ok",
+  "geometry": {
+    "coordinate_system": "pymupdf_unrotated_page_points",
+    "origin": "top_left_of_unrotated_page",
+    "unit": "point_1/72_inch",
+    "rotation_degrees": 0,
+    "mediabox": [
+      0.0,
+      0.0,
+      768.0,
+      576.0
+    ],
+    "cropbox": [
+      0.0,
+      0.0,
+      768.0,
+      576.0
+    ],
+    "rotated_page_rect": [
+      0.0,
+      0.0,
+      768.0,
+      576.0
+    ]
+  },
+  "native": {
+    "status": "empty",
+    "text": "",
+    "raw": {
+      "width": 768.0,
+      "height": 576.0,
+      "blocks": []
+    },
+    "extraction_flags": 195,
+    "sort": false
+  },
+  "images": {
+    "status": "ok",
+    "options": {
+      "hashes": true,
+      "xrefs": true
+    },
+    "digest_algorithm": "md5",
+    "digest_encoding": "hex",
+    "items": [
+      {
+        "number": 0,
+        "bbox": [
+          0.0,
+          0.0,
+          768.0,
+          576.0
+        ],
+        "transform": [
+          768.0,
+          0.0,
+          -0.0,
+          576.0,
+          0.0,
+          0.0
+        ],
+        "width": 1024,
+        "height": 768,
+        "colorspace": 3,
+        "cs-name": "DeviceRGB",
+        "xres": 96,
+        "yres": 96,
+        "bpc": 8,
+        "size": 100386,
+        "digest": "4767d3c1db1e4a4c63745ff3796b31cb",
+        "has-mask": false,
+        "xref": 91
+      }
+    ]
+  },
+  "render": {
+    "status": "ok",
+    "dpi": 144,
+    "dpi_rule": null,
+    "width": 1536,
+    "height": 1152,
+    "coordinate_system": "rendered_page_image_pixels",
+    "origin": "top_left",
+    "unit": "pixel",
+    "render_color_order": "RGB",
+    "input_color_order": "BGR",
+    "annotation_included": true,
+    "pixmap_origin_pixels": [
+      0,
+      0
+    ],
+    "pixel_to_pdf_matrix": [
+      0.5,
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      0.0
+    ]
+  },
+  "page_image": {
+    "path": "documents/ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2/page_00030.png",
+    "sha256": "e64b0356a21500fc95dbadd3742597dbfd7de43e0348b024eeb8dee958691d25"
+  },
+  "parsing": {
+    "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p30",
+    "source": "pp_structure_v3",
+    "status": "ok",
+    "raw": {
+      "res": {
+        "input_path": null,
+        "page_index": null,
+        "page_count": null,
+        "width": 1536,
+        "height": 1152,
+        "model_settings": {
+          "use_doc_preprocessor": true,
+          "use_seal_recognition": false,
+          "use_table_recognition": true,
+          "use_formula_recognition": true,
+          "use_chart_recognition": true,
+          "use_region_detection": true,
+          "format_block_content": false,
+          "markdown_ignore_labels": []
+        },
+        "parsing_res_list": [
+          {
+            "block_label": "text",
+            "block_content": "A study of 108 college football players from 5 teams in the southeast.\n",
+            "block_bbox": [
+              98,
+              86,
+              1304,
+              221
+            ],
+            "block_id": 0,
+            "block_order": 1
+          },
+          {
+            "block_label": "text",
+            "block_content": "Question: What factors were different between starters and other team members?",
+            "block_bbox": [
+              112,
+              345,
+              587,
+              675
+            ],
+            "block_id": 1,
+            "block_order": 2
+          },
+          {
+            "block_label": "image",
+            "block_content": "",
+            "block_bbox": [
+              613,
+              285,
+              1468,
+              1151
+            ],
+            "block_id": 2,
+            "block_order": null
+          }
+        ],
+        "doc_preprocessor_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_orientation_classify": false,
+            "use_doc_unwarping": false
+          },
+          "angle": -1
+        },
+        "layout_det_res": {
+          "input_path": null,
+          "page_index": null,
+          "boxes": [
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.8961909413337708,
+              "coordinate": [
+                112.37359619140625,
+                345.26739501953125,
+                587.5955200195312,
+                675.8496704101562
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.7515113949775696,
+              "coordinate": [
+                98.51806640625,
+                86.7696304321289,
+                1304.445068359375,
+                221.41732788085938
+              ]
+            },
+            {
+              "cls_id": 1,
+              "label": "image",
+              "score": 0.5090721249580383,
+              "coordinate": [
+                613.2485961914062,
+                285.7368469238281,
+                1468.98291015625,
+                1151.783935546875
+              ]
+            }
+          ]
+        },
+        "overall_ocr_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_preprocessor": false,
+            "use_textline_orientation": true
+          },
+          "dt_polys": [
+            [
+              [
+                97,
+                85
+              ],
+              [
+                1309,
+                87
+              ],
+              [
+                1309,
+                155
+              ],
+              [
+                97,
+                153
+              ]
+            ],
+            [
+              [
+                101,
+                163
+              ],
+              [
+                806,
+                163
+              ],
+              [
+                806,
+                221
+              ],
+              [
+                101,
+                221
+              ]
+            ],
+            [
+              [
+                115,
+                344
+              ],
+              [
+                531,
+                342
+              ],
+              [
+                531,
+                400
+              ],
+              [
+                115,
+                402
+              ]
+            ],
+            [
+              [
+                114,
+                412
+              ],
+              [
+                444,
+                417
+              ],
+              [
+                443,
+                472
+              ],
+              [
+                113,
+                467
+              ]
+            ],
+            [
+              [
+                114,
+                478
+              ],
+              [
+                588,
+                481
+              ],
+              [
+                588,
+                539
+              ],
+              [
+                114,
+                536
+              ]
+            ],
+            [
+              [
+                114,
+                553
+              ],
+              [
+                586,
+                551
+              ],
+              [
+                586,
+                605
+              ],
+              [
+                114,
+                607
+              ]
+            ],
+            [
+              [
+                114,
+                620
+              ],
+              [
+                542,
+                620
+              ],
+              [
+                542,
+                675
+              ],
+              [
+                114,
+                675
+              ]
+            ]
+          ],
+          "text_det_params": {
+            "limit_side_len": 736,
+            "limit_type": "min",
+            "thresh": 0.3,
+            "max_side_limit": 4000,
+            "box_thresh": 0.6,
+            "unclip_ratio": 1.5
+          },
+          "text_type": "general",
+          "textline_orientation_angles": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "text_rec_score_thresh": 0.0,
+          "return_word_box": false,
+          "rec_texts": [
+            "A study of 108 college football players from",
+            "5 teams in the southeast.",
+            "Question: What",
+            "factors were",
+            "different between",
+            "starters and other",
+            "team members?"
+          ],
+          "rec_scores": [
+            0.9990174770355225,
+            0.9999725222587585,
+            0.9895022511482239,
+            0.9999539852142334,
+            0.9999927282333374,
+            0.9999864101409912,
+            0.9999558925628662
+          ],
+          "rec_polys": [
+            [
+              [
+                97,
+                85
+              ],
+              [
+                1309,
+                87
+              ],
+              [
+                1309,
+                155
+              ],
+              [
+                97,
+                153
+              ]
+            ],
+            [
+              [
+                101,
+                163
+              ],
+              [
+                806,
+                163
+              ],
+              [
+                806,
+                221
+              ],
+              [
+                101,
+                221
+              ]
+            ],
+            [
+              [
+                115,
+                344
+              ],
+              [
+                531,
+                342
+              ],
+              [
+                531,
+                400
+              ],
+              [
+                115,
+                402
+              ]
+            ],
+            [
+              [
+                114,
+                412
+              ],
+              [
+                444,
+                417
+              ],
+              [
+                443,
+                472
+              ],
+              [
+                113,
+                467
+              ]
+            ],
+            [
+              [
+                114,
+                478
+              ],
+              [
+                588,
+                481
+              ],
+              [
+                588,
+                539
+              ],
+              [
+                114,
+                536
+              ]
+            ],
+            [
+              [
+                114,
+                553
+              ],
+              [
+                586,
+                551
+              ],
+              [
+                586,
+                605
+              ],
+              [
+                114,
+                607
+              ]
+            ],
+            [
+              [
+                114,
+                620
+              ],
+              [
+                542,
+                620
+              ],
+              [
+                542,
+                675
+              ],
+              [
+                114,
+                675
+              ]
+            ]
+          ],
+          "rec_boxes": [
+            [
+              97,
+              85,
+              1309,
+              155
+            ],
+            [
+              101,
+              163,
+              806,
+              221
+            ],
+            [
+              115,
+              342,
+              531,
+              402
+            ],
+            [
+              113,
+              412,
+              444,
+              472
+            ],
+            [
+              114,
+              478,
+              588,
+              539
+            ],
+            [
+              114,
+              551,
+              586,
+              607
+            ],
+            [
+              114,
+              620,
+              542,
+              675
+            ]
+          ]
+        }
+      }
+    },
+    "blocks": [
+      {
+        "element_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p30:structure:0",
+        "id_origin": "project_generated",
+        "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p30",
+        "source": "pp_structure_v3",
+        "source_list_index": 0,
+        "model_block_id": 0,
+        "model_block_order": 1,
+        "model_group_id": null,
+        "label": "text",
+        "content": "A study of 108 college football players from 5 teams in the southeast.\n",
+        "bbox_image_pixels": [
+          98.0,
+          86.0,
+          1304.0,
+          221.0
+        ],
+        "polygon_pdf_points": [
+          [
+            49.0,
+            43.0
+          ],
+          [
+            652.0,
+            43.0
+          ],
+          [
+            652.0,
+            110.5
+          ],
+          [
+            49.0,
+            110.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          49.0,
+          43.0,
+          652.0,
+          110.5
+        ]
+      },
+      {
+        "element_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p30:structure:1",
+        "id_origin": "project_generated",
+        "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p30",
+        "source": "pp_structure_v3",
+        "source_list_index": 1,
+        "model_block_id": 1,
+        "model_block_order": 2,
+        "model_group_id": null,
+        "label": "text",
+        "content": "Question: What factors were different between starters and other team members?",
+        "bbox_image_pixels": [
+          112.0,
+          345.0,
+          587.0,
+          675.0
+        ],
+        "polygon_pdf_points": [
+          [
+            56.0,
+            172.5
+          ],
+          [
+            293.5,
+            172.5
+          ],
+          [
+            293.5,
+            337.5
+          ],
+          [
+            56.0,
+            337.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          56.0,
+          172.5,
+          293.5,
+          337.5
+        ]
+      },
+      {
+        "element_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p30:structure:2",
+        "id_origin": "project_generated",
+        "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p30",
+        "source": "pp_structure_v3",
+        "source_list_index": 2,
+        "model_block_id": 2,
+        "model_block_order": null,
+        "model_group_id": null,
+        "label": "image",
+        "content": "",
+        "bbox_image_pixels": [
+          613.0,
+          285.0,
+          1468.0,
+          1151.0
+        ],
+        "polygon_pdf_points": [
+          [
+            306.5,
+            142.5
+          ],
+          [
+            734.0,
+            142.5
+          ],
+          [
+            734.0,
+            575.5
+          ],
+          [
+            306.5,
+            575.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          306.5,
+          142.5,
+          734.0,
+          575.5
+        ]
+      }
+    ],
+    "block_count": 3,
+    "character_count": 148,
+    "input_image": {
+      "width": 1536,
+      "height": 1152,
+      "color_order": "BGR",
+      "coordinate_system": "rendered_page_image_pixels"
+    },
+    "result_images": {
+      "status": "ok",
+      "items": [
+        {
+          "reference": "imgs/img_in_image_box_613_285_1468_1151.jpg",
+          "path": "documents/ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2/page_00030/imgs/img_in_image_box_613_285_1468_1151.jpg",
+          "sha256": "91709d340e5ab9903d838247da8ede13cb24997e152a95740ba4d01d0b31c55f"
+        }
+      ]
+    },
+    "elapsed_seconds": 20.275114802876487,
+    "project_textline_orientation": {
+      "classified_180": 0,
+      "kept_upright": 0,
+      "lines": []
+    },
+    "coordinate_status": "ok"
+  },
+  "review": {
+    "review_page_number": 30,
+    "status": "ok",
+    "drawn_count": 3,
+    "warnings": [],
+    "boundary_rounding": [],
+    "boundary_tolerance_points": 0.5,
+    "json_path": "documents/ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2/page_00030.json",
+    "path": "documents/ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2/review_structure.pdf"
+  },
+  "elapsed_seconds": 22.162412063917145,
+  "experiment": {
+    "run_id": "f7ec070b-d496-4b96-996a-84a707705dc7",
+    "stage_run_id": "cb53e22a-f4c5-4f9b-b29d-599536f42f54"
+  }
+}

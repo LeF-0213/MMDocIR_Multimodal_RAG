@@ -1,0 +1,4930 @@
+{
+  "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p62",
+  "id_origin": "project_generated",
+  "document_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36",
+  "document_name": "3M_2018_10K",
+  "page_number": 62,
+  "page_numbering": "pdf_viewer_1_based",
+  "page_index": 61,
+  "source_sha256": "faf10c53fc6f1a8aa346ec3db79145e3ae6fbb3753c8064924e174d0a973934d",
+  "status": "ok",
+  "geometry": {
+    "coordinate_system": "pymupdf_unrotated_page_points",
+    "origin": "top_left_of_unrotated_page",
+    "unit": "point_1/72_inch",
+    "rotation_degrees": 0,
+    "mediabox": [
+      0.0,
+      0.0,
+      612.0,
+      792.0
+    ],
+    "cropbox": [
+      0.0,
+      0.0,
+      612.0,
+      792.0
+    ],
+    "rotated_page_rect": [
+      0.0,
+      0.0,
+      612.0,
+      792.0
+    ]
+  },
+  "native": {
+    "status": "ok",
+    "text": "Table of Contents \n \nMarketable securities: Marketable securities include available-for-sale debt securities and are recorded at fair value. Cost of securities sold use the first in,\nfirst out (FIFO) method. The classification of marketable securities as current or non-current is based on the availability for use in current operations. 3M\nreviews impairments associated with its marketable securities in accordance with the measurement guidance provided by ASC 320, Investments-Debt and\nEquity Securities, when determining the classification of the impairment as “temporary” or “other-than-temporary”. A temporary impairment charge results\nin an unrealized loss being recorded in accumulated other comprehensive income as a component of shareholders’ equity. Such an unrealized loss does not\nreduce net income for the applicable accounting period because the loss is not viewed as other-than-temporary. The factors evaluated to differentiate\nbetween temporary and other-than-temporary include the projected future cash flows, credit ratings actions, and assessment of the credit quality of the\nunderlying collateral, as well as other factors. Amounts are reclassified out of accumulated other comprehensive income and into earnings upon sale or\n“other-than-temporary” impairment.\n \nInvestments: As described in the “New Accounting Pronouncements” section, 3M adopted ASU No. 2016-01, Recognition and Measurement of Financial\nAssets and Financial Liabilities, effective January 1, 2018. As a result, all equity securities that do not result in consolidation and are not accounted for\nunder the equity method are measured at fair value with changes therein reflected in net income. 3M utilizes the measurement alternative for equity\ninvestments that do not have readily determinable fair values and measures these investments at cost less impairment plus or minus observable price\nchanges in orderly transactions. The balance of these securities is disclosed in Note 7.\n \nOther assets: Other assets include deferred income taxes, product and other insurance receivables, the cash surrender value of life insurance policies, and\nother long-term assets. Investments in life insurance are reported at the amount that could be realized under contract at the balance sheet date, with any\nchanges in cash surrender value or contract value during the period accounted for as an adjustment of premiums paid. Cash outflows and inflows associated\nwith life insurance activity are included in “Purchases of marketable securities and investments” and “Proceeds from maturities and sale of marketable\nsecurities and investments,” respectively.\n \nInventories: Inventories are stated at the lower of cost or net realizable value (NRV), which is defined as estimated selling prices in the ordinary course of\nbusiness, less reasonably predictable costs of completion, disposal and transportation market. Cost is determined on a first-in, first-out basis.\n \n Property, plant and equipment: Property, plant and equipment, including capitalized interest and internal direct engineering costs, are recorded at cost.\nDepreciation of property, plant and equipment generally is computed using the straight-line method based on the estimated useful lives of the assets. The\nestimated useful lives of buildings and improvements primarily range from ten to forty years, with the majority in the range of twenty to forty years. The\nestimated useful lives of machinery and equipment primarily range from three to fifteen years, with the majority in the range of five to ten years. Fully\ndepreciated assets other than capitalized internally developed software are retained in property, plant and equipment and accumulated depreciation accounts\nuntil disposal. Upon disposal, assets and related accumulated depreciation are removed from the accounts and the net amount, less proceeds from disposal,\nis charged or credited to operations. Property, plant and equipment amounts are reviewed for impairment whenever events or changes in circumstances\nindicate that the carrying amount of an asset (asset group) may not be recoverable. An impairment loss would be recognized when the carrying amount of\nan asset exceeds the estimated undiscounted future cash flows expected to result from the use of the asset and its eventual disposition. The amount of the\nimpairment loss recorded is calculated by the excess of the asset’s carrying value over its fair value. Fair value is generally determined using a discounted\ncash flow analysis.\n \nConditional asset retirement obligations: A liability is initially recorded at fair value for an asset retirement obligation associated with the retirement of\ntangible long-lived assets in the period in which it is incurred if a reasonable estimate of fair value can be made. Conditional asset retirement obligations\nexist for certain long-term assets of the Company. The obligation is initially measured at fair value using expected present value techniques. Over time the\nliabilities are accreted for the change in their present value and the initial capitalized costs are depreciated over the remaining useful lives of the related\nassets. The asset retirement obligation liability was $122 million and $106 million at December 31, 2018 and 2017, respectively.\n \nGoodwill: Goodwill is the excess of cost of an acquired entity over the amounts assigned to assets acquired and liabilities assumed in a business\ncombination. Goodwill is not amortized. Goodwill is tested for impairment annually in the fourth quarter of each year, and is tested for impairment between\nannual tests if an event occurs or circumstances change that would indicate the carrying amount may be impaired. Impairment testing for goodwill is done\nat a reporting unit level, with all goodwill assigned to a reporting unit. Reporting\n62\n ",
+    "raw": {
+      "width": 612.0,
+      "height": 792.0,
+      "blocks": [
+        {
+          "type": 0,
+          "number": 0,
+          "flags": 0,
+          "bbox": [
+            56.70000076293945,
+            19.74853515625,
+            114.43440246582031,
+            28.386425018310547
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 353217,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Table of Contents ",
+                  "origin": [
+                    56.70000076293945,
+                    26.69921875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    19.74853515625,
+                    114.43440246582031,
+                    28.386425018310547
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                19.74853515625,
+                114.43440246582031,
+                28.386425018310547
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 1,
+          "flags": 0,
+          "bbox": [
+            56.70000076293945,
+            52.74853515625,
+            543.1139526367188,
+            385.38641357421875
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    59.69921875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    52.74853515625,
+                    58.6343994140625,
+                    61.38642501831055
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                52.74853515625,
+                58.6343994140625,
+                61.38642501831055
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 6,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPS-ItalicMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Marketable securities:",
+                  "origin": [
+                    56.70000076293945,
+                    68.69921875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    61.74853515625,
+                    127.01775360107422,
+                    70.38642883300781
+                  ]
+                },
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " Marketable securities include available-for-sale debt securities and are recorded at fair value. Cost of securities sold use the first in,",
+                  "origin": [
+                    126.9000015258789,
+                    68.69921875
+                  ],
+                  "bbox": [
+                    126.9000015258789,
+                    61.74853515625,
+                    538.1563110351562,
+                    70.38642883300781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                61.74853515625,
+                538.1563110351562,
+                70.38642883300781
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "first out (FIFO) method. The classification of marketable securities as current or non-current is based on the availability for use in current operations. 3M",
+                  "origin": [
+                    56.70000076293945,
+                    77.69921875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    70.74853515625,
+                    534.8889770507812,
+                    79.38642883300781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                70.74853515625,
+                534.8889770507812,
+                79.38642883300781
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "reviews impairments associated with its marketable securities in accordance with the measurement guidance provided by ASC 320",
+                  "origin": [
+                    56.70000076293945,
+                    86.69921875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    79.74853515625,
+                    464.9500732421875,
+                    88.38642883300781
+                  ]
+                },
+                {
+                  "size": 7.800000190734863,
+                  "flags": 6,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPS-ItalicMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": ", Investments-Debt and",
+                  "origin": [
+                    464.70001220703125,
+                    86.69921875
+                  ],
+                  "bbox": [
+                    464.70001220703125,
+                    79.74853515625,
+                    536.753173828125,
+                    88.38642883300781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                79.74853515625,
+                536.753173828125,
+                88.38642883300781
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 6,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPS-ItalicMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Equity Securities",
+                  "origin": [
+                    56.70000076293945,
+                    95.69921875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    88.74853515625,
+                    109.71705627441406,
+                    97.38642883300781
+                  ]
+                },
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": ", when determining the classification of the impairment as “temporary” or “other-than-temporary”. A temporary impairment charge results",
+                  "origin": [
+                    109.5,
+                    95.69921875
+                  ],
+                  "bbox": [
+                    109.5,
+                    88.74853515625,
+                    542.0358276367188,
+                    97.38642883300781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                88.74853515625,
+                542.0358276367188,
+                97.38642883300781
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "in an unrealized loss being recorded in accumulated other comprehensive income as a component of shareholders’ equity. Such an unrealized loss does not",
+                  "origin": [
+                    56.70000076293945,
+                    104.69921875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    97.74853515625,
+                    540.1371459960938,
+                    106.38642883300781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                97.74853515625,
+                540.1371459960938,
+                106.38642883300781
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "reduce net income for the applicable accounting period because the loss is not viewed as other-than-temporary. The factors evaluated to differentiate",
+                  "origin": [
+                    56.70000076293945,
+                    113.69921875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    106.74853515625,
+                    520.1632690429688,
+                    115.38642883300781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                106.74853515625,
+                520.1632690429688,
+                115.38642883300781
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "between temporary and other-than-temporary include the projected future cash flows, credit ratings actions, and assessment of the credit quality of the",
+                  "origin": [
+                    56.70000076293945,
+                    122.69921875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    115.74853515625,
+                    525.16015625,
+                    124.38642883300781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                115.74853515625,
+                525.16015625,
+                124.38642883300781
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "underlying collateral, as well as other factors. Amounts are reclassified out of accumulated other comprehensive income and into earnings upon sale or",
+                  "origin": [
+                    56.70000076293945,
+                    131.69921875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    124.74853515625,
+                    527.5458984375,
+                    133.3864288330078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                124.74853515625,
+                527.5458984375,
+                133.3864288330078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "“other-than-temporary” impairment.",
+                  "origin": [
+                    56.70000076293945,
+                    140.69921875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    133.74853515625,
+                    170.13128662109375,
+                    142.3864288330078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                133.74853515625,
+                170.13128662109375,
+                142.3864288330078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    149.69921875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    142.74853515625,
+                    58.6343994140625,
+                    151.3864288330078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                142.74853515625,
+                58.6343994140625,
+                151.3864288330078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 6,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPS-ItalicMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Investments:",
+                  "origin": [
+                    56.70000076293945,
+                    158.69921875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    151.74853515625,
+                    96.0615005493164,
+                    160.3864288330078
+                  ]
+                },
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " As described in the “New Accounting Pronouncements” section, 3M adopted ASU No. 2016-01, ",
+                  "origin": [
+                    96.30000305175781,
+                    158.69921875
+                  ],
+                  "bbox": [
+                    96.30000305175781,
+                    151.74853515625,
+                    402.05938720703125,
+                    160.3864288330078
+                  ]
+                },
+                {
+                  "size": 7.800000190734863,
+                  "flags": 6,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPS-ItalicMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Recognition and Measurement of Financial",
+                  "origin": [
+                    399.3000183105469,
+                    158.69921875
+                  ],
+                  "bbox": [
+                    399.3000183105469,
+                    151.74853515625,
+                    535.2715454101562,
+                    160.3864288330078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                151.74853515625,
+                535.2715454101562,
+                160.3864288330078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 6,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPS-ItalicMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Assets and Financial Liabilities",
+                  "origin": [
+                    56.70000076293945,
+                    167.69921875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    160.74853515625,
+                    155.63580322265625,
+                    169.3864288330078
+                  ]
+                },
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": ", effective January 1, 2018. As a result, all equity securities that do not result in consolidation and are not accounted for",
+                  "origin": [
+                    155.70001220703125,
+                    167.69921875
+                  ],
+                  "bbox": [
+                    155.70001220703125,
+                    160.74853515625,
+                    527.855224609375,
+                    169.3864288330078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                160.74853515625,
+                527.855224609375,
+                169.3864288330078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "under the equity method are measured at fair value with changes therein reflected in net income. 3M utilizes the measurement alternative for equity",
+                  "origin": [
+                    56.70000076293945,
+                    176.69921875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    169.74853515625,
+                    516.7094116210938,
+                    178.3864288330078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                169.74853515625,
+                516.7094116210938,
+                178.3864288330078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "investments that do not have readily determinable fair values and measures these investments at cost less impairment plus or minus observable price",
+                  "origin": [
+                    56.70000076293945,
+                    185.69921875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    178.74853515625,
+                    519.3195190429688,
+                    187.3864288330078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                178.74853515625,
+                519.3195190429688,
+                187.3864288330078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "changes in orderly transactions. The balance of these securities is disclosed in Note 7.",
+                  "origin": [
+                    56.70000076293945,
+                    194.69921875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    187.74853515625,
+                    323.83441162109375,
+                    196.3864288330078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                187.74853515625,
+                323.83441162109375,
+                196.3864288330078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    203.69921875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    196.74853515625,
+                    58.6343994140625,
+                    205.3864288330078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                196.74853515625,
+                58.6343994140625,
+                205.3864288330078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 6,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPS-ItalicMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Other assets: ",
+                  "origin": [
+                    56.70000076293945,
+                    212.69921875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    205.74853515625,
+                    99.96878051757812,
+                    214.3864288330078
+                  ]
+                },
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Other assets include deferred income taxes, product and other insurance receivables, the cash surrender value of life insurance policies, and",
+                  "origin": [
+                    99.30000305175781,
+                    212.69921875
+                  ],
+                  "bbox": [
+                    99.30000305175781,
+                    205.74853515625,
+                    533.940673828125,
+                    214.3864288330078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                205.74853515625,
+                533.940673828125,
+                214.3864288330078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "other long-term assets. Investments in life insurance are reported at the amount that could be realized under contract at the balance sheet date, with any",
+                  "origin": [
+                    56.70000076293945,
+                    221.69921875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    214.74853515625,
+                    527.3031616210938,
+                    223.3864288330078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                214.74853515625,
+                527.3031616210938,
+                223.3864288330078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "changes in cash surrender value or contract value during the period accounted for as an adjustment of premiums paid. Cash outflows and inflows associated",
+                  "origin": [
+                    56.70000076293945,
+                    230.69921875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    223.74853515625,
+                    542.4906616210938,
+                    232.3864288330078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                223.74853515625,
+                542.4906616210938,
+                232.3864288330078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "with life insurance activity are included in “Purchases of marketable securities and investments” and “Proceeds from maturities and sale of marketable",
+                  "origin": [
+                    56.70000076293945,
+                    239.69921875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    232.74853515625,
+                    526.4163818359375,
+                    241.3864288330078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                232.74853515625,
+                526.4163818359375,
+                241.3864288330078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "securities and investments,” respectively.",
+                  "origin": [
+                    56.70000076293945,
+                    248.69921875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    241.74853515625,
+                    185.47816467285156,
+                    250.3864288330078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                241.74853515625,
+                185.47816467285156,
+                250.3864288330078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    257.69921875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    250.74853515625,
+                    58.6343994140625,
+                    259.38641357421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                250.74853515625,
+                58.6343994140625,
+                259.38641357421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 6,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPS-ItalicMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Inventories:",
+                  "origin": [
+                    56.70000076293945,
+                    266.69921875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    259.74853515625,
+                    94.33650207519531,
+                    268.38641357421875
+                  ]
+                },
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " Inventories are stated at the lower of cost or net realizable value (NRV), which is defined as estimated selling prices in the ordinary course of",
+                  "origin": [
+                    94.5,
+                    266.69921875
+                  ],
+                  "bbox": [
+                    94.5,
+                    259.74853515625,
+                    536.948974609375,
+                    268.38641357421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                259.74853515625,
+                536.948974609375,
+                268.38641357421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "business, less reasonably predictable costs of completion, disposal and transportation market. Cost is determined on a first-in, first-out basis.",
+                  "origin": [
+                    56.70000076293945,
+                    275.69921875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    268.74853515625,
+                    494.6656494140625,
+                    277.38641357421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                268.74853515625,
+                494.6656494140625,
+                277.38641357421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    284.69921875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    277.74853515625,
+                    58.6343994140625,
+                    286.38641357421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                277.74853515625,
+                58.6343994140625,
+                286.38641357421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    293.69921875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    286.74853515625,
+                    58.6343994140625,
+                    295.38641357421875
+                  ]
+                },
+                {
+                  "size": 7.800000190734863,
+                  "flags": 6,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPS-ItalicMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Property, plant and equipment:",
+                  "origin": [
+                    58.5,
+                    293.69921875
+                  ],
+                  "bbox": [
+                    58.5,
+                    286.74853515625,
+                    156.78338623046875,
+                    295.38641357421875
+                  ]
+                },
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " Property, plant and equipment, including capitalized interest and internal direct engineering costs, are recorded at cost.",
+                  "origin": [
+                    156.3000030517578,
+                    293.69921875
+                  ],
+                  "bbox": [
+                    156.3000030517578,
+                    286.74853515625,
+                    528.2281494140625,
+                    295.38641357421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                286.74853515625,
+                528.2281494140625,
+                295.38641357421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Depreciation of property, plant and equipment generally is computed using the straight-line method based on the estimated useful lives of the assets. The",
+                  "origin": [
+                    56.70000076293945,
+                    302.69921875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    295.74853515625,
+                    533.860107421875,
+                    304.38641357421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                295.74853515625,
+                533.860107421875,
+                304.38641357421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "estimated useful lives of buildings and improvements primarily range from ten to forty years, with the majority in the range of twenty to forty years. The",
+                  "origin": [
+                    56.70000076293945,
+                    311.69921875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    304.74853515625,
+                    533.2413940429688,
+                    313.38641357421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                304.74853515625,
+                533.2413940429688,
+                313.38641357421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "estimated useful lives of machinery and equipment primarily range from three to fifteen years, with the majority in the range of five to ten years. Fully",
+                  "origin": [
+                    56.70000076293945,
+                    320.69921875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    313.74853515625,
+                    526.28125,
+                    322.38641357421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                313.74853515625,
+                526.28125,
+                322.38641357421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "depreciated assets other than capitalized internally developed software are retained in property, plant and equipment and accumulated depreciation accounts",
+                  "origin": [
+                    56.70000076293945,
+                    329.69921875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    322.74853515625,
+                    543.1139526367188,
+                    331.38641357421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                322.74853515625,
+                543.1139526367188,
+                331.38641357421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "until disposal. Upon disposal, assets and related accumulated depreciation are removed from the accounts and the net amount, less proceeds from disposal,",
+                  "origin": [
+                    56.70000076293945,
+                    338.69921875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    331.74853515625,
+                    539.253173828125,
+                    340.38641357421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                331.74853515625,
+                539.253173828125,
+                340.38641357421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "is charged or credited to operations. Property, plant and equipment amounts are reviewed for impairment whenever events or changes in circumstances",
+                  "origin": [
+                    56.70000076293945,
+                    347.69921875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    340.74853515625,
+                    527.7764282226562,
+                    349.38641357421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                340.74853515625,
+                527.7764282226562,
+                349.38641357421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "indicate that the carrying amount of an asset (asset group) may not be recoverable. An impairment loss would be recognized when the carrying amount of",
+                  "origin": [
+                    56.70000076293945,
+                    356.69921875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    349.74853515625,
+                    536.2365112304688,
+                    358.38641357421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                349.74853515625,
+                536.2365112304688,
+                358.38641357421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "an asset exceeds the estimated undiscounted future cash flows expected to result from the use of the asset and its eventual disposition. The amount of the",
+                  "origin": [
+                    56.70000076293945,
+                    365.69921875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    358.74853515625,
+                    533.391357421875,
+                    367.38641357421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                358.74853515625,
+                533.391357421875,
+                367.38641357421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "impairment loss recorded is calculated by the excess of the asset’s carrying value over its fair value. Fair value is generally determined using a discounted",
+                  "origin": [
+                    56.70000076293945,
+                    374.69921875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    367.74853515625,
+                    536.612548828125,
+                    376.38641357421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                367.74853515625,
+                536.612548828125,
+                376.38641357421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "cash flow analysis.",
+                  "origin": [
+                    56.70000076293945,
+                    383.69921875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    376.74853515625,
+                    115.77503204345703,
+                    385.38641357421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                376.74853515625,
+                115.77503204345703,
+                385.38641357421875
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 2,
+          "flags": 0,
+          "bbox": [
+            56.70000076293945,
+            385.74853515625,
+            543.3906860351562,
+            484.38641357421875
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    299.4000244140625,
+                    392.69921875
+                  ],
+                  "bbox": [
+                    299.4000244140625,
+                    385.74853515625,
+                    301.33441162109375,
+                    394.38641357421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                299.4000244140625,
+                385.74853515625,
+                301.33441162109375,
+                394.38641357421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 6,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPS-ItalicMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Conditional asset retirement obligations: ",
+                  "origin": [
+                    56.70000076293945,
+                    401.69921875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    394.74853515625,
+                    187.4656524658203,
+                    403.38641357421875
+                  ]
+                },
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "A liability is initially recorded at fair value for an asset retirement obligation associated with the retirement of",
+                  "origin": [
+                    186.90000915527344,
+                    401.69921875
+                  ],
+                  "bbox": [
+                    186.90000915527344,
+                    394.74853515625,
+                    529.1396484375,
+                    403.38641357421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                394.74853515625,
+                529.1396484375,
+                403.38641357421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "tangible long-lived assets in the period in which it is incurred if a reasonable estimate of fair value can be made. Conditional asset retirement obligations",
+                  "origin": [
+                    56.70000076293945,
+                    410.69921875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    403.74853515625,
+                    532.3233032226562,
+                    412.38641357421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                403.74853515625,
+                532.3233032226562,
+                412.38641357421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "exist for certain long-term assets of the Company. The obligation is initially measured at fair value using expected present value techniques. Over time the",
+                  "origin": [
+                    56.70000076293945,
+                    419.69921875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    412.74853515625,
+                    538.37890625,
+                    421.38641357421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                412.74853515625,
+                538.37890625,
+                421.38641357421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "liabilities are accreted for the change in their present value and the initial capitalized costs are depreciated over the remaining useful lives of the related",
+                  "origin": [
+                    56.70000076293945,
+                    428.69921875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    421.74853515625,
+                    528.1375732421875,
+                    430.38641357421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                421.74853515625,
+                528.1375732421875,
+                430.38641357421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "assets. The asset retirement obligation liability was $122 million and $106 million at December 31, 2018 and 2017, respectively.",
+                  "origin": [
+                    56.70000076293945,
+                    437.69921875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    430.74853515625,
+                    458.1219177246094,
+                    439.38641357421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                430.74853515625,
+                458.1219177246094,
+                439.38641357421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    446.69921875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    439.74853515625,
+                    58.6343994140625,
+                    448.38641357421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                439.74853515625,
+                58.6343994140625,
+                448.38641357421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 6,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPS-ItalicMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Goodwill: ",
+                  "origin": [
+                    56.70000076293945,
+                    455.69921875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    448.74853515625,
+                    90.24690246582031,
+                    457.38641357421875
+                  ]
+                },
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Goodwill is the excess of cost of an acquired entity over the amounts assigned to assets acquired and liabilities assumed in a business",
+                  "origin": [
+                    90.30000305175781,
+                    455.69921875
+                  ],
+                  "bbox": [
+                    90.30000305175781,
+                    448.74853515625,
+                    505.94207763671875,
+                    457.38641357421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                448.74853515625,
+                505.94207763671875,
+                457.38641357421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "combination. Goodwill is not amortized. Goodwill is tested for impairment annually in the fourth quarter of each year, and is tested for impairment between",
+                  "origin": [
+                    56.70000076293945,
+                    464.69921875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    457.74853515625,
+                    543.3906860351562,
+                    466.38641357421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                457.74853515625,
+                543.3906860351562,
+                466.38641357421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "annual tests if an event occurs or circumstances change that would indicate the carrying amount may be impaired. Impairment testing for goodwill is done",
+                  "origin": [
+                    56.70000076293945,
+                    473.69921875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    466.74853515625,
+                    537.7507934570312,
+                    475.38641357421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                466.74853515625,
+                537.7507934570312,
+                475.38641357421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "at a reporting unit level, with all goodwill assigned to a reporting unit. Reporting",
+                  "origin": [
+                    56.70000076293945,
+                    482.69921875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    475.74853515625,
+                    308.50006103515625,
+                    484.38641357421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                475.74853515625,
+                308.50006103515625,
+                484.38641357421875
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 3,
+          "flags": 0,
+          "bbox": [
+            293.70001220703125,
+            503.94775390625,
+            301.46881103515625,
+            512.5856323242188
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "62",
+                  "origin": [
+                    293.70001220703125,
+                    510.8984375
+                  ],
+                  "bbox": [
+                    293.70001220703125,
+                    503.94775390625,
+                    301.46881103515625,
+                    512.5856323242188
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                293.70001220703125,
+                503.94775390625,
+                301.46881103515625,
+                512.5856323242188
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 4,
+          "flags": 0,
+          "bbox": [
+            56.70000076293945,
+            528.7421875,
+            59.08080291748047,
+            539.3734130859375
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 9.600000381469727,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    537.296875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    528.7421875,
+                    59.08080291748047,
+                    539.3734130859375
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                528.7421875,
+                59.08080291748047,
+                539.3734130859375
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "extraction_flags": 195,
+    "sort": false
+  },
+  "images": {
+    "status": "ok",
+    "options": {
+      "hashes": true,
+      "xrefs": true
+    },
+    "digest_algorithm": "md5",
+    "digest_encoding": "hex",
+    "items": []
+  },
+  "render": {
+    "status": "ok",
+    "dpi": 144,
+    "dpi_rule": null,
+    "width": 1224,
+    "height": 1584,
+    "coordinate_system": "rendered_page_image_pixels",
+    "origin": "top_left",
+    "unit": "pixel",
+    "render_color_order": "RGB",
+    "input_color_order": "BGR",
+    "annotation_included": true,
+    "pixmap_origin_pixels": [
+      0,
+      0
+    ],
+    "pixel_to_pdf_matrix": [
+      0.5,
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      0.0
+    ]
+  },
+  "page_image": {
+    "path": "documents/772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36/page_00062.png",
+    "sha256": "382f69e0323a1b2acd020b9206efb51629da5685ef855ced7f7807d4d79eea6a"
+  },
+  "parsing": {
+    "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p62",
+    "source": "pp_structure_v3",
+    "status": "ok",
+    "raw": {
+      "res": {
+        "input_path": null,
+        "page_index": null,
+        "page_count": null,
+        "width": 1224,
+        "height": 1584,
+        "model_settings": {
+          "use_doc_preprocessor": true,
+          "use_seal_recognition": false,
+          "use_table_recognition": true,
+          "use_formula_recognition": true,
+          "use_chart_recognition": true,
+          "use_region_detection": true,
+          "format_block_content": false,
+          "markdown_ignore_labels": []
+        },
+        "parsing_res_list": [
+          {
+            "block_label": "header",
+            "block_content": "Table of Contents ",
+            "block_bbox": [
+              110,
+              39,
+              223,
+              53
+            ],
+            "block_id": 0,
+            "block_order": 1
+          },
+          {
+            "block_label": "text",
+            "block_content": "Marketable securities: Marketable securities include available-for-sale debt securities and are recorded at fair value. Cost of securities sold use the first in,first out (FIFO) method. The classification of marketable securities as current or non-current is based on the availability for use in current operations. 3M reviews impairments associated with its marketable securities in accordance with the measurement guidance provided by ASC 320, Investments-Debt and Equity Securities, when determining the classification of the impairment as \"temporary\" or \"other-than-temporary\". A temporary impairment charge results in an unrealized loss being recorded in accumulated other comprehensive income as a component of shareholders' equity. Such an unrealized loss does not reduce net income for the applicable accounting period because the loss is not viewed as other-than-temporary. The factors evaluated to differentiate between temporary and other-than-temporary include the projected future cash flows, credit ratings actions, and assessment of the credit quality of the underlying collateral, as well as other factors. Amounts are reclassified out of accumulated other comprehensive income and into earnings upon sale or \"other-than-temporary\"impairment \n",
+            "block_bbox": [
+              107,
+              123,
+              1082,
+              282
+            ],
+            "block_id": 1,
+            "block_order": 2
+          },
+          {
+            "block_label": "text",
+            "block_content": "Investments: As described in the \"New Accounting Pronouncements\" section, 3M adopted ASU No. 2016-01,Recognition and Measurement of Financial Assets and Financial Liabilities, effective January 1, 2018. As a result, all equity securities that do not result in consolidation and are not accounted for under the equity method are measured at fair value with changes therein reflected in net income. 3M utilizes the measurement alternative for equity investments that do not have readily determinable fair values and measures these investments at cost less impairment plus or minus observable price changes in orderly transactions. The balance of these securities is disclosed in Note 7.\n",
+            "block_bbox": [
+              107,
+              303,
+              1071,
+              390
+            ],
+            "block_id": 2,
+            "block_order": 3
+          },
+          {
+            "block_label": "text",
+            "block_content": "Other assets: Other assets include deferred income taxes, product and other insurance receivables, the cash surrender value of life insurance policies, and other long-term assets. Investments in life insurance are reported at the amount that could be realized under contract at the balance sheet date, with any changes in cash surrender value or contract value during the period accounted for as an adjustment of premiums paid. Cash outflows and inflows associated with life insurance activity are included in \"Purchases of marketable securities and investments\" and \"Proceeds from maturities and sale of marketable securities and investments,\"respectively.\n",
+            "block_bbox": [
+              108,
+              410,
+              1085,
+              498
+            ],
+            "block_id": 3,
+            "block_order": 4
+          },
+          {
+            "block_label": "text",
+            "block_content": "Inventories: Inventories are stated at the lower of cost or net realizable value (NRV), which is defined as estimated selling prices in the ordinary course of business, less reasonably predictable costs of completion, disposal and transportation market. Cost is determined on a first-in, first-out basis ",
+            "block_bbox": [
+              108,
+              519,
+              1076,
+              552
+            ],
+            "block_id": 4,
+            "block_order": 5
+          },
+          {
+            "block_label": "text",
+            "block_content": "Property, plant and equipment: Property, plant and equipment, including capitalized interest and internal direct engineering costs, are recorded at cost.Depreciation of property, plant and equipment generally is computed using the straight-line method based on the estimated useful lives of the assets. The estimated useful lives of buildings and improvements primarily range from ten to forty years, with the majority in the range of twenty to forty years. The estimated useful lives of machinery and equipment primarily range from three to fifteen years, with the majority in the range of five to ten years. Fully depreciated assets other than capitalized internally developed software are retained in property, plant and equipment and accumulated depreciation accounts until disposal. Upon disposal, assets and related accumulated depreciation are removed from the accounts and the net amount, less proceeds from disposal is charged or credited to operations. Property, plant and equipment amounts are reviewed for impairment whenever events or changes in circumstances indicate that the carrying amount of an asset (asset group) may not be recoverable. An impairment loss would be recognized when the carrying amount of an asset exceeds the estimated undiscounted future cash flows expected to result from the use of the asset and its eventual disposition. The amount of the impairment loss recorded is calculated by the excess of the asset's carrying value over its fair value. Fair value is generally determined using a discounted cash flow analysis.\n",
+            "block_bbox": [
+              107,
+              573,
+              1084,
+              768
+            ],
+            "block_id": 5,
+            "block_order": 6
+          },
+          {
+            "block_label": "text",
+            "block_content": "Conditional asset retirement obligations: A liability is initially recorded at fair value for an asset retirement obligation associated with the retirement of tangible long-lived assets in the period in which it is incurred if a reasonable estimate of fair value can be made. Conditional asset retirement obligations exist for certain long-term assets of the Company. The obligation is initially measured at fair value using expected present value techniques. Over time the liabilities are accreted for the change in their present value and the initial capitalized costs are depreciated over the remaining useful lives of the related assets. The asset retirement obligation liability was $122 million and $106 million at December 31, 2018 and 2017, respectively.",
+            "block_bbox": [
+              108,
+              789,
+              1077,
+              876
+            ],
+            "block_id": 6,
+            "block_order": 7
+          },
+          {
+            "block_label": "text",
+            "block_content": "Goodwill: Goodwill is the excess of cost of an acquired entity over the amounts assigned to assets acquired and liabilities assumed in a business combination. Goodwill is not amortized. Goodwill is tested for impairment annually in the fourth quarter of each year, and is tested for impairment between annual tests if an event occurs or circumstances change that would indicate the carrying amount may be impaired. Impairment testing for goodwill is done at a reporting unit level, with all goodwill assigned to a reporting unit. Reporting ",
+            "block_bbox": [
+              107,
+              897,
+              1085,
+              967
+            ],
+            "block_id": 7,
+            "block_order": 8
+          },
+          {
+            "block_label": "number",
+            "block_content": "62",
+            "block_bbox": [
+              585,
+              1009,
+              602,
+              1021
+            ],
+            "block_id": 8,
+            "block_order": 9
+          }
+        ],
+        "doc_preprocessor_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_orientation_classify": false,
+            "use_doc_unwarping": false
+          },
+          "angle": -1
+        },
+        "layout_det_res": {
+          "input_path": null,
+          "page_index": null,
+          "boxes": [
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9868587255477905,
+              "coordinate": [
+                107.9044189453125,
+                573.8817138671875,
+                1084.7930908203125,
+                768.7281494140625
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9863939881324768,
+              "coordinate": [
+                107.7193603515625,
+                123.22615051269531,
+                1082.485107421875,
+                282.71331787109375
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9804777503013611,
+              "coordinate": [
+                108.033935546875,
+                410.9343566894531,
+                1085.1007080078125,
+                498.6162414550781
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9803259372711182,
+              "coordinate": [
+                108.0284423828125,
+                789.250732421875,
+                1077.836181640625,
+                876.999267578125
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9800281524658203,
+              "coordinate": [
+                107.9808349609375,
+                303.3228454589844,
+                1071.4876708984375,
+                390.4641418457031
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9762395620346069,
+              "coordinate": [
+                107.86624145507812,
+                897.2156372070312,
+                1085.782958984375,
+                967.7797241210938
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.957771897315979,
+              "coordinate": [
+                108.10324096679688,
+                519.1497192382812,
+                1076.095947265625,
+                552.7678833007812
+              ]
+            },
+            {
+              "cls_id": 12,
+              "label": "header",
+              "score": 0.8966773152351379,
+              "coordinate": [
+                110.51882934570312,
+                39.21635055541992,
+                223.14837646484375,
+                53.138057708740234
+              ]
+            },
+            {
+              "cls_id": 3,
+              "label": "number",
+              "score": 0.849260151386261,
+              "coordinate": [
+                585.8679809570312,
+                1009.865234375,
+                602.1109008789062,
+                1021.1025390625
+              ]
+            }
+          ]
+        },
+        "overall_ocr_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_preprocessor": false,
+            "use_textline_orientation": true
+          },
+          "dt_polys": [
+            [
+              [
+                111,
+                40
+              ],
+              [
+                226,
+                40
+              ],
+              [
+                226,
+                56
+              ],
+              [
+                111,
+                56
+              ]
+            ],
+            [
+              [
+                113,
+                125
+              ],
+              [
+                1075,
+                125
+              ],
+              [
+                1075,
+                139
+              ],
+              [
+                113,
+                139
+              ]
+            ],
+            [
+              [
+                113,
+                144
+              ],
+              [
+                1070,
+                144
+              ],
+              [
+                1070,
+                157
+              ],
+              [
+                113,
+                157
+              ]
+            ],
+            [
+              [
+                113,
+                161
+              ],
+              [
+                1074,
+                161
+              ],
+              [
+                1074,
+                175
+              ],
+              [
+                113,
+                175
+              ]
+            ],
+            [
+              [
+                114,
+                178
+              ],
+              [
+                1082,
+                178
+              ],
+              [
+                1082,
+                192
+              ],
+              [
+                114,
+                192
+              ]
+            ],
+            [
+              [
+                113,
+                197
+              ],
+              [
+                1079,
+                197
+              ],
+              [
+                1079,
+                211
+              ],
+              [
+                113,
+                211
+              ]
+            ],
+            [
+              [
+                113,
+                216
+              ],
+              [
+                1041,
+                216
+              ],
+              [
+                1041,
+                229
+              ],
+              [
+                113,
+                229
+              ]
+            ],
+            [
+              [
+                113,
+                234
+              ],
+              [
+                1049,
+                234
+              ],
+              [
+                1049,
+                248
+              ],
+              [
+                113,
+                248
+              ]
+            ],
+            [
+              [
+                113,
+                250
+              ],
+              [
+                1054,
+                250
+              ],
+              [
+                1054,
+                264
+              ],
+              [
+                113,
+                264
+              ]
+            ],
+            [
+              [
+                114,
+                268
+              ],
+              [
+                338,
+                268
+              ],
+              [
+                338,
+                282
+              ],
+              [
+                114,
+                282
+              ]
+            ],
+            [
+              [
+                113,
+                306
+              ],
+              [
+                1070,
+                306
+              ],
+              [
+                1070,
+                319
+              ],
+              [
+                113,
+                319
+              ]
+            ],
+            [
+              [
+                113,
+                324
+              ],
+              [
+                1056,
+                324
+              ],
+              [
+                1056,
+                337
+              ],
+              [
+                113,
+                337
+              ]
+            ],
+            [
+              [
+                113,
+                342
+              ],
+              [
+                1033,
+                342
+              ],
+              [
+                1033,
+                355
+              ],
+              [
+                113,
+                355
+              ]
+            ],
+            [
+              [
+                113,
+                359
+              ],
+              [
+                1038,
+                359
+              ],
+              [
+                1038,
+                373
+              ],
+              [
+                113,
+                373
+              ]
+            ],
+            [
+              [
+                113,
+                377
+              ],
+              [
+                646,
+                377
+              ],
+              [
+                646,
+                391
+              ],
+              [
+                113,
+                391
+              ]
+            ],
+            [
+              [
+                114,
+                413
+              ],
+              [
+                1067,
+                413
+              ],
+              [
+                1067,
+                427
+              ],
+              [
+                114,
+                427
+              ]
+            ],
+            [
+              [
+                113,
+                432
+              ],
+              [
+                1054,
+                432
+              ],
+              [
+                1054,
+                446
+              ],
+              [
+                113,
+                446
+              ]
+            ],
+            [
+              [
+                114,
+                449
+              ],
+              [
+                1084,
+                449
+              ],
+              [
+                1084,
+                463
+              ],
+              [
+                114,
+                463
+              ]
+            ],
+            [
+              [
+                113,
+                467
+              ],
+              [
+                1053,
+                467
+              ],
+              [
+                1053,
+                481
+              ],
+              [
+                113,
+                481
+              ]
+            ],
+            [
+              [
+                113,
+                486
+              ],
+              [
+                369,
+                486
+              ],
+              [
+                369,
+                500
+              ],
+              [
+                113,
+                500
+              ]
+            ],
+            [
+              [
+                113,
+                522
+              ],
+              [
+                1075,
+                522
+              ],
+              [
+                1075,
+                535
+              ],
+              [
+                113,
+                535
+              ]
+            ],
+            [
+              [
+                113,
+                539
+              ],
+              [
+                987,
+                539
+              ],
+              [
+                987,
+                552
+              ],
+              [
+                113,
+                552
+              ]
+            ],
+            [
+              [
+                116,
+                575
+              ],
+              [
+                1055,
+                575
+              ],
+              [
+                1055,
+                589
+              ],
+              [
+                116,
+                589
+              ]
+            ],
+            [
+              [
+                111,
+                592
+              ],
+              [
+                1068,
+                591
+              ],
+              [
+                1068,
+                608
+              ],
+              [
+                111,
+                609
+              ]
+            ],
+            [
+              [
+                113,
+                612
+              ],
+              [
+                1066,
+                612
+              ],
+              [
+                1066,
+                626
+              ],
+              [
+                113,
+                626
+              ]
+            ],
+            [
+              [
+                113,
+                630
+              ],
+              [
+                1052,
+                630
+              ],
+              [
+                1052,
+                644
+              ],
+              [
+                113,
+                644
+              ]
+            ],
+            [
+              [
+                113,
+                647
+              ],
+              [
+                1086,
+                647
+              ],
+              [
+                1086,
+                661
+              ],
+              [
+                113,
+                661
+              ]
+            ],
+            [
+              [
+                113,
+                664
+              ],
+              [
+                1076,
+                664
+              ],
+              [
+                1076,
+                678
+              ],
+              [
+                113,
+                678
+              ]
+            ],
+            [
+              [
+                113,
+                683
+              ],
+              [
+                1055,
+                683
+              ],
+              [
+                1055,
+                697
+              ],
+              [
+                113,
+                697
+              ]
+            ],
+            [
+              [
+                113,
+                701
+              ],
+              [
+                1072,
+                701
+              ],
+              [
+                1072,
+                715
+              ],
+              [
+                113,
+                715
+              ]
+            ],
+            [
+              [
+                113,
+                720
+              ],
+              [
+                1067,
+                720
+              ],
+              [
+                1067,
+                733
+              ],
+              [
+                113,
+                733
+              ]
+            ],
+            [
+              [
+                113,
+                738
+              ],
+              [
+                1073,
+                738
+              ],
+              [
+                1073,
+                751
+              ],
+              [
+                113,
+                751
+              ]
+            ],
+            [
+              [
+                113,
+                754
+              ],
+              [
+                231,
+                754
+              ],
+              [
+                231,
+                768
+              ],
+              [
+                113,
+                768
+              ]
+            ],
+            [
+              [
+                113,
+                791
+              ],
+              [
+                1060,
+                791
+              ],
+              [
+                1060,
+                805
+              ],
+              [
+                113,
+                805
+              ]
+            ],
+            [
+              [
+                113,
+                810
+              ],
+              [
+                1065,
+                810
+              ],
+              [
+                1065,
+                824
+              ],
+              [
+                113,
+                824
+              ]
+            ],
+            [
+              [
+                113,
+                828
+              ],
+              [
+                1076,
+                828
+              ],
+              [
+                1076,
+                842
+              ],
+              [
+                113,
+                842
+              ]
+            ],
+            [
+              [
+                113,
+                845
+              ],
+              [
+                1056,
+                845
+              ],
+              [
+                1056,
+                859
+              ],
+              [
+                113,
+                859
+              ]
+            ],
+            [
+              [
+                113,
+                863
+              ],
+              [
+                915,
+                863
+              ],
+              [
+                915,
+                877
+              ],
+              [
+                113,
+                877
+              ]
+            ],
+            [
+              [
+                114,
+                899
+              ],
+              [
+                1012,
+                899
+              ],
+              [
+                1012,
+                913
+              ],
+              [
+                114,
+                913
+              ]
+            ],
+            [
+              [
+                113,
+                918
+              ],
+              [
+                1086,
+                918
+              ],
+              [
+                1086,
+                932
+              ],
+              [
+                113,
+                932
+              ]
+            ],
+            [
+              [
+                113,
+                936
+              ],
+              [
+                1075,
+                936
+              ],
+              [
+                1075,
+                949
+              ],
+              [
+                113,
+                949
+              ]
+            ],
+            [
+              [
+                113,
+                953
+              ],
+              [
+                615,
+                953
+              ],
+              [
+                615,
+                967
+              ],
+              [
+                113,
+                967
+              ]
+            ],
+            [
+              [
+                583,
+                1006
+              ],
+              [
+                607,
+                1006
+              ],
+              [
+                607,
+                1027
+              ],
+              [
+                583,
+                1027
+              ]
+            ]
+          ],
+          "text_det_params": {
+            "limit_side_len": 736,
+            "limit_type": "min",
+            "thresh": 0.3,
+            "max_side_limit": 4000,
+            "box_thresh": 0.6,
+            "unclip_ratio": 1.5
+          },
+          "text_type": "general",
+          "textline_orientation_angles": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "text_rec_score_thresh": 0.0,
+          "return_word_box": false,
+          "rec_texts": [
+            "Table of Contents",
+            "Marketable securities: Marketable securities include available-for-sale debt securities and are recorded at fair value. Cost of securities sold use the first in,",
+            "first out (FIFO) method. The classification of marketable securities as current or non-current is based on the availability for use in current operations. 3M",
+            "reviews impairments associated with its marketable securities in accordance with the measurement guidance provided by ASC 320, Investments-Debt and",
+            "Equity Securities, when determining the classification of the impairment as \"temporary\" or \"other-than-temporary\". A temporary impairment charge results",
+            "in an unrealized loss being recorded in accumulated other comprehensive income as a component of shareholders' equity. Such an unrealized loss does not",
+            "reduce net income for the applicable accounting period because the loss is not viewed as other-than-temporary. The factors evaluated to differentiate",
+            "between temporary and other-than-temporary include the projected future cash flows, credit ratings actions, and assessment of the credit quality of the",
+            "underlying collateral, as well as other factors. Amounts are reclassified out of accumulated other comprehensive income and into earnings upon sale or",
+            "\"other-than-temporary\"impairment",
+            "Investments: As described in the \"New Accounting Pronouncements\" section, 3M adopted ASU No. 2016-01,Recognition and Measurement of Financial",
+            "Assets and Financial Liabilities, effective January 1, 2018. As a result, all equity securities that do not result in consolidation and are not accounted for",
+            "under the equity method are measured at fair value with changes therein reflected in net income. 3M utilizes the measurement alternative for equity",
+            "investments that do not have readily determinable fair values and measures these investments at cost less impairment plus or minus observable price",
+            "changes in orderly transactions. The balance of these securities is disclosed in Note 7.",
+            "Other assets: Other assets include deferred income taxes, product and other insurance receivables, the cash surrender value of life insurance policies, and",
+            "other long-term assets. Investments in life insurance are reported at the amount that could be realized under contract at the balance sheet date, with any",
+            "changes in cash surrender value or contract value during the period accounted for as an adjustment of premiums paid. Cash outflows and inflows associated",
+            "with life insurance activity are included in \"Purchases of marketable securities and investments\" and \"Proceeds from maturities and sale of marketable",
+            "securities and investments,\"respectively.",
+            "Inventories: Inventories are stated at the lower of cost or net realizable value (NRV), which is defined as estimated selling prices in the ordinary course of",
+            "business, less reasonably predictable costs of completion, disposal and transportation market. Cost is determined on a first-in, first-out basis",
+            "Property, plant and equipment: Property, plant and equipment, including capitalized interest and internal direct engineering costs, are recorded at cost.",
+            "Depreciation of property, plant and equipment generally is computed using the straight-line method based on the estimated useful lives of the assets. The",
+            "estimated useful lives of buildings and improvements primarily range from ten to forty years, with the majority in the range of twenty to forty years. The",
+            "estimated useful lives of machinery and equipment primarily range from three to fifteen years, with the majority in the range of five to ten years. Fully",
+            "depreciated assets other than capitalized internally developed software are retained in property, plant and equipment and accumulated depreciation accounts",
+            "until disposal. Upon disposal, assets and related accumulated depreciation are removed from the accounts and the net amount, less proceeds from disposal",
+            "is charged or credited to operations. Property, plant and equipment amounts are reviewed for impairment whenever events or changes in circumstances",
+            "indicate that the carrying amount of an asset (asset group) may not be recoverable. An impairment loss would be recognized when the carrying amount of",
+            "an asset exceeds the estimated undiscounted future cash flows expected to result from the use of the asset and its eventual disposition. The amount of the",
+            "impairment loss recorded is calculated by the excess of the asset's carrying value over its fair value. Fair value is generally determined using a discounted",
+            "cash flow analysis.",
+            "Conditional asset retirement obligations: A liability is initially recorded at fair value for an asset retirement obligation associated with the retirement of",
+            "tangible long-lived assets in the period in which it is incurred if a reasonable estimate of fair value can be made. Conditional asset retirement obligations",
+            "exist for certain long-term assets of the Company. The obligation is initially measured at fair value using expected present value techniques. Over time the",
+            "liabilities are accreted for the change in their present value and the initial capitalized costs are depreciated over the remaining useful lives of the related",
+            "assets. The asset retirement obligation liability was $122 million and $106 million at December 31, 2018 and 2017, respectively.",
+            "Goodwill: Goodwill is the excess of cost of an acquired entity over the amounts assigned to assets acquired and liabilities assumed in a business",
+            "combination. Goodwill is not amortized. Goodwill is tested for impairment annually in the fourth quarter of each year, and is tested for impairment between",
+            "annual tests if an event occurs or circumstances change that would indicate the carrying amount may be impaired. Impairment testing for goodwill is done",
+            "at a reporting unit level, with all goodwill assigned to a reporting unit. Reporting",
+            "62"
+          ],
+          "rec_scores": [
+            0.9907493591308594,
+            0.9994419813156128,
+            0.9985672235488892,
+            0.9997666478157043,
+            0.9948636889457703,
+            0.9983916878700256,
+            0.9940118789672852,
+            0.9990073442459106,
+            0.9957067966461182,
+            0.9901605844497681,
+            0.9954973459243774,
+            0.996383011341095,
+            0.9993610978126526,
+            0.9944207072257996,
+            0.9960241913795471,
+            0.9964632987976074,
+            0.998125433921814,
+            0.9967128038406372,
+            0.9951778054237366,
+            0.9883381724357605,
+            0.9994686245918274,
+            0.9995818734169006,
+            0.9919703602790833,
+            0.9917669296264648,
+            0.9991300702095032,
+            0.995659351348877,
+            0.9996266961097717,
+            0.9935198426246643,
+            0.9969380497932434,
+            0.9990818500518799,
+            0.9997686147689819,
+            0.9968811869621277,
+            0.9994670748710632,
+            0.997951865196228,
+            0.9963594675064087,
+            0.9937108159065247,
+            0.9973858594894409,
+            0.9978103637695312,
+            0.9904889464378357,
+            0.9984270930290222,
+            0.9983366131782532,
+            0.9981701970100403,
+            0.9995298385620117
+          ],
+          "rec_polys": [
+            [
+              [
+                111,
+                40
+              ],
+              [
+                226,
+                40
+              ],
+              [
+                226,
+                56
+              ],
+              [
+                111,
+                56
+              ]
+            ],
+            [
+              [
+                113,
+                125
+              ],
+              [
+                1075,
+                125
+              ],
+              [
+                1075,
+                139
+              ],
+              [
+                113,
+                139
+              ]
+            ],
+            [
+              [
+                113,
+                144
+              ],
+              [
+                1070,
+                144
+              ],
+              [
+                1070,
+                157
+              ],
+              [
+                113,
+                157
+              ]
+            ],
+            [
+              [
+                113,
+                161
+              ],
+              [
+                1074,
+                161
+              ],
+              [
+                1074,
+                175
+              ],
+              [
+                113,
+                175
+              ]
+            ],
+            [
+              [
+                114,
+                178
+              ],
+              [
+                1082,
+                178
+              ],
+              [
+                1082,
+                192
+              ],
+              [
+                114,
+                192
+              ]
+            ],
+            [
+              [
+                113,
+                197
+              ],
+              [
+                1079,
+                197
+              ],
+              [
+                1079,
+                211
+              ],
+              [
+                113,
+                211
+              ]
+            ],
+            [
+              [
+                113,
+                216
+              ],
+              [
+                1041,
+                216
+              ],
+              [
+                1041,
+                229
+              ],
+              [
+                113,
+                229
+              ]
+            ],
+            [
+              [
+                113,
+                234
+              ],
+              [
+                1049,
+                234
+              ],
+              [
+                1049,
+                248
+              ],
+              [
+                113,
+                248
+              ]
+            ],
+            [
+              [
+                113,
+                250
+              ],
+              [
+                1054,
+                250
+              ],
+              [
+                1054,
+                264
+              ],
+              [
+                113,
+                264
+              ]
+            ],
+            [
+              [
+                114,
+                268
+              ],
+              [
+                338,
+                268
+              ],
+              [
+                338,
+                282
+              ],
+              [
+                114,
+                282
+              ]
+            ],
+            [
+              [
+                113,
+                306
+              ],
+              [
+                1070,
+                306
+              ],
+              [
+                1070,
+                319
+              ],
+              [
+                113,
+                319
+              ]
+            ],
+            [
+              [
+                113,
+                324
+              ],
+              [
+                1056,
+                324
+              ],
+              [
+                1056,
+                337
+              ],
+              [
+                113,
+                337
+              ]
+            ],
+            [
+              [
+                113,
+                342
+              ],
+              [
+                1033,
+                342
+              ],
+              [
+                1033,
+                355
+              ],
+              [
+                113,
+                355
+              ]
+            ],
+            [
+              [
+                113,
+                359
+              ],
+              [
+                1038,
+                359
+              ],
+              [
+                1038,
+                373
+              ],
+              [
+                113,
+                373
+              ]
+            ],
+            [
+              [
+                113,
+                377
+              ],
+              [
+                646,
+                377
+              ],
+              [
+                646,
+                391
+              ],
+              [
+                113,
+                391
+              ]
+            ],
+            [
+              [
+                114,
+                413
+              ],
+              [
+                1067,
+                413
+              ],
+              [
+                1067,
+                427
+              ],
+              [
+                114,
+                427
+              ]
+            ],
+            [
+              [
+                113,
+                432
+              ],
+              [
+                1054,
+                432
+              ],
+              [
+                1054,
+                446
+              ],
+              [
+                113,
+                446
+              ]
+            ],
+            [
+              [
+                114,
+                449
+              ],
+              [
+                1084,
+                449
+              ],
+              [
+                1084,
+                463
+              ],
+              [
+                114,
+                463
+              ]
+            ],
+            [
+              [
+                113,
+                467
+              ],
+              [
+                1053,
+                467
+              ],
+              [
+                1053,
+                481
+              ],
+              [
+                113,
+                481
+              ]
+            ],
+            [
+              [
+                113,
+                486
+              ],
+              [
+                369,
+                486
+              ],
+              [
+                369,
+                500
+              ],
+              [
+                113,
+                500
+              ]
+            ],
+            [
+              [
+                113,
+                522
+              ],
+              [
+                1075,
+                522
+              ],
+              [
+                1075,
+                535
+              ],
+              [
+                113,
+                535
+              ]
+            ],
+            [
+              [
+                113,
+                539
+              ],
+              [
+                987,
+                539
+              ],
+              [
+                987,
+                552
+              ],
+              [
+                113,
+                552
+              ]
+            ],
+            [
+              [
+                116,
+                575
+              ],
+              [
+                1055,
+                575
+              ],
+              [
+                1055,
+                589
+              ],
+              [
+                116,
+                589
+              ]
+            ],
+            [
+              [
+                111,
+                592
+              ],
+              [
+                1068,
+                591
+              ],
+              [
+                1068,
+                608
+              ],
+              [
+                111,
+                609
+              ]
+            ],
+            [
+              [
+                113,
+                612
+              ],
+              [
+                1066,
+                612
+              ],
+              [
+                1066,
+                626
+              ],
+              [
+                113,
+                626
+              ]
+            ],
+            [
+              [
+                113,
+                630
+              ],
+              [
+                1052,
+                630
+              ],
+              [
+                1052,
+                644
+              ],
+              [
+                113,
+                644
+              ]
+            ],
+            [
+              [
+                113,
+                647
+              ],
+              [
+                1086,
+                647
+              ],
+              [
+                1086,
+                661
+              ],
+              [
+                113,
+                661
+              ]
+            ],
+            [
+              [
+                113,
+                664
+              ],
+              [
+                1076,
+                664
+              ],
+              [
+                1076,
+                678
+              ],
+              [
+                113,
+                678
+              ]
+            ],
+            [
+              [
+                113,
+                683
+              ],
+              [
+                1055,
+                683
+              ],
+              [
+                1055,
+                697
+              ],
+              [
+                113,
+                697
+              ]
+            ],
+            [
+              [
+                113,
+                701
+              ],
+              [
+                1072,
+                701
+              ],
+              [
+                1072,
+                715
+              ],
+              [
+                113,
+                715
+              ]
+            ],
+            [
+              [
+                113,
+                720
+              ],
+              [
+                1067,
+                720
+              ],
+              [
+                1067,
+                733
+              ],
+              [
+                113,
+                733
+              ]
+            ],
+            [
+              [
+                113,
+                738
+              ],
+              [
+                1073,
+                738
+              ],
+              [
+                1073,
+                751
+              ],
+              [
+                113,
+                751
+              ]
+            ],
+            [
+              [
+                113,
+                754
+              ],
+              [
+                231,
+                754
+              ],
+              [
+                231,
+                768
+              ],
+              [
+                113,
+                768
+              ]
+            ],
+            [
+              [
+                113,
+                791
+              ],
+              [
+                1060,
+                791
+              ],
+              [
+                1060,
+                805
+              ],
+              [
+                113,
+                805
+              ]
+            ],
+            [
+              [
+                113,
+                810
+              ],
+              [
+                1065,
+                810
+              ],
+              [
+                1065,
+                824
+              ],
+              [
+                113,
+                824
+              ]
+            ],
+            [
+              [
+                113,
+                828
+              ],
+              [
+                1076,
+                828
+              ],
+              [
+                1076,
+                842
+              ],
+              [
+                113,
+                842
+              ]
+            ],
+            [
+              [
+                113,
+                845
+              ],
+              [
+                1056,
+                845
+              ],
+              [
+                1056,
+                859
+              ],
+              [
+                113,
+                859
+              ]
+            ],
+            [
+              [
+                113,
+                863
+              ],
+              [
+                915,
+                863
+              ],
+              [
+                915,
+                877
+              ],
+              [
+                113,
+                877
+              ]
+            ],
+            [
+              [
+                114,
+                899
+              ],
+              [
+                1012,
+                899
+              ],
+              [
+                1012,
+                913
+              ],
+              [
+                114,
+                913
+              ]
+            ],
+            [
+              [
+                113,
+                918
+              ],
+              [
+                1086,
+                918
+              ],
+              [
+                1086,
+                932
+              ],
+              [
+                113,
+                932
+              ]
+            ],
+            [
+              [
+                113,
+                936
+              ],
+              [
+                1075,
+                936
+              ],
+              [
+                1075,
+                949
+              ],
+              [
+                113,
+                949
+              ]
+            ],
+            [
+              [
+                113,
+                953
+              ],
+              [
+                615,
+                953
+              ],
+              [
+                615,
+                967
+              ],
+              [
+                113,
+                967
+              ]
+            ],
+            [
+              [
+                583,
+                1006
+              ],
+              [
+                607,
+                1006
+              ],
+              [
+                607,
+                1027
+              ],
+              [
+                583,
+                1027
+              ]
+            ]
+          ],
+          "rec_boxes": [
+            [
+              111,
+              40,
+              226,
+              56
+            ],
+            [
+              113,
+              125,
+              1075,
+              139
+            ],
+            [
+              113,
+              144,
+              1070,
+              157
+            ],
+            [
+              113,
+              161,
+              1074,
+              175
+            ],
+            [
+              114,
+              178,
+              1082,
+              192
+            ],
+            [
+              113,
+              197,
+              1079,
+              211
+            ],
+            [
+              113,
+              216,
+              1041,
+              229
+            ],
+            [
+              113,
+              234,
+              1049,
+              248
+            ],
+            [
+              113,
+              250,
+              1054,
+              264
+            ],
+            [
+              114,
+              268,
+              338,
+              282
+            ],
+            [
+              113,
+              306,
+              1070,
+              319
+            ],
+            [
+              113,
+              324,
+              1056,
+              337
+            ],
+            [
+              113,
+              342,
+              1033,
+              355
+            ],
+            [
+              113,
+              359,
+              1038,
+              373
+            ],
+            [
+              113,
+              377,
+              646,
+              391
+            ],
+            [
+              114,
+              413,
+              1067,
+              427
+            ],
+            [
+              113,
+              432,
+              1054,
+              446
+            ],
+            [
+              114,
+              449,
+              1084,
+              463
+            ],
+            [
+              113,
+              467,
+              1053,
+              481
+            ],
+            [
+              113,
+              486,
+              369,
+              500
+            ],
+            [
+              113,
+              522,
+              1075,
+              535
+            ],
+            [
+              113,
+              539,
+              987,
+              552
+            ],
+            [
+              116,
+              575,
+              1055,
+              589
+            ],
+            [
+              111,
+              591,
+              1068,
+              609
+            ],
+            [
+              113,
+              612,
+              1066,
+              626
+            ],
+            [
+              113,
+              630,
+              1052,
+              644
+            ],
+            [
+              113,
+              647,
+              1086,
+              661
+            ],
+            [
+              113,
+              664,
+              1076,
+              678
+            ],
+            [
+              113,
+              683,
+              1055,
+              697
+            ],
+            [
+              113,
+              701,
+              1072,
+              715
+            ],
+            [
+              113,
+              720,
+              1067,
+              733
+            ],
+            [
+              113,
+              738,
+              1073,
+              751
+            ],
+            [
+              113,
+              754,
+              231,
+              768
+            ],
+            [
+              113,
+              791,
+              1060,
+              805
+            ],
+            [
+              113,
+              810,
+              1065,
+              824
+            ],
+            [
+              113,
+              828,
+              1076,
+              842
+            ],
+            [
+              113,
+              845,
+              1056,
+              859
+            ],
+            [
+              113,
+              863,
+              915,
+              877
+            ],
+            [
+              114,
+              899,
+              1012,
+              913
+            ],
+            [
+              113,
+              918,
+              1086,
+              932
+            ],
+            [
+              113,
+              936,
+              1075,
+              949
+            ],
+            [
+              113,
+              953,
+              615,
+              967
+            ],
+            [
+              583,
+              1006,
+              607,
+              1027
+            ]
+          ]
+        }
+      }
+    },
+    "blocks": [
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p62:structure:0",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p62",
+        "source": "pp_structure_v3",
+        "source_list_index": 0,
+        "model_block_id": 0,
+        "model_block_order": 1,
+        "model_group_id": null,
+        "label": "header",
+        "content": "Table of Contents ",
+        "bbox_image_pixels": [
+          110.0,
+          39.0,
+          223.0,
+          53.0
+        ],
+        "polygon_pdf_points": [
+          [
+            55.0,
+            19.5
+          ],
+          [
+            111.5,
+            19.5
+          ],
+          [
+            111.5,
+            26.5
+          ],
+          [
+            55.0,
+            26.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          55.0,
+          19.5,
+          111.5,
+          26.5
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p62:structure:1",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p62",
+        "source": "pp_structure_v3",
+        "source_list_index": 1,
+        "model_block_id": 1,
+        "model_block_order": 2,
+        "model_group_id": null,
+        "label": "text",
+        "content": "Marketable securities: Marketable securities include available-for-sale debt securities and are recorded at fair value. Cost of securities sold use the first in,first out (FIFO) method. The classification of marketable securities as current or non-current is based on the availability for use in current operations. 3M reviews impairments associated with its marketable securities in accordance with the measurement guidance provided by ASC 320, Investments-Debt and Equity Securities, when determining the classification of the impairment as \"temporary\" or \"other-than-temporary\". A temporary impairment charge results in an unrealized loss being recorded in accumulated other comprehensive income as a component of shareholders' equity. Such an unrealized loss does not reduce net income for the applicable accounting period because the loss is not viewed as other-than-temporary. The factors evaluated to differentiate between temporary and other-than-temporary include the projected future cash flows, credit ratings actions, and assessment of the credit quality of the underlying collateral, as well as other factors. Amounts are reclassified out of accumulated other comprehensive income and into earnings upon sale or \"other-than-temporary\"impairment \n",
+        "bbox_image_pixels": [
+          107.0,
+          123.0,
+          1082.0,
+          282.0
+        ],
+        "polygon_pdf_points": [
+          [
+            53.5,
+            61.5
+          ],
+          [
+            541.0,
+            61.5
+          ],
+          [
+            541.0,
+            141.0
+          ],
+          [
+            53.5,
+            141.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          53.5,
+          61.5,
+          541.0,
+          141.0
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p62:structure:2",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p62",
+        "source": "pp_structure_v3",
+        "source_list_index": 2,
+        "model_block_id": 2,
+        "model_block_order": 3,
+        "model_group_id": null,
+        "label": "text",
+        "content": "Investments: As described in the \"New Accounting Pronouncements\" section, 3M adopted ASU No. 2016-01,Recognition and Measurement of Financial Assets and Financial Liabilities, effective January 1, 2018. As a result, all equity securities that do not result in consolidation and are not accounted for under the equity method are measured at fair value with changes therein reflected in net income. 3M utilizes the measurement alternative for equity investments that do not have readily determinable fair values and measures these investments at cost less impairment plus or minus observable price changes in orderly transactions. The balance of these securities is disclosed in Note 7.\n",
+        "bbox_image_pixels": [
+          107.0,
+          303.0,
+          1071.0,
+          390.0
+        ],
+        "polygon_pdf_points": [
+          [
+            53.5,
+            151.5
+          ],
+          [
+            535.5,
+            151.5
+          ],
+          [
+            535.5,
+            195.0
+          ],
+          [
+            53.5,
+            195.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          53.5,
+          151.5,
+          535.5,
+          195.0
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p62:structure:3",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p62",
+        "source": "pp_structure_v3",
+        "source_list_index": 3,
+        "model_block_id": 3,
+        "model_block_order": 4,
+        "model_group_id": null,
+        "label": "text",
+        "content": "Other assets: Other assets include deferred income taxes, product and other insurance receivables, the cash surrender value of life insurance policies, and other long-term assets. Investments in life insurance are reported at the amount that could be realized under contract at the balance sheet date, with any changes in cash surrender value or contract value during the period accounted for as an adjustment of premiums paid. Cash outflows and inflows associated with life insurance activity are included in \"Purchases of marketable securities and investments\" and \"Proceeds from maturities and sale of marketable securities and investments,\"respectively.\n",
+        "bbox_image_pixels": [
+          108.0,
+          410.0,
+          1085.0,
+          498.0
+        ],
+        "polygon_pdf_points": [
+          [
+            54.0,
+            205.0
+          ],
+          [
+            542.5,
+            205.0
+          ],
+          [
+            542.5,
+            249.0
+          ],
+          [
+            54.0,
+            249.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          54.0,
+          205.0,
+          542.5,
+          249.0
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p62:structure:4",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p62",
+        "source": "pp_structure_v3",
+        "source_list_index": 4,
+        "model_block_id": 4,
+        "model_block_order": 5,
+        "model_group_id": null,
+        "label": "text",
+        "content": "Inventories: Inventories are stated at the lower of cost or net realizable value (NRV), which is defined as estimated selling prices in the ordinary course of business, less reasonably predictable costs of completion, disposal and transportation market. Cost is determined on a first-in, first-out basis ",
+        "bbox_image_pixels": [
+          108.0,
+          519.0,
+          1076.0,
+          552.0
+        ],
+        "polygon_pdf_points": [
+          [
+            54.0,
+            259.5
+          ],
+          [
+            538.0,
+            259.5
+          ],
+          [
+            538.0,
+            276.0
+          ],
+          [
+            54.0,
+            276.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          54.0,
+          259.5,
+          538.0,
+          276.0
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p62:structure:5",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p62",
+        "source": "pp_structure_v3",
+        "source_list_index": 5,
+        "model_block_id": 5,
+        "model_block_order": 6,
+        "model_group_id": null,
+        "label": "text",
+        "content": "Property, plant and equipment: Property, plant and equipment, including capitalized interest and internal direct engineering costs, are recorded at cost.Depreciation of property, plant and equipment generally is computed using the straight-line method based on the estimated useful lives of the assets. The estimated useful lives of buildings and improvements primarily range from ten to forty years, with the majority in the range of twenty to forty years. The estimated useful lives of machinery and equipment primarily range from three to fifteen years, with the majority in the range of five to ten years. Fully depreciated assets other than capitalized internally developed software are retained in property, plant and equipment and accumulated depreciation accounts until disposal. Upon disposal, assets and related accumulated depreciation are removed from the accounts and the net amount, less proceeds from disposal is charged or credited to operations. Property, plant and equipment amounts are reviewed for impairment whenever events or changes in circumstances indicate that the carrying amount of an asset (asset group) may not be recoverable. An impairment loss would be recognized when the carrying amount of an asset exceeds the estimated undiscounted future cash flows expected to result from the use of the asset and its eventual disposition. The amount of the impairment loss recorded is calculated by the excess of the asset's carrying value over its fair value. Fair value is generally determined using a discounted cash flow analysis.\n",
+        "bbox_image_pixels": [
+          107.0,
+          573.0,
+          1084.0,
+          768.0
+        ],
+        "polygon_pdf_points": [
+          [
+            53.5,
+            286.5
+          ],
+          [
+            542.0,
+            286.5
+          ],
+          [
+            542.0,
+            384.0
+          ],
+          [
+            53.5,
+            384.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          53.5,
+          286.5,
+          542.0,
+          384.0
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p62:structure:6",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p62",
+        "source": "pp_structure_v3",
+        "source_list_index": 6,
+        "model_block_id": 6,
+        "model_block_order": 7,
+        "model_group_id": null,
+        "label": "text",
+        "content": "Conditional asset retirement obligations: A liability is initially recorded at fair value for an asset retirement obligation associated with the retirement of tangible long-lived assets in the period in which it is incurred if a reasonable estimate of fair value can be made. Conditional asset retirement obligations exist for certain long-term assets of the Company. The obligation is initially measured at fair value using expected present value techniques. Over time the liabilities are accreted for the change in their present value and the initial capitalized costs are depreciated over the remaining useful lives of the related assets. The asset retirement obligation liability was $122 million and $106 million at December 31, 2018 and 2017, respectively.",
+        "bbox_image_pixels": [
+          108.0,
+          789.0,
+          1077.0,
+          876.0
+        ],
+        "polygon_pdf_points": [
+          [
+            54.0,
+            394.5
+          ],
+          [
+            538.5,
+            394.5
+          ],
+          [
+            538.5,
+            438.0
+          ],
+          [
+            54.0,
+            438.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          54.0,
+          394.5,
+          538.5,
+          438.0
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p62:structure:7",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p62",
+        "source": "pp_structure_v3",
+        "source_list_index": 7,
+        "model_block_id": 7,
+        "model_block_order": 8,
+        "model_group_id": null,
+        "label": "text",
+        "content": "Goodwill: Goodwill is the excess of cost of an acquired entity over the amounts assigned to assets acquired and liabilities assumed in a business combination. Goodwill is not amortized. Goodwill is tested for impairment annually in the fourth quarter of each year, and is tested for impairment between annual tests if an event occurs or circumstances change that would indicate the carrying amount may be impaired. Impairment testing for goodwill is done at a reporting unit level, with all goodwill assigned to a reporting unit. Reporting ",
+        "bbox_image_pixels": [
+          107.0,
+          897.0,
+          1085.0,
+          967.0
+        ],
+        "polygon_pdf_points": [
+          [
+            53.5,
+            448.5
+          ],
+          [
+            542.5,
+            448.5
+          ],
+          [
+            542.5,
+            483.5
+          ],
+          [
+            53.5,
+            483.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          53.5,
+          448.5,
+          542.5,
+          483.5
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p62:structure:8",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p62",
+        "source": "pp_structure_v3",
+        "source_list_index": 8,
+        "model_block_id": 8,
+        "model_block_order": 9,
+        "model_group_id": null,
+        "label": "number",
+        "content": "62",
+        "bbox_image_pixels": [
+          585.0,
+          1009.0,
+          602.0,
+          1021.0
+        ],
+        "polygon_pdf_points": [
+          [
+            292.5,
+            504.5
+          ],
+          [
+            301.0,
+            504.5
+          ],
+          [
+            301.0,
+            510.5
+          ],
+          [
+            292.5,
+            510.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          292.5,
+          504.5,
+          301.0,
+          510.5
+        ]
+      }
+    ],
+    "block_count": 9,
+    "character_count": 5777,
+    "input_image": {
+      "width": 1224,
+      "height": 1584,
+      "color_order": "BGR",
+      "coordinate_system": "rendered_page_image_pixels"
+    },
+    "result_images": {
+      "status": "ok",
+      "items": []
+    },
+    "elapsed_seconds": 104.32843794720247,
+    "project_textline_orientation": {
+      "classified_180": 0,
+      "kept_upright": 0,
+      "lines": []
+    },
+    "coordinate_status": "ok"
+  },
+  "review": {
+    "review_page_number": 62,
+    "status": "ok",
+    "drawn_count": 9,
+    "warnings": [],
+    "boundary_rounding": [],
+    "boundary_tolerance_points": 0.5,
+    "json_path": "documents/772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36/page_00062.json",
+    "path": "documents/772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36/review_structure.pdf"
+  },
+  "elapsed_seconds": 105.79639003798366,
+  "experiment": {
+    "run_id": "f7ec070b-d496-4b96-996a-84a707705dc7",
+    "stage_run_id": "cb53e22a-f4c5-4f9b-b29d-599536f42f54"
+  }
+}
