@@ -1,0 +1,4820 @@
+{
+  "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p119",
+  "id_origin": "project_generated",
+  "document_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36",
+  "document_name": "3M_2018_10K",
+  "page_number": 119,
+  "page_numbering": "pdf_viewer_1_based",
+  "page_index": 118,
+  "source_sha256": "faf10c53fc6f1a8aa346ec3db79145e3ae6fbb3753c8064924e174d0a973934d",
+  "status": "ok",
+  "geometry": {
+    "coordinate_system": "pymupdf_unrotated_page_points",
+    "origin": "top_left_of_unrotated_page",
+    "unit": "point_1/72_inch",
+    "rotation_degrees": 0,
+    "mediabox": [
+      0.0,
+      0.0,
+      612.0,
+      792.0
+    ],
+    "cropbox": [
+      0.0,
+      0.0,
+      612.0,
+      792.0
+    ],
+    "rotated_page_rect": [
+      0.0,
+      0.0,
+      612.0,
+      792.0
+    ]
+  },
+  "native": {
+    "status": "ok",
+    "text": "Table of Contents \nIn New Jersey, 3M is defending one putative class action in federal court that relates to the DuPont “Chambers Works” plant. Plaintiffs allege that PFAS\ncompounds from the plant have contaminated private wells for drinking water.\n \nIn October 2018, 3M and other defendants, including DuPont and Chemours, were named in a putative class action in the U.S. District Court for the\nSouthern District of Ohio. The named plaintiff, a firefighter allegedly exposed to PFAS chemicals through his use of firefighting foam, purports to represent\na class of “all individuals residing within the United States who, at the time a class is certified in this case, have detectable levels of PFAS materials in their\nblood serum.” The plaintiff brings claims for negligence, battery, and conspiracy, but does not seek damages for personal injury, medical monitoring, or\nproperty damage. Instead, the plaintiff seeks an order finding the defendants “are liable and responsible for the PFAS in Plaintiff’s and the class members’\nblood and/or bodies” and an order “establishing an independent panel of scientists” to be “tasked with independently studying, evaluating, reviewing,\nidentifying, publishing, and notifying/informing the Class” of research results.\n \nOther Environmental Litigation\n \nIn July 2018, the Company, along with more than 120 other companies, was served with a complaint seeking cost recovery and contribution towards the\ncleaning up of approximately eight miles of the Lower Passaic River in New Jersey. The plaintiff, Occidental Chemical Corporation, alleges that it agreed to\ndesign and pay the estimated $165 million cost to remove and cap sediment containing eight chemicals of concern, including PCBs and dioxins. The\ncomplaint seeks to spread those costs among the defendants, including the Company. The Company’s involvement in the case relates to its past use of two\ncommercial drum conditioning facilities in New Jersey. Whether, and to what extent, the Company may be required to contribute to the costs at issue in the\ncase remains to be determined.\n \nFor environmental litigation matters described above, no liability has been recorded as the Company believes liability in those matters is not probable and\nestimable and the Company is not able to estimate a possible loss or range of loss at this time.\n \nEnvironmental Liabilities and Insurance Receivables\n \nAs of December 31, 2018, the Company had recorded liabilities of $25 million for estimated “environmental remediation” costs based upon an evaluation\nof currently available facts with respect to each individual site and also recorded related insurance receivables of $8 million. The Company records\nliabilities for remediation costs on an undiscounted basis when they are probable and reasonably estimable, generally no later than the completion of\nfeasibility studies or the Company’s commitment to a plan of action. Liabilities for estimated costs of environmental remediation, depending on the site, are\nbased primarily upon internal or third-party environmental studies, and estimates as to the number, participation level and financial viability of any other\npotentially responsible parties, the extent of the contamination and the nature of required remedial actions. The Company adjusts recorded liabilities as\nfurther information develops or circumstances change. The Company expects that it will pay the amounts recorded over the periods of remediation for the\napplicable sites, currently ranging up to 20 years.\n \nAs of December 31, 2018, the Company had recorded liabilities of $59 million for “other environmental liabilities” based upon an evaluation of currently\navailable facts to implement the Settlement Agreement and Consent Order with the MPCA (including the best estimate of the probable liability under the\nsettlement of the NRD Lawsuit for interim treatment of municipal and private wells), the remedial action agreement with ADEM, as well as presence in the\nsoil and groundwater at the Company’s manufacturing facilities in Decatur, Alabama, and Cottage Grove, Minnesota, and at two former disposal sites in\nWashington County, Minnesota (Oakdale and Woodbury). The Company expects that most of the spending will occur over the next four years.\n \nIt is difficult to estimate the cost of environmental compliance and remediation given the uncertainties regarding the interpretation and enforcement of\napplicable environmental laws and regulations, the extent of environmental contamination and the existence of alternative cleanup methods. Developments\nmay occur that could affect the Company’s current assessment, including, but not limited to: (i) changes in the information available regarding the\nenvironmental impact of the Company’s operations and products; (ii) changes in environmental regulations, changes in permissible levels of specific\ncompounds in drinking water sources, or changes in enforcement theories and policies, including efforts to recover natural resource damages; (iii) new and\nevolving analytical and remediation techniques; (iv) success in allocating liability to other potentially responsible parties; and (v) the financial viability of\nother potentially responsible parties and third-party indemnitors. For sites included in both “environmental remediation liabilities” and “other environmental\nliabilities,” at which remediation activity is largely complete and remaining activity relates primarily to operation and maintenance of the remedy, including\nrequired post-remediation monitoring, the Company believes the exposure to loss\n119\n ",
+    "raw": {
+      "width": 612.0,
+      "height": 792.0,
+      "blocks": [
+        {
+          "type": 0,
+          "number": 0,
+          "flags": 0,
+          "bbox": [
+            56.70000076293945,
+            19.75244140625,
+            114.43440246582031,
+            28.390331268310547
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 353217,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Table of Contents ",
+                  "origin": [
+                    56.70000076293945,
+                    26.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    19.75244140625,
+                    114.43440246582031,
+                    28.390331268310547
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                19.75244140625,
+                114.43440246582031,
+                28.390331268310547
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 1,
+          "flags": 0,
+          "bbox": [
+            56.70000076293945,
+            52.75244140625,
+            545.4906616210938,
+            493.39031982421875
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "In New Jersey, 3M is defending one putative class action in federal court that relates to the DuPont “Chambers Works” plant. Plaintiffs allege that PFAS",
+                  "origin": [
+                    56.70000076293945,
+                    59.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    52.75244140625,
+                    533.3743286132812,
+                    61.39033126831055
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                52.75244140625,
+                533.3743286132812,
+                61.39033126831055
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "compounds from the plant have contaminated private wells for drinking water.",
+                  "origin": [
+                    56.70000076293945,
+                    68.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    61.75244140625,
+                    302.0000305175781,
+                    70.39033508300781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                61.75244140625,
+                302.0000305175781,
+                70.39033508300781
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    77.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    70.75244140625,
+                    58.6343994140625,
+                    79.39033508300781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                70.75244140625,
+                58.6343994140625,
+                79.39033508300781
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "In October 2018, 3M and other defendants, including DuPont and Chemours, were named in a putative class action in the U.S. District Court for the",
+                  "origin": [
+                    56.70000076293945,
+                    86.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    79.75244140625,
+                    518.9351806640625,
+                    88.39033508300781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                79.75244140625,
+                518.9351806640625,
+                88.39033508300781
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Southern District of Ohio. The named plaintiff, a firefighter allegedly exposed to PFAS chemicals through his use of firefighting foam, purports to represent",
+                  "origin": [
+                    56.70000076293945,
+                    95.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    88.75244140625,
+                    544.4965209960938,
+                    97.39033508300781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                88.75244140625,
+                544.4965209960938,
+                97.39033508300781
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "a class of “all individuals residing within the United States who, at the time a class is certified in this case, have detectable levels of PFAS materials in their",
+                  "origin": [
+                    56.70000076293945,
+                    104.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    97.75244140625,
+                    542.011474609375,
+                    106.39033508300781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                97.75244140625,
+                542.011474609375,
+                106.39033508300781
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "blood serum.” The plaintiff brings claims for negligence, battery, and conspiracy, but does not seek damages for personal injury, medical monitoring, or",
+                  "origin": [
+                    56.70000076293945,
+                    113.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    106.75244140625,
+                    531.511474609375,
+                    115.39033508300781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                106.75244140625,
+                531.511474609375,
+                115.39033508300781
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "property damage. Instead, the plaintiff seeks an order finding the defendants “are liable and responsible for the PFAS in Plaintiff’s and the class members’",
+                  "origin": [
+                    56.70000076293945,
+                    122.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    115.75244140625,
+                    538.3740234375,
+                    124.39033508300781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                115.75244140625,
+                538.3740234375,
+                124.39033508300781
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "blood and/or bodies” and an order “establishing an independent panel of scientists” to be “tasked with independently studying, evaluating, reviewing,",
+                  "origin": [
+                    56.70000076293945,
+                    131.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    124.75244140625,
+                    523.0625610351562,
+                    133.3903350830078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                124.75244140625,
+                523.0625610351562,
+                133.3903350830078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "identifying, publishing, and notifying/informing the Class” of research results.",
+                  "origin": [
+                    56.70000076293945,
+                    140.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    133.75244140625,
+                    301.14691162109375,
+                    142.3903350830078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                133.75244140625,
+                301.14691162109375,
+                142.3903350830078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    149.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    142.75244140625,
+                    58.6343994140625,
+                    151.3903350830078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                142.75244140625,
+                58.6343994140625,
+                151.3903350830078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 6,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPS-ItalicMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Other Environmental Litigation",
+                  "origin": [
+                    56.70000076293945,
+                    158.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    151.75244140625,
+                    155.83755493164062,
+                    160.3903350830078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                151.75244140625,
+                155.83755493164062,
+                160.3903350830078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    167.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    160.75244140625,
+                    58.6343994140625,
+                    169.3903350830078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                160.75244140625,
+                58.6343994140625,
+                169.3903350830078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "In July 2018, the Company, along with more than 120 other companies, was served with a complaint seeking cost recovery and contribution towards the",
+                  "origin": [
+                    56.70000076293945,
+                    176.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    169.75244140625,
+                    532.1632690429688,
+                    178.3903350830078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                169.75244140625,
+                532.1632690429688,
+                178.3903350830078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "cleaning up of approximately eight miles of the Lower Passaic River in New Jersey. The plaintiff, Occidental Chemical Corporation, alleges that it agreed to",
+                  "origin": [
+                    56.70000076293945,
+                    185.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    178.75244140625,
+                    545.4906616210938,
+                    187.3903350830078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                178.75244140625,
+                545.4906616210938,
+                187.3903350830078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "design and pay the estimated $165 million cost to remove and cap sediment containing eight chemicals of concern, including PCBs and dioxins. The",
+                  "origin": [
+                    56.70000076293945,
+                    194.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    187.75244140625,
+                    520.47265625,
+                    196.3903350830078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                187.75244140625,
+                520.47265625,
+                196.3903350830078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "complaint seeks to spread those costs among the defendants, including the Company. The Company’s involvement in the case relates to its past use of two",
+                  "origin": [
+                    56.70000076293945,
+                    203.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    196.75244140625,
+                    538.6187744140625,
+                    205.3903350830078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                196.75244140625,
+                538.6187744140625,
+                205.3903350830078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "commercial drum conditioning facilities in New Jersey. Whether, and to what extent, the Company may be required to contribute to the costs at issue in the",
+                  "origin": [
+                    56.70000076293945,
+                    212.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    205.75244140625,
+                    541.6507568359375,
+                    214.3903350830078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                205.75244140625,
+                541.6507568359375,
+                214.3903350830078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "case remains to be determined.",
+                  "origin": [
+                    56.70000076293945,
+                    221.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    214.75244140625,
+                    153.0125274658203,
+                    223.3903350830078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                214.75244140625,
+                153.0125274658203,
+                223.3903350830078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    230.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    223.75244140625,
+                    58.6343994140625,
+                    232.3903350830078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                223.75244140625,
+                58.6343994140625,
+                232.3903350830078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "For environmental litigation matters described above, no liability has been recorded as the Company believes liability in those matters is not probable and",
+                  "origin": [
+                    56.70000076293945,
+                    239.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    232.75244140625,
+                    536.6781616210938,
+                    241.3903350830078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                232.75244140625,
+                536.6781616210938,
+                241.3903350830078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "estimable and the Company is not able to estimate a possible loss or range of loss at this time.",
+                  "origin": [
+                    56.70000076293945,
+                    248.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    241.75244140625,
+                    349.18438720703125,
+                    250.3903350830078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                241.75244140625,
+                349.18438720703125,
+                250.3903350830078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    257.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    250.75244140625,
+                    58.6343994140625,
+                    259.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                250.75244140625,
+                58.6343994140625,
+                259.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 6,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPS-ItalicMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Environmental Liabilities and Insurance Receivables",
+                  "origin": [
+                    56.70000076293945,
+                    266.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    259.75244140625,
+                    222.51705932617188,
+                    268.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                259.75244140625,
+                222.51705932617188,
+                268.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    275.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    268.75244140625,
+                    58.6343994140625,
+                    277.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                268.75244140625,
+                58.6343994140625,
+                277.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "As of December 31, 2018, the Company had recorded liabilities of $25 million for estimated “environmental remediation” costs based upon an evaluation",
+                  "origin": [
+                    56.70000076293945,
+                    284.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    277.75244140625,
+                    537.1187744140625,
+                    286.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                277.75244140625,
+                537.1187744140625,
+                286.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "of currently available facts with respect to each individual site and also recorded related insurance receivables of $8 million. The Company records",
+                  "origin": [
+                    56.70000076293945,
+                    293.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    286.75244140625,
+                    515.1951904296875,
+                    295.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                286.75244140625,
+                515.1951904296875,
+                295.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "liabilities for remediation costs on an undiscounted basis when they are probable and reasonably estimable, generally no later than the completion of",
+                  "origin": [
+                    56.70000076293945,
+                    302.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    295.75244140625,
+                    519.9990234375,
+                    304.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                295.75244140625,
+                519.9990234375,
+                304.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "feasibility studies or the Company’s commitment to a plan of action. Liabilities for estimated costs of environmental remediation, depending on the site, are",
+                  "origin": [
+                    56.70000076293945,
+                    311.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    304.75244140625,
+                    543.1788940429688,
+                    313.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                304.75244140625,
+                543.1788940429688,
+                313.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "based primarily upon internal or third-party environmental studies, and estimates as to the number, participation level and financial viability of any other",
+                  "origin": [
+                    56.70000076293945,
+                    320.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    313.75244140625,
+                    533.2364501953125,
+                    322.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                313.75244140625,
+                533.2364501953125,
+                322.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "potentially responsible parties, the extent of the contamination and the nature of required remedial actions. The Company adjusts recorded liabilities as",
+                  "origin": [
+                    56.70000076293945,
+                    329.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    322.75244140625,
+                    527.3545532226562,
+                    331.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                322.75244140625,
+                527.3545532226562,
+                331.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "further information develops or circumstances change. The Company expects that it will pay the amounts recorded over the periods of remediation for the",
+                  "origin": [
+                    56.70000076293945,
+                    338.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    331.75244140625,
+                    537.1038818359375,
+                    340.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                331.75244140625,
+                537.1038818359375,
+                340.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "applicable sites, currently ranging up to 20 years.",
+                  "origin": [
+                    56.70000076293945,
+                    347.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    340.75244140625,
+                    210.19065856933594,
+                    349.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                340.75244140625,
+                210.19065856933594,
+                349.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    356.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    349.75244140625,
+                    58.6343994140625,
+                    358.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                349.75244140625,
+                58.6343994140625,
+                358.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "As of December 31, 2018, the Company had recorded liabilities of $59 million for “other environmental liabilities” based upon an evaluation of currently",
+                  "origin": [
+                    56.70000076293945,
+                    365.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    358.75244140625,
+                    536.050048828125,
+                    367.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                358.75244140625,
+                536.050048828125,
+                367.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "available facts to implement the Settlement Agreement and Consent Order with the MPCA (including the best estimate of the probable liability under the",
+                  "origin": [
+                    56.70000076293945,
+                    374.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    367.75244140625,
+                    534.703857421875,
+                    376.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                367.75244140625,
+                534.703857421875,
+                376.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "settlement of the NRD Lawsuit for interim treatment of municipal and private wells), the remedial action agreement with ADEM, as well as presence in the",
+                  "origin": [
+                    56.70000076293945,
+                    383.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    376.75244140625,
+                    542.0070190429688,
+                    385.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                376.75244140625,
+                542.0070190429688,
+                385.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "soil and groundwater at the Company’s manufacturing facilities in Decatur, Alabama, and Cottage Grove, Minnesota, and at two former disposal sites in",
+                  "origin": [
+                    56.70000076293945,
+                    392.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    385.75244140625,
+                    532.7406616210938,
+                    394.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                385.75244140625,
+                532.7406616210938,
+                394.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Washington County, Minnesota (Oakdale and Woodbury). The Company expects that most of the spending will occur over the next four years.",
+                  "origin": [
+                    56.70000076293945,
+                    401.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    394.75244140625,
+                    503.3750305175781,
+                    403.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                394.75244140625,
+                503.3750305175781,
+                403.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    410.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    403.75244140625,
+                    58.6343994140625,
+                    412.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                403.75244140625,
+                58.6343994140625,
+                412.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "It is difficult to estimate the cost of environmental compliance and remediation given the uncertainties regarding the interpretation and enforcement of",
+                  "origin": [
+                    56.70000076293945,
+                    419.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    412.75244140625,
+                    525.6240234375,
+                    421.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                412.75244140625,
+                525.6240234375,
+                421.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "applicable environmental laws and regulations, the extent of environmental contamination and the existence of alternative cleanup methods. Developments",
+                  "origin": [
+                    56.70000076293945,
+                    428.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    421.75244140625,
+                    540.56396484375,
+                    430.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                421.75244140625,
+                540.56396484375,
+                430.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "may occur that could affect the Company’s current assessment, including, but not limited to: (i) changes in the information available regarding the",
+                  "origin": [
+                    56.70000076293945,
+                    437.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    430.75244140625,
+                    513.30078125,
+                    439.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                430.75244140625,
+                513.30078125,
+                439.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "environmental impact of the Company’s operations and products; (ii) changes in environmental regulations, changes in permissible levels of specific",
+                  "origin": [
+                    56.70000076293945,
+                    446.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    439.75244140625,
+                    521.08203125,
+                    448.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                439.75244140625,
+                521.08203125,
+                448.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "compounds in drinking water sources, or changes in enforcement theories and policies, including efforts to recover natural resource damages; (iii) new and",
+                  "origin": [
+                    56.70000076293945,
+                    455.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    448.75244140625,
+                    540.1094360351562,
+                    457.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                448.75244140625,
+                540.1094360351562,
+                457.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "evolving analytical and remediation techniques; (iv) success in allocating liability to other potentially responsible parties; and (v) the financial viability of",
+                  "origin": [
+                    56.70000076293945,
+                    464.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    457.75244140625,
+                    536.4614868164062,
+                    466.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                457.75244140625,
+                536.4614868164062,
+                466.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "other potentially responsible parties and third-party indemnitors. For sites included in both “environmental remediation liabilities” and “other environmental",
+                  "origin": [
+                    56.70000076293945,
+                    473.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    466.75244140625,
+                    544.7215576171875,
+                    475.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                466.75244140625,
+                544.7215576171875,
+                475.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "liabilities,” at which remediation activity is largely complete and remaining activity relates primarily to operation and maintenance of the remedy, including",
+                  "origin": [
+                    56.70000076293945,
+                    482.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    475.75244140625,
+                    543.3719482421875,
+                    484.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                475.75244140625,
+                543.3719482421875,
+                484.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "required post-remediation monitoring, the Company believes the exposure to loss",
+                  "origin": [
+                    56.70000076293945,
+                    491.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    484.75244140625,
+                    310.88580322265625,
+                    493.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                484.75244140625,
+                310.88580322265625,
+                493.39031982421875
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 2,
+          "flags": 0,
+          "bbox": [
+            291.6000061035156,
+            512.94775390625,
+            303.2688293457031,
+            521.5856323242188
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "119",
+                  "origin": [
+                    291.6000061035156,
+                    519.8984375
+                  ],
+                  "bbox": [
+                    291.6000061035156,
+                    512.94775390625,
+                    303.2688293457031,
+                    521.5856323242188
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                291.6000061035156,
+                512.94775390625,
+                303.2688293457031,
+                521.5856323242188
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 3,
+          "flags": 0,
+          "bbox": [
+            56.70000076293945,
+            537.75,
+            59.08080291748047,
+            548.3812255859375
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 9.600000381469727,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    546.3046875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    537.75,
+                    59.08080291748047,
+                    548.3812255859375
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                537.75,
+                59.08080291748047,
+                548.3812255859375
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "extraction_flags": 195,
+    "sort": false
+  },
+  "images": {
+    "status": "ok",
+    "options": {
+      "hashes": true,
+      "xrefs": true
+    },
+    "digest_algorithm": "md5",
+    "digest_encoding": "hex",
+    "items": []
+  },
+  "render": {
+    "status": "ok",
+    "dpi": 144,
+    "dpi_rule": null,
+    "width": 1224,
+    "height": 1584,
+    "coordinate_system": "rendered_page_image_pixels",
+    "origin": "top_left",
+    "unit": "pixel",
+    "render_color_order": "RGB",
+    "input_color_order": "BGR",
+    "annotation_included": true,
+    "pixmap_origin_pixels": [
+      0,
+      0
+    ],
+    "pixel_to_pdf_matrix": [
+      0.5,
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      0.0
+    ]
+  },
+  "page_image": {
+    "path": "documents/772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36/page_00119.png",
+    "sha256": "9eac8df856916f26af433f186b597ec47ac4712eb37349e31f7213328a0324c5"
+  },
+  "parsing": {
+    "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p119",
+    "source": "pp_structure_v3",
+    "status": "ok",
+    "raw": {
+      "res": {
+        "input_path": null,
+        "page_index": null,
+        "page_count": null,
+        "width": 1224,
+        "height": 1584,
+        "model_settings": {
+          "use_doc_preprocessor": true,
+          "use_seal_recognition": false,
+          "use_table_recognition": true,
+          "use_formula_recognition": true,
+          "use_chart_recognition": true,
+          "use_region_detection": true,
+          "format_block_content": false,
+          "markdown_ignore_labels": []
+        },
+        "parsing_res_list": [
+          {
+            "block_label": "header",
+            "block_content": "Table of Contents ",
+            "block_bbox": [
+              110,
+              39,
+              223,
+              53
+            ],
+            "block_id": 0,
+            "block_order": 1
+          },
+          {
+            "block_label": "text",
+            "block_content": "In New Jersey, 3M is defending one putative class action in federal court that relates to the DuPont \"Chambers Works\" plant. Plaintiffs allege that PFAS compounds from the plant have contaminated private wells for drinking water.\n",
+            "block_bbox": [
+              107,
+              104,
+              1066,
+              138
+            ],
+            "block_id": 1,
+            "block_order": 2
+          },
+          {
+            "block_label": "text",
+            "block_content": "In October 2018, 3M and other defendants, including DuPont and Chemours, were named in a putative class action in the U.S. District Court for the Southern District of Ohio. The named plaintiff, a firefighter allegedly exposed to PFAS chemicals through his use of firefighting foam, purports to represent a class of \"all individuals residing within the United States who, at the time a class is certified in this case, have detectable levels of PFAS materials in their blood serum.\" The plaintiff brings claims for negligence, battery, and conspiracy, but does not seek damages for personal injury, medical monitoring, or property damage. Instead, the plaintiff seeks an order finding the defendants \"are liable and responsible for the PFAS in Plaintiff's and the class members blood and/or bodies\" and an order \"establishing an independent panel of scientists\" to be \"tasked with independently studying, evaluating, reviewing.identifying, publishing, and notifying/informing the Class\" of research results.\n",
+            "block_bbox": [
+              107,
+              159,
+              1087,
+              283
+            ],
+            "block_id": 2,
+            "block_order": 3
+          },
+          {
+            "block_label": "paragraph_title",
+            "block_content": "Other Environmental Litigation ",
+            "block_bbox": [
+              109,
+              303,
+              310,
+              318
+            ],
+            "block_id": 3,
+            "block_order": 4
+          },
+          {
+            "block_label": "text",
+            "block_content": "In July 2018, the Company, along with more than 120 other companies, was served with a complaint seeking cost recovery and contribution towards the cleaning up of approximately eight miles of the Lower Passaic River in New Jersey. The plaintiff, Occidental Chemical Corporation, alleges that it agreed to design and pay the estimated $165 million cost to remove and cap sediment containing eight chemicals of concern, including PCBs and dioxins. The complaint seeks to spread those costs among the defendants, including the Company. The Company's involvement in the case relates to its past use of two commercial drum conditioning facilities in New Jersey. Whether, and to what extent, the Company may be required to contribute to the costs at issue in the case remains to be determined.\n",
+            "block_bbox": [
+              107,
+              339,
+              1089,
+              444
+            ],
+            "block_id": 4,
+            "block_order": 5
+          },
+          {
+            "block_label": "text",
+            "block_content": "For environmental litigation matters described above, no liability has been recorded as the Company believes liability in those matters is not probable and estimable and the Company is not able to estimate a possible loss or range of loss at this time.\n",
+            "block_bbox": [
+              108,
+              464,
+              1073,
+              498
+            ],
+            "block_id": 5,
+            "block_order": 6
+          },
+          {
+            "block_label": "paragraph_title",
+            "block_content": "Environmental Liabilities and Insurance Receivables ",
+            "block_bbox": [
+              109,
+              519,
+              444,
+              533
+            ],
+            "block_id": 6,
+            "block_order": 7
+          },
+          {
+            "block_label": "text",
+            "block_content": "As of December 31, 2018, the Company had recorded liabilities of $25 million for estimated \"environmental remediation\" costs based upon an evaluation of currently available facts with respect to each individual site and also recorded related insurance receivables of $8 million. The Company records liabilities for remediation costs on an undiscounted basis when they are probable and reasonably estimable, generally no later than the completion of feasibility studies or the Company's commitment to a plan of action. Liabilities for estimated costs of environmental remediation, depending on the site, are based primarily upon internal or third-party environmental studies, and estimates as to the number, participation level and financial viability of any other potentially responsible parties, the extent of the contamination and the nature of required remedial actions. The Company adjusts recorded liabilities as further information develops or circumstances change. The Company expects that it will pay the amounts recorded over the periods of remediation for the applicable sites, currently ranging up to 20 years.\n",
+            "block_bbox": [
+              107,
+              555,
+              1085,
+              697
+            ],
+            "block_id": 7,
+            "block_order": 8
+          },
+          {
+            "block_label": "text",
+            "block_content": "As of December 31, 2018, the Company had recorded liabilities of $59 million for \"other environmental liabilities\" based upon an evaluation of currently available facts to implement the Settlement Agreement and Consent Order with the MPCA (including the best estimate of the probable liability under the settlement of the NRD Lawsuit for interim treatment of municipal and private wells), the remedial action agreement with ADEM, as well as presence in the soil and groundwater at the Company's manufacturing facilities in Decatur, Alabama, and Cottage Grove, Minnesota, and at two former disposal sites in Washington County, Minnesota (Oakdale and Woodbury). The Company expects that most of the spending will occur over the next four years.",
+            "block_bbox": [
+              107,
+              717,
+              1084,
+              805
+            ],
+            "block_id": 8,
+            "block_order": 9
+          },
+          {
+            "block_label": "text",
+            "block_content": "It is difficult to estimate the cost of environmental compliance and remediation given the uncertainties regarding the interpretation and enforcement of applicable environmental laws and regulations, the extent of environmental contamination and the existence of alternative cleanup methods. Developments may occur that could affect the Company's current assessment, including, but not limited to: (i) changes in the information available regarding the environmental impact of the Company's operations and products; (ii) changes in environmental regulations, changes in permissible levels of specific compounds in drinking water sources, or changes in enforcement theories and policies, including efforts to recover natural resource damages; (iii) new and evolving analytical and remediation techniques; (iv) success in allocating liability to other potentially responsible parties; and (v) the financial viability of other potentially responsible parties and third-party indemnitors. For sites included in both \"environmental remediation liabilities\" and \"other environmental liabilities,\" at which remediation activity is largely complete and remaining activity relates primarily to operation and maintenance of the remedy, including required post-remediation monitoring, the Company believes the exposure to loss ",
+            "block_bbox": [
+              107,
+              825,
+              1086,
+              985
+            ],
+            "block_id": 9,
+            "block_order": 10
+          },
+          {
+            "block_label": "number",
+            "block_content": "119",
+            "block_bbox": [
+              582,
+              1027,
+              605,
+              1038
+            ],
+            "block_id": 10,
+            "block_order": 11
+          }
+        ],
+        "doc_preprocessor_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_orientation_classify": false,
+            "use_doc_unwarping": false
+          },
+          "angle": -1
+        },
+        "layout_det_res": {
+          "input_path": null,
+          "page_index": null,
+          "boxes": [
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9869300127029419,
+              "coordinate": [
+                107.66525268554688,
+                825.2933959960938,
+                1086.33154296875,
+                985.8106079101562
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9862205982208252,
+              "coordinate": [
+                107.79110717773438,
+                555.228271484375,
+                1085.5467529296875,
+                697.2779541015625
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9851742386817932,
+              "coordinate": [
+                107.53103637695312,
+                159.25152587890625,
+                1087.749267578125,
+                283.4764099121094
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9844357967376709,
+              "coordinate": [
+                107.62939453125,
+                339.30670166015625,
+                1089.5963134765625,
+                444.31549072265625
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9820519089698792,
+              "coordinate": [
+                107.9814453125,
+                717.2232055664062,
+                1084.496337890625,
+                805.2756958007812
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9606698155403137,
+              "coordinate": [
+                108.31741333007812,
+                464.9537048339844,
+                1073.77490234375,
+                498.7850036621094
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9582822322845459,
+              "coordinate": [
+                107.76766967773438,
+                104.84437561035156,
+                1066.59326171875,
+                138.8631591796875
+              ]
+            },
+            {
+              "cls_id": 0,
+              "label": "paragraph_title",
+              "score": 0.906420886516571,
+              "coordinate": [
+                109.85694885253906,
+                303.61322021484375,
+                310.941162109375,
+                318.060791015625
+              ]
+            },
+            {
+              "cls_id": 0,
+              "label": "paragraph_title",
+              "score": 0.8968749642372131,
+              "coordinate": [
+                109.90496826171875,
+                519.66357421875,
+                444.09478759765625,
+                533.0450439453125
+              ]
+            },
+            {
+              "cls_id": 12,
+              "label": "header",
+              "score": 0.8874513506889343,
+              "coordinate": [
+                110.43716430664062,
+                39.24952697753906,
+                223.111083984375,
+                53.23759460449219
+              ]
+            },
+            {
+              "cls_id": 3,
+              "label": "number",
+              "score": 0.8771105408668518,
+              "coordinate": [
+                582.35107421875,
+                1027.3544921875,
+                605.305908203125,
+                1038.631103515625
+              ]
+            }
+          ]
+        },
+        "overall_ocr_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_preprocessor": false,
+            "use_textline_orientation": true
+          },
+          "dt_polys": [
+            [
+              [
+                111,
+                40
+              ],
+              [
+                226,
+                40
+              ],
+              [
+                226,
+                56
+              ],
+              [
+                111,
+                56
+              ]
+            ],
+            [
+              [
+                113,
+                107
+              ],
+              [
+                1066,
+                107
+              ],
+              [
+                1066,
+                121
+              ],
+              [
+                113,
+                121
+              ]
+            ],
+            [
+              [
+                113,
+                126
+              ],
+              [
+                603,
+                126
+              ],
+              [
+                603,
+                139
+              ],
+              [
+                113,
+                139
+              ]
+            ],
+            [
+              [
+                113,
+                161
+              ],
+              [
+                1037,
+                161
+              ],
+              [
+                1037,
+                174
+              ],
+              [
+                113,
+                174
+              ]
+            ],
+            [
+              [
+                113,
+                179
+              ],
+              [
+                1088,
+                179
+              ],
+              [
+                1088,
+                193
+              ],
+              [
+                113,
+                193
+              ]
+            ],
+            [
+              [
+                113,
+                197
+              ],
+              [
+                1084,
+                197
+              ],
+              [
+                1084,
+                211
+              ],
+              [
+                113,
+                211
+              ]
+            ],
+            [
+              [
+                113,
+                216
+              ],
+              [
+                1064,
+                216
+              ],
+              [
+                1064,
+                230
+              ],
+              [
+                113,
+                230
+              ]
+            ],
+            [
+              [
+                112,
+                234
+              ],
+              [
+                1074,
+                234
+              ],
+              [
+                1074,
+                248
+              ],
+              [
+                112,
+                248
+              ]
+            ],
+            [
+              [
+                113,
+                250
+              ],
+              [
+                1045,
+                250
+              ],
+              [
+                1045,
+                264
+              ],
+              [
+                113,
+                264
+              ]
+            ],
+            [
+              [
+                113,
+                269
+              ],
+              [
+                602,
+                269
+              ],
+              [
+                602,
+                283
+              ],
+              [
+                113,
+                283
+              ]
+            ],
+            [
+              [
+                114,
+                305
+              ],
+              [
+                310,
+                305
+              ],
+              [
+                310,
+                318
+              ],
+              [
+                114,
+                318
+              ]
+            ],
+            [
+              [
+                113,
+                341
+              ],
+              [
+                1063,
+                341
+              ],
+              [
+                1063,
+                354
+              ],
+              [
+                113,
+                354
+              ]
+            ],
+            [
+              [
+                113,
+                359
+              ],
+              [
+                1090,
+                359
+              ],
+              [
+                1090,
+                373
+              ],
+              [
+                113,
+                373
+              ]
+            ],
+            [
+              [
+                113,
+                377
+              ],
+              [
+                1041,
+                377
+              ],
+              [
+                1041,
+                391
+              ],
+              [
+                113,
+                391
+              ]
+            ],
+            [
+              [
+                113,
+                396
+              ],
+              [
+                1077,
+                396
+              ],
+              [
+                1077,
+                410
+              ],
+              [
+                113,
+                410
+              ]
+            ],
+            [
+              [
+                113,
+                414
+              ],
+              [
+                1083,
+                414
+              ],
+              [
+                1083,
+                427
+              ],
+              [
+                113,
+                427
+              ]
+            ],
+            [
+              [
+                113,
+                432
+              ],
+              [
+                305,
+                432
+              ],
+              [
+                305,
+                446
+              ],
+              [
+                113,
+                446
+              ]
+            ],
+            [
+              [
+                113,
+                467
+              ],
+              [
+                1073,
+                467
+              ],
+              [
+                1073,
+                481
+              ],
+              [
+                113,
+                481
+              ]
+            ],
+            [
+              [
+                113,
+                485
+              ],
+              [
+                697,
+                485
+              ],
+              [
+                697,
+                499
+              ],
+              [
+                113,
+                499
+              ]
+            ],
+            [
+              [
+                114,
+                522
+              ],
+              [
+                444,
+                522
+              ],
+              [
+                444,
+                535
+              ],
+              [
+                114,
+                535
+              ]
+            ],
+            [
+              [
+                114,
+                557
+              ],
+              [
+                1073,
+                557
+              ],
+              [
+                1073,
+                571
+              ],
+              [
+                114,
+                571
+              ]
+            ],
+            [
+              [
+                113,
+                575
+              ],
+              [
+                1030,
+                575
+              ],
+              [
+                1030,
+                589
+              ],
+              [
+                113,
+                589
+              ]
+            ],
+            [
+              [
+                113,
+                593
+              ],
+              [
+                1041,
+                593
+              ],
+              [
+                1041,
+                607
+              ],
+              [
+                113,
+                607
+              ]
+            ],
+            [
+              [
+                113,
+                612
+              ],
+              [
+                1085,
+                612
+              ],
+              [
+                1085,
+                626
+              ],
+              [
+                113,
+                626
+              ]
+            ],
+            [
+              [
+                113,
+                629
+              ],
+              [
+                1065,
+                629
+              ],
+              [
+                1065,
+                643
+              ],
+              [
+                113,
+                643
+              ]
+            ],
+            [
+              [
+                113,
+                647
+              ],
+              [
+                1055,
+                647
+              ],
+              [
+                1055,
+                661
+              ],
+              [
+                113,
+                661
+              ]
+            ],
+            [
+              [
+                113,
+                664
+              ],
+              [
+                1072,
+                664
+              ],
+              [
+                1072,
+                678
+              ],
+              [
+                113,
+                678
+              ]
+            ],
+            [
+              [
+                114,
+                684
+              ],
+              [
+                419,
+                684
+              ],
+              [
+                419,
+                698
+              ],
+              [
+                114,
+                698
+              ]
+            ],
+            [
+              [
+                112,
+                717
+              ],
+              [
+                1072,
+                718
+              ],
+              [
+                1072,
+                735
+              ],
+              [
+                112,
+                734
+              ]
+            ],
+            [
+              [
+                113,
+                738
+              ],
+              [
+                1069,
+                738
+              ],
+              [
+                1069,
+                751
+              ],
+              [
+                113,
+                751
+              ]
+            ],
+            [
+              [
+                113,
+                755
+              ],
+              [
+                1083,
+                755
+              ],
+              [
+                1083,
+                769
+              ],
+              [
+                113,
+                769
+              ]
+            ],
+            [
+              [
+                113,
+                773
+              ],
+              [
+                1066,
+                773
+              ],
+              [
+                1066,
+                787
+              ],
+              [
+                113,
+                787
+              ]
+            ],
+            [
+              [
+                114,
+                792
+              ],
+              [
+                1007,
+                792
+              ],
+              [
+                1007,
+                805
+              ],
+              [
+                114,
+                805
+              ]
+            ],
+            [
+              [
+                113,
+                828
+              ],
+              [
+                1052,
+                828
+              ],
+              [
+                1052,
+                842
+              ],
+              [
+                113,
+                842
+              ]
+            ],
+            [
+              [
+                114,
+                845
+              ],
+              [
+                1079,
+                845
+              ],
+              [
+                1079,
+                859
+              ],
+              [
+                114,
+                859
+              ]
+            ],
+            [
+              [
+                113,
+                863
+              ],
+              [
+                1027,
+                863
+              ],
+              [
+                1027,
+                877
+              ],
+              [
+                113,
+                877
+              ]
+            ],
+            [
+              [
+                113,
+                881
+              ],
+              [
+                1042,
+                881
+              ],
+              [
+                1042,
+                895
+              ],
+              [
+                113,
+                895
+              ]
+            ],
+            [
+              [
+                113,
+                900
+              ],
+              [
+                1080,
+                900
+              ],
+              [
+                1080,
+                914
+              ],
+              [
+                113,
+                914
+              ]
+            ],
+            [
+              [
+                113,
+                918
+              ],
+              [
+                1074,
+                918
+              ],
+              [
+                1074,
+                932
+              ],
+              [
+                113,
+                932
+              ]
+            ],
+            [
+              [
+                113,
+                936
+              ],
+              [
+                1089,
+                936
+              ],
+              [
+                1089,
+                949
+              ],
+              [
+                113,
+                949
+              ]
+            ],
+            [
+              [
+                113,
+                953
+              ],
+              [
+                1086,
+                953
+              ],
+              [
+                1086,
+                967
+              ],
+              [
+                113,
+                967
+              ]
+            ],
+            [
+              [
+                113,
+                971
+              ],
+              [
+                620,
+                971
+              ],
+              [
+                620,
+                985
+              ],
+              [
+                113,
+                985
+              ]
+            ],
+            [
+              [
+                579,
+                1025
+              ],
+              [
+                609,
+                1025
+              ],
+              [
+                609,
+                1044
+              ],
+              [
+                579,
+                1044
+              ]
+            ]
+          ],
+          "text_det_params": {
+            "limit_side_len": 736,
+            "limit_type": "min",
+            "thresh": 0.3,
+            "max_side_limit": 4000,
+            "box_thresh": 0.6,
+            "unclip_ratio": 1.5
+          },
+          "text_type": "general",
+          "textline_orientation_angles": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "text_rec_score_thresh": 0.0,
+          "return_word_box": false,
+          "rec_texts": [
+            "Table of Contents",
+            "In New Jersey, 3M is defending one putative class action in federal court that relates to the DuPont \"Chambers Works\" plant. Plaintiffs allege that PFAS",
+            "compounds from the plant have contaminated private wells for drinking water.",
+            "In October 2018, 3M and other defendants, including DuPont and Chemours, were named in a putative class action in the U.S. District Court for the",
+            "Southern District of Ohio. The named plaintiff, a firefighter allegedly exposed to PFAS chemicals through his use of firefighting foam, purports to represent",
+            "a class of \"all individuals residing within the United States who, at the time a class is certified in this case, have detectable levels of PFAS materials in their",
+            "blood serum.\" The plaintiff brings claims for negligence, battery, and conspiracy, but does not seek damages for personal injury, medical monitoring, or",
+            "property damage. Instead, the plaintiff seeks an order finding the defendants \"are liable and responsible for the PFAS in Plaintiff's and the class members",
+            "blood and/or bodies\" and an order \"establishing an independent panel of scientists\" to be \"tasked with independently studying, evaluating, reviewing.",
+            "identifying, publishing, and notifying/informing the Class\" of research results.",
+            "Other Environmental Litigation",
+            "In July 2018, the Company, along with more than 120 other companies, was served with a complaint seeking cost recovery and contribution towards the",
+            "cleaning up of approximately eight miles of the Lower Passaic River in New Jersey. The plaintiff, Occidental Chemical Corporation, alleges that it agreed to",
+            "design and pay the estimated $165 million cost to remove and cap sediment containing eight chemicals of concern, including PCBs and dioxins. The",
+            "complaint seeks to spread those costs among the defendants, including the Company. The Company's involvement in the case relates to its past use of two",
+            "commercial drum conditioning facilities in New Jersey. Whether, and to what extent, the Company may be required to contribute to the costs at issue in the",
+            "case remains to be determined.",
+            "For environmental litigation matters described above, no liability has been recorded as the Company believes liability in those matters is not probable and",
+            "estimable and the Company is not able to estimate a possible loss or range of loss at this time.",
+            "Environmental Liabilities and Insurance Receivables",
+            "As of December 31, 2018, the Company had recorded liabilities of $25 million for estimated \"environmental remediation\" costs based upon an evaluation",
+            "of currently available facts with respect to each individual site and also recorded related insurance receivables of $8 million. The Company records",
+            "liabilities for remediation costs on an undiscounted basis when they are probable and reasonably estimable, generally no later than the completion of",
+            "feasibility studies or the Company's commitment to a plan of action. Liabilities for estimated costs of environmental remediation, depending on the site, are",
+            "based primarily upon internal or third-party environmental studies, and estimates as to the number, participation level and financial viability of any other",
+            "potentially responsible parties, the extent of the contamination and the nature of required remedial actions. The Company adjusts recorded liabilities as",
+            "further information develops or circumstances change. The Company expects that it will pay the amounts recorded over the periods of remediation for the",
+            "applicable sites, currently ranging up to 20 years.",
+            "As of December 31, 2018, the Company had recorded liabilities of $59 million for \"other environmental liabilities\" based upon an evaluation of currently",
+            "available facts to implement the Settlement Agreement and Consent Order with the MPCA (including the best estimate of the probable liability under the",
+            "settlement of the NRD Lawsuit for interim treatment of municipal and private wells), the remedial action agreement with ADEM, as well as presence in the",
+            "soil and groundwater at the Company's manufacturing facilities in Decatur, Alabama, and Cottage Grove, Minnesota, and at two former disposal sites in",
+            "Washington County, Minnesota (Oakdale and Woodbury). The Company expects that most of the spending will occur over the next four years.",
+            "It is difficult to estimate the cost of environmental compliance and remediation given the uncertainties regarding the interpretation and enforcement of",
+            "applicable environmental laws and regulations, the extent of environmental contamination and the existence of alternative cleanup methods. Developments",
+            "may occur that could affect the Company's current assessment, including, but not limited to: (i) changes in the information available regarding the",
+            "environmental impact of the Company's operations and products; (ii) changes in environmental regulations, changes in permissible levels of specific",
+            "compounds in drinking water sources, or changes in enforcement theories and policies, including efforts to recover natural resource damages; (iii) new and",
+            "evolving analytical and remediation techniques; (iv) success in allocating liability to other potentially responsible parties; and (v) the financial viability of",
+            "other potentially responsible parties and third-party indemnitors. For sites included in both \"environmental remediation liabilities\" and \"other environmental",
+            "liabilities,\" at which remediation activity is largely complete and remaining activity relates primarily to operation and maintenance of the remedy, including",
+            "required post-remediation monitoring, the Company believes the exposure to loss",
+            "119"
+          ],
+          "rec_scores": [
+            0.9985709190368652,
+            0.9951351284980774,
+            0.999923586845398,
+            0.9980149865150452,
+            0.9889359474182129,
+            0.9989363551139832,
+            0.9941668510437012,
+            0.9947059154510498,
+            0.9918911457061768,
+            0.9982864260673523,
+            0.9991806149482727,
+            0.9964879751205444,
+            0.9933657646179199,
+            0.9985557198524475,
+            0.9992932677268982,
+            0.9968327283859253,
+            0.9998229742050171,
+            0.9954936504364014,
+            0.9913075566291809,
+            0.9999311566352844,
+            0.9977124333381653,
+            0.9999812245368958,
+            0.9969627857208252,
+            0.9980407357215881,
+            0.9999929666519165,
+            0.9977575540542603,
+            0.9913467764854431,
+            0.999952495098114,
+            0.9991224408149719,
+            0.999036431312561,
+            0.9947620034217834,
+            0.9943991303443909,
+            0.9972895979881287,
+            0.9988421201705933,
+            0.9998654723167419,
+            0.9967435598373413,
+            0.9948784708976746,
+            0.9959513545036316,
+            0.9986501932144165,
+            0.9915964603424072,
+            0.9960097074508667,
+            0.9999309778213501,
+            0.9998472332954407
+          ],
+          "rec_polys": [
+            [
+              [
+                111,
+                40
+              ],
+              [
+                226,
+                40
+              ],
+              [
+                226,
+                56
+              ],
+              [
+                111,
+                56
+              ]
+            ],
+            [
+              [
+                113,
+                107
+              ],
+              [
+                1066,
+                107
+              ],
+              [
+                1066,
+                121
+              ],
+              [
+                113,
+                121
+              ]
+            ],
+            [
+              [
+                113,
+                126
+              ],
+              [
+                603,
+                126
+              ],
+              [
+                603,
+                139
+              ],
+              [
+                113,
+                139
+              ]
+            ],
+            [
+              [
+                113,
+                161
+              ],
+              [
+                1037,
+                161
+              ],
+              [
+                1037,
+                174
+              ],
+              [
+                113,
+                174
+              ]
+            ],
+            [
+              [
+                113,
+                179
+              ],
+              [
+                1088,
+                179
+              ],
+              [
+                1088,
+                193
+              ],
+              [
+                113,
+                193
+              ]
+            ],
+            [
+              [
+                113,
+                197
+              ],
+              [
+                1084,
+                197
+              ],
+              [
+                1084,
+                211
+              ],
+              [
+                113,
+                211
+              ]
+            ],
+            [
+              [
+                113,
+                216
+              ],
+              [
+                1064,
+                216
+              ],
+              [
+                1064,
+                230
+              ],
+              [
+                113,
+                230
+              ]
+            ],
+            [
+              [
+                112,
+                234
+              ],
+              [
+                1074,
+                234
+              ],
+              [
+                1074,
+                248
+              ],
+              [
+                112,
+                248
+              ]
+            ],
+            [
+              [
+                113,
+                250
+              ],
+              [
+                1045,
+                250
+              ],
+              [
+                1045,
+                264
+              ],
+              [
+                113,
+                264
+              ]
+            ],
+            [
+              [
+                113,
+                269
+              ],
+              [
+                602,
+                269
+              ],
+              [
+                602,
+                283
+              ],
+              [
+                113,
+                283
+              ]
+            ],
+            [
+              [
+                114,
+                305
+              ],
+              [
+                310,
+                305
+              ],
+              [
+                310,
+                318
+              ],
+              [
+                114,
+                318
+              ]
+            ],
+            [
+              [
+                113,
+                341
+              ],
+              [
+                1063,
+                341
+              ],
+              [
+                1063,
+                354
+              ],
+              [
+                113,
+                354
+              ]
+            ],
+            [
+              [
+                113,
+                359
+              ],
+              [
+                1090,
+                359
+              ],
+              [
+                1090,
+                373
+              ],
+              [
+                113,
+                373
+              ]
+            ],
+            [
+              [
+                113,
+                377
+              ],
+              [
+                1041,
+                377
+              ],
+              [
+                1041,
+                391
+              ],
+              [
+                113,
+                391
+              ]
+            ],
+            [
+              [
+                113,
+                396
+              ],
+              [
+                1077,
+                396
+              ],
+              [
+                1077,
+                410
+              ],
+              [
+                113,
+                410
+              ]
+            ],
+            [
+              [
+                113,
+                414
+              ],
+              [
+                1083,
+                414
+              ],
+              [
+                1083,
+                427
+              ],
+              [
+                113,
+                427
+              ]
+            ],
+            [
+              [
+                113,
+                432
+              ],
+              [
+                305,
+                432
+              ],
+              [
+                305,
+                446
+              ],
+              [
+                113,
+                446
+              ]
+            ],
+            [
+              [
+                113,
+                467
+              ],
+              [
+                1073,
+                467
+              ],
+              [
+                1073,
+                481
+              ],
+              [
+                113,
+                481
+              ]
+            ],
+            [
+              [
+                113,
+                485
+              ],
+              [
+                697,
+                485
+              ],
+              [
+                697,
+                499
+              ],
+              [
+                113,
+                499
+              ]
+            ],
+            [
+              [
+                114,
+                522
+              ],
+              [
+                444,
+                522
+              ],
+              [
+                444,
+                535
+              ],
+              [
+                114,
+                535
+              ]
+            ],
+            [
+              [
+                114,
+                557
+              ],
+              [
+                1073,
+                557
+              ],
+              [
+                1073,
+                571
+              ],
+              [
+                114,
+                571
+              ]
+            ],
+            [
+              [
+                113,
+                575
+              ],
+              [
+                1030,
+                575
+              ],
+              [
+                1030,
+                589
+              ],
+              [
+                113,
+                589
+              ]
+            ],
+            [
+              [
+                113,
+                593
+              ],
+              [
+                1041,
+                593
+              ],
+              [
+                1041,
+                607
+              ],
+              [
+                113,
+                607
+              ]
+            ],
+            [
+              [
+                113,
+                612
+              ],
+              [
+                1085,
+                612
+              ],
+              [
+                1085,
+                626
+              ],
+              [
+                113,
+                626
+              ]
+            ],
+            [
+              [
+                113,
+                629
+              ],
+              [
+                1065,
+                629
+              ],
+              [
+                1065,
+                643
+              ],
+              [
+                113,
+                643
+              ]
+            ],
+            [
+              [
+                113,
+                647
+              ],
+              [
+                1055,
+                647
+              ],
+              [
+                1055,
+                661
+              ],
+              [
+                113,
+                661
+              ]
+            ],
+            [
+              [
+                113,
+                664
+              ],
+              [
+                1072,
+                664
+              ],
+              [
+                1072,
+                678
+              ],
+              [
+                113,
+                678
+              ]
+            ],
+            [
+              [
+                114,
+                684
+              ],
+              [
+                419,
+                684
+              ],
+              [
+                419,
+                698
+              ],
+              [
+                114,
+                698
+              ]
+            ],
+            [
+              [
+                112,
+                717
+              ],
+              [
+                1072,
+                718
+              ],
+              [
+                1072,
+                735
+              ],
+              [
+                112,
+                734
+              ]
+            ],
+            [
+              [
+                113,
+                738
+              ],
+              [
+                1069,
+                738
+              ],
+              [
+                1069,
+                751
+              ],
+              [
+                113,
+                751
+              ]
+            ],
+            [
+              [
+                113,
+                755
+              ],
+              [
+                1083,
+                755
+              ],
+              [
+                1083,
+                769
+              ],
+              [
+                113,
+                769
+              ]
+            ],
+            [
+              [
+                113,
+                773
+              ],
+              [
+                1066,
+                773
+              ],
+              [
+                1066,
+                787
+              ],
+              [
+                113,
+                787
+              ]
+            ],
+            [
+              [
+                114,
+                792
+              ],
+              [
+                1007,
+                792
+              ],
+              [
+                1007,
+                805
+              ],
+              [
+                114,
+                805
+              ]
+            ],
+            [
+              [
+                113,
+                828
+              ],
+              [
+                1052,
+                828
+              ],
+              [
+                1052,
+                842
+              ],
+              [
+                113,
+                842
+              ]
+            ],
+            [
+              [
+                114,
+                845
+              ],
+              [
+                1079,
+                845
+              ],
+              [
+                1079,
+                859
+              ],
+              [
+                114,
+                859
+              ]
+            ],
+            [
+              [
+                113,
+                863
+              ],
+              [
+                1027,
+                863
+              ],
+              [
+                1027,
+                877
+              ],
+              [
+                113,
+                877
+              ]
+            ],
+            [
+              [
+                113,
+                881
+              ],
+              [
+                1042,
+                881
+              ],
+              [
+                1042,
+                895
+              ],
+              [
+                113,
+                895
+              ]
+            ],
+            [
+              [
+                113,
+                900
+              ],
+              [
+                1080,
+                900
+              ],
+              [
+                1080,
+                914
+              ],
+              [
+                113,
+                914
+              ]
+            ],
+            [
+              [
+                113,
+                918
+              ],
+              [
+                1074,
+                918
+              ],
+              [
+                1074,
+                932
+              ],
+              [
+                113,
+                932
+              ]
+            ],
+            [
+              [
+                113,
+                936
+              ],
+              [
+                1089,
+                936
+              ],
+              [
+                1089,
+                949
+              ],
+              [
+                113,
+                949
+              ]
+            ],
+            [
+              [
+                113,
+                953
+              ],
+              [
+                1086,
+                953
+              ],
+              [
+                1086,
+                967
+              ],
+              [
+                113,
+                967
+              ]
+            ],
+            [
+              [
+                113,
+                971
+              ],
+              [
+                620,
+                971
+              ],
+              [
+                620,
+                985
+              ],
+              [
+                113,
+                985
+              ]
+            ],
+            [
+              [
+                579,
+                1025
+              ],
+              [
+                609,
+                1025
+              ],
+              [
+                609,
+                1044
+              ],
+              [
+                579,
+                1044
+              ]
+            ]
+          ],
+          "rec_boxes": [
+            [
+              111,
+              40,
+              226,
+              56
+            ],
+            [
+              113,
+              107,
+              1066,
+              121
+            ],
+            [
+              113,
+              126,
+              603,
+              139
+            ],
+            [
+              113,
+              161,
+              1037,
+              174
+            ],
+            [
+              113,
+              179,
+              1088,
+              193
+            ],
+            [
+              113,
+              197,
+              1084,
+              211
+            ],
+            [
+              113,
+              216,
+              1064,
+              230
+            ],
+            [
+              112,
+              234,
+              1074,
+              248
+            ],
+            [
+              113,
+              250,
+              1045,
+              264
+            ],
+            [
+              113,
+              269,
+              602,
+              283
+            ],
+            [
+              114,
+              305,
+              310,
+              318
+            ],
+            [
+              113,
+              341,
+              1063,
+              354
+            ],
+            [
+              113,
+              359,
+              1090,
+              373
+            ],
+            [
+              113,
+              377,
+              1041,
+              391
+            ],
+            [
+              113,
+              396,
+              1077,
+              410
+            ],
+            [
+              113,
+              414,
+              1083,
+              427
+            ],
+            [
+              113,
+              432,
+              305,
+              446
+            ],
+            [
+              113,
+              467,
+              1073,
+              481
+            ],
+            [
+              113,
+              485,
+              697,
+              499
+            ],
+            [
+              114,
+              522,
+              444,
+              535
+            ],
+            [
+              114,
+              557,
+              1073,
+              571
+            ],
+            [
+              113,
+              575,
+              1030,
+              589
+            ],
+            [
+              113,
+              593,
+              1041,
+              607
+            ],
+            [
+              113,
+              612,
+              1085,
+              626
+            ],
+            [
+              113,
+              629,
+              1065,
+              643
+            ],
+            [
+              113,
+              647,
+              1055,
+              661
+            ],
+            [
+              113,
+              664,
+              1072,
+              678
+            ],
+            [
+              114,
+              684,
+              419,
+              698
+            ],
+            [
+              112,
+              717,
+              1072,
+              735
+            ],
+            [
+              113,
+              738,
+              1069,
+              751
+            ],
+            [
+              113,
+              755,
+              1083,
+              769
+            ],
+            [
+              113,
+              773,
+              1066,
+              787
+            ],
+            [
+              114,
+              792,
+              1007,
+              805
+            ],
+            [
+              113,
+              828,
+              1052,
+              842
+            ],
+            [
+              114,
+              845,
+              1079,
+              859
+            ],
+            [
+              113,
+              863,
+              1027,
+              877
+            ],
+            [
+              113,
+              881,
+              1042,
+              895
+            ],
+            [
+              113,
+              900,
+              1080,
+              914
+            ],
+            [
+              113,
+              918,
+              1074,
+              932
+            ],
+            [
+              113,
+              936,
+              1089,
+              949
+            ],
+            [
+              113,
+              953,
+              1086,
+              967
+            ],
+            [
+              113,
+              971,
+              620,
+              985
+            ],
+            [
+              579,
+              1025,
+              609,
+              1044
+            ]
+          ]
+        }
+      }
+    },
+    "blocks": [
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p119:structure:0",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p119",
+        "source": "pp_structure_v3",
+        "source_list_index": 0,
+        "model_block_id": 0,
+        "model_block_order": 1,
+        "model_group_id": null,
+        "label": "header",
+        "content": "Table of Contents ",
+        "bbox_image_pixels": [
+          110.0,
+          39.0,
+          223.0,
+          53.0
+        ],
+        "polygon_pdf_points": [
+          [
+            55.0,
+            19.5
+          ],
+          [
+            111.5,
+            19.5
+          ],
+          [
+            111.5,
+            26.5
+          ],
+          [
+            55.0,
+            26.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          55.0,
+          19.5,
+          111.5,
+          26.5
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p119:structure:1",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p119",
+        "source": "pp_structure_v3",
+        "source_list_index": 1,
+        "model_block_id": 1,
+        "model_block_order": 2,
+        "model_group_id": null,
+        "label": "text",
+        "content": "In New Jersey, 3M is defending one putative class action in federal court that relates to the DuPont \"Chambers Works\" plant. Plaintiffs allege that PFAS compounds from the plant have contaminated private wells for drinking water.\n",
+        "bbox_image_pixels": [
+          107.0,
+          104.0,
+          1066.0,
+          138.0
+        ],
+        "polygon_pdf_points": [
+          [
+            53.5,
+            52.0
+          ],
+          [
+            533.0,
+            52.0
+          ],
+          [
+            533.0,
+            69.0
+          ],
+          [
+            53.5,
+            69.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          53.5,
+          52.0,
+          533.0,
+          69.0
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p119:structure:2",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p119",
+        "source": "pp_structure_v3",
+        "source_list_index": 2,
+        "model_block_id": 2,
+        "model_block_order": 3,
+        "model_group_id": null,
+        "label": "text",
+        "content": "In October 2018, 3M and other defendants, including DuPont and Chemours, were named in a putative class action in the U.S. District Court for the Southern District of Ohio. The named plaintiff, a firefighter allegedly exposed to PFAS chemicals through his use of firefighting foam, purports to represent a class of \"all individuals residing within the United States who, at the time a class is certified in this case, have detectable levels of PFAS materials in their blood serum.\" The plaintiff brings claims for negligence, battery, and conspiracy, but does not seek damages for personal injury, medical monitoring, or property damage. Instead, the plaintiff seeks an order finding the defendants \"are liable and responsible for the PFAS in Plaintiff's and the class members blood and/or bodies\" and an order \"establishing an independent panel of scientists\" to be \"tasked with independently studying, evaluating, reviewing.identifying, publishing, and notifying/informing the Class\" of research results.\n",
+        "bbox_image_pixels": [
+          107.0,
+          159.0,
+          1087.0,
+          283.0
+        ],
+        "polygon_pdf_points": [
+          [
+            53.5,
+            79.5
+          ],
+          [
+            543.5,
+            79.5
+          ],
+          [
+            543.5,
+            141.5
+          ],
+          [
+            53.5,
+            141.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          53.5,
+          79.5,
+          543.5,
+          141.5
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p119:structure:3",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p119",
+        "source": "pp_structure_v3",
+        "source_list_index": 3,
+        "model_block_id": 3,
+        "model_block_order": 4,
+        "model_group_id": null,
+        "label": "paragraph_title",
+        "content": "Other Environmental Litigation ",
+        "bbox_image_pixels": [
+          109.0,
+          303.0,
+          310.0,
+          318.0
+        ],
+        "polygon_pdf_points": [
+          [
+            54.5,
+            151.5
+          ],
+          [
+            155.0,
+            151.5
+          ],
+          [
+            155.0,
+            159.0
+          ],
+          [
+            54.5,
+            159.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          54.5,
+          151.5,
+          155.0,
+          159.0
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p119:structure:4",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p119",
+        "source": "pp_structure_v3",
+        "source_list_index": 4,
+        "model_block_id": 4,
+        "model_block_order": 5,
+        "model_group_id": null,
+        "label": "text",
+        "content": "In July 2018, the Company, along with more than 120 other companies, was served with a complaint seeking cost recovery and contribution towards the cleaning up of approximately eight miles of the Lower Passaic River in New Jersey. The plaintiff, Occidental Chemical Corporation, alleges that it agreed to design and pay the estimated $165 million cost to remove and cap sediment containing eight chemicals of concern, including PCBs and dioxins. The complaint seeks to spread those costs among the defendants, including the Company. The Company's involvement in the case relates to its past use of two commercial drum conditioning facilities in New Jersey. Whether, and to what extent, the Company may be required to contribute to the costs at issue in the case remains to be determined.\n",
+        "bbox_image_pixels": [
+          107.0,
+          339.0,
+          1089.0,
+          444.0
+        ],
+        "polygon_pdf_points": [
+          [
+            53.5,
+            169.5
+          ],
+          [
+            544.5,
+            169.5
+          ],
+          [
+            544.5,
+            222.0
+          ],
+          [
+            53.5,
+            222.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          53.5,
+          169.5,
+          544.5,
+          222.0
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p119:structure:5",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p119",
+        "source": "pp_structure_v3",
+        "source_list_index": 5,
+        "model_block_id": 5,
+        "model_block_order": 6,
+        "model_group_id": null,
+        "label": "text",
+        "content": "For environmental litigation matters described above, no liability has been recorded as the Company believes liability in those matters is not probable and estimable and the Company is not able to estimate a possible loss or range of loss at this time.\n",
+        "bbox_image_pixels": [
+          108.0,
+          464.0,
+          1073.0,
+          498.0
+        ],
+        "polygon_pdf_points": [
+          [
+            54.0,
+            232.0
+          ],
+          [
+            536.5,
+            232.0
+          ],
+          [
+            536.5,
+            249.0
+          ],
+          [
+            54.0,
+            249.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          54.0,
+          232.0,
+          536.5,
+          249.0
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p119:structure:6",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p119",
+        "source": "pp_structure_v3",
+        "source_list_index": 6,
+        "model_block_id": 6,
+        "model_block_order": 7,
+        "model_group_id": null,
+        "label": "paragraph_title",
+        "content": "Environmental Liabilities and Insurance Receivables ",
+        "bbox_image_pixels": [
+          109.0,
+          519.0,
+          444.0,
+          533.0
+        ],
+        "polygon_pdf_points": [
+          [
+            54.5,
+            259.5
+          ],
+          [
+            222.0,
+            259.5
+          ],
+          [
+            222.0,
+            266.5
+          ],
+          [
+            54.5,
+            266.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          54.5,
+          259.5,
+          222.0,
+          266.5
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p119:structure:7",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p119",
+        "source": "pp_structure_v3",
+        "source_list_index": 7,
+        "model_block_id": 7,
+        "model_block_order": 8,
+        "model_group_id": null,
+        "label": "text",
+        "content": "As of December 31, 2018, the Company had recorded liabilities of $25 million for estimated \"environmental remediation\" costs based upon an evaluation of currently available facts with respect to each individual site and also recorded related insurance receivables of $8 million. The Company records liabilities for remediation costs on an undiscounted basis when they are probable and reasonably estimable, generally no later than the completion of feasibility studies or the Company's commitment to a plan of action. Liabilities for estimated costs of environmental remediation, depending on the site, are based primarily upon internal or third-party environmental studies, and estimates as to the number, participation level and financial viability of any other potentially responsible parties, the extent of the contamination and the nature of required remedial actions. The Company adjusts recorded liabilities as further information develops or circumstances change. The Company expects that it will pay the amounts recorded over the periods of remediation for the applicable sites, currently ranging up to 20 years.\n",
+        "bbox_image_pixels": [
+          107.0,
+          555.0,
+          1085.0,
+          697.0
+        ],
+        "polygon_pdf_points": [
+          [
+            53.5,
+            277.5
+          ],
+          [
+            542.5,
+            277.5
+          ],
+          [
+            542.5,
+            348.5
+          ],
+          [
+            53.5,
+            348.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          53.5,
+          277.5,
+          542.5,
+          348.5
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p119:structure:8",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p119",
+        "source": "pp_structure_v3",
+        "source_list_index": 8,
+        "model_block_id": 8,
+        "model_block_order": 9,
+        "model_group_id": null,
+        "label": "text",
+        "content": "As of December 31, 2018, the Company had recorded liabilities of $59 million for \"other environmental liabilities\" based upon an evaluation of currently available facts to implement the Settlement Agreement and Consent Order with the MPCA (including the best estimate of the probable liability under the settlement of the NRD Lawsuit for interim treatment of municipal and private wells), the remedial action agreement with ADEM, as well as presence in the soil and groundwater at the Company's manufacturing facilities in Decatur, Alabama, and Cottage Grove, Minnesota, and at two former disposal sites in Washington County, Minnesota (Oakdale and Woodbury). The Company expects that most of the spending will occur over the next four years.",
+        "bbox_image_pixels": [
+          107.0,
+          717.0,
+          1084.0,
+          805.0
+        ],
+        "polygon_pdf_points": [
+          [
+            53.5,
+            358.5
+          ],
+          [
+            542.0,
+            358.5
+          ],
+          [
+            542.0,
+            402.5
+          ],
+          [
+            53.5,
+            402.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          53.5,
+          358.5,
+          542.0,
+          402.5
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p119:structure:9",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p119",
+        "source": "pp_structure_v3",
+        "source_list_index": 9,
+        "model_block_id": 9,
+        "model_block_order": 10,
+        "model_group_id": null,
+        "label": "text",
+        "content": "It is difficult to estimate the cost of environmental compliance and remediation given the uncertainties regarding the interpretation and enforcement of applicable environmental laws and regulations, the extent of environmental contamination and the existence of alternative cleanup methods. Developments may occur that could affect the Company's current assessment, including, but not limited to: (i) changes in the information available regarding the environmental impact of the Company's operations and products; (ii) changes in environmental regulations, changes in permissible levels of specific compounds in drinking water sources, or changes in enforcement theories and policies, including efforts to recover natural resource damages; (iii) new and evolving analytical and remediation techniques; (iv) success in allocating liability to other potentially responsible parties; and (v) the financial viability of other potentially responsible parties and third-party indemnitors. For sites included in both \"environmental remediation liabilities\" and \"other environmental liabilities,\" at which remediation activity is largely complete and remaining activity relates primarily to operation and maintenance of the remedy, including required post-remediation monitoring, the Company believes the exposure to loss ",
+        "bbox_image_pixels": [
+          107.0,
+          825.0,
+          1086.0,
+          985.0
+        ],
+        "polygon_pdf_points": [
+          [
+            53.5,
+            412.5
+          ],
+          [
+            543.0,
+            412.5
+          ],
+          [
+            543.0,
+            492.5
+          ],
+          [
+            53.5,
+            492.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          53.5,
+          412.5,
+          543.0,
+          492.5
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p119:structure:10",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p119",
+        "source": "pp_structure_v3",
+        "source_list_index": 10,
+        "model_block_id": 10,
+        "model_block_order": 11,
+        "model_group_id": null,
+        "label": "number",
+        "content": "119",
+        "bbox_image_pixels": [
+          582.0,
+          1027.0,
+          605.0,
+          1038.0
+        ],
+        "polygon_pdf_points": [
+          [
+            291.0,
+            513.5
+          ],
+          [
+            302.5,
+            513.5
+          ],
+          [
+            302.5,
+            519.0
+          ],
+          [
+            291.0,
+            519.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          291.0,
+          513.5,
+          302.5,
+          519.0
+        ]
+      }
+    ],
+    "block_count": 11,
+    "character_count": 5553,
+    "input_image": {
+      "width": 1224,
+      "height": 1584,
+      "color_order": "BGR",
+      "coordinate_system": "rendered_page_image_pixels"
+    },
+    "result_images": {
+      "status": "ok",
+      "items": []
+    },
+    "elapsed_seconds": 101.9690838358365,
+    "project_textline_orientation": {
+      "classified_180": 0,
+      "kept_upright": 0,
+      "lines": []
+    },
+    "coordinate_status": "ok"
+  },
+  "review": {
+    "review_page_number": 119,
+    "status": "ok",
+    "drawn_count": 11,
+    "warnings": [],
+    "boundary_rounding": [],
+    "boundary_tolerance_points": 0.5,
+    "json_path": "documents/772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36/page_00119.json",
+    "path": "documents/772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36/review_structure.pdf"
+  },
+  "elapsed_seconds": 103.82664203690365,
+  "experiment": {
+    "run_id": "f7ec070b-d496-4b96-996a-84a707705dc7",
+    "stage_run_id": "cb53e22a-f4c5-4f9b-b29d-599536f42f54"
+  }
+}

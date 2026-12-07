@@ -1,0 +1,1203 @@
+{
+  "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p33",
+  "id_origin": "project_generated",
+  "document_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2",
+  "document_name": "competitiveoutcomes-091006065143-phpapp01_95",
+  "page_number": 33,
+  "page_numbering": "pdf_viewer_1_based",
+  "page_index": 32,
+  "source_sha256": "964fc4748a7698dd5af398a714f97cf430ff93f8646b75021c43bfb392fae870",
+  "status": "ok",
+  "geometry": {
+    "coordinate_system": "pymupdf_unrotated_page_points",
+    "origin": "top_left_of_unrotated_page",
+    "unit": "point_1/72_inch",
+    "rotation_degrees": 0,
+    "mediabox": [
+      0.0,
+      0.0,
+      768.0,
+      576.0
+    ],
+    "cropbox": [
+      0.0,
+      0.0,
+      768.0,
+      576.0
+    ],
+    "rotated_page_rect": [
+      0.0,
+      0.0,
+      768.0,
+      576.0
+    ]
+  },
+  "native": {
+    "status": "empty",
+    "text": "",
+    "raw": {
+      "width": 768.0,
+      "height": 576.0,
+      "blocks": []
+    },
+    "extraction_flags": 195,
+    "sort": false
+  },
+  "images": {
+    "status": "ok",
+    "options": {
+      "hashes": true,
+      "xrefs": true
+    },
+    "digest_algorithm": "md5",
+    "digest_encoding": "hex",
+    "items": [
+      {
+        "number": 0,
+        "bbox": [
+          0.0,
+          0.0,
+          768.0,
+          576.0
+        ],
+        "transform": [
+          768.0,
+          0.0,
+          -0.0,
+          576.0,
+          0.0,
+          0.0
+        ],
+        "width": 1024,
+        "height": 768,
+        "colorspace": 3,
+        "cs-name": "DeviceRGB",
+        "xres": 96,
+        "yres": 96,
+        "bpc": 8,
+        "size": 126288,
+        "digest": "4a89b07c18a61f958848155dab90504d",
+        "has-mask": false,
+        "xref": 100
+      }
+    ]
+  },
+  "render": {
+    "status": "ok",
+    "dpi": 144,
+    "dpi_rule": null,
+    "width": 1536,
+    "height": 1152,
+    "coordinate_system": "rendered_page_image_pixels",
+    "origin": "top_left",
+    "unit": "pixel",
+    "render_color_order": "RGB",
+    "input_color_order": "BGR",
+    "annotation_included": true,
+    "pixmap_origin_pixels": [
+      0,
+      0
+    ],
+    "pixel_to_pdf_matrix": [
+      0.5,
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      0.0
+    ]
+  },
+  "page_image": {
+    "path": "documents/ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2/page_00033.png",
+    "sha256": "ad35094b5daff329bd1f24ca10012c95c391e2ce9b9f7748b2a8852d79205337"
+  },
+  "parsing": {
+    "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p33",
+    "source": "pp_structure_v3",
+    "status": "ok",
+    "raw": {
+      "res": {
+        "input_path": null,
+        "page_index": null,
+        "page_count": null,
+        "width": 1536,
+        "height": 1152,
+        "model_settings": {
+          "use_doc_preprocessor": true,
+          "use_seal_recognition": false,
+          "use_table_recognition": true,
+          "use_formula_recognition": true,
+          "use_chart_recognition": true,
+          "use_region_detection": true,
+          "format_block_content": false,
+          "markdown_ignore_labels": []
+        },
+        "parsing_res_list": [
+          {
+            "block_label": "doc_title",
+            "block_content": "A study of college football players ",
+            "block_bbox": [
+              122,
+              100,
+              1404,
+              188
+            ],
+            "block_id": 0,
+            "block_order": 1
+          },
+          {
+            "block_label": "text",
+            "block_content": "Significant differences in starters: age, one psychological subscale and...\n",
+            "block_bbox": [
+              81,
+              272,
+              1304,
+              366
+            ],
+            "block_id": 1,
+            "block_order": 2
+          },
+          {
+            "block_label": "text",
+            "block_content": "not being from a small high school (3A or below).",
+            "block_bbox": [
+              237,
+              387,
+              1303,
+              436
+            ],
+            "block_id": 2,
+            "block_order": 3
+          },
+          {
+            "block_label": "text",
+            "block_content": "\"While smaller schools may be playing both sides of the ball,or “Ironman Football,\" larger school athletes may be able to hone their abilities at one position... A large school athlete may spend more time with coaches... This increases the number of focused, directed practice hours an individual obtains in a given season.\"",
+            "block_bbox": [
+              80,
+              514,
+              1395,
+              818
+            ],
+            "block_id": 3,
+            "block_order": 4
+          },
+          {
+            "block_label": "image",
+            "block_content": "",
+            "block_bbox": [
+              72,
+              836,
+              481,
+              1146
+            ],
+            "block_id": 4,
+            "block_order": null
+          },
+          {
+            "block_label": "text",
+            "block_content": "Spieler, Czech, Joyner, Munkasy, Gentner & Long, 2007, Predicting Athletic Success:Factors Contributing to the Success of NCAA Division I AA Collegiate Football Players.Athletic insight: The online journal of sport psychology, 9(2)",
+            "block_bbox": [
+              570,
+              1053,
+              1452,
+              1139
+            ],
+            "block_id": 5,
+            "block_order": 5
+          }
+        ],
+        "doc_preprocessor_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_orientation_classify": false,
+            "use_doc_unwarping": false
+          },
+          "angle": -1
+        },
+        "layout_det_res": {
+          "input_path": null,
+          "page_index": null,
+          "boxes": [
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9797487854957581,
+              "coordinate": [
+                80.742919921875,
+                514.0808715820312,
+                1395.49755859375,
+                818.5875854492188
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.958080530166626,
+              "coordinate": [
+                81.5260009765625,
+                272.29071044921875,
+                1304.8055419921875,
+                366.56719970703125
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9480575919151306,
+              "coordinate": [
+                570.537109375,
+                1053.3458251953125,
+                1452.261474609375,
+                1139.6224365234375
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9344581961631775,
+              "coordinate": [
+                237.23809814453125,
+                387.1329345703125,
+                1303.419677734375,
+                436.507568359375
+              ]
+            },
+            {
+              "cls_id": 1,
+              "label": "image",
+              "score": 0.9222075343132019,
+              "coordinate": [
+                72.51144409179688,
+                836.887451171875,
+                481.8169250488281,
+                1146.6640625
+              ]
+            },
+            {
+              "cls_id": 10,
+              "label": "doc_title",
+              "score": 0.868488609790802,
+              "coordinate": [
+                122.37274169921875,
+                100.53972625732422,
+                1404.1669921875,
+                188.52386474609375
+              ]
+            }
+          ]
+        },
+        "overall_ocr_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_preprocessor": false,
+            "use_textline_orientation": true
+          },
+          "dt_polys": [
+            [
+              [
+                117,
+                99
+              ],
+              [
+                1414,
+                101
+              ],
+              [
+                1414,
+                196
+              ],
+              [
+                117,
+                194
+              ]
+            ],
+            [
+              [
+                87,
+                270
+              ],
+              [
+                1310,
+                271
+              ],
+              [
+                1310,
+                326
+              ],
+              [
+                87,
+                325
+              ]
+            ],
+            [
+              [
+                88,
+                325
+              ],
+              [
+                404,
+                325
+              ],
+              [
+                404,
+                373
+              ],
+              [
+                88,
+                373
+              ]
+            ],
+            [
+              [
+                241,
+                387
+              ],
+              [
+                1306,
+                387
+              ],
+              [
+                1306,
+                441
+              ],
+              [
+                241,
+                441
+              ]
+            ],
+            [
+              [
+                89,
+                512
+              ],
+              [
+                1398,
+                513
+              ],
+              [
+                1398,
+                567
+              ],
+              [
+                89,
+                566
+              ]
+            ],
+            [
+              [
+                87,
+                566
+              ],
+              [
+                1388,
+                567
+              ],
+              [
+                1388,
+                618
+              ],
+              [
+                87,
+                617
+              ]
+            ],
+            [
+              [
+                87,
+                617
+              ],
+              [
+                1354,
+                618
+              ],
+              [
+                1354,
+                669
+              ],
+              [
+                87,
+                668
+              ]
+            ],
+            [
+              [
+                87,
+                672
+              ],
+              [
+                1296,
+                669
+              ],
+              [
+                1296,
+                720
+              ],
+              [
+                87,
+                723
+              ]
+            ],
+            [
+              [
+                87,
+                722
+              ],
+              [
+                1317,
+                722
+              ],
+              [
+                1317,
+                772
+              ],
+              [
+                87,
+                772
+              ]
+            ],
+            [
+              [
+                88,
+                773
+              ],
+              [
+                661,
+                775
+              ],
+              [
+                661,
+                823
+              ],
+              [
+                88,
+                821
+              ]
+            ],
+            [
+              [
+                576,
+                1053
+              ],
+              [
+                1446,
+                1053
+              ],
+              [
+                1446,
+                1080
+              ],
+              [
+                576,
+                1080
+              ]
+            ],
+            [
+              [
+                577,
+                1085
+              ],
+              [
+                1454,
+                1085
+              ],
+              [
+                1454,
+                1109
+              ],
+              [
+                577,
+                1109
+              ]
+            ],
+            [
+              [
+                575,
+                1114
+              ],
+              [
+                1192,
+                1116
+              ],
+              [
+                1192,
+                1143
+              ],
+              [
+                575,
+                1141
+              ]
+            ]
+          ],
+          "text_det_params": {
+            "limit_side_len": 736,
+            "limit_type": "min",
+            "thresh": 0.3,
+            "max_side_limit": 4000,
+            "box_thresh": 0.6,
+            "unclip_ratio": 1.5
+          },
+          "text_type": "general",
+          "textline_orientation_angles": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "text_rec_score_thresh": 0.0,
+          "return_word_box": false,
+          "rec_texts": [
+            "A study of college football players",
+            "Significant differences in starters: age, one psychological",
+            "subscale and...",
+            "not being from a small high school (3A or below).",
+            "\"While smaller schools may be playing both sides of the ball,",
+            "or “Ironman Football,\" larger school athletes may be able to",
+            "hone their abilities at one position... A large school athlete",
+            "may spend more time with coaches... This increases the",
+            "number of focused, directed practice hours an individual",
+            "obtains in a given season.\"",
+            "Spieler, Czech, Joyner, Munkasy, Gentner & Long, 2007, Predicting Athletic Success:",
+            "Factors Contributing to the Success of NCAA Division I AA Collegiate Football Players.",
+            "Athletic insight: The online journal of sport psychology, 9(2)"
+          ],
+          "rec_scores": [
+            0.9999257922172546,
+            0.9921738505363464,
+            0.9984728693962097,
+            0.995624303817749,
+            0.9840570688247681,
+            0.9946469664573669,
+            0.9919844269752502,
+            0.9963979125022888,
+            0.9912289381027222,
+            0.9999525547027588,
+            0.989960253238678,
+            0.9905667901039124,
+            0.9927902221679688
+          ],
+          "rec_polys": [
+            [
+              [
+                117,
+                99
+              ],
+              [
+                1414,
+                101
+              ],
+              [
+                1414,
+                196
+              ],
+              [
+                117,
+                194
+              ]
+            ],
+            [
+              [
+                87,
+                270
+              ],
+              [
+                1310,
+                271
+              ],
+              [
+                1310,
+                326
+              ],
+              [
+                87,
+                325
+              ]
+            ],
+            [
+              [
+                88,
+                325
+              ],
+              [
+                404,
+                325
+              ],
+              [
+                404,
+                373
+              ],
+              [
+                88,
+                373
+              ]
+            ],
+            [
+              [
+                241,
+                387
+              ],
+              [
+                1306,
+                387
+              ],
+              [
+                1306,
+                441
+              ],
+              [
+                241,
+                441
+              ]
+            ],
+            [
+              [
+                89,
+                512
+              ],
+              [
+                1398,
+                513
+              ],
+              [
+                1398,
+                567
+              ],
+              [
+                89,
+                566
+              ]
+            ],
+            [
+              [
+                87,
+                566
+              ],
+              [
+                1388,
+                567
+              ],
+              [
+                1388,
+                618
+              ],
+              [
+                87,
+                617
+              ]
+            ],
+            [
+              [
+                87,
+                617
+              ],
+              [
+                1354,
+                618
+              ],
+              [
+                1354,
+                669
+              ],
+              [
+                87,
+                668
+              ]
+            ],
+            [
+              [
+                87,
+                672
+              ],
+              [
+                1296,
+                669
+              ],
+              [
+                1296,
+                720
+              ],
+              [
+                87,
+                723
+              ]
+            ],
+            [
+              [
+                87,
+                722
+              ],
+              [
+                1317,
+                722
+              ],
+              [
+                1317,
+                772
+              ],
+              [
+                87,
+                772
+              ]
+            ],
+            [
+              [
+                88,
+                773
+              ],
+              [
+                661,
+                775
+              ],
+              [
+                661,
+                823
+              ],
+              [
+                88,
+                821
+              ]
+            ],
+            [
+              [
+                576,
+                1053
+              ],
+              [
+                1446,
+                1053
+              ],
+              [
+                1446,
+                1080
+              ],
+              [
+                576,
+                1080
+              ]
+            ],
+            [
+              [
+                577,
+                1085
+              ],
+              [
+                1454,
+                1085
+              ],
+              [
+                1454,
+                1109
+              ],
+              [
+                577,
+                1109
+              ]
+            ],
+            [
+              [
+                575,
+                1114
+              ],
+              [
+                1192,
+                1116
+              ],
+              [
+                1192,
+                1143
+              ],
+              [
+                575,
+                1141
+              ]
+            ]
+          ],
+          "rec_boxes": [
+            [
+              117,
+              99,
+              1414,
+              196
+            ],
+            [
+              87,
+              270,
+              1310,
+              326
+            ],
+            [
+              88,
+              325,
+              404,
+              373
+            ],
+            [
+              241,
+              387,
+              1306,
+              441
+            ],
+            [
+              89,
+              512,
+              1398,
+              567
+            ],
+            [
+              87,
+              566,
+              1388,
+              618
+            ],
+            [
+              87,
+              617,
+              1354,
+              669
+            ],
+            [
+              87,
+              669,
+              1296,
+              723
+            ],
+            [
+              87,
+              722,
+              1317,
+              772
+            ],
+            [
+              88,
+              773,
+              661,
+              823
+            ],
+            [
+              576,
+              1053,
+              1446,
+              1080
+            ],
+            [
+              577,
+              1085,
+              1454,
+              1109
+            ],
+            [
+              575,
+              1114,
+              1192,
+              1143
+            ]
+          ]
+        }
+      }
+    },
+    "blocks": [
+      {
+        "element_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p33:structure:0",
+        "id_origin": "project_generated",
+        "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p33",
+        "source": "pp_structure_v3",
+        "source_list_index": 0,
+        "model_block_id": 0,
+        "model_block_order": 1,
+        "model_group_id": null,
+        "label": "doc_title",
+        "content": "A study of college football players ",
+        "bbox_image_pixels": [
+          122.0,
+          100.0,
+          1404.0,
+          188.0
+        ],
+        "polygon_pdf_points": [
+          [
+            61.0,
+            50.0
+          ],
+          [
+            702.0,
+            50.0
+          ],
+          [
+            702.0,
+            94.0
+          ],
+          [
+            61.0,
+            94.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          61.0,
+          50.0,
+          702.0,
+          94.0
+        ]
+      },
+      {
+        "element_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p33:structure:1",
+        "id_origin": "project_generated",
+        "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p33",
+        "source": "pp_structure_v3",
+        "source_list_index": 1,
+        "model_block_id": 1,
+        "model_block_order": 2,
+        "model_group_id": null,
+        "label": "text",
+        "content": "Significant differences in starters: age, one psychological subscale and...\n",
+        "bbox_image_pixels": [
+          81.0,
+          272.0,
+          1304.0,
+          366.0
+        ],
+        "polygon_pdf_points": [
+          [
+            40.5,
+            136.0
+          ],
+          [
+            652.0,
+            136.0
+          ],
+          [
+            652.0,
+            183.0
+          ],
+          [
+            40.5,
+            183.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          40.5,
+          136.0,
+          652.0,
+          183.0
+        ]
+      },
+      {
+        "element_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p33:structure:2",
+        "id_origin": "project_generated",
+        "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p33",
+        "source": "pp_structure_v3",
+        "source_list_index": 2,
+        "model_block_id": 2,
+        "model_block_order": 3,
+        "model_group_id": null,
+        "label": "text",
+        "content": "not being from a small high school (3A or below).",
+        "bbox_image_pixels": [
+          237.0,
+          387.0,
+          1303.0,
+          436.0
+        ],
+        "polygon_pdf_points": [
+          [
+            118.5,
+            193.5
+          ],
+          [
+            651.5,
+            193.5
+          ],
+          [
+            651.5,
+            218.0
+          ],
+          [
+            118.5,
+            218.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          118.5,
+          193.5,
+          651.5,
+          218.0
+        ]
+      },
+      {
+        "element_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p33:structure:3",
+        "id_origin": "project_generated",
+        "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p33",
+        "source": "pp_structure_v3",
+        "source_list_index": 3,
+        "model_block_id": 3,
+        "model_block_order": 4,
+        "model_group_id": null,
+        "label": "text",
+        "content": "\"While smaller schools may be playing both sides of the ball,or “Ironman Football,\" larger school athletes may be able to hone their abilities at one position... A large school athlete may spend more time with coaches... This increases the number of focused, directed practice hours an individual obtains in a given season.\"",
+        "bbox_image_pixels": [
+          80.0,
+          514.0,
+          1395.0,
+          818.0
+        ],
+        "polygon_pdf_points": [
+          [
+            40.0,
+            257.0
+          ],
+          [
+            697.5,
+            257.0
+          ],
+          [
+            697.5,
+            409.0
+          ],
+          [
+            40.0,
+            409.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          40.0,
+          257.0,
+          697.5,
+          409.0
+        ]
+      },
+      {
+        "element_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p33:structure:4",
+        "id_origin": "project_generated",
+        "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p33",
+        "source": "pp_structure_v3",
+        "source_list_index": 4,
+        "model_block_id": 4,
+        "model_block_order": null,
+        "model_group_id": null,
+        "label": "image",
+        "content": "",
+        "bbox_image_pixels": [
+          72.0,
+          836.0,
+          481.0,
+          1146.0
+        ],
+        "polygon_pdf_points": [
+          [
+            36.0,
+            418.0
+          ],
+          [
+            240.5,
+            418.0
+          ],
+          [
+            240.5,
+            573.0
+          ],
+          [
+            36.0,
+            573.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          36.0,
+          418.0,
+          240.5,
+          573.0
+        ]
+      },
+      {
+        "element_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p33:structure:5",
+        "id_origin": "project_generated",
+        "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p33",
+        "source": "pp_structure_v3",
+        "source_list_index": 5,
+        "model_block_id": 5,
+        "model_block_order": 5,
+        "model_group_id": null,
+        "label": "text",
+        "content": "Spieler, Czech, Joyner, Munkasy, Gentner & Long, 2007, Predicting Athletic Success:Factors Contributing to the Success of NCAA Division I AA Collegiate Football Players.Athletic insight: The online journal of sport psychology, 9(2)",
+        "bbox_image_pixels": [
+          570.0,
+          1053.0,
+          1452.0,
+          1139.0
+        ],
+        "polygon_pdf_points": [
+          [
+            285.0,
+            526.5
+          ],
+          [
+            726.0,
+            526.5
+          ],
+          [
+            726.0,
+            569.5
+          ],
+          [
+            285.0,
+            569.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          285.0,
+          526.5,
+          726.0,
+          569.5
+        ]
+      }
+    ],
+    "block_count": 6,
+    "character_count": 714,
+    "input_image": {
+      "width": 1536,
+      "height": 1152,
+      "color_order": "BGR",
+      "coordinate_system": "rendered_page_image_pixels"
+    },
+    "result_images": {
+      "status": "ok",
+      "items": [
+        {
+          "reference": "imgs/img_in_image_box_72_836_481_1146.jpg",
+          "path": "documents/ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2/page_00033/imgs/img_in_image_box_72_836_481_1146.jpg",
+          "sha256": "65274e81ca6370de7eee2644d51437971f443d8666cf07fbb30bf987fc74b0f3"
+        }
+      ]
+    },
+    "elapsed_seconds": 27.8516440379899,
+    "project_textline_orientation": {
+      "classified_180": 0,
+      "kept_upright": 0,
+      "lines": []
+    },
+    "coordinate_status": "ok"
+  },
+  "review": {
+    "review_page_number": 33,
+    "status": "ok",
+    "drawn_count": 6,
+    "warnings": [],
+    "boundary_rounding": [],
+    "boundary_tolerance_points": 0.5,
+    "json_path": "documents/ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2/page_00033.json",
+    "path": "documents/ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2/review_structure.pdf"
+  },
+  "elapsed_seconds": 29.655207581119612,
+  "experiment": {
+    "run_id": "f7ec070b-d496-4b96-996a-84a707705dc7",
+    "stage_run_id": "cb53e22a-f4c5-4f9b-b29d-599536f42f54"
+  }
+}

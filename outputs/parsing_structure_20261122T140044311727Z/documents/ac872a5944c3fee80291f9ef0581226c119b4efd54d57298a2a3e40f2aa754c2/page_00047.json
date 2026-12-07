@@ -1,0 +1,605 @@
+{
+  "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p47",
+  "id_origin": "project_generated",
+  "document_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2",
+  "document_name": "competitiveoutcomes-091006065143-phpapp01_95",
+  "page_number": 47,
+  "page_numbering": "pdf_viewer_1_based",
+  "page_index": 46,
+  "source_sha256": "964fc4748a7698dd5af398a714f97cf430ff93f8646b75021c43bfb392fae870",
+  "status": "ok",
+  "geometry": {
+    "coordinate_system": "pymupdf_unrotated_page_points",
+    "origin": "top_left_of_unrotated_page",
+    "unit": "point_1/72_inch",
+    "rotation_degrees": 0,
+    "mediabox": [
+      0.0,
+      0.0,
+      768.0,
+      576.0
+    ],
+    "cropbox": [
+      0.0,
+      0.0,
+      768.0,
+      576.0
+    ],
+    "rotated_page_rect": [
+      0.0,
+      0.0,
+      768.0,
+      576.0
+    ]
+  },
+  "native": {
+    "status": "empty",
+    "text": "",
+    "raw": {
+      "width": 768.0,
+      "height": 576.0,
+      "blocks": []
+    },
+    "extraction_flags": 195,
+    "sort": false
+  },
+  "images": {
+    "status": "ok",
+    "options": {
+      "hashes": true,
+      "xrefs": true
+    },
+    "digest_algorithm": "md5",
+    "digest_encoding": "hex",
+    "items": [
+      {
+        "number": 0,
+        "bbox": [
+          0.0,
+          0.0,
+          768.0,
+          576.0
+        ],
+        "transform": [
+          768.0,
+          0.0,
+          -0.0,
+          576.0,
+          0.0,
+          0.0
+        ],
+        "width": 1024,
+        "height": 768,
+        "colorspace": 3,
+        "cs-name": "DeviceRGB",
+        "xres": 96,
+        "yres": 96,
+        "bpc": 8,
+        "size": 98992,
+        "digest": "91511b5a10205d0b46bb2d94e498598a",
+        "has-mask": false,
+        "xref": 142
+      }
+    ]
+  },
+  "render": {
+    "status": "ok",
+    "dpi": 144,
+    "dpi_rule": null,
+    "width": 1536,
+    "height": 1152,
+    "coordinate_system": "rendered_page_image_pixels",
+    "origin": "top_left",
+    "unit": "pixel",
+    "render_color_order": "RGB",
+    "input_color_order": "BGR",
+    "annotation_included": true,
+    "pixmap_origin_pixels": [
+      0,
+      0
+    ],
+    "pixel_to_pdf_matrix": [
+      0.5,
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      0.0
+    ]
+  },
+  "page_image": {
+    "path": "documents/ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2/page_00047.png",
+    "sha256": "9f9d4d8e04551aa74b5509f2d9736b9bfa57e6763c93b59831dce271c83195a1"
+  },
+  "parsing": {
+    "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p47",
+    "source": "pp_structure_v3",
+    "status": "ok",
+    "raw": {
+      "res": {
+        "input_path": null,
+        "page_index": null,
+        "page_count": null,
+        "width": 1536,
+        "height": 1152,
+        "model_settings": {
+          "use_doc_preprocessor": true,
+          "use_seal_recognition": false,
+          "use_table_recognition": true,
+          "use_formula_recognition": true,
+          "use_chart_recognition": true,
+          "use_region_detection": true,
+          "format_block_content": false,
+          "markdown_ignore_labels": []
+        },
+        "parsing_res_list": [
+          {
+            "block_label": "text",
+            "block_content": "Summary: The power of intentional focus v. the dissipation of variety ",
+            "block_bbox": [
+              133,
+              47,
+              1399,
+              241
+            ],
+            "block_id": 0,
+            "block_order": 1
+          },
+          {
+            "block_label": "text",
+            "block_content": "The power to avoid negative addictions The power to pursue positive addictions The power to become the best ",
+            "block_bbox": [
+              81,
+              872,
+              1290,
+              1144
+            ],
+            "block_id": 1,
+            "block_order": 2
+          }
+        ],
+        "doc_preprocessor_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_orientation_classify": false,
+            "use_doc_unwarping": false
+          },
+          "angle": -1
+        },
+        "layout_det_res": {
+          "input_path": null,
+          "page_index": null,
+          "boxes": [
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.6463994979858398,
+              "coordinate": [
+                81.151611328125,
+                872.7698974609375,
+                1290.6470947265625,
+                1144.3350830078125
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.5707862973213196,
+              "coordinate": [
+                133.12548828125,
+                47.372535705566406,
+                1399.94677734375,
+                241.196533203125
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.4462268650531769,
+              "coordinate": [
+                83.5721435546875,
+                1069.3123779296875,
+                1024.7734375,
+                1139.3968505859375
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.43190112709999084,
+              "coordinate": [
+                86.60589599609375,
+                971.2213134765625,
+                1291.020263671875,
+                1045.5950927734375
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.4188902974128723,
+              "coordinate": [
+                85.3560791015625,
+                872.7354736328125,
+                1274.552734375,
+                950.291259765625
+              ]
+            }
+          ]
+        },
+        "overall_ocr_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_preprocessor": false,
+            "use_textline_orientation": true
+          },
+          "dt_polys": [
+            [
+              [
+                129,
+                48
+              ],
+              [
+                1405,
+                48
+              ],
+              [
+                1405,
+                139
+              ],
+              [
+                129,
+                139
+              ]
+            ],
+            [
+              [
+                176,
+                149
+              ],
+              [
+                1357,
+                155
+              ],
+              [
+                1357,
+                247
+              ],
+              [
+                176,
+                241
+              ]
+            ],
+            [
+              [
+                139,
+                872
+              ],
+              [
+                1272,
+                872
+              ],
+              [
+                1272,
+                950
+              ],
+              [
+                139,
+                950
+              ]
+            ],
+            [
+              [
+                140,
+                969
+              ],
+              [
+                1292,
+                971
+              ],
+              [
+                1292,
+                1046
+              ],
+              [
+                140,
+                1044
+              ]
+            ],
+            [
+              [
+                138,
+                1072
+              ],
+              [
+                1023,
+                1072
+              ],
+              [
+                1023,
+                1140
+              ],
+              [
+                138,
+                1140
+              ]
+            ]
+          ],
+          "text_det_params": {
+            "limit_side_len": 736,
+            "limit_type": "min",
+            "thresh": 0.3,
+            "max_side_limit": 4000,
+            "box_thresh": 0.6,
+            "unclip_ratio": 1.5
+          },
+          "text_type": "general",
+          "textline_orientation_angles": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "text_rec_score_thresh": 0.0,
+          "return_word_box": false,
+          "rec_texts": [
+            "Summary: The power of intentional",
+            "focus v. the dissipation of variety",
+            "The power to avoid negative addictions",
+            "The power to pursue positive addictions",
+            "The power to become the best"
+          ],
+          "rec_scores": [
+            0.9999908804893494,
+            0.9858810305595398,
+            0.9984961152076721,
+            0.999995231628418,
+            0.999997079372406
+          ],
+          "rec_polys": [
+            [
+              [
+                129,
+                48
+              ],
+              [
+                1405,
+                48
+              ],
+              [
+                1405,
+                139
+              ],
+              [
+                129,
+                139
+              ]
+            ],
+            [
+              [
+                176,
+                149
+              ],
+              [
+                1357,
+                155
+              ],
+              [
+                1357,
+                247
+              ],
+              [
+                176,
+                241
+              ]
+            ],
+            [
+              [
+                139,
+                872
+              ],
+              [
+                1272,
+                872
+              ],
+              [
+                1272,
+                950
+              ],
+              [
+                139,
+                950
+              ]
+            ],
+            [
+              [
+                140,
+                969
+              ],
+              [
+                1292,
+                971
+              ],
+              [
+                1292,
+                1046
+              ],
+              [
+                140,
+                1044
+              ]
+            ],
+            [
+              [
+                138,
+                1072
+              ],
+              [
+                1023,
+                1072
+              ],
+              [
+                1023,
+                1140
+              ],
+              [
+                138,
+                1140
+              ]
+            ]
+          ],
+          "rec_boxes": [
+            [
+              129,
+              48,
+              1405,
+              139
+            ],
+            [
+              176,
+              149,
+              1357,
+              247
+            ],
+            [
+              139,
+              872,
+              1272,
+              950
+            ],
+            [
+              140,
+              969,
+              1292,
+              1046
+            ],
+            [
+              138,
+              1072,
+              1023,
+              1140
+            ]
+          ]
+        }
+      }
+    },
+    "blocks": [
+      {
+        "element_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p47:structure:0",
+        "id_origin": "project_generated",
+        "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p47",
+        "source": "pp_structure_v3",
+        "source_list_index": 0,
+        "model_block_id": 0,
+        "model_block_order": 1,
+        "model_group_id": null,
+        "label": "text",
+        "content": "Summary: The power of intentional focus v. the dissipation of variety ",
+        "bbox_image_pixels": [
+          133.0,
+          47.0,
+          1399.0,
+          241.0
+        ],
+        "polygon_pdf_points": [
+          [
+            66.5,
+            23.5
+          ],
+          [
+            699.5,
+            23.5
+          ],
+          [
+            699.5,
+            120.5
+          ],
+          [
+            66.5,
+            120.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          66.5,
+          23.5,
+          699.5,
+          120.5
+        ]
+      },
+      {
+        "element_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p47:structure:1",
+        "id_origin": "project_generated",
+        "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p47",
+        "source": "pp_structure_v3",
+        "source_list_index": 1,
+        "model_block_id": 1,
+        "model_block_order": 2,
+        "model_group_id": null,
+        "label": "text",
+        "content": "The power to avoid negative addictions The power to pursue positive addictions The power to become the best ",
+        "bbox_image_pixels": [
+          81.0,
+          872.0,
+          1290.0,
+          1144.0
+        ],
+        "polygon_pdf_points": [
+          [
+            40.5,
+            436.0
+          ],
+          [
+            645.0,
+            436.0
+          ],
+          [
+            645.0,
+            572.0
+          ],
+          [
+            40.5,
+            572.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          40.5,
+          436.0,
+          645.0,
+          572.0
+        ]
+      }
+    ],
+    "block_count": 2,
+    "character_count": 176,
+    "input_image": {
+      "width": 1536,
+      "height": 1152,
+      "color_order": "BGR",
+      "coordinate_system": "rendered_page_image_pixels"
+    },
+    "result_images": {
+      "status": "ok",
+      "items": []
+    },
+    "elapsed_seconds": 18.62253376492299,
+    "coordinate_status": "ok"
+  },
+  "review": {
+    "review_page_number": 47,
+    "status": "ok",
+    "drawn_count": 2,
+    "warnings": [],
+    "boundary_rounding": [],
+    "boundary_tolerance_points": 0.5,
+    "json_path": "documents/ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2/page_00047.json",
+    "path": "documents/ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2/review_structure.pdf"
+  },
+  "elapsed_seconds": 20.29355821502395,
+  "experiment": {
+    "run_id": "12963a77-bf50-4f4a-a1e6-2fb731d0c919",
+    "stage_run_id": "abe2140c-99ec-4850-90c9-d036d7fe6957"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "all_pages": false,
+  "baseline": "/home/yeeun-hwang/abs-sandbox/MMDocIR_Multimodal_RAG/outputs/parsing_vl_20261110T233124280038Z",
+  "baseline_evidence": {
+    "experiment.json": "66328b01b50772e523b22724916e3b01acd3aaae6b833a64631929e3853972a8",
+    "experiment_finished.json": "4920c885881eca5029fcc0e6536863508918548c62870f07cfe4c4fd1785c474",
+    "run.json": "619be8a1d2595b508f7c08c0e4a822ead50ef187dfd71c8315f40be182ac3900",
+    "selection.json": "430d945c6d1659cd2086dffa1ff9a00b313ba9732f35c25dd199a74f52c17401",
+    "summary.json": "83603368589ab7742c47f8f6feff27607fdf8d0167201f9ee4888e236f4907b7"
+  },
+  "candidate": "/home/yeeun-hwang/abs-sandbox/MMDocIR_Multimodal_RAG/outputs/parsing_vl_20261115T235327333287Z",
+  "evaluation_config": null,
+  "gold": null,
+  "ignored": [],
+  "mode": "latest_compatible_sibling",
+  "output_dir": "/home/yeeun-hwang/abs-sandbox/MMDocIR_Multimodal_RAG/outputs/parsing_vl_20261115T235327333287Z_comparison",
+  "report_files": {
+    "comparison.json": {
+      "path": "/home/yeeun-hwang/abs-sandbox/MMDocIR_Multimodal_RAG/outputs/parsing_vl_20261115T235327333287Z_comparison/comparison.json",
+      "sha256": "a74b6830cd09bf930cf1bfd89b79f79e4486f4dc8fd863d719c94bac06aa2509"
+    },
+    "comparison.md": {
+      "path": "/home/yeeun-hwang/abs-sandbox/MMDocIR_Multimodal_RAG/outputs/parsing_vl_20261115T235327333287Z_comparison/comparison.md",
+      "sha256": "ef2d5d024829a30099bd47f642fe4e9017208ced628659227062439e38f30329"
+    }
+  },
+  "schema_version": "project.parsing_auto_comparison.v1",
+  "search_root": "/home/yeeun-hwang/abs-sandbox/MMDocIR_Multimodal_RAG/outputs",
+  "status": "completed",
+  "summary": {
+    "after_problems": 0,
+    "before_problems": 0,
+    "common_pages": 27,
+    "different_pdf_pages": 0,
+    "model_comparison": "verified",
+    "page_count": 27,
+    "quality_status": "unmeasured",
+    "unconfirmed_pdf_pages": 0
+  }
+}

@@ -1,0 +1,5771 @@
+{
+  "page_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p30",
+  "id_origin": "project_generated",
+  "document_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a",
+  "document_name": "91521110100M_4K_UHD_Display_User_Manual_V1.1",
+  "page_number": 30,
+  "page_numbering": "pdf_viewer_1_based",
+  "page_index": 29,
+  "source_sha256": "a3dfbac95e5c99ea9aa9fb830bd5f338d3278c7df28a775bc314acedc22b20d5",
+  "status": "ok",
+  "geometry": {
+    "coordinate_system": "pymupdf_unrotated_page_points",
+    "origin": "top_left_of_unrotated_page",
+    "unit": "point_1/72_inch",
+    "rotation_degrees": 0,
+    "mediabox": [
+      0.0,
+      0.0,
+      612.0,
+      792.0
+    ],
+    "cropbox": [
+      0.0,
+      0.0,
+      612.0,
+      792.0
+    ],
+    "rotated_page_rect": [
+      0.0,
+      0.0,
+      612.0,
+      792.0
+    ]
+  },
+  "native": {
+    "status": "ok",
+    "text": " \n29 \n4K UHD Display User Manual \n3.9 Troubleshooting \nProblem \nCheck the following \nThere is a black dot or dead \npixel dot on the screen \nA missing pixel does not constitute an out of spec. defective \nproduct  \nCannot turn power on \nTurn off the power supply, and check that the AC cord or DC cord \nare securely inserted. After checking, turn on the power supply \nagain. \nIt takes time for image to \nappear \nSince the monitor processes various signals digitally to \nreproduce beautiful images, it may take time before images \nappear when it is turned on, input is switched, or when the \nmode is switched to “Multi Window”. \nThere are spots on the screen \nThere may be electrical distortion from vehicles, trains, high \nvoltage lines or fluorescent lamps. \nBad color \nColor density or tint control may not be adjusted properly. (See \nthe adjusted value of image.) \nImage appears and disappears \nInput may not be connected properly. \nWhen changing the scan size, \nthe top and bottom part of the \nscreen does not show images \nWhen using a video software program (such as a cinema size \nprogram) with a screen wider than one in the 16:9 mode, blank \nareas separate from the images are formed at the top and \nbottom of the screen. \nImage contour flickers \nDue to the characteristics of the display control, contour of \nanimated parts of images may seem to flicker, but that is not a \nbreakdown. \nColor is extremely bad \nInput configuration “RGB”/“YPBPR” may not be selected \nproperly. \nThe POWER indicator is \nflashing orange \nAfter checking the number of flashes, turn off the power and \ncontact the dealer where the monitor was purchased. \n ",
+    "raw": {
+      "width": 612.0,
+      "height": 792.0,
+      "blocks": [
+        {
+          "type": 0,
+          "number": 0,
+          "flags": 0,
+          "bbox": [
+            16.559999465942383,
+            10.733786582946777,
+            191.11392211914062,
+            31.78801155090332
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": " ",
+                  "origin": [
+                    36.0,
+                    28.20001220703125
+                  ],
+                  "bbox": [
+                    36.0,
+                    17.093772888183594,
+                    39.06911849975586,
+                    31.78801155090332
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                36.0,
+                17.093772888183594,
+                39.06911849975586,
+                31.78801155090332
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 16777215,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "29 ",
+                  "origin": [
+                    16.559999465942383,
+                    21.84002685546875
+                  ],
+                  "bbox": [
+                    16.559999465942383,
+                    10.733786582946777,
+                    31.86144256591797,
+                    25.42802619934082
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                16.559999465942383,
+                10.733786582946777,
+                31.86144256591797,
+                25.42802619934082
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "4K UHD Display User Manual ",
+                  "origin": [
+                    43.20000076293945,
+                    21.84002685546875
+                  ],
+                  "bbox": [
+                    43.20000076293945,
+                    10.733786582946777,
+                    191.11392211914062,
+                    25.42802619934082
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                43.20000076293945,
+                10.733786582946777,
+                191.11392211914062,
+                25.42802619934082
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 1,
+          "flags": 0,
+          "bbox": [
+            36.0,
+            34.77962112426758,
+            173.70433044433594,
+            54.23906326293945
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 14.039999961853027,
+                  "flags": 16,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "Arial-BoldMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.0099999904632568,
+                  "descender": -0.37599998712539673,
+                  "text": "3.9 Troubleshooting ",
+                  "origin": [
+                    36.0,
+                    48.96002197265625
+                  ],
+                  "bbox": [
+                    36.0,
+                    34.77962112426758,
+                    173.70433044433594,
+                    54.23906326293945
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                36.0,
+                34.77962112426758,
+                173.70433044433594,
+                54.23906326293945
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 2,
+          "flags": 0,
+          "bbox": [
+            109.68000030517578,
+            59.88957977294922,
+            438.78912353515625,
+            75.1910171508789
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 16,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "Arial-BoldMT",
+                  "color": 16777215,
+                  "alpha": 255,
+                  "ascender": 1.0099999904632568,
+                  "descender": -0.37599998712539673,
+                  "text": "Problem ",
+                  "origin": [
+                    109.68000030517578,
+                    71.03997802734375
+                  ],
+                  "bbox": [
+                    109.68000030517578,
+                    59.88957977294922,
+                    156.78912353515625,
+                    75.1910171508789
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                109.68000030517578,
+                59.88957977294922,
+                156.78912353515625,
+                75.1910171508789
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 16,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "Arial-BoldMT",
+                  "color": 16777215,
+                  "alpha": 255,
+                  "ascender": 1.0099999904632568,
+                  "descender": -0.37599998712539673,
+                  "text": "Check the following ",
+                  "origin": [
+                    331.79998779296875,
+                    71.03997802734375
+                  ],
+                  "bbox": [
+                    331.79998779296875,
+                    59.88957977294922,
+                    438.78912353515625,
+                    75.1910171508789
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                331.79998779296875,
+                59.88957977294922,
+                438.78912353515625,
+                75.1910171508789
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 3,
+          "flags": 0,
+          "bbox": [
+            52.20000076293945,
+            88.7337875366211,
+            191.5745391845703,
+            117.94798278808594
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "There is a black dot or dead ",
+                  "origin": [
+                    52.20000076293945,
+                    99.84002685546875
+                  ],
+                  "bbox": [
+                    52.20000076293945,
+                    88.7337875366211,
+                    191.5745391845703,
+                    103.42802429199219
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                52.20000076293945,
+                88.7337875366211,
+                191.5745391845703,
+                103.42802429199219
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "pixel dot on the screen ",
+                  "origin": [
+                    52.20000076293945,
+                    114.3599853515625
+                  ],
+                  "bbox": [
+                    52.20000076293945,
+                    103.25374603271484,
+                    165.91200256347656,
+                    117.94798278808594
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                52.20000076293945,
+                103.25374603271484,
+                165.91200256347656,
+                117.94798278808594
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 4,
+          "flags": 0,
+          "bbox": [
+            223.55999755859375,
+            88.7337875366211,
+            517.5967407226562,
+            117.94798278808594
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "A missing pixel does not constitute an out of spec. defective ",
+                  "origin": [
+                    223.55999755859375,
+                    99.84002685546875
+                  ],
+                  "bbox": [
+                    223.55999755859375,
+                    88.7337875366211,
+                    517.5967407226562,
+                    103.42802429199219
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                223.55999755859375,
+                88.7337875366211,
+                517.5967407226562,
+                103.42802429199219
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "product  ",
+                  "origin": [
+                    223.55999755859375,
+                    114.3599853515625
+                  ],
+                  "bbox": [
+                    223.55999755859375,
+                    103.25374603271484,
+                    266.3510437011719,
+                    117.94798278808594
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                223.55999755859375,
+                103.25374603271484,
+                266.3510437011719,
+                117.94798278808594
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 5,
+          "flags": 0,
+          "bbox": [
+            52.20000076293945,
+            151.3737335205078,
+            161.08644104003906,
+            166.06797790527344
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "Cannot turn power on ",
+                  "origin": [
+                    52.20000076293945,
+                    162.47998046875
+                  ],
+                  "bbox": [
+                    52.20000076293945,
+                    151.3737335205078,
+                    161.08644104003906,
+                    166.06797790527344
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                52.20000076293945,
+                151.3737335205078,
+                161.08644104003906,
+                166.06797790527344
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 6,
+          "flags": 0,
+          "bbox": [
+            223.55999755859375,
+            136.85377502441406,
+            541.9767456054688,
+            180.70799255371094
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "Turn off the power supply, and check that the AC cord or DC cord ",
+                  "origin": [
+                    223.55999755859375,
+                    147.96002197265625
+                  ],
+                  "bbox": [
+                    223.55999755859375,
+                    136.85377502441406,
+                    541.9767456054688,
+                    151.5480194091797
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                223.55999755859375,
+                136.85377502441406,
+                541.9767456054688,
+                151.5480194091797
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "are securely inserted. After checking, turn on the power supply ",
+                  "origin": [
+                    223.55999755859375,
+                    162.47998046875
+                  ],
+                  "bbox": [
+                    223.55999755859375,
+                    151.3737335205078,
+                    531.003662109375,
+                    166.06797790527344
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                223.55999755859375,
+                151.3737335205078,
+                531.003662109375,
+                166.06797790527344
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "again. ",
+                  "origin": [
+                    223.55999755859375,
+                    177.1199951171875
+                  ],
+                  "bbox": [
+                    223.55999755859375,
+                    166.0137481689453,
+                    256.6247863769531,
+                    180.70799255371094
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                223.55999755859375,
+                166.0137481689453,
+                256.6247863769531,
+                180.70799255371094
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 7,
+          "flags": 0,
+          "bbox": [
+            52.20000076293945,
+            205.6137237548828,
+            175.77732849121094,
+            234.82798767089844
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "It takes time for image to ",
+                  "origin": [
+                    52.20000076293945,
+                    216.719970703125
+                  ],
+                  "bbox": [
+                    52.20000076293945,
+                    205.6137237548828,
+                    175.77732849121094,
+                    220.30796813964844
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                52.20000076293945,
+                205.6137237548828,
+                175.77732849121094,
+                220.30796813964844
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "appear ",
+                  "origin": [
+                    52.20000076293945,
+                    231.239990234375
+                  ],
+                  "bbox": [
+                    52.20000076293945,
+                    220.1337432861328,
+                    89.47103881835938,
+                    234.82798767089844
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                52.20000076293945,
+                220.1337432861328,
+                89.47103881835938,
+                234.82798767089844
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 8,
+          "flags": 0,
+          "bbox": [
+            223.55999755859375,
+            190.97377014160156,
+            520.1275634765625,
+            249.34800720214844
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "Since the monitor processes various signals digitally to ",
+                  "origin": [
+                    223.55999755859375,
+                    202.08001708984375
+                  ],
+                  "bbox": [
+                    223.55999755859375,
+                    190.97377014160156,
+                    500.9134216308594,
+                    205.6680145263672
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                223.55999755859375,
+                190.97377014160156,
+                500.9134216308594,
+                205.6680145263672
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "reproduce beautiful images, it may take time before images ",
+                  "origin": [
+                    223.55999755859375,
+                    216.719970703125
+                  ],
+                  "bbox": [
+                    223.55999755859375,
+                    205.6137237548828,
+                    520.1275634765625,
+                    220.30796813964844
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                223.55999755859375,
+                205.6137237548828,
+                520.1275634765625,
+                220.30796813964844
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "appear when it is turned on, input is switched, or when the ",
+                  "origin": [
+                    223.55999755859375,
+                    231.239990234375
+                  ],
+                  "bbox": [
+                    223.55999755859375,
+                    220.1337432861328,
+                    513.5100708007812,
+                    234.82798767089844
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                223.55999755859375,
+                220.1337432861328,
+                513.5100708007812,
+                234.82798767089844
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "mode is switched to “Multi Window”. ",
+                  "origin": [
+                    223.55999755859375,
+                    245.760009765625
+                  ],
+                  "bbox": [
+                    223.55999755859375,
+                    234.6537628173828,
+                    402.0657653808594,
+                    249.34800720214844
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                223.55999755859375,
+                234.6537628173828,
+                402.0657653808594,
+                249.34800720214844
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 9,
+          "flags": 0,
+          "bbox": [
+            52.20000076293945,
+            258.7737731933594,
+            516.3790893554688,
+            288.1080017089844
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "There are spots on the screen ",
+                  "origin": [
+                    52.20000076293945,
+                    277.20001220703125
+                  ],
+                  "bbox": [
+                    52.20000076293945,
+                    266.0937805175781,
+                    202.02383422851562,
+                    280.78802490234375
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                52.20000076293945,
+                266.0937805175781,
+                202.02383422851562,
+                280.78802490234375
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "There may be electrical distortion from vehicles, trains, high ",
+                  "origin": [
+                    223.55999755859375,
+                    269.8800048828125
+                  ],
+                  "bbox": [
+                    223.55999755859375,
+                    258.7737731933594,
+                    516.3790893554688,
+                    273.468017578125
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                223.55999755859375,
+                258.7737731933594,
+                516.3790893554688,
+                273.468017578125
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "voltage lines or fluorescent lamps. ",
+                  "origin": [
+                    223.55999755859375,
+                    284.5199890136719
+                  ],
+                  "bbox": [
+                    223.55999755859375,
+                    273.41375732421875,
+                    392.94671630859375,
+                    288.1080017089844
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                223.55999755859375,
+                273.41375732421875,
+                392.94671630859375,
+                288.1080017089844
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 10,
+          "flags": 0,
+          "bbox": [
+            52.20000076293945,
+            296.5737609863281,
+            531.7476806640625,
+            325.78802490234375
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "Bad color ",
+                  "origin": [
+                    52.20000076293945,
+                    315.0
+                  ],
+                  "bbox": [
+                    52.20000076293945,
+                    303.8937683105469,
+                    101.71440124511719,
+                    318.5880126953125
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                52.20000076293945,
+                303.8937683105469,
+                101.71440124511719,
+                318.5880126953125
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "Color density or tint control may not be adjusted properly. (See ",
+                  "origin": [
+                    223.55999755859375,
+                    307.67999267578125
+                  ],
+                  "bbox": [
+                    223.55999755859375,
+                    296.5737609863281,
+                    531.7476806640625,
+                    311.26800537109375
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                223.55999755859375,
+                296.5737609863281,
+                531.7476806640625,
+                311.26800537109375
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "the adjusted value of image.) ",
+                  "origin": [
+                    223.55999755859375,
+                    322.20001220703125
+                  ],
+                  "bbox": [
+                    223.55999755859375,
+                    311.0937805175781,
+                    367.8638610839844,
+                    325.78802490234375
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                223.55999755859375,
+                311.0937805175781,
+                367.8638610839844,
+                325.78802490234375
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 11,
+          "flags": 0,
+          "bbox": [
+            52.20000076293945,
+            342.7737731933594,
+            408.3144226074219,
+            357.468017578125
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "Image appears and disappears ",
+                  "origin": [
+                    52.20000076293945,
+                    353.8800048828125
+                  ],
+                  "bbox": [
+                    52.20000076293945,
+                    342.7737731933594,
+                    206.94769287109375,
+                    357.468017578125
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                52.20000076293945,
+                342.7737731933594,
+                206.94769287109375,
+                357.468017578125
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "Input may not be connected properly. ",
+                  "origin": [
+                    223.55999755859375,
+                    353.8800048828125
+                  ],
+                  "bbox": [
+                    223.55999755859375,
+                    342.7737731933594,
+                    408.3144226074219,
+                    357.468017578125
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                223.55999755859375,
+                342.7737731933594,
+                408.3144226074219,
+                357.468017578125
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 12,
+          "flags": 0,
+          "bbox": [
+            52.20000076293945,
+            379.2537536621094,
+            202.0105743408203,
+            423.1080017089844
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "When changing the scan size, ",
+                  "origin": [
+                    52.20000076293945,
+                    390.3599853515625
+                  ],
+                  "bbox": [
+                    52.20000076293945,
+                    379.2537536621094,
+                    202.0105743408203,
+                    393.947998046875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                52.20000076293945,
+                379.2537536621094,
+                202.0105743408203,
+                393.947998046875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "the top and bottom part of the ",
+                  "origin": [
+                    52.20000076293945,
+                    404.8800048828125
+                  ],
+                  "bbox": [
+                    52.20000076293945,
+                    393.7737731933594,
+                    199.6094512939453,
+                    408.468017578125
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                52.20000076293945,
+                393.7737731933594,
+                199.6094512939453,
+                408.468017578125
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "screen does not show images ",
+                  "origin": [
+                    52.20000076293945,
+                    419.5199890136719
+                  ],
+                  "bbox": [
+                    52.20000076293945,
+                    408.41375732421875,
+                    200.83152770996094,
+                    423.1080017089844
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                52.20000076293945,
+                408.41375732421875,
+                200.83152770996094,
+                423.1080017089844
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 13,
+          "flags": 0,
+          "bbox": [
+            223.55999755859375,
+            372.05377197265625,
+            531.77685546875,
+            430.3080139160156
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "When using a video software program (such as a cinema size ",
+                  "origin": [
+                    223.55999755859375,
+                    383.1600036621094
+                  ],
+                  "bbox": [
+                    223.55999755859375,
+                    372.05377197265625,
+                    526.717041015625,
+                    386.7480163574219
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                223.55999755859375,
+                372.05377197265625,
+                526.717041015625,
+                386.7480163574219
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "program) with a screen wider than one in the 16:9 mode, blank ",
+                  "origin": [
+                    223.55999755859375,
+                    397.67999267578125
+                  ],
+                  "bbox": [
+                    223.55999755859375,
+                    386.5737609863281,
+                    531.77685546875,
+                    401.26800537109375
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                223.55999755859375,
+                386.5737609863281,
+                531.77685546875,
+                401.26800537109375
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "areas separate from the images are formed at the top and ",
+                  "origin": [
+                    223.55999755859375,
+                    412.20001220703125
+                  ],
+                  "bbox": [
+                    223.55999755859375,
+                    401.0937805175781,
+                    508.5903625488281,
+                    415.78802490234375
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                223.55999755859375,
+                401.0937805175781,
+                508.5903625488281,
+                415.78802490234375
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "bottom of the screen. ",
+                  "origin": [
+                    223.55999755859375,
+                    426.7200012207031
+                  ],
+                  "bbox": [
+                    223.55999755859375,
+                    415.61376953125,
+                    330.0739440917969,
+                    430.3080139160156
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                223.55999755859375,
+                415.61376953125,
+                330.0739440917969,
+                430.3080139160156
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 14,
+          "flags": 0,
+          "bbox": [
+            52.20000076293945,
+            455.2137756347656,
+            162.90911865234375,
+            469.90802001953125
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "Image contour flickers ",
+                  "origin": [
+                    52.20000076293945,
+                    466.32000732421875
+                  ],
+                  "bbox": [
+                    52.20000076293945,
+                    455.2137756347656,
+                    162.90911865234375,
+                    469.90802001953125
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                52.20000076293945,
+                455.2137756347656,
+                162.90911865234375,
+                469.90802001953125
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 15,
+          "flags": 0,
+          "bbox": [
+            223.55999755859375,
+            440.6937561035156,
+            529.270751953125,
+            484.4280090332031
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "Due to the characteristics of the display control, contour of ",
+                  "origin": [
+                    223.55999755859375,
+                    451.79998779296875
+                  ],
+                  "bbox": [
+                    223.55999755859375,
+                    440.6937561035156,
+                    509.7045593261719,
+                    455.38800048828125
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                223.55999755859375,
+                440.6937561035156,
+                509.7045593261719,
+                455.38800048828125
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "animated parts of images may seem to flicker, but that is not a ",
+                  "origin": [
+                    223.55999755859375,
+                    466.32000732421875
+                  ],
+                  "bbox": [
+                    223.55999755859375,
+                    455.2137756347656,
+                    529.270751953125,
+                    469.90802001953125
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                223.55999755859375,
+                455.2137756347656,
+                529.270751953125,
+                469.90802001953125
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "breakdown. ",
+                  "origin": [
+                    223.55999755859375,
+                    480.8399963378906
+                  ],
+                  "bbox": [
+                    223.55999755859375,
+                    469.7337646484375,
+                    283.5072021484375,
+                    484.4280090332031
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                223.55999755859375,
+                469.7337646484375,
+                283.5072021484375,
+                484.4280090332031
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 16,
+          "flags": 0,
+          "bbox": [
+            52.20000076293945,
+            497.5737609863281,
+            498.6492004394531,
+            526.7880249023438
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "Color is extremely bad ",
+                  "origin": [
+                    52.20000076293945,
+                    516.0
+                  ],
+                  "bbox": [
+                    52.20000076293945,
+                    504.8937683105469,
+                    164.6954345703125,
+                    519.5880126953125
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                52.20000076293945,
+                504.8937683105469,
+                164.6954345703125,
+                519.5880126953125
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "Input configuration “RGB”/“YPBPR” may not be selected ",
+                  "origin": [
+                    223.55999755859375,
+                    508.67999267578125
+                  ],
+                  "bbox": [
+                    223.55999755859375,
+                    497.5737609863281,
+                    498.6492004394531,
+                    512.2680053710938
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                223.55999755859375,
+                497.5737609863281,
+                498.6492004394531,
+                512.2680053710938
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "properly. ",
+                  "origin": [
+                    223.55999755859375,
+                    523.2000122070312
+                  ],
+                  "bbox": [
+                    223.55999755859375,
+                    512.09375,
+                    269.4643249511719,
+                    526.7880249023438
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                223.55999755859375,
+                512.09375,
+                269.4643249511719,
+                526.7880249023438
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 17,
+          "flags": 0,
+          "bbox": [
+            52.20000076293945,
+            542.4537353515625,
+            172.9886474609375,
+            571.6680297851562
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "The POWER indicator is ",
+                  "origin": [
+                    52.20000076293945,
+                    553.5599975585938
+                  ],
+                  "bbox": [
+                    52.20000076293945,
+                    542.4537353515625,
+                    172.9886474609375,
+                    557.1480102539062
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                52.20000076293945,
+                542.4537353515625,
+                172.9886474609375,
+                557.1480102539062
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "flashing orange ",
+                  "origin": [
+                    52.20000076293945,
+                    568.0800170898438
+                  ],
+                  "bbox": [
+                    52.20000076293945,
+                    556.9737548828125,
+                    130.72972106933594,
+                    571.6680297851562
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                52.20000076293945,
+                556.9737548828125,
+                130.72972106933594,
+                571.6680297851562
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 18,
+          "flags": 0,
+          "bbox": [
+            223.55999755859375,
+            542.4537353515625,
+            518.3265991210938,
+            571.6680297851562
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "After checking the number of flashes, turn off the power and ",
+                  "origin": [
+                    223.55999755859375,
+                    553.5599975585938
+                  ],
+                  "bbox": [
+                    223.55999755859375,
+                    542.4537353515625,
+                    518.3265991210938,
+                    557.1480102539062
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                223.55999755859375,
+                542.4537353515625,
+                518.3265991210938,
+                557.1480102539062
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "contact the dealer where the monitor was purchased. ",
+                  "origin": [
+                    223.55999755859375,
+                    568.0800170898438
+                  ],
+                  "bbox": [
+                    223.55999755859375,
+                    556.9737548828125,
+                    485.2300720214844,
+                    571.6680297851562
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                223.55999755859375,
+                556.9737548828125,
+                485.2300720214844,
+                571.6680297851562
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 19,
+          "flags": 0,
+          "bbox": [
+            36.0,
+            583.2537231445312,
+            39.06911849975586,
+            597.947998046875
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": " ",
+                  "origin": [
+                    36.0,
+                    594.3599853515625
+                  ],
+                  "bbox": [
+                    36.0,
+                    583.2537231445312,
+                    39.06911849975586,
+                    597.947998046875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                36.0,
+                583.2537231445312,
+                39.06911849975586,
+                597.947998046875
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "extraction_flags": 195,
+    "sort": false
+  },
+  "images": {
+    "status": "ok",
+    "options": {
+      "hashes": true,
+      "xrefs": true
+    },
+    "digest_algorithm": "md5",
+    "digest_encoding": "hex",
+    "items": [
+      {
+        "number": 1,
+        "bbox": [
+          0.0,
+          11.759986877441406,
+          35.999996185302734,
+          24.3599853515625
+        ],
+        "transform": [
+          35.999996185302734,
+          0.0,
+          -0.0,
+          12.599998474121094,
+          0.0,
+          11.759986877441406
+        ],
+        "width": 150,
+        "height": 53,
+        "colorspace": 1,
+        "cs-name": "Indexed(0,DeviceRGB)",
+        "xres": 96,
+        "yres": 96,
+        "bpc": 8,
+        "size": 1081,
+        "digest": "f06240d1790d875718676b782a1cfd1d",
+        "has-mask": true,
+        "xref": 260
+      },
+      {
+        "number": 3,
+        "bbox": [
+          36.0,
+          11.639991760253906,
+          575.9999389648438,
+          24.239990234375
+        ],
+        "transform": [
+          539.9999389648438,
+          0.0,
+          -0.0,
+          12.599998474121094,
+          36.0,
+          11.639991760253906
+        ],
+        "width": 2250,
+        "height": 53,
+        "colorspace": 1,
+        "cs-name": "Indexed(0,DeviceRGB)",
+        "xres": 96,
+        "yres": 96,
+        "bpc": 8,
+        "size": 1081,
+        "digest": "268e97b71bd914070480d75b481cc474",
+        "has-mask": true,
+        "xref": 262
+      }
+    ]
+  },
+  "render": {
+    "status": "ok",
+    "dpi": 144,
+    "dpi_rule": null,
+    "width": 1224,
+    "height": 1584,
+    "coordinate_system": "rendered_page_image_pixels",
+    "origin": "top_left",
+    "unit": "pixel",
+    "render_color_order": "RGB",
+    "input_color_order": "BGR",
+    "annotation_included": true,
+    "pixmap_origin_pixels": [
+      0,
+      0
+    ],
+    "pixel_to_pdf_matrix": [
+      0.5,
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      0.0
+    ]
+  },
+  "page_image": {
+    "path": "documents/f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a/page_00030.png",
+    "sha256": "458e7f98520eb5f25e38f49c6bfc5e44a5034b568a4421ddfccd9ad8b47699cb"
+  },
+  "parsing": {
+    "page_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p30",
+    "source": "pp_structure_v3",
+    "status": "ok",
+    "raw": {
+      "res": {
+        "input_path": null,
+        "page_index": null,
+        "page_count": null,
+        "width": 1224,
+        "height": 1584,
+        "model_settings": {
+          "use_doc_preprocessor": true,
+          "use_seal_recognition": false,
+          "use_table_recognition": true,
+          "use_formula_recognition": true,
+          "use_chart_recognition": true,
+          "use_region_detection": true,
+          "format_block_content": false,
+          "markdown_ignore_labels": []
+        },
+        "parsing_res_list": [
+          {
+            "block_label": "number",
+            "block_content": "29",
+            "block_bbox": [
+              30,
+              25,
+              57,
+              43
+            ],
+            "block_id": 0,
+            "block_order": 1
+          },
+          {
+            "block_label": "header",
+            "block_content": "4K UHD Display User Manual ",
+            "block_bbox": [
+              83,
+              23,
+              374,
+              44
+            ],
+            "block_id": 1,
+            "block_order": 2
+          },
+          {
+            "block_label": "paragraph_title",
+            "block_content": "3.9 Troubleshooting ",
+            "block_bbox": [
+              68,
+              73,
+              338,
+              100
+            ],
+            "block_id": 2,
+            "block_order": 3
+          },
+          {
+            "block_label": "table",
+            "block_content": "<html><body><table><tbody><tr><td colspan=\"2\"></td></tr><tr><td>Problem There is a black dot or dead pixel dot on the screen</td><td>Check the following</td></tr><tr><td>Cannot turn power on</td><td>Turn off the power supply, and check that the AC cord or DC cord are securely inserted. After checking, turn on the power supply again.</td></tr><tr><td>It takes time for image to appear</td><td>Since the monitor processes various signals digitally to reproduce beautiful images, it may take time before images appear when it is turned on, input is switched, or when the mode is switched to “Multi Window”.</td></tr><tr><td>There are spots on the screen</td><td>There may be electrical distortion from vehicles, trains, high voltage lines or fluorescent lamps.</td></tr><tr><td>Bad color</td><td>Color density or tint control may not be adjusted properly. (See the adjusted value of image.)</td></tr><tr><td>Image appears and disappears</td><td>Input may not be connected properly.</td></tr><tr><td>When changing the scan size, the top and bottom part of the screen does not show images</td><td>When using a video software program (such as a cinema size program) with a screen wider than one in the 16:9 mode, blank areas separate from the images are formed at the top and bottom of the screen.</td></tr><tr><td>Due to the characteristics of the display control, contour of animated parts of images may seem to flicker, but that is not a breakdown.</td><td>Image contour flickers</td></tr><tr><td>Color is extremely bad</td><td>Input configuration “RGB\"/“YPBPR” may not be selected properly.</td></tr><tr><td>The POWER indicator is flashing orange</td><td>After checking the number of flashes, turn off the power and contact the dealer where the monitor was purchased.</td></tr></tbody></table></body></html>",
+            "block_bbox": [
+              91,
+              115,
+              1102,
+              1166
+            ],
+            "block_id": 3,
+            "block_order": null
+          }
+        ],
+        "doc_preprocessor_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_orientation_classify": false,
+            "use_doc_unwarping": false
+          },
+          "angle": -1
+        },
+        "layout_det_res": {
+          "input_path": null,
+          "page_index": null,
+          "boxes": [
+            {
+              "cls_id": 8,
+              "label": "table",
+              "score": 0.9926369190216064,
+              "coordinate": [
+                91.6175537109375,
+                115.32574462890625,
+                1102.6070556640625,
+                1166.886474609375
+              ]
+            },
+            {
+              "cls_id": 12,
+              "label": "header",
+              "score": 0.8950294256210327,
+              "coordinate": [
+                83.81224060058594,
+                23.649721145629883,
+                374.000244140625,
+                44.80165100097656
+              ]
+            },
+            {
+              "cls_id": 3,
+              "label": "number",
+              "score": 0.79790198802948,
+              "coordinate": [
+                30.839496612548828,
+                25.193744659423828,
+                57.115421295166016,
+                43.7186393737793
+              ]
+            },
+            {
+              "cls_id": 0,
+              "label": "paragraph_title",
+              "score": 0.6662725210189819,
+              "coordinate": [
+                68.54878234863281,
+                73.76575469970703,
+                338.6153564453125,
+                100.81157684326172
+              ]
+            }
+          ]
+        },
+        "overall_ocr_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_preprocessor": false,
+            "use_textline_orientation": true
+          },
+          "dt_polys": [
+            [
+              [
+                25,
+                21
+              ],
+              [
+                64,
+                21
+              ],
+              [
+                64,
+                50
+              ],
+              [
+                25,
+                50
+              ]
+            ],
+            [
+              [
+                83,
+                24
+              ],
+              [
+                377,
+                24
+              ],
+              [
+                377,
+                48
+              ],
+              [
+                83,
+                48
+              ]
+            ],
+            [
+              [
+                68,
+                71
+              ],
+              [
+                340,
+                73
+              ],
+              [
+                340,
+                104
+              ],
+              [
+                67,
+                102
+              ]
+            ],
+            [
+              [
+                213,
+                118
+              ],
+              [
+                310,
+                120
+              ],
+              [
+                310,
+                148
+              ],
+              [
+                212,
+                145
+              ]
+            ],
+            [
+              [
+                659,
+                119
+              ],
+              [
+                874,
+                121
+              ],
+              [
+                874,
+                148
+              ],
+              [
+                659,
+                145
+              ]
+            ],
+            [
+              [
+                102,
+                180
+              ],
+              [
+                378,
+                180
+              ],
+              [
+                378,
+                203
+              ],
+              [
+                102,
+                203
+              ]
+            ],
+            [
+              [
+                444,
+                180
+              ],
+              [
+                1030,
+                180
+              ],
+              [
+                1030,
+                204
+              ],
+              [
+                444,
+                204
+              ]
+            ],
+            [
+              [
+                102,
+                210
+              ],
+              [
+                327,
+                210
+              ],
+              [
+                327,
+                234
+              ],
+              [
+                102,
+                234
+              ]
+            ],
+            [
+              [
+                440,
+                206
+              ],
+              [
+                527,
+                204
+              ],
+              [
+                528,
+                235
+              ],
+              [
+                441,
+                238
+              ]
+            ],
+            [
+              [
+                444,
+                276
+              ],
+              [
+                1078,
+                276
+              ],
+              [
+                1078,
+                300
+              ],
+              [
+                444,
+                300
+              ]
+            ],
+            [
+              [
+                102,
+                306
+              ],
+              [
+                318,
+                306
+              ],
+              [
+                318,
+                330
+              ],
+              [
+                102,
+                330
+              ]
+            ],
+            [
+              [
+                441,
+                304
+              ],
+              [
+                1058,
+                305
+              ],
+              [
+                1058,
+                332
+              ],
+              [
+                441,
+                331
+              ]
+            ],
+            [
+              [
+                439,
+                331
+              ],
+              [
+                511,
+                331
+              ],
+              [
+                511,
+                363
+              ],
+              [
+                439,
+                363
+              ]
+            ],
+            [
+              [
+                444,
+                384
+              ],
+              [
+                997,
+                384
+              ],
+              [
+                997,
+                408
+              ],
+              [
+                444,
+                408
+              ]
+            ],
+            [
+              [
+                99,
+                410
+              ],
+              [
+                347,
+                412
+              ],
+              [
+                347,
+                439
+              ],
+              [
+                99,
+                437
+              ]
+            ],
+            [
+              [
+                444,
+                414
+              ],
+              [
+                1035,
+                414
+              ],
+              [
+                1035,
+                438
+              ],
+              [
+                444,
+                438
+              ]
+            ],
+            [
+              [
+                99,
+                442
+              ],
+              [
+                177,
+                442
+              ],
+              [
+                177,
+                470
+              ],
+              [
+                99,
+                470
+              ]
+            ],
+            [
+              [
+                443,
+                444
+              ],
+              [
+                1023,
+                442
+              ],
+              [
+                1023,
+                465
+              ],
+              [
+                443,
+                467
+              ]
+            ],
+            [
+              [
+                444,
+                472
+              ],
+              [
+                797,
+                472
+              ],
+              [
+                797,
+                495
+              ],
+              [
+                444,
+                495
+              ]
+            ],
+            [
+              [
+                444,
+                521
+              ],
+              [
+                1027,
+                521
+              ],
+              [
+                1027,
+                544
+              ],
+              [
+                444,
+                544
+              ]
+            ],
+            [
+              [
+                100,
+                532
+              ],
+              [
+                401,
+                533
+              ],
+              [
+                401,
+                559
+              ],
+              [
+                100,
+                558
+              ]
+            ],
+            [
+              [
+                444,
+                549
+              ],
+              [
+                780,
+                549
+              ],
+              [
+                780,
+                572
+              ],
+              [
+                444,
+                572
+              ]
+            ],
+            [
+              [
+                443,
+                593
+              ],
+              [
+                1059,
+                594
+              ],
+              [
+                1059,
+                621
+              ],
+              [
+                443,
+                620
+              ]
+            ],
+            [
+              [
+                100,
+                607
+              ],
+              [
+                201,
+                607
+              ],
+              [
+                201,
+                636
+              ],
+              [
+                100,
+                636
+              ]
+            ],
+            [
+              [
+                442,
+                623
+              ],
+              [
+                732,
+                624
+              ],
+              [
+                732,
+                650
+              ],
+              [
+                442,
+                649
+              ]
+            ],
+            [
+              [
+                101,
+                689
+              ],
+              [
+                410,
+                689
+              ],
+              [
+                410,
+                713
+              ],
+              [
+                101,
+                713
+              ]
+            ],
+            [
+              [
+                442,
+                687
+              ],
+              [
+                810,
+                688
+              ],
+              [
+                810,
+                715
+              ],
+              [
+                442,
+                714
+              ]
+            ],
+            [
+              [
+                444,
+                746
+              ],
+              [
+                1049,
+                746
+              ],
+              [
+                1049,
+                770
+              ],
+              [
+                444,
+                770
+              ]
+            ],
+            [
+              [
+                102,
+                761
+              ],
+              [
+                397,
+                761
+              ],
+              [
+                397,
+                785
+              ],
+              [
+                102,
+                785
+              ]
+            ],
+            [
+              [
+                442,
+                774
+              ],
+              [
+                1060,
+                773
+              ],
+              [
+                1060,
+                800
+              ],
+              [
+                442,
+                801
+              ]
+            ],
+            [
+              [
+                102,
+                791
+              ],
+              [
+                395,
+                791
+              ],
+              [
+                395,
+                814
+              ],
+              [
+                102,
+                814
+              ]
+            ],
+            [
+              [
+                443,
+                805
+              ],
+              [
+                1013,
+                805
+              ],
+              [
+                1013,
+                829
+              ],
+              [
+                443,
+                829
+              ]
+            ],
+            [
+              [
+                101,
+                820
+              ],
+              [
+                397,
+                820
+              ],
+              [
+                397,
+                843
+              ],
+              [
+                101,
+                843
+              ]
+            ],
+            [
+              [
+                442,
+                832
+              ],
+              [
+                654,
+                834
+              ],
+              [
+                654,
+                857
+              ],
+              [
+                442,
+                855
+              ]
+            ],
+            [
+              [
+                443,
+                883
+              ],
+              [
+                1016,
+                884
+              ],
+              [
+                1016,
+                908
+              ],
+              [
+                443,
+                907
+              ]
+            ],
+            [
+              [
+                102,
+                914
+              ],
+              [
+                321,
+                914
+              ],
+              [
+                321,
+                938
+              ],
+              [
+                102,
+                938
+              ]
+            ],
+            [
+              [
+                444,
+                914
+              ],
+              [
+                1054,
+                914
+              ],
+              [
+                1054,
+                938
+              ],
+              [
+                444,
+                938
+              ]
+            ],
+            [
+              [
+                442,
+                941
+              ],
+              [
+                562,
+                941
+              ],
+              [
+                562,
+                966
+              ],
+              [
+                442,
+                966
+              ]
+            ],
+            [
+              [
+                443,
+                996
+              ],
+              [
+                993,
+                995
+              ],
+              [
+                994,
+                1022
+              ],
+              [
+                443,
+                1023
+              ]
+            ],
+            [
+              [
+                102,
+                1011
+              ],
+              [
+                325,
+                1011
+              ],
+              [
+                325,
+                1038
+              ],
+              [
+                102,
+                1038
+              ]
+            ],
+            [
+              [
+                442,
+                1026
+              ],
+              [
+                534,
+                1026
+              ],
+              [
+                534,
+                1054
+              ],
+              [
+                442,
+                1054
+              ]
+            ],
+            [
+              [
+                102,
+                1086
+              ],
+              [
+                340,
+                1086
+              ],
+              [
+                340,
+                1110
+              ],
+              [
+                102,
+                1110
+              ]
+            ],
+            [
+              [
+                444,
+                1088
+              ],
+              [
+                1032,
+                1088
+              ],
+              [
+                1032,
+                1111
+              ],
+              [
+                444,
+                1111
+              ]
+            ],
+            [
+              [
+                99,
+                1114
+              ],
+              [
+                258,
+                1116
+              ],
+              [
+                257,
+                1144
+              ],
+              [
+                99,
+                1141
+              ]
+            ],
+            [
+              [
+                444,
+                1116
+              ],
+              [
+                964,
+                1116
+              ],
+              [
+                964,
+                1138
+              ],
+              [
+                444,
+                1138
+              ]
+            ]
+          ],
+          "text_det_params": {
+            "limit_side_len": 736,
+            "limit_type": "min",
+            "thresh": 0.3,
+            "max_side_limit": 4000,
+            "box_thresh": 0.6,
+            "unclip_ratio": 1.5
+          },
+          "text_type": "general",
+          "textline_orientation_angles": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "text_rec_score_thresh": 0.0,
+          "return_word_box": false,
+          "rec_texts": [
+            "29",
+            "4K UHD Display User Manual",
+            "3.9 Troubleshooting",
+            "Problem",
+            "Check the following",
+            "There is a black dot or dead",
+            "A missing pixel does not constitute an out of spec. defective",
+            "pixel dot on the screen",
+            "product",
+            "Turn off the power supply, and check that the AC cord or DC cord",
+            "Cannot turn power on",
+            "are securely inserted. After checking, turn on the power supply",
+            "again.",
+            "Since the monitor processes various signals digitally to",
+            "It takes time for image to",
+            "reproduce beautiful images, it may take time before images",
+            "appear",
+            "appear when it is turned on, input is switched, or when the",
+            "mode is switched to “Multi Window”.",
+            "There may be electrical distortion from vehicles, trains, high",
+            "There are spots on the screen",
+            "voltage lines or fluorescent lamps.",
+            "Color density or tint control may not be adjusted properly. (See",
+            "Bad color",
+            "the adjusted value of image.)",
+            "Image appears and disappears",
+            "Input may not be connected properly.",
+            "When using a video software program (such as a cinema size",
+            "When changing the scan size,",
+            "program) with a screen wider than one in the 16:9 mode, blank",
+            "the top and bottom part of the",
+            "areas separate from the images are formed at the top and",
+            "screen does not show images",
+            "bottom of the screen.",
+            "Due to the characteristics of the display control, contour of",
+            "Image contour flickers",
+            "animated parts of images may seem to flicker, but that is not a",
+            "breakdown.",
+            "Input configuration “RGB\"/“YPBPR” may not be selected",
+            "Color is extremely bad",
+            "properly.",
+            "The POWER indicator is",
+            "After checking the number of flashes, turn off the power and",
+            "flashing orange",
+            "contact the dealer where the monitor was purchased."
+          ],
+          "rec_scores": [
+            0.9999979734420776,
+            0.9894347786903381,
+            0.9999849200248718,
+            0.9999953508377075,
+            0.9999979734420776,
+            0.994036853313446,
+            0.9998822808265686,
+            0.9868564009666443,
+            0.999997079372406,
+            0.9884741902351379,
+            0.9999778866767883,
+            0.9977636337280273,
+            0.999998152256012,
+            0.9996206164360046,
+            0.9976056814193726,
+            0.9957795143127441,
+            0.9999907612800598,
+            0.986127495765686,
+            0.9729833602905273,
+            0.9999718070030212,
+            0.9999715685844421,
+            0.9999863505363464,
+            0.9945588111877441,
+            0.9999945759773254,
+            0.9948405623435974,
+            0.9999847412109375,
+            0.999993622303009,
+            0.9997966885566711,
+            0.9999494552612305,
+            0.9966365694999695,
+            0.9957727789878845,
+            0.9926670789718628,
+            0.9999740123748779,
+            0.999976634979248,
+            0.9996770024299622,
+            0.9999711513519287,
+            0.9985659122467041,
+            0.999997615814209,
+            0.9729073643684387,
+            0.9715511798858643,
+            0.9999975562095642,
+            0.9992269277572632,
+            0.9984712600708008,
+            0.9999935030937195,
+            0.9999871850013733
+          ],
+          "rec_polys": [
+            [
+              [
+                25,
+                21
+              ],
+              [
+                64,
+                21
+              ],
+              [
+                64,
+                50
+              ],
+              [
+                25,
+                50
+              ]
+            ],
+            [
+              [
+                83,
+                24
+              ],
+              [
+                377,
+                24
+              ],
+              [
+                377,
+                48
+              ],
+              [
+                83,
+                48
+              ]
+            ],
+            [
+              [
+                68,
+                71
+              ],
+              [
+                340,
+                73
+              ],
+              [
+                340,
+                104
+              ],
+              [
+                67,
+                102
+              ]
+            ],
+            [
+              [
+                213,
+                118
+              ],
+              [
+                310,
+                120
+              ],
+              [
+                310,
+                148
+              ],
+              [
+                212,
+                145
+              ]
+            ],
+            [
+              [
+                659,
+                119
+              ],
+              [
+                874,
+                121
+              ],
+              [
+                874,
+                148
+              ],
+              [
+                659,
+                145
+              ]
+            ],
+            [
+              [
+                102,
+                180
+              ],
+              [
+                378,
+                180
+              ],
+              [
+                378,
+                203
+              ],
+              [
+                102,
+                203
+              ]
+            ],
+            [
+              [
+                444,
+                180
+              ],
+              [
+                1030,
+                180
+              ],
+              [
+                1030,
+                204
+              ],
+              [
+                444,
+                204
+              ]
+            ],
+            [
+              [
+                102,
+                210
+              ],
+              [
+                327,
+                210
+              ],
+              [
+                327,
+                234
+              ],
+              [
+                102,
+                234
+              ]
+            ],
+            [
+              [
+                440,
+                206
+              ],
+              [
+                527,
+                204
+              ],
+              [
+                528,
+                235
+              ],
+              [
+                441,
+                238
+              ]
+            ],
+            [
+              [
+                444,
+                276
+              ],
+              [
+                1078,
+                276
+              ],
+              [
+                1078,
+                300
+              ],
+              [
+                444,
+                300
+              ]
+            ],
+            [
+              [
+                102,
+                306
+              ],
+              [
+                318,
+                306
+              ],
+              [
+                318,
+                330
+              ],
+              [
+                102,
+                330
+              ]
+            ],
+            [
+              [
+                441,
+                304
+              ],
+              [
+                1058,
+                305
+              ],
+              [
+                1058,
+                332
+              ],
+              [
+                441,
+                331
+              ]
+            ],
+            [
+              [
+                439,
+                331
+              ],
+              [
+                511,
+                331
+              ],
+              [
+                511,
+                363
+              ],
+              [
+                439,
+                363
+              ]
+            ],
+            [
+              [
+                444,
+                384
+              ],
+              [
+                997,
+                384
+              ],
+              [
+                997,
+                408
+              ],
+              [
+                444,
+                408
+              ]
+            ],
+            [
+              [
+                99,
+                410
+              ],
+              [
+                347,
+                412
+              ],
+              [
+                347,
+                439
+              ],
+              [
+                99,
+                437
+              ]
+            ],
+            [
+              [
+                444,
+                414
+              ],
+              [
+                1035,
+                414
+              ],
+              [
+                1035,
+                438
+              ],
+              [
+                444,
+                438
+              ]
+            ],
+            [
+              [
+                99,
+                442
+              ],
+              [
+                177,
+                442
+              ],
+              [
+                177,
+                470
+              ],
+              [
+                99,
+                470
+              ]
+            ],
+            [
+              [
+                443,
+                444
+              ],
+              [
+                1023,
+                442
+              ],
+              [
+                1023,
+                465
+              ],
+              [
+                443,
+                467
+              ]
+            ],
+            [
+              [
+                444,
+                472
+              ],
+              [
+                797,
+                472
+              ],
+              [
+                797,
+                495
+              ],
+              [
+                444,
+                495
+              ]
+            ],
+            [
+              [
+                444,
+                521
+              ],
+              [
+                1027,
+                521
+              ],
+              [
+                1027,
+                544
+              ],
+              [
+                444,
+                544
+              ]
+            ],
+            [
+              [
+                100,
+                532
+              ],
+              [
+                401,
+                533
+              ],
+              [
+                401,
+                559
+              ],
+              [
+                100,
+                558
+              ]
+            ],
+            [
+              [
+                444,
+                549
+              ],
+              [
+                780,
+                549
+              ],
+              [
+                780,
+                572
+              ],
+              [
+                444,
+                572
+              ]
+            ],
+            [
+              [
+                443,
+                593
+              ],
+              [
+                1059,
+                594
+              ],
+              [
+                1059,
+                621
+              ],
+              [
+                443,
+                620
+              ]
+            ],
+            [
+              [
+                100,
+                607
+              ],
+              [
+                201,
+                607
+              ],
+              [
+                201,
+                636
+              ],
+              [
+                100,
+                636
+              ]
+            ],
+            [
+              [
+                442,
+                623
+              ],
+              [
+                732,
+                624
+              ],
+              [
+                732,
+                650
+              ],
+              [
+                442,
+                649
+              ]
+            ],
+            [
+              [
+                101,
+                689
+              ],
+              [
+                410,
+                689
+              ],
+              [
+                410,
+                713
+              ],
+              [
+                101,
+                713
+              ]
+            ],
+            [
+              [
+                442,
+                687
+              ],
+              [
+                810,
+                688
+              ],
+              [
+                810,
+                715
+              ],
+              [
+                442,
+                714
+              ]
+            ],
+            [
+              [
+                444,
+                746
+              ],
+              [
+                1049,
+                746
+              ],
+              [
+                1049,
+                770
+              ],
+              [
+                444,
+                770
+              ]
+            ],
+            [
+              [
+                102,
+                761
+              ],
+              [
+                397,
+                761
+              ],
+              [
+                397,
+                785
+              ],
+              [
+                102,
+                785
+              ]
+            ],
+            [
+              [
+                442,
+                774
+              ],
+              [
+                1060,
+                773
+              ],
+              [
+                1060,
+                800
+              ],
+              [
+                442,
+                801
+              ]
+            ],
+            [
+              [
+                102,
+                791
+              ],
+              [
+                395,
+                791
+              ],
+              [
+                395,
+                814
+              ],
+              [
+                102,
+                814
+              ]
+            ],
+            [
+              [
+                443,
+                805
+              ],
+              [
+                1013,
+                805
+              ],
+              [
+                1013,
+                829
+              ],
+              [
+                443,
+                829
+              ]
+            ],
+            [
+              [
+                101,
+                820
+              ],
+              [
+                397,
+                820
+              ],
+              [
+                397,
+                843
+              ],
+              [
+                101,
+                843
+              ]
+            ],
+            [
+              [
+                442,
+                832
+              ],
+              [
+                654,
+                834
+              ],
+              [
+                654,
+                857
+              ],
+              [
+                442,
+                855
+              ]
+            ],
+            [
+              [
+                443,
+                883
+              ],
+              [
+                1016,
+                884
+              ],
+              [
+                1016,
+                908
+              ],
+              [
+                443,
+                907
+              ]
+            ],
+            [
+              [
+                102,
+                914
+              ],
+              [
+                321,
+                914
+              ],
+              [
+                321,
+                938
+              ],
+              [
+                102,
+                938
+              ]
+            ],
+            [
+              [
+                444,
+                914
+              ],
+              [
+                1054,
+                914
+              ],
+              [
+                1054,
+                938
+              ],
+              [
+                444,
+                938
+              ]
+            ],
+            [
+              [
+                442,
+                941
+              ],
+              [
+                562,
+                941
+              ],
+              [
+                562,
+                966
+              ],
+              [
+                442,
+                966
+              ]
+            ],
+            [
+              [
+                443,
+                996
+              ],
+              [
+                993,
+                995
+              ],
+              [
+                994,
+                1022
+              ],
+              [
+                443,
+                1023
+              ]
+            ],
+            [
+              [
+                102,
+                1011
+              ],
+              [
+                325,
+                1011
+              ],
+              [
+                325,
+                1038
+              ],
+              [
+                102,
+                1038
+              ]
+            ],
+            [
+              [
+                442,
+                1026
+              ],
+              [
+                534,
+                1026
+              ],
+              [
+                534,
+                1054
+              ],
+              [
+                442,
+                1054
+              ]
+            ],
+            [
+              [
+                102,
+                1086
+              ],
+              [
+                340,
+                1086
+              ],
+              [
+                340,
+                1110
+              ],
+              [
+                102,
+                1110
+              ]
+            ],
+            [
+              [
+                444,
+                1088
+              ],
+              [
+                1032,
+                1088
+              ],
+              [
+                1032,
+                1111
+              ],
+              [
+                444,
+                1111
+              ]
+            ],
+            [
+              [
+                99,
+                1114
+              ],
+              [
+                258,
+                1116
+              ],
+              [
+                257,
+                1144
+              ],
+              [
+                99,
+                1141
+              ]
+            ],
+            [
+              [
+                444,
+                1116
+              ],
+              [
+                964,
+                1116
+              ],
+              [
+                964,
+                1138
+              ],
+              [
+                444,
+                1138
+              ]
+            ]
+          ],
+          "rec_boxes": [
+            [
+              25,
+              21,
+              64,
+              50
+            ],
+            [
+              83,
+              24,
+              377,
+              48
+            ],
+            [
+              67,
+              71,
+              340,
+              104
+            ],
+            [
+              212,
+              118,
+              310,
+              148
+            ],
+            [
+              659,
+              119,
+              874,
+              148
+            ],
+            [
+              102,
+              180,
+              378,
+              203
+            ],
+            [
+              444,
+              180,
+              1030,
+              204
+            ],
+            [
+              102,
+              210,
+              327,
+              234
+            ],
+            [
+              440,
+              204,
+              528,
+              238
+            ],
+            [
+              444,
+              276,
+              1078,
+              300
+            ],
+            [
+              102,
+              306,
+              318,
+              330
+            ],
+            [
+              441,
+              304,
+              1058,
+              332
+            ],
+            [
+              439,
+              331,
+              511,
+              363
+            ],
+            [
+              444,
+              384,
+              997,
+              408
+            ],
+            [
+              99,
+              410,
+              347,
+              439
+            ],
+            [
+              444,
+              414,
+              1035,
+              438
+            ],
+            [
+              99,
+              442,
+              177,
+              470
+            ],
+            [
+              443,
+              442,
+              1023,
+              467
+            ],
+            [
+              444,
+              472,
+              797,
+              495
+            ],
+            [
+              444,
+              521,
+              1027,
+              544
+            ],
+            [
+              100,
+              532,
+              401,
+              559
+            ],
+            [
+              444,
+              549,
+              780,
+              572
+            ],
+            [
+              443,
+              593,
+              1059,
+              621
+            ],
+            [
+              100,
+              607,
+              201,
+              636
+            ],
+            [
+              442,
+              623,
+              732,
+              650
+            ],
+            [
+              101,
+              689,
+              410,
+              713
+            ],
+            [
+              442,
+              687,
+              810,
+              715
+            ],
+            [
+              444,
+              746,
+              1049,
+              770
+            ],
+            [
+              102,
+              761,
+              397,
+              785
+            ],
+            [
+              442,
+              773,
+              1060,
+              801
+            ],
+            [
+              102,
+              791,
+              395,
+              814
+            ],
+            [
+              443,
+              805,
+              1013,
+              829
+            ],
+            [
+              101,
+              820,
+              397,
+              843
+            ],
+            [
+              442,
+              832,
+              654,
+              857
+            ],
+            [
+              443,
+              883,
+              1016,
+              908
+            ],
+            [
+              102,
+              914,
+              321,
+              938
+            ],
+            [
+              444,
+              914,
+              1054,
+              938
+            ],
+            [
+              442,
+              941,
+              562,
+              966
+            ],
+            [
+              443,
+              995,
+              994,
+              1023
+            ],
+            [
+              102,
+              1011,
+              325,
+              1038
+            ],
+            [
+              442,
+              1026,
+              534,
+              1054
+            ],
+            [
+              102,
+              1086,
+              340,
+              1110
+            ],
+            [
+              444,
+              1088,
+              1032,
+              1111
+            ],
+            [
+              99,
+              1114,
+              258,
+              1144
+            ],
+            [
+              444,
+              1116,
+              964,
+              1138
+            ]
+          ]
+        },
+        "table_res_list": [
+          {
+            "cell_box_list": [
+              [
+                94.74551510810852,
+                116.78427743911743,
+                432.274169921875,
+                263.7562255859375
+              ],
+              [
+                431.4043273925781,
+                116.66611921787262,
+                1095.4527587890625,
+                149.09557723999023
+              ],
+              [
+                431.6054382324219,
+                149.04384231567383,
+                1095.8156127929688,
+                263.8976287841797
+              ],
+              [
+                95.51865458488464,
+                263.93658447265625,
+                432.28314208984375,
+                372.4178161621094
+              ],
+              [
+                431.73211669921875,
+                264.1977844238281,
+                1096.6544189453125,
+                372.4183044433594
+              ],
+              [
+                95.41229510307312,
+                372.0567626953125,
+                432.2793884277344,
+                510.1117248535156
+              ],
+              [
+                431.5659484863281,
+                372.0171203613281,
+                1097.0263061523438,
+                510.2655944824219
+              ],
+              [
+                95.18080520629883,
+                510.0501403808594,
+                432.29364013671875,
+                585.0539245605469
+              ],
+              [
+                431.7498474121094,
+                510.1437072753906,
+                1097.0899047851562,
+                584.489013671875
+              ],
+              [
+                95.51228213310242,
+                584.9161682128906,
+                432.3207092285156,
+                660.7915649414062
+              ],
+              [
+                431.8177795410156,
+                584.3912963867188,
+                1096.7930297851562,
+                660.6480712890625
+              ],
+              [
+                95.4111955165863,
+                660.8960571289062,
+                432.3244323730469,
+                740.357421875
+              ],
+              [
+                431.786376953125,
+                660.6586303710938,
+                1095.6483764648438,
+                740.0916748046875
+              ],
+              [
+                95.44244050979614,
+                739.9642944335938,
+                432.2688903808594,
+                865.3969116210938
+              ],
+              [
+                431.7423095703125,
+                740.0895385742188,
+                1096.3085327148438,
+                865.2306518554688
+              ],
+              [
+                431.692626953125,
+                864.7501220703125,
+                1097.3110961914062,
+                986.0853271484375
+              ],
+              [
+                102.0,
+                914.0,
+                321.0,
+                938.0
+              ],
+              [
+                94.92233371734619,
+                986.2236328125,
+                432.2371826171875,
+                1063.8853759765625
+              ],
+              [
+                431.7476501464844,
+                986.2919921875,
+                1096.6336059570312,
+                1064.0918579101562
+              ],
+              [
+                95.7887716293335,
+                1083.5578002929688,
+                431.8072204589844,
+                1165.2920532226562
+              ],
+              [
+                431.8182067871094,
+                1079.5762329101562,
+                1096.0513916015625,
+                1162.0338745117188
+              ]
+            ],
+            "pred_html": "<html><body><table><tbody><tr><td colspan=\"2\"></td></tr><tr><td>Problem There is a black dot or dead pixel dot on the screen</td><td>Check the following</td></tr><tr><td>Cannot turn power on</td><td>Turn off the power supply, and check that the AC cord or DC cord are securely inserted. After checking, turn on the power supply again.</td></tr><tr><td>It takes time for image to appear</td><td>Since the monitor processes various signals digitally to reproduce beautiful images, it may take time before images appear when it is turned on, input is switched, or when the mode is switched to “Multi Window”.</td></tr><tr><td>There are spots on the screen</td><td>There may be electrical distortion from vehicles, trains, high voltage lines or fluorescent lamps.</td></tr><tr><td>Bad color</td><td>Color density or tint control may not be adjusted properly. (See the adjusted value of image.)</td></tr><tr><td>Image appears and disappears</td><td>Input may not be connected properly.</td></tr><tr><td>When changing the scan size, the top and bottom part of the screen does not show images</td><td>When using a video software program (such as a cinema size program) with a screen wider than one in the 16:9 mode, blank areas separate from the images are formed at the top and bottom of the screen.</td></tr><tr><td>Due to the characteristics of the display control, contour of animated parts of images may seem to flicker, but that is not a breakdown.</td><td>Image contour flickers</td></tr><tr><td>Color is extremely bad</td><td>Input configuration “RGB\"/“YPBPR” may not be selected properly.</td></tr><tr><td>The POWER indicator is flashing orange</td><td>After checking the number of flashes, turn off the power and contact the dealer where the monitor was purchased.</td></tr></tbody></table></body></html>",
+            "table_ocr_pred": {
+              "rec_polys": [
+                [
+                  [
+                    213,
+                    118
+                  ],
+                  [
+                    310,
+                    120
+                  ],
+                  [
+                    310,
+                    148
+                  ],
+                  [
+                    212,
+                    145
+                  ]
+                ],
+                [
+                  [
+                    659,
+                    119
+                  ],
+                  [
+                    874,
+                    121
+                  ],
+                  [
+                    874,
+                    148
+                  ],
+                  [
+                    659,
+                    145
+                  ]
+                ],
+                [
+                  [
+                    102,
+                    180
+                  ],
+                  [
+                    378,
+                    180
+                  ],
+                  [
+                    378,
+                    203
+                  ],
+                  [
+                    102,
+                    203
+                  ]
+                ],
+                [
+                  [
+                    444,
+                    180
+                  ],
+                  [
+                    1030,
+                    180
+                  ],
+                  [
+                    1030,
+                    204
+                  ],
+                  [
+                    444,
+                    204
+                  ]
+                ],
+                [
+                  [
+                    102,
+                    210
+                  ],
+                  [
+                    327,
+                    210
+                  ],
+                  [
+                    327,
+                    234
+                  ],
+                  [
+                    102,
+                    234
+                  ]
+                ],
+                [
+                  [
+                    440,
+                    206
+                  ],
+                  [
+                    527,
+                    204
+                  ],
+                  [
+                    528,
+                    235
+                  ],
+                  [
+                    441,
+                    238
+                  ]
+                ],
+                [
+                  [
+                    444,
+                    276
+                  ],
+                  [
+                    1078,
+                    276
+                  ],
+                  [
+                    1078,
+                    300
+                  ],
+                  [
+                    444,
+                    300
+                  ]
+                ],
+                [
+                  [
+                    102,
+                    306
+                  ],
+                  [
+                    318,
+                    306
+                  ],
+                  [
+                    318,
+                    330
+                  ],
+                  [
+                    102,
+                    330
+                  ]
+                ],
+                [
+                  [
+                    441,
+                    304
+                  ],
+                  [
+                    1058,
+                    305
+                  ],
+                  [
+                    1058,
+                    332
+                  ],
+                  [
+                    441,
+                    331
+                  ]
+                ],
+                [
+                  [
+                    439,
+                    331
+                  ],
+                  [
+                    511,
+                    331
+                  ],
+                  [
+                    511,
+                    363
+                  ],
+                  [
+                    439,
+                    363
+                  ]
+                ],
+                [
+                  [
+                    444,
+                    384
+                  ],
+                  [
+                    997,
+                    384
+                  ],
+                  [
+                    997,
+                    408
+                  ],
+                  [
+                    444,
+                    408
+                  ]
+                ],
+                [
+                  [
+                    99,
+                    410
+                  ],
+                  [
+                    347,
+                    412
+                  ],
+                  [
+                    347,
+                    439
+                  ],
+                  [
+                    99,
+                    437
+                  ]
+                ],
+                [
+                  [
+                    444,
+                    414
+                  ],
+                  [
+                    1035,
+                    414
+                  ],
+                  [
+                    1035,
+                    438
+                  ],
+                  [
+                    444,
+                    438
+                  ]
+                ],
+                [
+                  [
+                    99,
+                    442
+                  ],
+                  [
+                    177,
+                    442
+                  ],
+                  [
+                    177,
+                    470
+                  ],
+                  [
+                    99,
+                    470
+                  ]
+                ],
+                [
+                  [
+                    443,
+                    444
+                  ],
+                  [
+                    1023,
+                    442
+                  ],
+                  [
+                    1023,
+                    465
+                  ],
+                  [
+                    443,
+                    467
+                  ]
+                ],
+                [
+                  [
+                    444,
+                    472
+                  ],
+                  [
+                    797,
+                    472
+                  ],
+                  [
+                    797,
+                    495
+                  ],
+                  [
+                    444,
+                    495
+                  ]
+                ],
+                [
+                  [
+                    444,
+                    521
+                  ],
+                  [
+                    1027,
+                    521
+                  ],
+                  [
+                    1027,
+                    544
+                  ],
+                  [
+                    444,
+                    544
+                  ]
+                ],
+                [
+                  [
+                    100,
+                    532
+                  ],
+                  [
+                    401,
+                    533
+                  ],
+                  [
+                    401,
+                    559
+                  ],
+                  [
+                    100,
+                    558
+                  ]
+                ],
+                [
+                  [
+                    444,
+                    549
+                  ],
+                  [
+                    780,
+                    549
+                  ],
+                  [
+                    780,
+                    572
+                  ],
+                  [
+                    444,
+                    572
+                  ]
+                ],
+                [
+                  [
+                    443,
+                    593
+                  ],
+                  [
+                    1059,
+                    594
+                  ],
+                  [
+                    1059,
+                    621
+                  ],
+                  [
+                    443,
+                    620
+                  ]
+                ],
+                [
+                  [
+                    100,
+                    607
+                  ],
+                  [
+                    201,
+                    607
+                  ],
+                  [
+                    201,
+                    636
+                  ],
+                  [
+                    100,
+                    636
+                  ]
+                ],
+                [
+                  [
+                    442,
+                    623
+                  ],
+                  [
+                    732,
+                    624
+                  ],
+                  [
+                    732,
+                    650
+                  ],
+                  [
+                    442,
+                    649
+                  ]
+                ],
+                [
+                  [
+                    101,
+                    689
+                  ],
+                  [
+                    410,
+                    689
+                  ],
+                  [
+                    410,
+                    713
+                  ],
+                  [
+                    101,
+                    713
+                  ]
+                ],
+                [
+                  [
+                    442,
+                    687
+                  ],
+                  [
+                    810,
+                    688
+                  ],
+                  [
+                    810,
+                    715
+                  ],
+                  [
+                    442,
+                    714
+                  ]
+                ],
+                [
+                  [
+                    444,
+                    746
+                  ],
+                  [
+                    1049,
+                    746
+                  ],
+                  [
+                    1049,
+                    770
+                  ],
+                  [
+                    444,
+                    770
+                  ]
+                ],
+                [
+                  [
+                    102,
+                    761
+                  ],
+                  [
+                    397,
+                    761
+                  ],
+                  [
+                    397,
+                    785
+                  ],
+                  [
+                    102,
+                    785
+                  ]
+                ],
+                [
+                  [
+                    442,
+                    774
+                  ],
+                  [
+                    1060,
+                    773
+                  ],
+                  [
+                    1060,
+                    800
+                  ],
+                  [
+                    442,
+                    801
+                  ]
+                ],
+                [
+                  [
+                    102,
+                    791
+                  ],
+                  [
+                    395,
+                    791
+                  ],
+                  [
+                    395,
+                    814
+                  ],
+                  [
+                    102,
+                    814
+                  ]
+                ],
+                [
+                  [
+                    443,
+                    805
+                  ],
+                  [
+                    1013,
+                    805
+                  ],
+                  [
+                    1013,
+                    829
+                  ],
+                  [
+                    443,
+                    829
+                  ]
+                ],
+                [
+                  [
+                    101,
+                    820
+                  ],
+                  [
+                    397,
+                    820
+                  ],
+                  [
+                    397,
+                    843
+                  ],
+                  [
+                    101,
+                    843
+                  ]
+                ],
+                [
+                  [
+                    442,
+                    832
+                  ],
+                  [
+                    654,
+                    834
+                  ],
+                  [
+                    654,
+                    857
+                  ],
+                  [
+                    442,
+                    855
+                  ]
+                ],
+                [
+                  [
+                    443,
+                    883
+                  ],
+                  [
+                    1016,
+                    884
+                  ],
+                  [
+                    1016,
+                    908
+                  ],
+                  [
+                    443,
+                    907
+                  ]
+                ],
+                [
+                  [
+                    102,
+                    914
+                  ],
+                  [
+                    321,
+                    914
+                  ],
+                  [
+                    321,
+                    938
+                  ],
+                  [
+                    102,
+                    938
+                  ]
+                ],
+                [
+                  [
+                    444,
+                    914
+                  ],
+                  [
+                    1054,
+                    914
+                  ],
+                  [
+                    1054,
+                    938
+                  ],
+                  [
+                    444,
+                    938
+                  ]
+                ],
+                [
+                  [
+                    442,
+                    941
+                  ],
+                  [
+                    562,
+                    941
+                  ],
+                  [
+                    562,
+                    966
+                  ],
+                  [
+                    442,
+                    966
+                  ]
+                ],
+                [
+                  [
+                    443,
+                    996
+                  ],
+                  [
+                    993,
+                    995
+                  ],
+                  [
+                    994,
+                    1022
+                  ],
+                  [
+                    443,
+                    1023
+                  ]
+                ],
+                [
+                  [
+                    102,
+                    1011
+                  ],
+                  [
+                    325,
+                    1011
+                  ],
+                  [
+                    325,
+                    1038
+                  ],
+                  [
+                    102,
+                    1038
+                  ]
+                ],
+                [
+                  [
+                    442,
+                    1026
+                  ],
+                  [
+                    534,
+                    1026
+                  ],
+                  [
+                    534,
+                    1054
+                  ],
+                  [
+                    442,
+                    1054
+                  ]
+                ],
+                [
+                  [
+                    102,
+                    1086
+                  ],
+                  [
+                    340,
+                    1086
+                  ],
+                  [
+                    340,
+                    1110
+                  ],
+                  [
+                    102,
+                    1110
+                  ]
+                ],
+                [
+                  [
+                    444,
+                    1088
+                  ],
+                  [
+                    1032,
+                    1088
+                  ],
+                  [
+                    1032,
+                    1111
+                  ],
+                  [
+                    444,
+                    1111
+                  ]
+                ],
+                [
+                  [
+                    99,
+                    1114
+                  ],
+                  [
+                    258,
+                    1116
+                  ],
+                  [
+                    257,
+                    1144
+                  ],
+                  [
+                    99,
+                    1141
+                  ]
+                ],
+                [
+                  [
+                    444,
+                    1116
+                  ],
+                  [
+                    964,
+                    1116
+                  ],
+                  [
+                    964,
+                    1138
+                  ],
+                  [
+                    444,
+                    1138
+                  ]
+                ]
+              ],
+              "rec_texts": [
+                "Problem",
+                "Check the following",
+                "There is a black dot or dead",
+                "A missing pixel does not constitute an out of spec. defective",
+                "pixel dot on the screen",
+                "product",
+                "Turn off the power supply, and check that the AC cord or DC cord",
+                "Cannot turn power on",
+                "are securely inserted. After checking, turn on the power supply",
+                "again.",
+                "Since the monitor processes various signals digitally to",
+                "It takes time for image to",
+                "reproduce beautiful images, it may take time before images",
+                "appear",
+                "appear when it is turned on, input is switched, or when the",
+                "mode is switched to “Multi Window”.",
+                "There may be electrical distortion from vehicles, trains, high",
+                "There are spots on the screen",
+                "voltage lines or fluorescent lamps.",
+                "Color density or tint control may not be adjusted properly. (See",
+                "Bad color",
+                "the adjusted value of image.)",
+                "Image appears and disappears",
+                "Input may not be connected properly.",
+                "When using a video software program (such as a cinema size",
+                "When changing the scan size,",
+                "program) with a screen wider than one in the 16:9 mode, blank",
+                "the top and bottom part of the",
+                "areas separate from the images are formed at the top and",
+                "screen does not show images",
+                "bottom of the screen.",
+                "Due to the characteristics of the display control, contour of",
+                "Image contour flickers",
+                "animated parts of images may seem to flicker, but that is not a",
+                "breakdown.",
+                "Input configuration “RGB\"/“YPBPR” may not be selected",
+                "Color is extremely bad",
+                "properly.",
+                "The POWER indicator is",
+                "After checking the number of flashes, turn off the power and",
+                "flashing orange",
+                "contact the dealer where the monitor was purchased."
+              ],
+              "rec_scores": [
+                0.9999953508377075,
+                0.9999979734420776,
+                0.994036853313446,
+                0.9998822808265686,
+                0.9868564009666443,
+                0.999997079372406,
+                0.9884741902351379,
+                0.9999778866767883,
+                0.9977636337280273,
+                0.999998152256012,
+                0.9996206164360046,
+                0.9976056814193726,
+                0.9957795143127441,
+                0.9999907612800598,
+                0.986127495765686,
+                0.9729833602905273,
+                0.9999718070030212,
+                0.9999715685844421,
+                0.9999863505363464,
+                0.9945588111877441,
+                0.9999945759773254,
+                0.9948405623435974,
+                0.9999847412109375,
+                0.999993622303009,
+                0.9997966885566711,
+                0.9999494552612305,
+                0.9966365694999695,
+                0.9957727789878845,
+                0.9926670789718628,
+                0.9999740123748779,
+                0.999976634979248,
+                0.9996770024299622,
+                0.9999711513519287,
+                0.9985659122467041,
+                0.999997615814209,
+                0.9729073643684387,
+                0.9715511798858643,
+                0.9999975562095642,
+                0.9992269277572632,
+                0.9984712600708008,
+                0.9999935030937195,
+                0.9999871850013733
+              ],
+              "rec_boxes": [
+                [
+                  212,
+                  118,
+                  310,
+                  148
+                ],
+                [
+                  659,
+                  119,
+                  874,
+                  148
+                ],
+                [
+                  102,
+                  180,
+                  378,
+                  203
+                ],
+                [
+                  444,
+                  180,
+                  1030,
+                  204
+                ],
+                [
+                  102,
+                  210,
+                  327,
+                  234
+                ],
+                [
+                  440,
+                  204,
+                  528,
+                  238
+                ],
+                [
+                  444,
+                  276,
+                  1078,
+                  300
+                ],
+                [
+                  102,
+                  306,
+                  318,
+                  330
+                ],
+                [
+                  441,
+                  304,
+                  1058,
+                  332
+                ],
+                [
+                  439,
+                  331,
+                  511,
+                  363
+                ],
+                [
+                  444,
+                  384,
+                  997,
+                  408
+                ],
+                [
+                  99,
+                  410,
+                  347,
+                  439
+                ],
+                [
+                  444,
+                  414,
+                  1035,
+                  438
+                ],
+                [
+                  99,
+                  442,
+                  177,
+                  470
+                ],
+                [
+                  443,
+                  442,
+                  1023,
+                  467
+                ],
+                [
+                  444,
+                  472,
+                  797,
+                  495
+                ],
+                [
+                  444,
+                  521,
+                  1027,
+                  544
+                ],
+                [
+                  100,
+                  532,
+                  401,
+                  559
+                ],
+                [
+                  444,
+                  549,
+                  780,
+                  572
+                ],
+                [
+                  443,
+                  593,
+                  1059,
+                  621
+                ],
+                [
+                  100,
+                  607,
+                  201,
+                  636
+                ],
+                [
+                  442,
+                  623,
+                  732,
+                  650
+                ],
+                [
+                  101,
+                  689,
+                  410,
+                  713
+                ],
+                [
+                  442,
+                  687,
+                  810,
+                  715
+                ],
+                [
+                  444,
+                  746,
+                  1049,
+                  770
+                ],
+                [
+                  102,
+                  761,
+                  397,
+                  785
+                ],
+                [
+                  442,
+                  773,
+                  1060,
+                  801
+                ],
+                [
+                  102,
+                  791,
+                  395,
+                  814
+                ],
+                [
+                  443,
+                  805,
+                  1013,
+                  829
+                ],
+                [
+                  101,
+                  820,
+                  397,
+                  843
+                ],
+                [
+                  442,
+                  832,
+                  654,
+                  857
+                ],
+                [
+                  443,
+                  883,
+                  1016,
+                  908
+                ],
+                [
+                  102,
+                  914,
+                  321,
+                  938
+                ],
+                [
+                  444,
+                  914,
+                  1054,
+                  938
+                ],
+                [
+                  442,
+                  941,
+                  562,
+                  966
+                ],
+                [
+                  443,
+                  995,
+                  994,
+                  1023
+                ],
+                [
+                  102,
+                  1011,
+                  325,
+                  1038
+                ],
+                [
+                  442,
+                  1026,
+                  534,
+                  1054
+                ],
+                [
+                  102,
+                  1086,
+                  340,
+                  1110
+                ],
+                [
+                  444,
+                  1088,
+                  1032,
+                  1111
+                ],
+                [
+                  99,
+                  1114,
+                  258,
+                  1144
+                ],
+                [
+                  444,
+                  1116,
+                  964,
+                  1138
+                ]
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "blocks": [
+      {
+        "element_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p30:structure:0",
+        "id_origin": "project_generated",
+        "page_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p30",
+        "source": "pp_structure_v3",
+        "source_list_index": 0,
+        "model_block_id": 0,
+        "model_block_order": 1,
+        "model_group_id": null,
+        "label": "number",
+        "content": "29",
+        "bbox_image_pixels": [
+          30.0,
+          25.0,
+          57.0,
+          43.0
+        ],
+        "polygon_pdf_points": [
+          [
+            15.0,
+            12.5
+          ],
+          [
+            28.5,
+            12.5
+          ],
+          [
+            28.5,
+            21.5
+          ],
+          [
+            15.0,
+            21.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          15.0,
+          12.5,
+          28.5,
+          21.5
+        ]
+      },
+      {
+        "element_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p30:structure:1",
+        "id_origin": "project_generated",
+        "page_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p30",
+        "source": "pp_structure_v3",
+        "source_list_index": 1,
+        "model_block_id": 1,
+        "model_block_order": 2,
+        "model_group_id": null,
+        "label": "header",
+        "content": "4K UHD Display User Manual ",
+        "bbox_image_pixels": [
+          83.0,
+          23.0,
+          374.0,
+          44.0
+        ],
+        "polygon_pdf_points": [
+          [
+            41.5,
+            11.5
+          ],
+          [
+            187.0,
+            11.5
+          ],
+          [
+            187.0,
+            22.0
+          ],
+          [
+            41.5,
+            22.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          41.5,
+          11.5,
+          187.0,
+          22.0
+        ]
+      },
+      {
+        "element_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p30:structure:2",
+        "id_origin": "project_generated",
+        "page_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p30",
+        "source": "pp_structure_v3",
+        "source_list_index": 2,
+        "model_block_id": 2,
+        "model_block_order": 3,
+        "model_group_id": null,
+        "label": "paragraph_title",
+        "content": "3.9 Troubleshooting ",
+        "bbox_image_pixels": [
+          68.0,
+          73.0,
+          338.0,
+          100.0
+        ],
+        "polygon_pdf_points": [
+          [
+            34.0,
+            36.5
+          ],
+          [
+            169.0,
+            36.5
+          ],
+          [
+            169.0,
+            50.0
+          ],
+          [
+            34.0,
+            50.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          34.0,
+          36.5,
+          169.0,
+          50.0
+        ]
+      },
+      {
+        "element_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p30:structure:3",
+        "id_origin": "project_generated",
+        "page_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p30",
+        "source": "pp_structure_v3",
+        "source_list_index": 3,
+        "model_block_id": 3,
+        "model_block_order": null,
+        "model_group_id": null,
+        "label": "table",
+        "content": "<html><body><table><tbody><tr><td colspan=\"2\"></td></tr><tr><td>Problem There is a black dot or dead pixel dot on the screen</td><td>Check the following</td></tr><tr><td>Cannot turn power on</td><td>Turn off the power supply, and check that the AC cord or DC cord are securely inserted. After checking, turn on the power supply again.</td></tr><tr><td>It takes time for image to appear</td><td>Since the monitor processes various signals digitally to reproduce beautiful images, it may take time before images appear when it is turned on, input is switched, or when the mode is switched to “Multi Window”.</td></tr><tr><td>There are spots on the screen</td><td>There may be electrical distortion from vehicles, trains, high voltage lines or fluorescent lamps.</td></tr><tr><td>Bad color</td><td>Color density or tint control may not be adjusted properly. (See the adjusted value of image.)</td></tr><tr><td>Image appears and disappears</td><td>Input may not be connected properly.</td></tr><tr><td>When changing the scan size, the top and bottom part of the screen does not show images</td><td>When using a video software program (such as a cinema size program) with a screen wider than one in the 16:9 mode, blank areas separate from the images are formed at the top and bottom of the screen.</td></tr><tr><td>Due to the characteristics of the display control, contour of animated parts of images may seem to flicker, but that is not a breakdown.</td><td>Image contour flickers</td></tr><tr><td>Color is extremely bad</td><td>Input configuration “RGB\"/“YPBPR” may not be selected properly.</td></tr><tr><td>The POWER indicator is flashing orange</td><td>After checking the number of flashes, turn off the power and contact the dealer where the monitor was purchased.</td></tr></tbody></table></body></html>",
+        "bbox_image_pixels": [
+          91.0,
+          115.0,
+          1102.0,
+          1166.0
+        ],
+        "polygon_pdf_points": [
+          [
+            45.5,
+            57.5
+          ],
+          [
+            551.0,
+            57.5
+          ],
+          [
+            551.0,
+            583.0
+          ],
+          [
+            45.5,
+            583.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          45.5,
+          57.5,
+          551.0,
+          583.0
+        ]
+      }
+    ],
+    "block_count": 4,
+    "character_count": 1854,
+    "input_image": {
+      "width": 1224,
+      "height": 1584,
+      "color_order": "BGR",
+      "coordinate_system": "rendered_page_image_pixels"
+    },
+    "result_images": {
+      "status": "ok",
+      "items": [
+        {
+          "reference": "imgs/img_in_table_box_91_115_1102_1166.jpg",
+          "path": "documents/f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a/page_00030/imgs/img_in_table_box_91_115_1102_1166.jpg",
+          "sha256": "44f59bcfb01e0aa0a74ccd5b3913670151722ade06b53f74d0c969757cbadb31"
+        }
+      ]
+    },
+    "elapsed_seconds": 44.377050818060525,
+    "coordinate_status": "ok"
+  },
+  "review": {
+    "review_page_number": 30,
+    "status": "ok",
+    "drawn_count": 4,
+    "warnings": [],
+    "boundary_rounding": [],
+    "boundary_tolerance_points": 0.5,
+    "json_path": "documents/f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a/page_00030.json",
+    "path": "documents/f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a/review_structure.pdf"
+  },
+  "elapsed_seconds": 45.658951085060835,
+  "experiment": {
+    "run_id": "12963a77-bf50-4f4a-a1e6-2fb731d0c919",
+    "stage_run_id": "abe2140c-99ec-4850-90c9-d036d7fe6957"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "code_sha256": {
+    "common/__init__.py": "c2c9f12cc6310f7d84a98fa585b2943a51efed69bb708260526d65f2f413635a",
+    "common/files.py": "298c1f68e948e8ee41f895788014e83dcd1374642132c3e30625992a48a07a99",
+    "common/redaction.py": "b155c293493e1643807eb8aaf696ba89202c431d6a67c09653effccc29831c93",
+    "parsing/enrich.py": "abf4b9bb84d02d856c75c06292eaa5d9b561cced46c8e9054173ac2c9d8afd10",
+    "parsing/quality_checks.py": "83340e9ee0ceb81eb2a7326b1ab41dbba94a83ab1786b274216a34bb9db47657",
+    "parsing/structure_parser.py": "b3a1a8352a7a92d98a9f39cb4fa3e6a482b1ea41c4550f72deab30a938ed2d6b",
+    "parsing/table_resplit.py": "7be51ef497ce93be05b6ecfa83b63d2084f117ba6d4bd7bd2ba3371846197a16",
+    "parsing/table_text_layer.py": "56463fcde5d81e428ef8ee34a352bb335ea6d157f7a4f3410dcf8f9da15e9338",
+    "parsing/text_layer.py": "6fd004d03bc12d3ba5463b696b20436d09cac0f1322dc9070644d5e82a778fb2"
+  },
+  "config": {
+    "cpu_threads": 4,
+    "device": "cpu",
+    "input_run": "../outputs/parsing_structure_20261115T230635858744Z",
+    "max_pieces": 4,
+    "min_band_pixels": 2,
+    "output_root": "../outputs",
+    "schema_version": "project.table_resplit.v2",
+    "structures": {
+      "min_piece_pixels": 20,
+      "min_vertical_band_pixels": 20
+    },
+    "table_options": {
+      "use_e2e_wired_table_rec_model": false,
+      "use_e2e_wireless_table_rec_model": true,
+      "use_ocr_results_with_table_cells": true,
+      "use_table_orientation_classify": true,
+      "use_wired_table_cells_trans_to_html": false,
+      "use_wireless_table_cells_trans_to_html": false
+    },
+    "white_threshold": 245
+  },
+  "config_path": "/home/yeeun-hwang/abs-sandbox/MMDocIR_Multimodal_RAG/configs/table_resplit.json",
+  "config_sha256": "f7f6574a73b52c37a67b3e48d529e237020d7c2629ced61d93024ed90d8e9d49",
+  "input_run": "/home/yeeun-hwang/abs-sandbox/MMDocIR_Multimodal_RAG/outputs/parsing_structure_20261115T230635858744Z",
+  "input_run_json_sha256": "80701374fb05dafafec6b7058bf8c772b9afd9c2d28462b4949e847406de985c",
+  "quality_checks": {
+    "limits": {
+      "arithmetic_row_min_values": 5,
+      "arithmetic_run_length": 50,
+      "cjk_min_latin_tokens": 20,
+      "cjk_minority_ratio": 0.05,
+      "coordinate_tolerance": 1e-05,
+      "dominant_token_ratio": 0.5,
+      "long_sequence_length": 50,
+      "maximum_characters": 10000,
+      "maximum_grid_slots": 20000,
+      "maximum_sequence_digits": 9,
+      "minimum_tokens": 40,
+      "repeated_trigram_ratio": 0.7,
+      "span_join_max_gap_em": 0.1,
+      "table_cell_gap": 6.0,
+      "table_row_y_tolerance": 3.0,
+      "table_structure_tokens": 500,
+      "table_text_layer_min_numbers": 5,
+      "text_block_min_tokens": 5,
+      "text_block_text_layer_recall": 0.5,
+      "truncated_word_max_overlap": 0.7,
+      "truncated_word_min_overlap": 0.1,
+      "uncovered_text_lines": 10,
+      "visual_text_layer_min_font_points": 4.0,
+      "visual_text_layer_min_words": 20,
+      "visual_text_layer_recall": 0.9,
+      "year_range": [
+        1900,
+        2100
+      ]
+    },
+    "path": "/home/yeeun-hwang/abs-sandbox/MMDocIR_Multimodal_RAG/configs/quality_checks.json",
+    "sha256": "c925297bbe255e729c58a9f44520ab2029b5388450306146fca6f00e4e9694f5"
+  },
+  "schema_version": "project.table_resplit.v2",
+  "started_at_utc": "2026-11-21T04:37:03.131824+00:00"
+}

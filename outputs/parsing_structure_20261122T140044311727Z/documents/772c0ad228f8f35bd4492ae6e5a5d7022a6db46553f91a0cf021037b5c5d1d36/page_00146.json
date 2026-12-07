@@ -1,0 +1,3272 @@
+{
+  "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p146",
+  "id_origin": "project_generated",
+  "document_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36",
+  "document_name": "3M_2018_10K",
+  "page_number": 146,
+  "page_numbering": "pdf_viewer_1_based",
+  "page_index": 145,
+  "source_sha256": "faf10c53fc6f1a8aa346ec3db79145e3ae6fbb3753c8064924e174d0a973934d",
+  "status": "ok",
+  "geometry": {
+    "coordinate_system": "pymupdf_unrotated_page_points",
+    "origin": "top_left_of_unrotated_page",
+    "unit": "point_1/72_inch",
+    "rotation_degrees": 0,
+    "mediabox": [
+      0.0,
+      0.0,
+      612.0,
+      792.0
+    ],
+    "cropbox": [
+      0.0,
+      0.0,
+      612.0,
+      792.0
+    ],
+    "rotated_page_rect": [
+      0.0,
+      0.0,
+      612.0,
+      792.0
+    ]
+  },
+  "native": {
+    "status": "ok",
+    "text": " \nEXHIBIT 10.8\n \n3M COMPANY\n2016 LONG-TERM INCENTIVE PLAN\nDEFERRED STOCK UNIT AWARD AGREEMENT\n Pursuant to the 3M Company 2016 Long-Term Incentive Plan (as amended from time to time, the “Plan”), 3M Company (the\n“Company”) granted to the nonemployee member of the Company’s Board of Directors (the “Board”) listed below (“Participant”) the\nDeferred Stock Units described below (the “DSUs”).  The DSUs are subject to the terms and conditions set forth in this Deferred Stock Unit\nAward Agreement (this “Agreement”) and the Plan.  The Plan is incorporated into this Deferred Stock Unit Award Agreement by reference.\nParticipant:\n \nGrant Date:\n \nNumber of DSUs:\n \nVesting Schedule:\nThe DSUs shall be fully vested upon grant.\n \n \n ELECTRONIC ACCEPTANCE OF AWARD:\nBy clicking on the “ACCEPT” box on the “Grant Terms and Agreement” page, you agree to be bound by\nthe terms and conditions of this Agreement and the Plan.  You acknowledge that you have reviewed and fully\nunderstand all of the provisions of this Agreement and the Plan, and have had the opportunity to obtain\nadvice of counsel prior to accepting the grant of the DSUs pursuant to this Agreement.  You hereby agree to\naccept as binding, conclusive and final all decisions or interpretations of the Administrator upon any\nquestions arising under the Plan or relating to the DSUs.\n \n ",
+    "raw": {
+      "width": 612.0,
+      "height": 792.0,
+      "blocks": [
+        {
+          "type": 0,
+          "number": 0,
+          "flags": 0,
+          "bbox": [
+            469.5000305175781,
+            19.279979705810547,
+            518.3969116210938,
+            36.78720474243164
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 9.0,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    511.5000305175781,
+                    27.299999237060547
+                  ],
+                  "bbox": [
+                    511.5000305175781,
+                    19.279979705810547,
+                    513.7320556640625,
+                    29.246776580810547
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                511.5000305175781,
+                19.279979705810547,
+                513.7320556640625,
+                29.246776580810547
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 20,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "EXHIBIT 10.8",
+                  "origin": [
+                    469.5000305175781,
+                    35.099998474121094
+                  ],
+                  "bbox": [
+                    469.5000305175781,
+                    28.149314880371094,
+                    518.3969116210938,
+                    36.78720474243164
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                469.5000305175781,
+                28.149314880371094,
+                518.3969116210938,
+                36.78720474243164
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 1,
+          "flags": 0,
+          "bbox": [
+            516.9000244140625,
+            35.949317932128906,
+            518.8344116210938,
+            44.58720779418945
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    516.9000244140625,
+                    42.900001525878906
+                  ],
+                  "bbox": [
+                    516.9000244140625,
+                    35.949317932128906,
+                    518.8344116210938,
+                    44.58720779418945
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                516.9000244140625,
+                35.949317932128906,
+                518.8344116210938,
+                44.58720779418945
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 2,
+          "flags": 0,
+          "bbox": [
+            232.8000030517578,
+            53.34931945800781,
+            368.4723205566406,
+            69.78721618652344
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 20,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "3M COMPANY",
+                  "origin": [
+                    273.6000061035156,
+                    60.30000305175781
+                  ],
+                  "bbox": [
+                    273.6000061035156,
+                    53.34931945800781,
+                    327.4566955566406,
+                    61.98720932006836
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                273.6000061035156,
+                53.34931945800781,
+                327.4566955566406,
+                61.98720932006836
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 20,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "2016 LONG-TERM INCENTIVE PLAN",
+                  "origin": [
+                    232.8000030517578,
+                    68.10000610351562
+                  ],
+                  "bbox": [
+                    232.8000030517578,
+                    61.149322509765625,
+                    368.4723205566406,
+                    69.78721618652344
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                232.8000030517578,
+                61.149322509765625,
+                368.4723205566406,
+                69.78721618652344
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 3,
+          "flags": 0,
+          "bbox": [
+            211.8000030517578,
+            78.54931640625,
+            390.541748046875,
+            87.18721008300781
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 20,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "DEFERRED STOCK UNIT AWARD AGREEMENT",
+                  "origin": [
+                    211.8000030517578,
+                    85.5
+                  ],
+                  "bbox": [
+                    211.8000030517578,
+                    78.54931640625,
+                    390.541748046875,
+                    87.18721008300781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                211.8000030517578,
+                78.54931640625,
+                390.541748046875,
+                87.18721008300781
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 4,
+          "flags": 0,
+          "bbox": [
+            82.5,
+            95.9493179321289,
+            520.2621459960938,
+            127.98721313476562
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " Pursuant to the 3M Company 2016 Long-Term Incentive Plan (as amended from time to time, the “",
+                  "origin": [
+                    111.30000305175781,
+                    102.9000015258789
+                  ],
+                  "bbox": [
+                    111.30000305175781,
+                    95.9493179321289,
+                    436.39764404296875,
+                    104.58721160888672
+                  ]
+                },
+                {
+                  "size": 7.800000190734863,
+                  "flags": 22,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "TimesNewRomanPS-BoldItalicMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Plan",
+                  "origin": [
+                    434.1000061035156,
+                    102.9000015258789
+                  ],
+                  "bbox": [
+                    434.1000061035156,
+                    95.9493179321289,
+                    449.2337341308594,
+                    104.58721160888672
+                  ]
+                },
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "”), 3M Company (the",
+                  "origin": [
+                    449.1000061035156,
+                    102.9000015258789
+                  ],
+                  "bbox": [
+                    449.1000061035156,
+                    95.9493179321289,
+                    518.59765625,
+                    104.58721160888672
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                111.30000305175781,
+                95.9493179321289,
+                518.59765625,
+                104.58721160888672
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "“",
+                  "origin": [
+                    82.5,
+                    110.70000457763672
+                  ],
+                  "bbox": [
+                    82.5,
+                    103.74932098388672,
+                    85.93199920654297,
+                    112.38721466064453
+                  ]
+                },
+                {
+                  "size": 7.800000190734863,
+                  "flags": 22,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "TimesNewRomanPS-BoldItalicMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Company",
+                  "origin": [
+                    86.10000610351562,
+                    110.70000457763672
+                  ],
+                  "bbox": [
+                    86.10000610351562,
+                    103.74932098388672,
+                    116.82262420654297,
+                    112.38721466064453
+                  ]
+                },
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "”) granted to the nonemployee member of the Company’s Board of Directors (the “",
+                  "origin": [
+                    116.70000457763672,
+                    110.70000457763672
+                  ],
+                  "bbox": [
+                    116.70000457763672,
+                    103.74932098388672,
+                    388.6976318359375,
+                    112.38721466064453
+                  ]
+                },
+                {
+                  "size": 7.800000190734863,
+                  "flags": 22,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "TimesNewRomanPS-BoldItalicMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Board",
+                  "origin": [
+                    387.9000244140625,
+                    110.70000457763672
+                  ],
+                  "bbox": [
+                    387.9000244140625,
+                    103.74932098388672,
+                    407.79071044921875,
+                    112.38721466064453
+                  ]
+                },
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "”) listed below (“",
+                  "origin": [
+                    407.70001220703125,
+                    110.70000457763672
+                  ],
+                  "bbox": [
+                    407.70001220703125,
+                    103.74932098388672,
+                    464.56951904296875,
+                    112.38721466064453
+                  ]
+                },
+                {
+                  "size": 7.800000190734863,
+                  "flags": 22,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "TimesNewRomanPS-BoldItalicMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Participant",
+                  "origin": [
+                    464.1000061035156,
+                    110.70000457763672
+                  ],
+                  "bbox": [
+                    464.1000061035156,
+                    103.74932098388672,
+                    500.03094482421875,
+                    112.38721466064453
+                  ]
+                },
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "”) the",
+                  "origin": [
+                    500.1000061035156,
+                    110.70000457763672
+                  ],
+                  "bbox": [
+                    500.1000061035156,
+                    103.74932098388672,
+                    518.8038940429688,
+                    112.38721466064453
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                82.5,
+                103.74932098388672,
+                518.8038940429688,
+                112.38721466064453
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Deferred Stock Units described below (the “",
+                  "origin": [
+                    82.5,
+                    118.50000762939453
+                  ],
+                  "bbox": [
+                    82.5,
+                    111.54932403564453,
+                    221.00701904296875,
+                    120.18721771240234
+                  ]
+                },
+                {
+                  "size": 7.800000190734863,
+                  "flags": 22,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "TimesNewRomanPS-BoldItalicMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "DSUs",
+                  "origin": [
+                    221.10000610351562,
+                    118.50000762939453
+                  ],
+                  "bbox": [
+                    221.10000610351562,
+                    111.54932403564453,
+                    239.6920623779297,
+                    120.18721771240234
+                  ]
+                },
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "”).  The DSUs are subject to the terms and conditions set forth in this Deferred Stock Unit",
+                  "origin": [
+                    239.70001220703125,
+                    118.50000762939453
+                  ],
+                  "bbox": [
+                    239.70001220703125,
+                    111.54932403564453,
+                    520.2621459960938,
+                    120.18721771240234
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                82.5,
+                111.54932403564453,
+                520.2621459960938,
+                120.18721771240234
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Award Agreement (this “",
+                  "origin": [
+                    82.5,
+                    126.30000305175781
+                  ],
+                  "bbox": [
+                    82.5,
+                    119.34931945800781,
+                    161.47576904296875,
+                    127.98721313476562
+                  ]
+                },
+                {
+                  "size": 7.800000190734863,
+                  "flags": 22,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "TimesNewRomanPS-BoldItalicMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Agreement",
+                  "origin": [
+                    161.70001220703125,
+                    126.30000305175781
+                  ],
+                  "bbox": [
+                    161.70001220703125,
+                    119.34931945800781,
+                    196.7496795654297,
+                    127.98721313476562
+                  ]
+                },
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "”) and the Plan.  The Plan is incorporated into this Deferred Stock Unit Award Agreement by reference.",
+                  "origin": [
+                    196.5,
+                    126.30000305175781
+                  ],
+                  "bbox": [
+                    196.5,
+                    119.34931945800781,
+                    520.1281127929688,
+                    127.98721313476562
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                82.5,
+                119.34931945800781,
+                520.1281127929688,
+                127.98721313476562
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 5,
+          "flags": 0,
+          "bbox": [
+            114.30000305175781,
+            142.14932250976562,
+            215.23440551757812,
+            150.78721618652344
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 20,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Participant:",
+                  "origin": [
+                    114.30000305175781,
+                    149.10000610351562
+                  ],
+                  "bbox": [
+                    114.30000305175781,
+                    142.14932250976562,
+                    154.54275512695312,
+                    150.78721618652344
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                114.30000305175781,
+                142.14932250976562,
+                154.54275512695312,
+                150.78721618652344
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    213.3000030517578,
+                    149.10000610351562
+                  ],
+                  "bbox": [
+                    213.3000030517578,
+                    142.14932250976562,
+                    215.23440551757812,
+                    150.78721618652344
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                213.3000030517578,
+                142.14932250976562,
+                215.23440551757812,
+                150.78721618652344
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 6,
+          "flags": 0,
+          "bbox": [
+            114.30000305175781,
+            155.3493194580078,
+            215.23440551757812,
+            163.98721313476562
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 20,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Grant Date:",
+                  "origin": [
+                    114.30000305175781,
+                    162.3000030517578
+                  ],
+                  "bbox": [
+                    114.30000305175781,
+                    155.3493194580078,
+                    154.75839233398438,
+                    163.98721313476562
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                114.30000305175781,
+                155.3493194580078,
+                154.75839233398438,
+                163.98721313476562
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    213.3000030517578,
+                    162.3000030517578
+                  ],
+                  "bbox": [
+                    213.3000030517578,
+                    155.3493194580078,
+                    215.23440551757812,
+                    163.98721313476562
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                213.3000030517578,
+                155.3493194580078,
+                215.23440551757812,
+                163.98721313476562
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 7,
+          "flags": 0,
+          "bbox": [
+            114.30000305175781,
+            168.54931640625,
+            215.23440551757812,
+            177.1872100830078
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 20,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Number of DSUs:",
+                  "origin": [
+                    114.30000305175781,
+                    175.5
+                  ],
+                  "bbox": [
+                    114.30000305175781,
+                    168.54931640625,
+                    173.58338928222656,
+                    177.1872100830078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                114.30000305175781,
+                168.54931640625,
+                173.58338928222656,
+                177.1872100830078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    213.3000030517578,
+                    175.5
+                  ],
+                  "bbox": [
+                    213.3000030517578,
+                    168.54931640625,
+                    215.23440551757812,
+                    177.1872100830078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                213.3000030517578,
+                168.54931640625,
+                215.23440551757812,
+                177.1872100830078
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 8,
+          "flags": 0,
+          "bbox": [
+            114.30000305175781,
+            181.74932861328125,
+            347.9562683105469,
+            190.38722229003906
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 20,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Vesting Schedule:",
+                  "origin": [
+                    114.30000305175781,
+                    188.70001220703125
+                  ],
+                  "bbox": [
+                    114.30000305175781,
+                    181.74932861328125,
+                    173.79901123046875,
+                    190.38722229003906
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                114.30000305175781,
+                181.74932861328125,
+                173.79901123046875,
+                190.38722229003906
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "The DSUs shall be fully vested upon grant.",
+                  "origin": [
+                    213.3000030517578,
+                    188.70001220703125
+                  ],
+                  "bbox": [
+                    213.3000030517578,
+                    181.74932861328125,
+                    347.9562683105469,
+                    190.38722229003906
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                213.3000030517578,
+                181.74932861328125,
+                347.9562683105469,
+                190.38722229003906
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 9,
+          "flags": 0,
+          "bbox": [
+            82.5,
+            199.2799835205078,
+            84.73200225830078,
+            216.78721618652344
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 9.0,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    82.5,
+                    207.3000030517578
+                  ],
+                  "bbox": [
+                    82.5,
+                    199.2799835205078,
+                    84.73200225830078,
+                    209.2467803955078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                82.5,
+                199.2799835205078,
+                84.73200225830078,
+                209.2467803955078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    82.5,
+                    215.10000610351562
+                  ],
+                  "bbox": [
+                    82.5,
+                    208.14932250976562,
+                    84.43440246582031,
+                    216.78721618652344
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                82.5,
+                208.14932250976562,
+                84.43440246582031,
+                216.78721618652344
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 10,
+          "flags": 0,
+          "bbox": [
+            202.5,
+            228.54933166503906,
+            359.8740234375,
+            237.18722534179688
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    202.5,
+                    235.50001525878906
+                  ],
+                  "bbox": [
+                    202.5,
+                    228.54933166503906,
+                    204.4344024658203,
+                    237.18722534179688
+                  ]
+                },
+                {
+                  "size": 7.800000190734863,
+                  "flags": 20,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "ELECTRONIC ACCEPTANCE OF AWARD:",
+                  "origin": [
+                    204.3000030517578,
+                    235.50001525878906
+                  ],
+                  "bbox": [
+                    204.3000030517578,
+                    228.54933166503906,
+                    359.8740234375,
+                    237.18722534179688
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                202.5,
+                228.54933166503906,
+                359.8740234375,
+                237.18722534179688
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 11,
+          "flags": 0,
+          "bbox": [
+            110.10000610351562,
+            246.54933166503906,
+            451.94696044921875,
+            294.18719482421875
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "By clicking on the “",
+                  "origin": [
+                    110.10000610351562,
+                    253.50001525878906
+                  ],
+                  "bbox": [
+                    110.10000610351562,
+                    246.54933166503906,
+                    173.4663848876953,
+                    255.18722534179688
+                  ]
+                },
+                {
+                  "size": 7.800000190734863,
+                  "flags": 20,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "ACCEPT",
+                  "origin": [
+                    173.10000610351562,
+                    253.50001525878906
+                  ],
+                  "bbox": [
+                    173.10000610351562,
+                    246.54933166503906,
+                    205.09486389160156,
+                    255.18722534179688
+                  ]
+                },
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "” box on the “",
+                  "origin": [
+                    204.90000915527344,
+                    253.50001525878906
+                  ],
+                  "bbox": [
+                    204.90000915527344,
+                    246.54933166503906,
+                    249.2163848876953,
+                    255.18722534179688
+                  ]
+                },
+                {
+                  "size": 7.800000190734863,
+                  "flags": 20,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Grant Terms and Agreement",
+                  "origin": [
+                    249.3000030517578,
+                    253.50001525878906
+                  ],
+                  "bbox": [
+                    249.3000030517578,
+                    246.54933166503906,
+                    345.8677673339844,
+                    255.18722534179688
+                  ]
+                },
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "” page, you agree to be bound by",
+                  "origin": [
+                    346.5,
+                    253.50001525878906
+                  ],
+                  "bbox": [
+                    346.5,
+                    246.54933166503906,
+                    451.94696044921875,
+                    255.18722534179688
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                110.10000610351562,
+                246.54933166503906,
+                451.94696044921875,
+                255.18722534179688
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "the terms and conditions of this Agreement and the Plan.  You acknowledge that you have reviewed and fully",
+                  "origin": [
+                    110.10000610351562,
+                    261.29998779296875
+                  ],
+                  "bbox": [
+                    110.10000610351562,
+                    254.34930419921875,
+                    451.94696044921875,
+                    262.9871826171875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                110.10000610351562,
+                254.34930419921875,
+                451.94696044921875,
+                262.9871826171875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "understand all of the provisions of this Agreement and the Plan, and have had the opportunity to obtain",
+                  "origin": [
+                    110.10000610351562,
+                    269.1000061035156
+                  ],
+                  "bbox": [
+                    110.10000610351562,
+                    262.1493225097656,
+                    451.2156982421875,
+                    270.7872009277344
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                110.10000610351562,
+                262.1493225097656,
+                451.2156982421875,
+                270.7872009277344
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "advice of counsel prior to accepting the grant of the DSUs pursuant to this Agreement.  You hereby agree to",
+                  "origin": [
+                    110.10000610351562,
+                    276.9000244140625
+                  ],
+                  "bbox": [
+                    110.10000610351562,
+                    269.9493408203125,
+                    450.9813232421875,
+                    278.58721923828125
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                110.10000610351562,
+                269.9493408203125,
+                450.9813232421875,
+                278.58721923828125
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "accept as binding, conclusive and final all decisions or interpretations of the Administrator upon any",
+                  "origin": [
+                    110.10000610351562,
+                    284.70001220703125
+                  ],
+                  "bbox": [
+                    110.10000610351562,
+                    277.74932861328125,
+                    451.56256103515625,
+                    286.38720703125
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                110.10000610351562,
+                277.74932861328125,
+                451.56256103515625,
+                286.38720703125
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "questions arising under the Plan or relating to the DSUs.",
+                  "origin": [
+                    110.10000610351562,
+                    292.5
+                  ],
+                  "bbox": [
+                    110.10000610351562,
+                    285.54931640625,
+                    285.8937683105469,
+                    294.18719482421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                110.10000610351562,
+                285.54931640625,
+                285.8937683105469,
+                294.18719482421875
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 12,
+          "flags": 0,
+          "bbox": [
+            82.5,
+            299.47998046875,
+            84.73200225830078,
+            309.44677734375
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 9.0,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    82.5,
+                    307.5
+                  ],
+                  "bbox": [
+                    82.5,
+                    299.47998046875,
+                    84.73200225830078,
+                    309.44677734375
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                82.5,
+                299.47998046875,
+                84.73200225830078,
+                309.44677734375
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 13,
+          "flags": 0,
+          "bbox": [
+            82.5,
+            329.5453186035156,
+            84.88079833984375,
+            340.17657470703125
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 9.600000381469727,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    82.5,
+                    338.1000061035156
+                  ],
+                  "bbox": [
+                    82.5,
+                    329.5453186035156,
+                    84.88079833984375,
+                    340.17657470703125
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                82.5,
+                329.5453186035156,
+                84.88079833984375,
+                340.17657470703125
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "extraction_flags": 195,
+    "sort": false
+  },
+  "images": {
+    "status": "ok",
+    "options": {
+      "hashes": true,
+      "xrefs": true
+    },
+    "digest_algorithm": "md5",
+    "digest_encoding": "hex",
+    "items": []
+  },
+  "render": {
+    "status": "ok",
+    "dpi": 144,
+    "dpi_rule": null,
+    "width": 1224,
+    "height": 1584,
+    "coordinate_system": "rendered_page_image_pixels",
+    "origin": "top_left",
+    "unit": "pixel",
+    "render_color_order": "RGB",
+    "input_color_order": "BGR",
+    "annotation_included": true,
+    "pixmap_origin_pixels": [
+      0,
+      0
+    ],
+    "pixel_to_pdf_matrix": [
+      0.5,
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      0.0
+    ]
+  },
+  "page_image": {
+    "path": "documents/772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36/page_00146.png",
+    "sha256": "22e693ad475d9c1c28b35c9190863f16623c1cbfa70be540c0aa6b4a2e822f26"
+  },
+  "parsing": {
+    "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p146",
+    "source": "pp_structure_v3",
+    "status": "ok",
+    "raw": {
+      "res": {
+        "input_path": null,
+        "page_index": null,
+        "page_count": null,
+        "width": 1224,
+        "height": 1584,
+        "model_settings": {
+          "use_doc_preprocessor": true,
+          "use_seal_recognition": false,
+          "use_table_recognition": true,
+          "use_formula_recognition": true,
+          "use_chart_recognition": true,
+          "use_region_detection": true,
+          "format_block_content": false,
+          "markdown_ignore_labels": []
+        },
+        "parsing_res_list": [
+          {
+            "block_label": "header",
+            "block_content": "EXHIBIT 10.8",
+            "block_bbox": [
+              937,
+              56,
+              1035,
+              69
+            ],
+            "block_id": 0,
+            "block_order": 1
+          },
+          {
+            "block_label": "paragraph_title",
+            "block_content": "3M COMPANY 2016 LONG-TERM INCENTIVE PLAN DEFERRED STOCK UNIT AWARD AGREEMENT ",
+            "block_bbox": [
+              420,
+              106,
+              780,
+              172
+            ],
+            "block_id": 1,
+            "block_order": 2
+          },
+          {
+            "block_label": "text",
+            "block_content": "Pursuant to the 3M Company 2016 Long-Term Incentive Plan (as amended from time to time, the 'Plan\"), 3M Company (the \"Company\") granted to the nonemployee member of the Company's Board of Directors (the \"Board') listed below (\"Participant') the Deferred Stock Units described below (the \"DSUs\"). The DSUs are subject to the terms and conditions set forth in this Deferred Stock Unit Award Agreement (this \"Agreement\") and the Plan. The Plan is incorporated into this Deferred Stock Unit Award Agreement by reference.",
+            "block_bbox": [
+              159,
+              192,
+              1038,
+              254
+            ],
+            "block_id": 2,
+            "block_order": 3
+          },
+          {
+            "block_label": "text",
+            "block_content": "Participant:Grant Date:Number of DSUs:Vesting Schedule:",
+            "block_bbox": [
+              223,
+              284,
+              347,
+              379
+            ],
+            "block_id": 3,
+            "block_order": 4
+          },
+          {
+            "block_label": "text",
+            "block_content": "The DSUs shall be fully vested upon grant.",
+            "block_bbox": [
+              224,
+              363,
+              694,
+              379
+            ],
+            "block_id": 4,
+            "block_order": 5
+          },
+          {
+            "block_label": "paragraph_title",
+            "block_content": "ELECTRONIC ACCEPTANCE OF AWARD:",
+            "block_bbox": [
+              405,
+              457,
+              719,
+              471
+            ],
+            "block_id": 5,
+            "block_order": 6
+          },
+          {
+            "block_label": "text",
+            "block_content": "By clicking on the “ACCEPT\" box on the \"Grant Terms and Agreement\" page, you agree to be bound by the terms and conditions of this Agreement and the Plan. You acknowledge that you have reviewed and fully understand all of the provisions of this Agreement and the Plan, and have had the opportunity to obtain advice of counsel prior to accepting the grant of the DSUs pursuant to this Agreement. You hereby agree to accept as binding, conclusive and final all decisions or interpretations of the Administrator upon any guestions arising under the Plan or relating to the DSUs.\n",
+            "block_bbox": [
+              215,
+              493,
+              903,
+              587
+            ],
+            "block_id": 6,
+            "block_order": 7
+          }
+        ],
+        "doc_preprocessor_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_orientation_classify": false,
+            "use_doc_unwarping": false
+          },
+          "angle": -1
+        },
+        "layout_det_res": {
+          "input_path": null,
+          "page_index": null,
+          "boxes": [
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9607884883880615,
+              "coordinate": [
+                159.52926635742188,
+                192.67587280273438,
+                1038.9423828125,
+                254.77349853515625
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.8992373943328857,
+              "coordinate": [
+                215.65362548828125,
+                493.35797119140625,
+                903.2792358398438,
+                587.5880737304688
+              ]
+            },
+            {
+              "cls_id": 12,
+              "label": "header",
+              "score": 0.884499192237854,
+              "coordinate": [
+                937.3592529296875,
+                56.24256896972656,
+                1035.23291015625,
+                69.04783630371094
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.5471383333206177,
+              "coordinate": [
+                424.5583190917969,
+                363.62164306640625,
+                694.545654296875,
+                379.278564453125
+              ]
+            },
+            {
+              "cls_id": 0,
+              "label": "paragraph_title",
+              "score": 0.5359490513801575,
+              "coordinate": [
+                405.37261962890625,
+                457.2259521484375,
+                719.5311889648438,
+                471.7313232421875
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.5113862156867981,
+              "coordinate": [
+                224.63861083984375,
+                363.5,
+                694.7384643554688,
+                379.195556640625
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.5089634656906128,
+              "coordinate": [
+                225.29296875,
+                337.6394958496094,
+                347.008544921875,
+                351.9402770996094
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.49474602937698364,
+              "coordinate": [
+                225.08477783203125,
+                311.70880126953125,
+                309.08935546875,
+                324.99365234375
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.48963573575019836,
+              "coordinate": [
+                225.08424377441406,
+                284.60699462890625,
+                309.2276611328125,
+                300.28546142578125
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.4888344407081604,
+              "coordinate": [
+                225.44923400878906,
+                363.9112548828125,
+                346.790283203125,
+                379.287109375
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.4569806456565857,
+              "coordinate": [
+                223.84661865234375,
+                284.804443359375,
+                347.7440185546875,
+                379.4210205078125
+              ]
+            },
+            {
+              "cls_id": 0,
+              "label": "paragraph_title",
+              "score": 0.3552097976207733,
+              "coordinate": [
+                420.7987060546875,
+                106.29318237304688,
+                780.301513671875,
+                172.17904663085938
+              ]
+            }
+          ]
+        },
+        "overall_ocr_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_preprocessor": false,
+            "use_textline_orientation": true
+          },
+          "dt_polys": [
+            [
+              [
+                937,
+                55
+              ],
+              [
+                1038,
+                55
+              ],
+              [
+                1038,
+                72
+              ],
+              [
+                937,
+                72
+              ]
+            ],
+            [
+              [
+                546,
+                108
+              ],
+              [
+                655,
+                108
+              ],
+              [
+                655,
+                122
+              ],
+              [
+                546,
+                122
+              ]
+            ],
+            [
+              [
+                465,
+                123
+              ],
+              [
+                737,
+                123
+              ],
+              [
+                737,
+                137
+              ],
+              [
+                465,
+                137
+              ]
+            ],
+            [
+              [
+                423,
+                158
+              ],
+              [
+                781,
+                158
+              ],
+              [
+                781,
+                171
+              ],
+              [
+                423,
+                171
+              ]
+            ],
+            [
+              [
+                225,
+                194
+              ],
+              [
+                1037,
+                194
+              ],
+              [
+                1037,
+                208
+              ],
+              [
+                225,
+                208
+              ]
+            ],
+            [
+              [
+                162,
+                206
+              ],
+              [
+                1039,
+                207
+              ],
+              [
+                1039,
+                224
+              ],
+              [
+                162,
+                223
+              ]
+            ],
+            [
+              [
+                164,
+                225
+              ],
+              [
+                1041,
+                225
+              ],
+              [
+                1041,
+                239
+              ],
+              [
+                164,
+                239
+              ]
+            ],
+            [
+              [
+                163,
+                239
+              ],
+              [
+                1041,
+                240
+              ],
+              [
+                1041,
+                256
+              ],
+              [
+                163,
+                255
+              ]
+            ],
+            [
+              [
+                226,
+                284
+              ],
+              [
+                310,
+                284
+              ],
+              [
+                310,
+                301
+              ],
+              [
+                226,
+                301
+              ]
+            ],
+            [
+              [
+                226,
+                311
+              ],
+              [
+                310,
+                311
+              ],
+              [
+                310,
+                328
+              ],
+              [
+                226,
+                328
+              ]
+            ],
+            [
+              [
+                227,
+                338
+              ],
+              [
+                346,
+                338
+              ],
+              [
+                346,
+                351
+              ],
+              [
+                227,
+                351
+              ]
+            ],
+            [
+              [
+                226,
+                363
+              ],
+              [
+                348,
+                363
+              ],
+              [
+                348,
+                379
+              ],
+              [
+                226,
+                379
+              ]
+            ],
+            [
+              [
+                426,
+                363
+              ],
+              [
+                696,
+                363
+              ],
+              [
+                696,
+                380
+              ],
+              [
+                426,
+                380
+              ]
+            ],
+            [
+              [
+                408,
+                457
+              ],
+              [
+                720,
+                457
+              ],
+              [
+                720,
+                471
+              ],
+              [
+                408,
+                471
+              ]
+            ],
+            [
+              [
+                216,
+                492
+              ],
+              [
+                905,
+                493
+              ],
+              [
+                905,
+                511
+              ],
+              [
+                216,
+                510
+              ]
+            ],
+            [
+              [
+                218,
+                511
+              ],
+              [
+                904,
+                511
+              ],
+              [
+                904,
+                525
+              ],
+              [
+                218,
+                525
+              ]
+            ],
+            [
+              [
+                216,
+                524
+              ],
+              [
+                904,
+                525
+              ],
+              [
+                904,
+                542
+              ],
+              [
+                216,
+                541
+              ]
+            ],
+            [
+              [
+                216,
+                540
+              ],
+              [
+                904,
+                541
+              ],
+              [
+                904,
+                557
+              ],
+              [
+                216,
+                556
+              ]
+            ],
+            [
+              [
+                217,
+                556
+              ],
+              [
+                904,
+                556
+              ],
+              [
+                904,
+                573
+              ],
+              [
+                217,
+                573
+              ]
+            ],
+            [
+              [
+                216,
+                572
+              ],
+              [
+                573,
+                570
+              ],
+              [
+                573,
+                587
+              ],
+              [
+                216,
+                589
+              ]
+            ],
+            [
+              [
+                226,
+                363
+              ],
+              [
+                347,
+                363
+              ],
+              [
+                347,
+                379
+              ],
+              [
+                226,
+                379
+              ]
+            ]
+          ],
+          "text_det_params": {
+            "limit_side_len": 736,
+            "limit_type": "min",
+            "thresh": 0.3,
+            "max_side_limit": 4000,
+            "box_thresh": 0.6,
+            "unclip_ratio": 1.5
+          },
+          "text_type": "general",
+          "textline_orientation_angles": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "text_rec_score_thresh": 0.0,
+          "return_word_box": false,
+          "rec_texts": [
+            "EXHIBIT 10.8",
+            "3M COMPANY",
+            "2016 LONG-TERM INCENTIVE PLAN",
+            "DEFERRED STOCK UNIT AWARD AGREEMENT",
+            "Pursuant to the 3M Company 2016 Long-Term Incentive Plan (as amended from time to time, the 'Plan\"), 3M Company (the",
+            "\"Company\") granted to the nonemployee member of the Company's Board of Directors (the \"Board') listed below (\"Participant') the",
+            "Deferred Stock Units described below (the \"DSUs\"). The DSUs are subject to the terms and conditions set forth in this Deferred Stock Unit",
+            "Award Agreement (this \"Agreement\") and the Plan. The Plan is incorporated into this Deferred Stock Unit Award Agreement by reference.",
+            "Participant:",
+            "Grant Date:",
+            "Number of DSUs:",
+            "",
+            "The DSUs shall be fully vested upon grant.",
+            "ELECTRONIC ACCEPTANCE OF AWARD:",
+            "By clicking on the “ACCEPT\" box on the \"Grant Terms and Agreement\" page, you agree to be bound by",
+            "the terms and conditions of this Agreement and the Plan. You acknowledge that you have reviewed and fully",
+            "understand all of the provisions of this Agreement and the Plan, and have had the opportunity to obtain",
+            "advice of counsel prior to accepting the grant of the DSUs pursuant to this Agreement. You hereby agree to",
+            "accept as binding, conclusive and final all decisions or interpretations of the Administrator upon any",
+            "guestions arising under the Plan or relating to the DSUs.",
+            "Vesting Schedule:"
+          ],
+          "rec_scores": [
+            0.9997058510780334,
+            0.9976906776428223,
+            0.9999393820762634,
+            0.9970850348472595,
+            0.9978775382041931,
+            0.9887403249740601,
+            0.9993279576301575,
+            0.9924936890602112,
+            0.9999781250953674,
+            0.9999816417694092,
+            0.9990708231925964,
+            0.9998971223831177,
+            0.9999890327453613,
+            0.997062623500824,
+            0.9792295098304749,
+            0.9968295097351074,
+            0.9937106370925903,
+            0.9939037561416626,
+            0.9967669248580933,
+            0.9941134452819824,
+            0.999920666217804
+          ],
+          "rec_polys": [
+            [
+              [
+                937,
+                55
+              ],
+              [
+                1038,
+                55
+              ],
+              [
+                1038,
+                72
+              ],
+              [
+                937,
+                72
+              ]
+            ],
+            [
+              [
+                546,
+                108
+              ],
+              [
+                655,
+                108
+              ],
+              [
+                655,
+                122
+              ],
+              [
+                546,
+                122
+              ]
+            ],
+            [
+              [
+                465,
+                123
+              ],
+              [
+                737,
+                123
+              ],
+              [
+                737,
+                137
+              ],
+              [
+                465,
+                137
+              ]
+            ],
+            [
+              [
+                423,
+                158
+              ],
+              [
+                781,
+                158
+              ],
+              [
+                781,
+                171
+              ],
+              [
+                423,
+                171
+              ]
+            ],
+            [
+              [
+                225,
+                194
+              ],
+              [
+                1037,
+                194
+              ],
+              [
+                1037,
+                208
+              ],
+              [
+                225,
+                208
+              ]
+            ],
+            [
+              [
+                162,
+                206
+              ],
+              [
+                1039,
+                207
+              ],
+              [
+                1039,
+                224
+              ],
+              [
+                162,
+                223
+              ]
+            ],
+            [
+              [
+                164,
+                225
+              ],
+              [
+                1041,
+                225
+              ],
+              [
+                1041,
+                239
+              ],
+              [
+                164,
+                239
+              ]
+            ],
+            [
+              [
+                163,
+                239
+              ],
+              [
+                1041,
+                240
+              ],
+              [
+                1041,
+                256
+              ],
+              [
+                163,
+                255
+              ]
+            ],
+            [
+              [
+                226,
+                284
+              ],
+              [
+                310,
+                284
+              ],
+              [
+                310,
+                301
+              ],
+              [
+                226,
+                301
+              ]
+            ],
+            [
+              [
+                226,
+                311
+              ],
+              [
+                310,
+                311
+              ],
+              [
+                310,
+                328
+              ],
+              [
+                226,
+                328
+              ]
+            ],
+            [
+              [
+                227,
+                338
+              ],
+              [
+                346,
+                338
+              ],
+              [
+                346,
+                351
+              ],
+              [
+                227,
+                351
+              ]
+            ],
+            [
+              [
+                226,
+                363
+              ],
+              [
+                348,
+                363
+              ],
+              [
+                348,
+                379
+              ],
+              [
+                226,
+                379
+              ]
+            ],
+            [
+              [
+                426,
+                363
+              ],
+              [
+                696,
+                363
+              ],
+              [
+                696,
+                380
+              ],
+              [
+                426,
+                380
+              ]
+            ],
+            [
+              [
+                408,
+                457
+              ],
+              [
+                720,
+                457
+              ],
+              [
+                720,
+                471
+              ],
+              [
+                408,
+                471
+              ]
+            ],
+            [
+              [
+                216,
+                492
+              ],
+              [
+                905,
+                493
+              ],
+              [
+                905,
+                511
+              ],
+              [
+                216,
+                510
+              ]
+            ],
+            [
+              [
+                218,
+                511
+              ],
+              [
+                904,
+                511
+              ],
+              [
+                904,
+                525
+              ],
+              [
+                218,
+                525
+              ]
+            ],
+            [
+              [
+                216,
+                524
+              ],
+              [
+                904,
+                525
+              ],
+              [
+                904,
+                542
+              ],
+              [
+                216,
+                541
+              ]
+            ],
+            [
+              [
+                216,
+                540
+              ],
+              [
+                904,
+                541
+              ],
+              [
+                904,
+                557
+              ],
+              [
+                216,
+                556
+              ]
+            ],
+            [
+              [
+                217,
+                556
+              ],
+              [
+                904,
+                556
+              ],
+              [
+                904,
+                573
+              ],
+              [
+                217,
+                573
+              ]
+            ],
+            [
+              [
+                216,
+                572
+              ],
+              [
+                573,
+                570
+              ],
+              [
+                573,
+                587
+              ],
+              [
+                216,
+                589
+              ]
+            ],
+            [
+              [
+                226,
+                363
+              ],
+              [
+                347,
+                363
+              ],
+              [
+                347,
+                379
+              ],
+              [
+                226,
+                379
+              ]
+            ]
+          ],
+          "rec_boxes": [
+            [
+              937.0,
+              55.0,
+              1038.0,
+              72.0
+            ],
+            [
+              546.0,
+              108.0,
+              655.0,
+              122.0
+            ],
+            [
+              465.0,
+              123.0,
+              737.0,
+              137.0
+            ],
+            [
+              423.0,
+              158.0,
+              781.0,
+              171.0
+            ],
+            [
+              225.0,
+              194.0,
+              1037.0,
+              208.0
+            ],
+            [
+              162.0,
+              206.0,
+              1039.0,
+              224.0
+            ],
+            [
+              164.0,
+              225.0,
+              1041.0,
+              239.0
+            ],
+            [
+              163.0,
+              239.0,
+              1041.0,
+              256.0
+            ],
+            [
+              226.0,
+              284.0,
+              310.0,
+              301.0
+            ],
+            [
+              226.0,
+              311.0,
+              310.0,
+              328.0
+            ],
+            [
+              227.0,
+              338.0,
+              346.0,
+              351.0
+            ],
+            [
+              226.0,
+              363.0,
+              348.0,
+              379.0
+            ],
+            [
+              426.0,
+              363.0,
+              696.0,
+              380.0
+            ],
+            [
+              408.0,
+              457.0,
+              720.0,
+              471.0
+            ],
+            [
+              216.0,
+              492.0,
+              905.0,
+              511.0
+            ],
+            [
+              218.0,
+              511.0,
+              904.0,
+              525.0
+            ],
+            [
+              216.0,
+              524.0,
+              904.0,
+              542.0
+            ],
+            [
+              216.0,
+              540.0,
+              904.0,
+              557.0
+            ],
+            [
+              217.0,
+              556.0,
+              904.0,
+              573.0
+            ],
+            [
+              216.0,
+              570.0,
+              573.0,
+              589.0
+            ],
+            [
+              226.0,
+              363.0,
+              347.7440185546875,
+              379.4210205078125
+            ]
+          ]
+        }
+      }
+    },
+    "blocks": [
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p146:structure:0",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p146",
+        "source": "pp_structure_v3",
+        "source_list_index": 0,
+        "model_block_id": 0,
+        "model_block_order": 1,
+        "model_group_id": null,
+        "label": "header",
+        "content": "EXHIBIT 10.8",
+        "bbox_image_pixels": [
+          937.0,
+          56.0,
+          1035.0,
+          69.0
+        ],
+        "polygon_pdf_points": [
+          [
+            468.5,
+            28.0
+          ],
+          [
+            517.5,
+            28.0
+          ],
+          [
+            517.5,
+            34.5
+          ],
+          [
+            468.5,
+            34.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          468.5,
+          28.0,
+          517.5,
+          34.5
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p146:structure:1",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p146",
+        "source": "pp_structure_v3",
+        "source_list_index": 1,
+        "model_block_id": 1,
+        "model_block_order": 2,
+        "model_group_id": null,
+        "label": "paragraph_title",
+        "content": "3M COMPANY 2016 LONG-TERM INCENTIVE PLAN DEFERRED STOCK UNIT AWARD AGREEMENT ",
+        "bbox_image_pixels": [
+          420.0,
+          106.0,
+          780.0,
+          172.0
+        ],
+        "polygon_pdf_points": [
+          [
+            210.0,
+            53.0
+          ],
+          [
+            390.0,
+            53.0
+          ],
+          [
+            390.0,
+            86.0
+          ],
+          [
+            210.0,
+            86.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          210.0,
+          53.0,
+          390.0,
+          86.0
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p146:structure:2",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p146",
+        "source": "pp_structure_v3",
+        "source_list_index": 2,
+        "model_block_id": 2,
+        "model_block_order": 3,
+        "model_group_id": null,
+        "label": "text",
+        "content": "Pursuant to the 3M Company 2016 Long-Term Incentive Plan (as amended from time to time, the 'Plan\"), 3M Company (the \"Company\") granted to the nonemployee member of the Company's Board of Directors (the \"Board') listed below (\"Participant') the Deferred Stock Units described below (the \"DSUs\"). The DSUs are subject to the terms and conditions set forth in this Deferred Stock Unit Award Agreement (this \"Agreement\") and the Plan. The Plan is incorporated into this Deferred Stock Unit Award Agreement by reference.",
+        "bbox_image_pixels": [
+          159.0,
+          192.0,
+          1038.0,
+          254.0
+        ],
+        "polygon_pdf_points": [
+          [
+            79.5,
+            96.0
+          ],
+          [
+            519.0,
+            96.0
+          ],
+          [
+            519.0,
+            127.0
+          ],
+          [
+            79.5,
+            127.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          79.5,
+          96.0,
+          519.0,
+          127.0
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p146:structure:3",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p146",
+        "source": "pp_structure_v3",
+        "source_list_index": 3,
+        "model_block_id": 3,
+        "model_block_order": 4,
+        "model_group_id": null,
+        "label": "text",
+        "content": "Participant:Grant Date:Number of DSUs:Vesting Schedule:",
+        "bbox_image_pixels": [
+          223.0,
+          284.0,
+          347.0,
+          379.0
+        ],
+        "polygon_pdf_points": [
+          [
+            111.5,
+            142.0
+          ],
+          [
+            173.5,
+            142.0
+          ],
+          [
+            173.5,
+            189.5
+          ],
+          [
+            111.5,
+            189.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          111.5,
+          142.0,
+          173.5,
+          189.5
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p146:structure:4",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p146",
+        "source": "pp_structure_v3",
+        "source_list_index": 4,
+        "model_block_id": 4,
+        "model_block_order": 5,
+        "model_group_id": null,
+        "label": "text",
+        "content": "The DSUs shall be fully vested upon grant.",
+        "bbox_image_pixels": [
+          224.0,
+          363.0,
+          694.0,
+          379.0
+        ],
+        "polygon_pdf_points": [
+          [
+            112.0,
+            181.5
+          ],
+          [
+            347.0,
+            181.5
+          ],
+          [
+            347.0,
+            189.5
+          ],
+          [
+            112.0,
+            189.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          112.0,
+          181.5,
+          347.0,
+          189.5
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p146:structure:5",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p146",
+        "source": "pp_structure_v3",
+        "source_list_index": 5,
+        "model_block_id": 5,
+        "model_block_order": 6,
+        "model_group_id": null,
+        "label": "paragraph_title",
+        "content": "ELECTRONIC ACCEPTANCE OF AWARD:",
+        "bbox_image_pixels": [
+          405.0,
+          457.0,
+          719.0,
+          471.0
+        ],
+        "polygon_pdf_points": [
+          [
+            202.5,
+            228.5
+          ],
+          [
+            359.5,
+            228.5
+          ],
+          [
+            359.5,
+            235.5
+          ],
+          [
+            202.5,
+            235.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          202.5,
+          228.5,
+          359.5,
+          235.5
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p146:structure:6",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p146",
+        "source": "pp_structure_v3",
+        "source_list_index": 6,
+        "model_block_id": 6,
+        "model_block_order": 7,
+        "model_group_id": null,
+        "label": "text",
+        "content": "By clicking on the “ACCEPT\" box on the \"Grant Terms and Agreement\" page, you agree to be bound by the terms and conditions of this Agreement and the Plan. You acknowledge that you have reviewed and fully understand all of the provisions of this Agreement and the Plan, and have had the opportunity to obtain advice of counsel prior to accepting the grant of the DSUs pursuant to this Agreement. You hereby agree to accept as binding, conclusive and final all decisions or interpretations of the Administrator upon any guestions arising under the Plan or relating to the DSUs.\n",
+        "bbox_image_pixels": [
+          215.0,
+          493.0,
+          903.0,
+          587.0
+        ],
+        "polygon_pdf_points": [
+          [
+            107.5,
+            246.5
+          ],
+          [
+            451.5,
+            246.5
+          ],
+          [
+            451.5,
+            293.5
+          ],
+          [
+            107.5,
+            293.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          107.5,
+          246.5,
+          451.5,
+          293.5
+        ]
+      }
+    ],
+    "block_count": 7,
+    "character_count": 1307,
+    "input_image": {
+      "width": 1224,
+      "height": 1584,
+      "color_order": "BGR",
+      "coordinate_system": "rendered_page_image_pixels"
+    },
+    "result_images": {
+      "status": "ok",
+      "items": []
+    },
+    "elapsed_seconds": 42.18314223608468,
+    "coordinate_status": "ok"
+  },
+  "review": {
+    "review_page_number": 146,
+    "status": "ok",
+    "drawn_count": 7,
+    "warnings": [],
+    "boundary_rounding": [],
+    "boundary_tolerance_points": 0.5,
+    "json_path": "documents/772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36/page_00146.json",
+    "path": "documents/772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36/review_structure.pdf"
+  },
+  "elapsed_seconds": 43.69863273098599,
+  "experiment": {
+    "run_id": "12963a77-bf50-4f4a-a1e6-2fb731d0c919",
+    "stage_run_id": "abe2140c-99ec-4850-90c9-d036d7fe6957"
+  }
+}

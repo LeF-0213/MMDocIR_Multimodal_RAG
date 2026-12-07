@@ -41,7 +41,7 @@
 | 역할 | 현재 상태 |
 |---|---|
 | 주 파싱 | **PaddleOCR-VL v1.6**. 실제 실행 기록이 있으며 문자·표·수식·읽기 순서 품질은 원본과 대조 |
-| 비교 파싱 | **PP-StructureV3 복구**. PP-OCRv6 medium 문자 OCR과 PP-FormulaNet_plus-L 수식 인식으로 실행 확인 중 |
+| 비교 파싱 | **PP-StructureV3 복구**. PP-OCRv6 medium PP-OCR과 PP-FormulaNet_plus-L 수식 인식으로 실행 확인 중 |
 | 파싱 실행 | **PaddlePaddle 사용 방향 유지** |
 | 텍스트 임베딩 | **Qwen3-Embedding-8B, OpenRouter API로 실행**(2026-11-14). 최종 선택으로 단정하지 않음. [임베딩 README](../embedding/README.md) |
 | 이미지 임베딩 | **Qwen3-VL-Embedding-2B로 실행**(2026-11-14 변경). 아래 8B 선택 근거는 그대로 두고, 컨테이너 메모리 한도(16GiB)에서 8B를 올릴 수 없어 2B로 바꿨다. [임베딩 README](../embedding/README.md) |
@@ -60,6 +60,7 @@
 ### 현재 파싱 방향
 
 PaddleOCR-VL을 주 경로로 유지하고 PP-StructureV3 비교 경로를 다시 복구했다.
+2026-11-21에 주 경로를 PP-StructureV3로 바꾸고 VL은 비교 경로로 남겼다. 경위와 근거는 [주 파서 선택](MAIN_PARSER_DECISION.md)에 있다.
 VL은 VLM 기반 인식, Structure는 OCR·표·수식 등 모듈을 연결한 결과를 반환한다.
 같은 원본 PDF·선정 페이지·DPI를 사용하되 출력은 별도 보관하고 원본과 대조한다.
 PaddlePaddle은 실행 프레임워크이며, 프레임워크 이름만으로 수식 인식 품질을 판단하지 않는다.

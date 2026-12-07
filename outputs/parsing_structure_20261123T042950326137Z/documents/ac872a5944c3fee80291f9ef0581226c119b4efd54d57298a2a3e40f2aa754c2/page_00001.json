@@ -1,0 +1,577 @@
+{
+  "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p1",
+  "id_origin": "project_generated",
+  "document_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2",
+  "document_name": "competitiveoutcomes-091006065143-phpapp01_95",
+  "page_number": 1,
+  "page_numbering": "pdf_viewer_1_based",
+  "page_index": 0,
+  "source_sha256": "964fc4748a7698dd5af398a714f97cf430ff93f8646b75021c43bfb392fae870",
+  "status": "ok",
+  "geometry": {
+    "coordinate_system": "pymupdf_unrotated_page_points",
+    "origin": "top_left_of_unrotated_page",
+    "unit": "point_1/72_inch",
+    "rotation_degrees": 0,
+    "mediabox": [
+      0.0,
+      0.0,
+      768.0,
+      576.0
+    ],
+    "cropbox": [
+      0.0,
+      0.0,
+      768.0,
+      576.0
+    ],
+    "rotated_page_rect": [
+      0.0,
+      0.0,
+      768.0,
+      576.0
+    ]
+  },
+  "native": {
+    "status": "empty",
+    "text": "",
+    "raw": {
+      "width": 768.0,
+      "height": 576.0,
+      "blocks": []
+    },
+    "extraction_flags": 195,
+    "sort": false
+  },
+  "images": {
+    "status": "ok",
+    "options": {
+      "hashes": true,
+      "xrefs": true
+    },
+    "digest_algorithm": "md5",
+    "digest_encoding": "hex",
+    "items": [
+      {
+        "number": 0,
+        "bbox": [
+          0.0,
+          0.0,
+          768.0,
+          576.0
+        ],
+        "transform": [
+          768.0,
+          0.0,
+          -0.0,
+          576.0,
+          0.0,
+          0.0
+        ],
+        "width": 1024,
+        "height": 768,
+        "colorspace": 3,
+        "cs-name": "DeviceRGB",
+        "xres": 96,
+        "yres": 96,
+        "bpc": 8,
+        "size": 88060,
+        "digest": "44c4ca6877b345635e352ebe8ac2dd6b",
+        "has-mask": false,
+        "xref": 4
+      }
+    ]
+  },
+  "render": {
+    "status": "ok",
+    "dpi": 144,
+    "dpi_rule": null,
+    "width": 1536,
+    "height": 1152,
+    "coordinate_system": "rendered_page_image_pixels",
+    "origin": "top_left",
+    "unit": "pixel",
+    "render_color_order": "RGB",
+    "input_color_order": "BGR",
+    "annotation_included": true,
+    "pixmap_origin_pixels": [
+      0,
+      0
+    ],
+    "pixel_to_pdf_matrix": [
+      0.5,
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      0.0
+    ]
+  },
+  "page_image": {
+    "path": "documents/ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2/page_00001.png",
+    "sha256": "94adfa1e28c5c55ddba3dc85c56ce4b81e5a104c59de51b3f502ff645a975678"
+  },
+  "parsing": {
+    "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p1",
+    "source": "pp_structure_v3",
+    "status": "ok",
+    "raw": {
+      "res": {
+        "input_path": null,
+        "page_index": null,
+        "page_count": null,
+        "width": 1536,
+        "height": 1152,
+        "model_settings": {
+          "use_doc_preprocessor": true,
+          "use_seal_recognition": false,
+          "use_table_recognition": true,
+          "use_formula_recognition": true,
+          "use_chart_recognition": true,
+          "use_region_detection": true,
+          "format_block_content": false,
+          "markdown_ignore_labels": []
+        },
+        "parsing_res_list": [
+          {
+            "block_label": "doc_title",
+            "block_content": "The power of  competitive  focus ",
+            "block_bbox": [
+              60,
+              635,
+              725,
+              989
+            ],
+            "block_id": 0,
+            "block_order": 1
+          },
+          {
+            "block_label": "text",
+            "block_content": "Dr. Russell James III Texas Tech University ",
+            "block_bbox": [
+              1045,
+              946,
+              1494,
+              1062
+            ],
+            "block_id": 1,
+            "block_order": 2
+          }
+        ],
+        "doc_preprocessor_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_orientation_classify": false,
+            "use_doc_unwarping": false
+          },
+          "angle": -1
+        },
+        "layout_det_res": {
+          "input_path": null,
+          "page_index": null,
+          "boxes": [
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.6453108191490173,
+              "coordinate": [
+                1045.532470703125,
+                946.091064453125,
+                1494.634033203125,
+                1062.76953125
+              ]
+            },
+            {
+              "cls_id": 0,
+              "label": "paragraph_title",
+              "score": 0.5169140100479126,
+              "coordinate": [
+                60.6802978515625,
+                635.9205932617188,
+                725.4904174804688,
+                989.5856323242188
+              ]
+            }
+          ]
+        },
+        "overall_ocr_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_preprocessor": false,
+            "use_textline_orientation": true
+          },
+          "dt_polys": [
+            [
+              [
+                42,
+                613
+              ],
+              [
+                742,
+                613
+              ],
+              [
+                742,
+                777
+              ],
+              [
+                42,
+                777
+              ]
+            ],
+            [
+              [
+                76,
+                748
+              ],
+              [
+                701,
+                743
+              ],
+              [
+                702,
+                902
+              ],
+              [
+                77,
+                907
+              ]
+            ],
+            [
+              [
+                235,
+                874
+              ],
+              [
+                541,
+                877
+              ],
+              [
+                540,
+                1002
+              ],
+              [
+                234,
+                999
+              ]
+            ],
+            [
+              [
+                1048,
+                947
+              ],
+              [
+                1456,
+                947
+              ],
+              [
+                1456,
+                998
+              ],
+              [
+                1048,
+                998
+              ]
+            ],
+            [
+              [
+                1044,
+                1007
+              ],
+              [
+                1494,
+                1010
+              ],
+              [
+                1494,
+                1064
+              ],
+              [
+                1044,
+                1061
+              ]
+            ]
+          ],
+          "text_det_params": {
+            "limit_side_len": 736,
+            "limit_type": "min",
+            "thresh": 0.3,
+            "max_side_limit": 4000,
+            "box_thresh": 0.6,
+            "unclip_ratio": 1.5
+          },
+          "text_type": "general",
+          "textline_orientation_angles": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "text_rec_score_thresh": 0.0,
+          "return_word_box": false,
+          "rec_texts": [
+            "The power of",
+            "competitive",
+            "focus",
+            "Dr. Russell James III",
+            "Texas Tech University"
+          ],
+          "rec_scores": [
+            0.9950903058052063,
+            0.9999840259552002,
+            0.9999226331710815,
+            0.9836129546165466,
+            0.9999914765357971
+          ],
+          "rec_polys": [
+            [
+              [
+                42,
+                613
+              ],
+              [
+                742,
+                613
+              ],
+              [
+                742,
+                777
+              ],
+              [
+                42,
+                777
+              ]
+            ],
+            [
+              [
+                76,
+                748
+              ],
+              [
+                701,
+                743
+              ],
+              [
+                702,
+                902
+              ],
+              [
+                77,
+                907
+              ]
+            ],
+            [
+              [
+                235,
+                874
+              ],
+              [
+                541,
+                877
+              ],
+              [
+                540,
+                1002
+              ],
+              [
+                234,
+                999
+              ]
+            ],
+            [
+              [
+                1048,
+                947
+              ],
+              [
+                1456,
+                947
+              ],
+              [
+                1456,
+                998
+              ],
+              [
+                1048,
+                998
+              ]
+            ],
+            [
+              [
+                1044,
+                1007
+              ],
+              [
+                1494,
+                1010
+              ],
+              [
+                1494,
+                1064
+              ],
+              [
+                1044,
+                1061
+              ]
+            ]
+          ],
+          "rec_boxes": [
+            [
+              42,
+              613,
+              742,
+              777
+            ],
+            [
+              76,
+              743,
+              702,
+              907
+            ],
+            [
+              234,
+              874,
+              541,
+              1002
+            ],
+            [
+              1048,
+              947,
+              1456,
+              998
+            ],
+            [
+              1044,
+              1007,
+              1494,
+              1064
+            ]
+          ]
+        }
+      }
+    },
+    "blocks": [
+      {
+        "element_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p1:structure:0",
+        "id_origin": "project_generated",
+        "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p1",
+        "source": "pp_structure_v3",
+        "source_list_index": 0,
+        "model_block_id": 0,
+        "model_block_order": 1,
+        "model_group_id": null,
+        "label": "doc_title",
+        "content": "The power of  competitive  focus ",
+        "bbox_image_pixels": [
+          60.0,
+          635.0,
+          725.0,
+          989.0
+        ],
+        "polygon_pdf_points": [
+          [
+            30.0,
+            317.5
+          ],
+          [
+            362.5,
+            317.5
+          ],
+          [
+            362.5,
+            494.5
+          ],
+          [
+            30.0,
+            494.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          30.0,
+          317.5,
+          362.5,
+          494.5
+        ]
+      },
+      {
+        "element_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p1:structure:1",
+        "id_origin": "project_generated",
+        "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p1",
+        "source": "pp_structure_v3",
+        "source_list_index": 1,
+        "model_block_id": 1,
+        "model_block_order": 2,
+        "model_group_id": null,
+        "label": "text",
+        "content": "Dr. Russell James III Texas Tech University ",
+        "bbox_image_pixels": [
+          1045.0,
+          946.0,
+          1494.0,
+          1062.0
+        ],
+        "polygon_pdf_points": [
+          [
+            522.5,
+            473.0
+          ],
+          [
+            747.0,
+            473.0
+          ],
+          [
+            747.0,
+            531.0
+          ],
+          [
+            522.5,
+            531.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          522.5,
+          473.0,
+          747.0,
+          531.0
+        ]
+      }
+    ],
+    "block_count": 2,
+    "character_count": 75,
+    "input_image": {
+      "width": 1536,
+      "height": 1152,
+      "color_order": "BGR",
+      "coordinate_system": "rendered_page_image_pixels"
+    },
+    "result_images": {
+      "status": "ok",
+      "items": []
+    },
+    "elapsed_seconds": 17.783374696038663,
+    "project_textline_orientation": {
+      "classified_180": 0,
+      "kept_upright": 0,
+      "lines": []
+    },
+    "coordinate_status": "ok"
+  },
+  "review": {
+    "review_page_number": 1,
+    "status": "ok",
+    "drawn_count": 2,
+    "warnings": [],
+    "boundary_rounding": [],
+    "boundary_tolerance_points": 0.5,
+    "json_path": "documents/ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2/page_00001.json",
+    "path": "documents/ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2/review_structure.pdf"
+  },
+  "elapsed_seconds": 19.498379410943016,
+  "experiment": {
+    "run_id": "f7ec070b-d496-4b96-996a-84a707705dc7",
+    "stage_run_id": "cb53e22a-f4c5-4f9b-b29d-599536f42f54"
+  }
+}

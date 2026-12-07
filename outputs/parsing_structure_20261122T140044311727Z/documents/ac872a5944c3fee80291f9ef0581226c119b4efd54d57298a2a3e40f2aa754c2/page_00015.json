@@ -1,0 +1,953 @@
+{
+  "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p15",
+  "id_origin": "project_generated",
+  "document_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2",
+  "document_name": "competitiveoutcomes-091006065143-phpapp01_95",
+  "page_number": 15,
+  "page_numbering": "pdf_viewer_1_based",
+  "page_index": 14,
+  "source_sha256": "964fc4748a7698dd5af398a714f97cf430ff93f8646b75021c43bfb392fae870",
+  "status": "ok",
+  "geometry": {
+    "coordinate_system": "pymupdf_unrotated_page_points",
+    "origin": "top_left_of_unrotated_page",
+    "unit": "point_1/72_inch",
+    "rotation_degrees": 0,
+    "mediabox": [
+      0.0,
+      0.0,
+      768.0,
+      576.0
+    ],
+    "cropbox": [
+      0.0,
+      0.0,
+      768.0,
+      576.0
+    ],
+    "rotated_page_rect": [
+      0.0,
+      0.0,
+      768.0,
+      576.0
+    ]
+  },
+  "native": {
+    "status": "empty",
+    "text": "",
+    "raw": {
+      "width": 768.0,
+      "height": 576.0,
+      "blocks": []
+    },
+    "extraction_flags": 195,
+    "sort": false
+  },
+  "images": {
+    "status": "ok",
+    "options": {
+      "hashes": true,
+      "xrefs": true
+    },
+    "digest_algorithm": "md5",
+    "digest_encoding": "hex",
+    "items": [
+      {
+        "number": 0,
+        "bbox": [
+          0.0,
+          0.0,
+          768.0,
+          576.0
+        ],
+        "transform": [
+          768.0,
+          0.0,
+          -0.0,
+          576.0,
+          0.0,
+          0.0
+        ],
+        "width": 1024,
+        "height": 768,
+        "colorspace": 3,
+        "cs-name": "DeviceRGB",
+        "xres": 96,
+        "yres": 96,
+        "bpc": 8,
+        "size": 83020,
+        "digest": "b3316453ce8f57fde8b54309eb99bc90",
+        "has-mask": false,
+        "xref": 46
+      }
+    ]
+  },
+  "render": {
+    "status": "ok",
+    "dpi": 144,
+    "dpi_rule": null,
+    "width": 1536,
+    "height": 1152,
+    "coordinate_system": "rendered_page_image_pixels",
+    "origin": "top_left",
+    "unit": "pixel",
+    "render_color_order": "RGB",
+    "input_color_order": "BGR",
+    "annotation_included": true,
+    "pixmap_origin_pixels": [
+      0,
+      0
+    ],
+    "pixel_to_pdf_matrix": [
+      0.5,
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      0.0
+    ]
+  },
+  "page_image": {
+    "path": "documents/ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2/page_00015.png",
+    "sha256": "dba47634670dda540dd23b93595186613f79390657bdb2ba2dea2ff83f62bd5c"
+  },
+  "parsing": {
+    "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p15",
+    "source": "pp_structure_v3",
+    "status": "ok",
+    "raw": {
+      "res": {
+        "input_path": null,
+        "page_index": null,
+        "page_count": null,
+        "width": 1536,
+        "height": 1152,
+        "model_settings": {
+          "use_doc_preprocessor": true,
+          "use_seal_recognition": false,
+          "use_table_recognition": true,
+          "use_formula_recognition": true,
+          "use_chart_recognition": true,
+          "use_region_detection": true,
+          "format_block_content": false,
+          "markdown_ignore_labels": []
+        },
+        "parsing_res_list": [
+          {
+            "block_label": "doc_title",
+            "block_content": "Innate differences of  piano experts?",
+            "block_bbox": [
+              3,
+              44,
+              731,
+              227
+            ],
+            "block_id": 0,
+            "block_order": 1
+          },
+          {
+            "block_label": "text",
+            "block_content": "Were these specific hand skills \n",
+            "block_bbox": [
+              4,
+              285,
+              709,
+              426
+            ],
+            "block_id": 1,
+            "block_order": 2
+          },
+          {
+            "block_label": "text",
+            "block_content": "a) An example of innate talent?\n",
+            "block_bbox": [
+              8,
+              464,
+              689,
+              604
+            ],
+            "block_id": 2,
+            "block_order": 3
+          },
+          {
+            "block_label": "text",
+            "block_content": "b) Simply a reflection of accumulated hours of practice?\n",
+            "block_bbox": [
+              8,
+              643,
+              704,
+              872
+            ],
+            "block_id": 3,
+            "block_order": 4
+          },
+          {
+            "block_label": "image",
+            "block_content": "",
+            "block_bbox": [
+              768,
+              0,
+              1536,
+              1150
+            ],
+            "block_id": 4,
+            "block_order": null
+          }
+        ],
+        "doc_preprocessor_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_orientation_classify": false,
+            "use_doc_unwarping": false
+          },
+          "angle": -1
+        },
+        "layout_det_res": {
+          "input_path": null,
+          "page_index": null,
+          "boxes": [
+            {
+              "cls_id": 1,
+              "label": "image",
+              "score": 0.9297373294830322,
+              "coordinate": [
+                768.20361328125,
+                0.08843994140625,
+                1536,
+                1150.250244140625
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.8103240728378296,
+              "coordinate": [
+                8.790008544921875,
+                643.9105224609375,
+                704.773193359375,
+                872.1170654296875
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.7894783020019531,
+              "coordinate": [
+                4.159576416015625,
+                285.40447998046875,
+                709.294677734375,
+                426.18695068359375
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.784737765789032,
+              "coordinate": [
+                8.150909423828125,
+                464.9166259765625,
+                689.460693359375,
+                604.610107421875
+              ]
+            },
+            {
+              "cls_id": 10,
+              "label": "doc_title",
+              "score": 0.5784080624580383,
+              "coordinate": [
+                3.8724365234375,
+                44.365150451660156,
+                731.7747802734375,
+                227.28915405273438
+              ]
+            }
+          ]
+        },
+        "overall_ocr_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_preprocessor": false,
+            "use_textline_orientation": true
+          },
+          "dt_polys": [
+            [
+              [
+                8,
+                46
+              ],
+              [
+                736,
+                44
+              ],
+              [
+                736,
+                120
+              ],
+              [
+                8,
+                122
+              ]
+            ],
+            [
+              [
+                6,
+                150
+              ],
+              [
+                528,
+                146
+              ],
+              [
+                529,
+                233
+              ],
+              [
+                7,
+                237
+              ]
+            ],
+            [
+              [
+                8,
+                284
+              ],
+              [
+                716,
+                284
+              ],
+              [
+                716,
+                355
+              ],
+              [
+                8,
+                355
+              ]
+            ],
+            [
+              [
+                6,
+                364
+              ],
+              [
+                152,
+                364
+              ],
+              [
+                152,
+                435
+              ],
+              [
+                6,
+                435
+              ]
+            ],
+            [
+              [
+                3,
+                462
+              ],
+              [
+                695,
+                464
+              ],
+              [
+                695,
+                539
+              ],
+              [
+                3,
+                537
+              ]
+            ],
+            [
+              [
+                94,
+                547
+              ],
+              [
+                298,
+                545
+              ],
+              [
+                299,
+                610
+              ],
+              [
+                95,
+                612
+              ]
+            ],
+            [
+              [
+                7,
+                644
+              ],
+              [
+                698,
+                642
+              ],
+              [
+                698,
+                714
+              ],
+              [
+                7,
+                716
+              ]
+            ],
+            [
+              [
+                95,
+                730
+              ],
+              [
+                709,
+                728
+              ],
+              [
+                709,
+                790
+              ],
+              [
+                95,
+                792
+              ]
+            ],
+            [
+              [
+                95,
+                812
+              ],
+              [
+                359,
+                809
+              ],
+              [
+                360,
+                880
+              ],
+              [
+                96,
+                883
+              ]
+            ]
+          ],
+          "text_det_params": {
+            "limit_side_len": 736,
+            "limit_type": "min",
+            "thresh": 0.3,
+            "max_side_limit": 4000,
+            "box_thresh": 0.6,
+            "unclip_ratio": 1.5
+          },
+          "text_type": "general",
+          "textline_orientation_angles": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "text_rec_score_thresh": 0.0,
+          "return_word_box": false,
+          "rec_texts": [
+            "Innate differences of",
+            "piano experts?",
+            "Were these specific hand",
+            "skills",
+            "a) An example of innate",
+            "talent?",
+            "b) Simply a reflection of",
+            "accumulated hours of",
+            "practice?"
+          ],
+          "rec_scores": [
+            0.9999880790710449,
+            0.9999574422836304,
+            0.9999973177909851,
+            0.9999969601631165,
+            0.9827452898025513,
+            0.9999631643295288,
+            0.9996713399887085,
+            0.9999960660934448,
+            0.999985933303833
+          ],
+          "rec_polys": [
+            [
+              [
+                8,
+                46
+              ],
+              [
+                736,
+                44
+              ],
+              [
+                736,
+                120
+              ],
+              [
+                8,
+                122
+              ]
+            ],
+            [
+              [
+                6,
+                150
+              ],
+              [
+                528,
+                146
+              ],
+              [
+                529,
+                233
+              ],
+              [
+                7,
+                237
+              ]
+            ],
+            [
+              [
+                8,
+                284
+              ],
+              [
+                716,
+                284
+              ],
+              [
+                716,
+                355
+              ],
+              [
+                8,
+                355
+              ]
+            ],
+            [
+              [
+                6,
+                364
+              ],
+              [
+                152,
+                364
+              ],
+              [
+                152,
+                435
+              ],
+              [
+                6,
+                435
+              ]
+            ],
+            [
+              [
+                3,
+                462
+              ],
+              [
+                695,
+                464
+              ],
+              [
+                695,
+                539
+              ],
+              [
+                3,
+                537
+              ]
+            ],
+            [
+              [
+                94,
+                547
+              ],
+              [
+                298,
+                545
+              ],
+              [
+                299,
+                610
+              ],
+              [
+                95,
+                612
+              ]
+            ],
+            [
+              [
+                7,
+                644
+              ],
+              [
+                698,
+                642
+              ],
+              [
+                698,
+                714
+              ],
+              [
+                7,
+                716
+              ]
+            ],
+            [
+              [
+                95,
+                730
+              ],
+              [
+                709,
+                728
+              ],
+              [
+                709,
+                790
+              ],
+              [
+                95,
+                792
+              ]
+            ],
+            [
+              [
+                95,
+                812
+              ],
+              [
+                359,
+                809
+              ],
+              [
+                360,
+                880
+              ],
+              [
+                96,
+                883
+              ]
+            ]
+          ],
+          "rec_boxes": [
+            [
+              8,
+              44,
+              736,
+              122
+            ],
+            [
+              6,
+              146,
+              529,
+              237
+            ],
+            [
+              8,
+              284,
+              716,
+              355
+            ],
+            [
+              6,
+              364,
+              152,
+              435
+            ],
+            [
+              3,
+              462,
+              695,
+              539
+            ],
+            [
+              94,
+              545,
+              299,
+              612
+            ],
+            [
+              7,
+              642,
+              698,
+              716
+            ],
+            [
+              95,
+              728,
+              709,
+              792
+            ],
+            [
+              95,
+              809,
+              360,
+              883
+            ]
+          ]
+        }
+      }
+    },
+    "blocks": [
+      {
+        "element_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p15:structure:0",
+        "id_origin": "project_generated",
+        "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p15",
+        "source": "pp_structure_v3",
+        "source_list_index": 0,
+        "model_block_id": 0,
+        "model_block_order": 1,
+        "model_group_id": null,
+        "label": "doc_title",
+        "content": "Innate differences of  piano experts?",
+        "bbox_image_pixels": [
+          3.0,
+          44.0,
+          731.0,
+          227.0
+        ],
+        "polygon_pdf_points": [
+          [
+            1.5,
+            22.0
+          ],
+          [
+            365.5,
+            22.0
+          ],
+          [
+            365.5,
+            113.5
+          ],
+          [
+            1.5,
+            113.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          1.5,
+          22.0,
+          365.5,
+          113.5
+        ]
+      },
+      {
+        "element_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p15:structure:1",
+        "id_origin": "project_generated",
+        "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p15",
+        "source": "pp_structure_v3",
+        "source_list_index": 1,
+        "model_block_id": 1,
+        "model_block_order": 2,
+        "model_group_id": null,
+        "label": "text",
+        "content": "Were these specific hand skills \n",
+        "bbox_image_pixels": [
+          4.0,
+          285.0,
+          709.0,
+          426.0
+        ],
+        "polygon_pdf_points": [
+          [
+            2.0,
+            142.5
+          ],
+          [
+            354.5,
+            142.5
+          ],
+          [
+            354.5,
+            213.0
+          ],
+          [
+            2.0,
+            213.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          2.0,
+          142.5,
+          354.5,
+          213.0
+        ]
+      },
+      {
+        "element_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p15:structure:2",
+        "id_origin": "project_generated",
+        "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p15",
+        "source": "pp_structure_v3",
+        "source_list_index": 2,
+        "model_block_id": 2,
+        "model_block_order": 3,
+        "model_group_id": null,
+        "label": "text",
+        "content": "a) An example of innate talent?\n",
+        "bbox_image_pixels": [
+          8.0,
+          464.0,
+          689.0,
+          604.0
+        ],
+        "polygon_pdf_points": [
+          [
+            4.0,
+            232.0
+          ],
+          [
+            344.5,
+            232.0
+          ],
+          [
+            344.5,
+            302.0
+          ],
+          [
+            4.0,
+            302.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          4.0,
+          232.0,
+          344.5,
+          302.0
+        ]
+      },
+      {
+        "element_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p15:structure:3",
+        "id_origin": "project_generated",
+        "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p15",
+        "source": "pp_structure_v3",
+        "source_list_index": 3,
+        "model_block_id": 3,
+        "model_block_order": 4,
+        "model_group_id": null,
+        "label": "text",
+        "content": "b) Simply a reflection of accumulated hours of practice?\n",
+        "bbox_image_pixels": [
+          8.0,
+          643.0,
+          704.0,
+          872.0
+        ],
+        "polygon_pdf_points": [
+          [
+            4.0,
+            321.5
+          ],
+          [
+            352.0,
+            321.5
+          ],
+          [
+            352.0,
+            436.0
+          ],
+          [
+            4.0,
+            436.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          4.0,
+          321.5,
+          352.0,
+          436.0
+        ]
+      },
+      {
+        "element_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p15:structure:4",
+        "id_origin": "project_generated",
+        "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p15",
+        "source": "pp_structure_v3",
+        "source_list_index": 4,
+        "model_block_id": 4,
+        "model_block_order": null,
+        "model_group_id": null,
+        "label": "image",
+        "content": "",
+        "bbox_image_pixels": [
+          768.0,
+          0.0,
+          1536.0,
+          1150.0
+        ],
+        "polygon_pdf_points": [
+          [
+            384.0,
+            0.0
+          ],
+          [
+            768.0,
+            0.0
+          ],
+          [
+            768.0,
+            575.0
+          ],
+          [
+            384.0,
+            575.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          384.0,
+          0.0,
+          768.0,
+          575.0
+        ]
+      }
+    ],
+    "block_count": 5,
+    "character_count": 155,
+    "input_image": {
+      "width": 1536,
+      "height": 1152,
+      "color_order": "BGR",
+      "coordinate_system": "rendered_page_image_pixels"
+    },
+    "result_images": {
+      "status": "ok",
+      "items": [
+        {
+          "reference": "imgs/img_in_image_box_768_0_1536_1150.jpg",
+          "path": "documents/ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2/page_00015/imgs/img_in_image_box_768_0_1536_1150.jpg",
+          "sha256": "19ead3cce54c70a69b4cf2e359acdf9da1d145fa995ac5bcb7f3cced7d10f652"
+        }
+      ]
+    },
+    "elapsed_seconds": 18.319604928023182,
+    "coordinate_status": "ok"
+  },
+  "review": {
+    "review_page_number": 15,
+    "status": "ok",
+    "drawn_count": 5,
+    "warnings": [],
+    "boundary_rounding": [],
+    "boundary_tolerance_points": 0.5,
+    "json_path": "documents/ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2/page_00015.json",
+    "path": "documents/ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2/review_structure.pdf"
+  },
+  "elapsed_seconds": 19.899512083968148,
+  "experiment": {
+    "run_id": "12963a77-bf50-4f4a-a1e6-2fb731d0c919",
+    "stage_run_id": "abe2140c-99ec-4850-90c9-d036d7fe6957"
+  }
+}

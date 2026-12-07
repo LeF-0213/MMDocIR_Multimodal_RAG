@@ -7,6 +7,12 @@
         "parsing/**/*.py",
         "configs/parsing_run.json",
         "configs/rerecognition.json",
+        "configs/enrichment.json",
+        "configs/table_resplit.json",
+        "configs/caption.json",
+        "configs/ocr_agreement.json",
+        "configs/render_check.json",
+        "configs/parsing_run_local_*.json",
         "configs/experiment_recording.json"
       ],
       "require_any": [
@@ -27,7 +33,12 @@
       "name": "새 파싱·재인식 실행 결과",
       "when": [
         "outputs/parsing_*/**",
-        "outputs/rerecognition_*/**"
+        "outputs/rerecognition_*/**",
+        "outputs/enrichment_*/**",
+        "outputs/table_resplit_*/**",
+        "outputs/caption_*/**",
+        "outputs/ocr_agreement_*/**",
+        "outputs/render_check_*/**"
       ],
       "require_any": [
         "docs/parsing/log/**"
@@ -68,7 +79,8 @@
         "retrieval/**/*.py",
         "evaluation/**/*.py",
         "configs/retrieval.json",
-        "configs/evaluation_retrieval.json"
+        "configs/evaluation_retrieval.json",
+        "configs/questions.json"
       ],
       "require_any": [
         "docs/retrieval/**"

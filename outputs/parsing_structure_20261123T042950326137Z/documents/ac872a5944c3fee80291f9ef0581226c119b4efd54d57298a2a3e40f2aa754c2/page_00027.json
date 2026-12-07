@@ -1,0 +1,1298 @@
+{
+  "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p27",
+  "id_origin": "project_generated",
+  "document_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2",
+  "document_name": "competitiveoutcomes-091006065143-phpapp01_95",
+  "page_number": 27,
+  "page_numbering": "pdf_viewer_1_based",
+  "page_index": 26,
+  "source_sha256": "964fc4748a7698dd5af398a714f97cf430ff93f8646b75021c43bfb392fae870",
+  "status": "ok",
+  "geometry": {
+    "coordinate_system": "pymupdf_unrotated_page_points",
+    "origin": "top_left_of_unrotated_page",
+    "unit": "point_1/72_inch",
+    "rotation_degrees": 0,
+    "mediabox": [
+      0.0,
+      0.0,
+      768.0,
+      576.0
+    ],
+    "cropbox": [
+      0.0,
+      0.0,
+      768.0,
+      576.0
+    ],
+    "rotated_page_rect": [
+      0.0,
+      0.0,
+      768.0,
+      576.0
+    ]
+  },
+  "native": {
+    "status": "empty",
+    "text": "",
+    "raw": {
+      "width": 768.0,
+      "height": 576.0,
+      "blocks": []
+    },
+    "extraction_flags": 195,
+    "sort": false
+  },
+  "images": {
+    "status": "ok",
+    "options": {
+      "hashes": true,
+      "xrefs": true
+    },
+    "digest_algorithm": "md5",
+    "digest_encoding": "hex",
+    "items": [
+      {
+        "number": 0,
+        "bbox": [
+          0.0,
+          0.0,
+          768.0,
+          576.0
+        ],
+        "transform": [
+          768.0,
+          0.0,
+          -0.0,
+          576.0,
+          0.0,
+          0.0
+        ],
+        "width": 1024,
+        "height": 768,
+        "colorspace": 3,
+        "cs-name": "DeviceRGB",
+        "xres": 96,
+        "yres": 96,
+        "bpc": 8,
+        "size": 118264,
+        "digest": "4353f3c5b18775d2a69ff1c462caa540",
+        "has-mask": false,
+        "xref": 82
+      }
+    ]
+  },
+  "render": {
+    "status": "ok",
+    "dpi": 144,
+    "dpi_rule": null,
+    "width": 1536,
+    "height": 1152,
+    "coordinate_system": "rendered_page_image_pixels",
+    "origin": "top_left",
+    "unit": "pixel",
+    "render_color_order": "RGB",
+    "input_color_order": "BGR",
+    "annotation_included": true,
+    "pixmap_origin_pixels": [
+      0,
+      0
+    ],
+    "pixel_to_pdf_matrix": [
+      0.5,
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      0.0
+    ]
+  },
+  "page_image": {
+    "path": "documents/ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2/page_00027.png",
+    "sha256": "b0ef553bae7db579f2f276492dd5d96c5b88e50b2050f580926fed09fe27b822"
+  },
+  "parsing": {
+    "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p27",
+    "source": "pp_structure_v3",
+    "status": "ok",
+    "raw": {
+      "res": {
+        "input_path": null,
+        "page_index": null,
+        "page_count": null,
+        "width": 1536,
+        "height": 1152,
+        "model_settings": {
+          "use_doc_preprocessor": true,
+          "use_seal_recognition": false,
+          "use_table_recognition": true,
+          "use_formula_recognition": true,
+          "use_chart_recognition": true,
+          "use_region_detection": true,
+          "format_block_content": false,
+          "markdown_ignore_labels": []
+        },
+        "parsing_res_list": [
+          {
+            "block_label": "doc_title",
+            "block_content": "Continued improvement requires  experience + expert feedback ",
+            "block_bbox": [
+              194,
+              6,
+              1347,
+              188
+            ],
+            "block_id": 0,
+            "block_order": 1
+          },
+          {
+            "block_label": "image",
+            "block_content": "Expert Performance erne Associative Autonomous Everyday Development Arrested Skills Experience ",
+            "block_bbox": [
+              304,
+              222,
+              1259,
+              712
+            ],
+            "block_id": 1,
+            "block_order": null
+          },
+          {
+            "block_label": "text",
+            "block_content": "“The key challenge for aspiring expert performers is to avoid the arrested development associated with automaticity and ... to support continued learning and improvement, as shown in the upper arm of [the] Figure.\"",
+            "block_bbox": [
+              44,
+              756,
+              1449,
+              1031
+            ],
+            "block_id": 2,
+            "block_order": 2
+          },
+          {
+            "block_label": "footer",
+            "block_content": "Ericsson, K. A. (Florida State U.), 2004, Deliberate practice and the acquisition and maintenance of expert performance in medicine and related disciplines. Academic Medicine, 79, S70-S81",
+            "block_bbox": [
+              6,
+              1072,
+              1483,
+              1138
+            ],
+            "block_id": 3,
+            "block_order": 3
+          }
+        ],
+        "doc_preprocessor_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_orientation_classify": false,
+            "use_doc_unwarping": false
+          },
+          "angle": -1
+        },
+        "layout_det_res": {
+          "input_path": null,
+          "page_index": null,
+          "boxes": [
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9349792003631592,
+              "coordinate": [
+                44.9873046875,
+                756.7786865234375,
+                1449.96875,
+                1031.1693115234375
+              ]
+            },
+            {
+              "cls_id": 1,
+              "label": "image",
+              "score": 0.7990714311599731,
+              "coordinate": [
+                304.9527587890625,
+                222.24729919433594,
+                1259.996826171875,
+                712.5113525390625
+              ]
+            },
+            {
+              "cls_id": 14,
+              "label": "footer",
+              "score": 0.6355316042900085,
+              "coordinate": [
+                6.42535400390625,
+                1072.18798828125,
+                1483.28857421875,
+                1138.96630859375
+              ]
+            },
+            {
+              "cls_id": 10,
+              "label": "doc_title",
+              "score": 0.6026188731193542,
+              "coordinate": [
+                194.13031005859375,
+                6.709907531738281,
+                1347.743896484375,
+                188.72381591796875
+              ]
+            }
+          ]
+        },
+        "overall_ocr_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_preprocessor": false,
+            "use_textline_orientation": true
+          },
+          "dt_polys": [
+            [
+              [
+                191,
+                6
+              ],
+              [
+                1355,
+                9
+              ],
+              [
+                1355,
+                93
+              ],
+              [
+                191,
+                90
+              ]
+            ],
+            [
+              [
+                258,
+                111
+              ],
+              [
+                1292,
+                106
+              ],
+              [
+                1292,
+                191
+              ],
+              [
+                258,
+                196
+              ]
+            ],
+            [
+              [
+                1056,
+                237
+              ],
+              [
+                1204,
+                237
+              ],
+              [
+                1204,
+                287
+              ],
+              [
+                1056,
+                287
+              ]
+            ],
+            [
+              [
+                1003,
+                287
+              ],
+              [
+                1259,
+                287
+              ],
+              [
+                1259,
+                331
+              ],
+              [
+                1003,
+                331
+              ]
+            ],
+            [
+              [
+                316,
+                318
+              ],
+              [
+                361,
+                319
+              ],
+              [
+                356,
+                537
+              ],
+              [
+                311,
+                536
+              ]
+            ],
+            [
+              [
+                1069,
+                389
+              ],
+              [
+                1194,
+                389
+              ],
+              [
+                1194,
+                425
+              ],
+              [
+                1069,
+                425
+              ]
+            ],
+            [
+              [
+                1034,
+                425
+              ],
+              [
+                1227,
+                427
+              ],
+              [
+                1227,
+                465
+              ],
+              [
+                1034,
+                463
+              ]
+            ],
+            [
+              [
+                777,
+                509
+              ],
+              [
+                921,
+                517
+              ],
+              [
+                919,
+                549
+              ],
+              [
+                775,
+                541
+              ]
+            ],
+            [
+              [
+                1033,
+                505
+              ],
+              [
+                1227,
+                507
+              ],
+              [
+                1227,
+                557
+              ],
+              [
+                1033,
+                555
+              ]
+            ],
+            [
+              [
+                604,
+                540
+              ],
+              [
+                733,
+                514
+              ],
+              [
+                739,
+                545
+              ],
+              [
+                610,
+                571
+              ]
+            ],
+            [
+              [
+                1073,
+                554
+              ],
+              [
+                1190,
+                554
+              ],
+              [
+                1190,
+                598
+              ],
+              [
+                1073,
+                598
+              ]
+            ],
+            [
+              [
+                633,
+                667
+              ],
+              [
+                846,
+                667
+              ],
+              [
+                846,
+                715
+              ],
+              [
+                633,
+                715
+              ]
+            ],
+            [
+              [
+                51,
+                755
+              ],
+              [
+                1371,
+                758
+              ],
+              [
+                1371,
+                819
+              ],
+              [
+                51,
+                816
+              ]
+            ],
+            [
+              [
+                49,
+                831
+              ],
+              [
+                1221,
+                829
+              ],
+              [
+                1221,
+                886
+              ],
+              [
+                49,
+                888
+              ]
+            ],
+            [
+              [
+                48,
+                904
+              ],
+              [
+                1380,
+                902
+              ],
+              [
+                1380,
+                959
+              ],
+              [
+                48,
+                961
+              ]
+            ],
+            [
+              [
+                48,
+                976
+              ],
+              [
+                1452,
+                972
+              ],
+              [
+                1452,
+                1032
+              ],
+              [
+                48,
+                1036
+              ]
+            ],
+            [
+              [
+                12,
+                1075
+              ],
+              [
+                1482,
+                1075
+              ],
+              [
+                1482,
+                1105
+              ],
+              [
+                12,
+                1105
+              ]
+            ],
+            [
+              [
+                11,
+                1112
+              ],
+              [
+                812,
+                1112
+              ],
+              [
+                812,
+                1139
+              ],
+              [
+                11,
+                1139
+              ]
+            ]
+          ],
+          "text_det_params": {
+            "limit_side_len": 736,
+            "limit_type": "min",
+            "thresh": 0.3,
+            "max_side_limit": 4000,
+            "box_thresh": 0.6,
+            "unclip_ratio": 1.5
+          },
+          "text_type": "general",
+          "textline_orientation_angles": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "text_rec_score_thresh": 0.0,
+          "return_word_box": false,
+          "rec_texts": [
+            "Continued improvement requires",
+            "experience + expert feedback",
+            "Expert",
+            "Performance",
+            "erne",
+            "Arrested",
+            "Development",
+            "Autonomous",
+            "Everyday",
+            "Associative",
+            "Skills",
+            "Experience",
+            "“The key challenge for aspiring expert performers is to",
+            "avoid the arrested development associated with",
+            "automaticity and ... to support continued learning and",
+            "improvement, as shown in the upper arm of [the] Figure.\"",
+            "Ericsson, K. A. (Florida State U.), 2004, Deliberate practice and the acquisition and maintenance of expert performance in",
+            "medicine and related disciplines. Academic Medicine, 79, S70-S81"
+          ],
+          "rec_scores": [
+            0.9999632239341736,
+            0.9989545941352844,
+            0.9999925494194031,
+            0.9999967813491821,
+            0.7653840184211731,
+            0.9999923706054688,
+            0.9999975562095642,
+            0.9999868273735046,
+            0.9999921917915344,
+            0.9999228119850159,
+            0.9999833703041077,
+            0.9999891519546509,
+            0.9912377595901489,
+            0.9999966025352478,
+            0.9756649136543274,
+            0.9990059733390808,
+            0.9986429810523987,
+            0.9982160329818726
+          ],
+          "rec_polys": [
+            [
+              [
+                191,
+                6
+              ],
+              [
+                1355,
+                9
+              ],
+              [
+                1355,
+                93
+              ],
+              [
+                191,
+                90
+              ]
+            ],
+            [
+              [
+                258,
+                111
+              ],
+              [
+                1292,
+                106
+              ],
+              [
+                1292,
+                191
+              ],
+              [
+                258,
+                196
+              ]
+            ],
+            [
+              [
+                1056,
+                237
+              ],
+              [
+                1204,
+                237
+              ],
+              [
+                1204,
+                287
+              ],
+              [
+                1056,
+                287
+              ]
+            ],
+            [
+              [
+                1003,
+                287
+              ],
+              [
+                1259,
+                287
+              ],
+              [
+                1259,
+                331
+              ],
+              [
+                1003,
+                331
+              ]
+            ],
+            [
+              [
+                316,
+                318
+              ],
+              [
+                361,
+                319
+              ],
+              [
+                356,
+                537
+              ],
+              [
+                311,
+                536
+              ]
+            ],
+            [
+              [
+                1069,
+                389
+              ],
+              [
+                1194,
+                389
+              ],
+              [
+                1194,
+                425
+              ],
+              [
+                1069,
+                425
+              ]
+            ],
+            [
+              [
+                1034,
+                425
+              ],
+              [
+                1227,
+                427
+              ],
+              [
+                1227,
+                465
+              ],
+              [
+                1034,
+                463
+              ]
+            ],
+            [
+              [
+                777,
+                509
+              ],
+              [
+                921,
+                517
+              ],
+              [
+                919,
+                549
+              ],
+              [
+                775,
+                541
+              ]
+            ],
+            [
+              [
+                1033,
+                505
+              ],
+              [
+                1227,
+                507
+              ],
+              [
+                1227,
+                557
+              ],
+              [
+                1033,
+                555
+              ]
+            ],
+            [
+              [
+                604,
+                540
+              ],
+              [
+                733,
+                514
+              ],
+              [
+                739,
+                545
+              ],
+              [
+                610,
+                571
+              ]
+            ],
+            [
+              [
+                1073,
+                554
+              ],
+              [
+                1190,
+                554
+              ],
+              [
+                1190,
+                598
+              ],
+              [
+                1073,
+                598
+              ]
+            ],
+            [
+              [
+                633,
+                667
+              ],
+              [
+                846,
+                667
+              ],
+              [
+                846,
+                715
+              ],
+              [
+                633,
+                715
+              ]
+            ],
+            [
+              [
+                51,
+                755
+              ],
+              [
+                1371,
+                758
+              ],
+              [
+                1371,
+                819
+              ],
+              [
+                51,
+                816
+              ]
+            ],
+            [
+              [
+                49,
+                831
+              ],
+              [
+                1221,
+                829
+              ],
+              [
+                1221,
+                886
+              ],
+              [
+                49,
+                888
+              ]
+            ],
+            [
+              [
+                48,
+                904
+              ],
+              [
+                1380,
+                902
+              ],
+              [
+                1380,
+                959
+              ],
+              [
+                48,
+                961
+              ]
+            ],
+            [
+              [
+                48,
+                976
+              ],
+              [
+                1452,
+                972
+              ],
+              [
+                1452,
+                1032
+              ],
+              [
+                48,
+                1036
+              ]
+            ],
+            [
+              [
+                12,
+                1075
+              ],
+              [
+                1482,
+                1075
+              ],
+              [
+                1482,
+                1105
+              ],
+              [
+                12,
+                1105
+              ]
+            ],
+            [
+              [
+                11,
+                1112
+              ],
+              [
+                812,
+                1112
+              ],
+              [
+                812,
+                1139
+              ],
+              [
+                11,
+                1139
+              ]
+            ]
+          ],
+          "rec_boxes": [
+            [
+              191,
+              6,
+              1355,
+              93
+            ],
+            [
+              258,
+              106,
+              1292,
+              196
+            ],
+            [
+              1056,
+              237,
+              1204,
+              287
+            ],
+            [
+              1003,
+              287,
+              1259,
+              331
+            ],
+            [
+              311,
+              318,
+              361,
+              537
+            ],
+            [
+              1069,
+              389,
+              1194,
+              425
+            ],
+            [
+              1034,
+              425,
+              1227,
+              465
+            ],
+            [
+              775,
+              509,
+              921,
+              549
+            ],
+            [
+              1033,
+              505,
+              1227,
+              557
+            ],
+            [
+              604,
+              514,
+              739,
+              571
+            ],
+            [
+              1073,
+              554,
+              1190,
+              598
+            ],
+            [
+              633,
+              667,
+              846,
+              715
+            ],
+            [
+              51,
+              755,
+              1371,
+              819
+            ],
+            [
+              49,
+              829,
+              1221,
+              888
+            ],
+            [
+              48,
+              902,
+              1380,
+              961
+            ],
+            [
+              48,
+              972,
+              1452,
+              1036
+            ],
+            [
+              12,
+              1075,
+              1482,
+              1105
+            ],
+            [
+              11,
+              1112,
+              812,
+              1139
+            ]
+          ]
+        }
+      }
+    },
+    "blocks": [
+      {
+        "element_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p27:structure:0",
+        "id_origin": "project_generated",
+        "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p27",
+        "source": "pp_structure_v3",
+        "source_list_index": 0,
+        "model_block_id": 0,
+        "model_block_order": 1,
+        "model_group_id": null,
+        "label": "doc_title",
+        "content": "Continued improvement requires  experience + expert feedback ",
+        "bbox_image_pixels": [
+          194.0,
+          6.0,
+          1347.0,
+          188.0
+        ],
+        "polygon_pdf_points": [
+          [
+            97.0,
+            3.0
+          ],
+          [
+            673.5,
+            3.0
+          ],
+          [
+            673.5,
+            94.0
+          ],
+          [
+            97.0,
+            94.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          97.0,
+          3.0,
+          673.5,
+          94.0
+        ]
+      },
+      {
+        "element_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p27:structure:1",
+        "id_origin": "project_generated",
+        "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p27",
+        "source": "pp_structure_v3",
+        "source_list_index": 1,
+        "model_block_id": 1,
+        "model_block_order": null,
+        "model_group_id": null,
+        "label": "image",
+        "content": "Expert Performance erne Associative Autonomous Everyday Development Arrested Skills Experience ",
+        "bbox_image_pixels": [
+          304.0,
+          222.0,
+          1259.0,
+          712.0
+        ],
+        "polygon_pdf_points": [
+          [
+            152.0,
+            111.0
+          ],
+          [
+            629.5,
+            111.0
+          ],
+          [
+            629.5,
+            356.0
+          ],
+          [
+            152.0,
+            356.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          152.0,
+          111.0,
+          629.5,
+          356.0
+        ]
+      },
+      {
+        "element_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p27:structure:2",
+        "id_origin": "project_generated",
+        "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p27",
+        "source": "pp_structure_v3",
+        "source_list_index": 2,
+        "model_block_id": 2,
+        "model_block_order": 2,
+        "model_group_id": null,
+        "label": "text",
+        "content": "“The key challenge for aspiring expert performers is to avoid the arrested development associated with automaticity and ... to support continued learning and improvement, as shown in the upper arm of [the] Figure.\"",
+        "bbox_image_pixels": [
+          44.0,
+          756.0,
+          1449.0,
+          1031.0
+        ],
+        "polygon_pdf_points": [
+          [
+            22.0,
+            378.0
+          ],
+          [
+            724.5,
+            378.0
+          ],
+          [
+            724.5,
+            515.5
+          ],
+          [
+            22.0,
+            515.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          22.0,
+          378.0,
+          724.5,
+          515.5
+        ]
+      },
+      {
+        "element_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p27:structure:3",
+        "id_origin": "project_generated",
+        "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p27",
+        "source": "pp_structure_v3",
+        "source_list_index": 3,
+        "model_block_id": 3,
+        "model_block_order": 3,
+        "model_group_id": null,
+        "label": "footer",
+        "content": "Ericsson, K. A. (Florida State U.), 2004, Deliberate practice and the acquisition and maintenance of expert performance in medicine and related disciplines. Academic Medicine, 79, S70-S81",
+        "bbox_image_pixels": [
+          6.0,
+          1072.0,
+          1483.0,
+          1138.0
+        ],
+        "polygon_pdf_points": [
+          [
+            3.0,
+            536.0
+          ],
+          [
+            741.5,
+            536.0
+          ],
+          [
+            741.5,
+            569.0
+          ],
+          [
+            3.0,
+            569.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          3.0,
+          536.0,
+          741.5,
+          569.0
+        ]
+      }
+    ],
+    "block_count": 4,
+    "character_count": 555,
+    "input_image": {
+      "width": 1536,
+      "height": 1152,
+      "color_order": "BGR",
+      "coordinate_system": "rendered_page_image_pixels"
+    },
+    "result_images": {
+      "status": "ok",
+      "items": [
+        {
+          "reference": "imgs/img_in_image_box_304_222_1259_712.jpg",
+          "path": "documents/ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2/page_00027/imgs/img_in_image_box_304_222_1259_712.jpg",
+          "sha256": "d0b8e3bd8a09162bca4541259c2394494926f6ba30bc6d3a40ede419cdc1deee"
+        }
+      ]
+    },
+    "elapsed_seconds": 26.444882147945464,
+    "project_textline_orientation": {
+      "classified_180": 0,
+      "kept_upright": 0,
+      "lines": []
+    },
+    "coordinate_status": "ok"
+  },
+  "review": {
+    "review_page_number": 27,
+    "status": "ok",
+    "drawn_count": 4,
+    "warnings": [],
+    "boundary_rounding": [],
+    "boundary_tolerance_points": 0.5,
+    "json_path": "documents/ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2/page_00027.json",
+    "path": "documents/ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2/review_structure.pdf"
+  },
+  "elapsed_seconds": 28.24128891993314,
+  "experiment": {
+    "run_id": "f7ec070b-d496-4b96-996a-84a707705dc7",
+    "stage_run_id": "cb53e22a-f4c5-4f9b-b29d-599536f42f54"
+  }
+}

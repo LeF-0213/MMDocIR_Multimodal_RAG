@@ -4,10 +4,17 @@ PDF bytes로 문서를 열고, 텍스트와 이미지 배치 정보를 추출한
 페이지를 모델 입력 이미지로 만들고, 이미지 좌표를 PDF 좌표로 변환한다.
 
 run.py가 이 모듈을 호출하고, 렌더링한 이미지를 vl_parser.py에 전달한다.
+
+스캔 페이지 렌더링 해상도(docs/planning/PARSING_PARTIAL_ISSUES_PLAN.md 5절): scan_max_dpi를 주면 텍스트층이 없는 페이지는
+붙은 그림의 원본 해상도로 렌더링한다(기본 dpi보다 낮게는 하지 않고 scan_max_dpi를 넘지 않는다). 144 DPI로 렌더링하면
+원본 242 DPI 스캔이 59%로 줄어 작은 글자의 OCR이 나빠지기 때문이다. 디지털 페이지는 기본 dpi 그대로다.
 """
 
-# 표준 라이브러리 math로 NaN·무한대 좌표와 퇴화한 변환을 검사한다.
+# 표준 라이브러리 math로 NaN·무한대 좌표와 퇴화한 변환을 검사하고, 그림 원본 해상도의 제곱근을 계산한다.
 import math
+
+# PDF 1 point = 1/72 inch. 그림 픽셀 수와 놓인 크기(point)로 DPI를 계산하는 정의값이다.
+POINTS_PER_INCH = 72
 
 # NumPy(별칭 np)로 렌더링 bytes를 모델 입력 배열로 바꾸고 숫자 타입을 검사한다.
 import numpy as np
@@ -78,9 +85,44 @@ def open_pdf(data: bytes) -> pymupdf.Document:
     return document
 
 
+def source_image_dpi(items: list[dict]) -> float | None:
+    """페이지에 놓인 그림 중 가장 넓게 놓인 그림의 원본 해상도(DPI)다. 그림이 없으면 None이다.
+
+    DPI = 72 × √(픽셀 수 ÷ 놓인 넓이(point²)). 가로·세로 해상도의 기하 평균이라, 그림이 90도 돌아 놓여
+    픽셀 폭이 놓인 높이에 대응해도 같은 값이 나온다.
+    """
+    best = None
+    for item in items:
+        bbox, width, height = item.get("bbox"), item.get("width"), item.get("height")
+        if not bbox or not width or not height:
+            continue
+        placed = (bbox[2] - bbox[0]) * (bbox[3] - bbox[1])
+        if placed > 0 and (best is None or placed > best[0]):
+            best = (placed, POINTS_PER_INCH * math.sqrt(width * height / placed))
+    return best[1] if best else None
+
+
+def render_dpi(record: dict, dpi: int, scan_max_dpi: int | None) -> tuple[int, dict | None]:
+    """이 페이지를 렌더링할 DPI와 적용한 규칙 기록이다. scan_max_dpi가 None이면 규칙을 쓰지 않는다.
+
+    텍스트층 추출이 성공했는데 글자가 없고(native.status == "empty") 그림 정보가 있는 페이지만
+    max(dpi, min(원본 해상도, scan_max_dpi))로 렌더링한다. 텍스트층 추출이 실패한 페이지는 스캔인지 알 수 없어 그대로 둔다.
+    """
+    if scan_max_dpi is None:
+        return dpi, None
+    images = record.get("images") or {}
+    if (record.get("native") or {}).get("status") != "empty" or images.get("status") != "ok":
+        return dpi, None
+    source = source_image_dpi(images.get("items") or [])
+    chosen = dpi if source is None else max(dpi, min(int(round(source)), scan_max_dpi))
+    return chosen, {"rule": "scan_source_resolution", "source_image_dpi": source, "max_dpi": scan_max_dpi,
+                    "base_dpi": dpi}
+
+
 def prepare_page(
     page: pymupdf.Page,
     dpi: int,
+    scan_max_dpi: int | None = None,
 ) -> tuple[dict, np.ndarray | None, bytes | None]:
     """
     페이지 기록, BGR 이미지 배열, PNG bytes를 반환한다.
@@ -88,10 +130,13 @@ def prepare_page(
     텍스트층 추출·이미지 조회·렌더링의 실패를 각각 기록한다.
     렌더링이 실패하면 이미지 배열과 PNG는 None이다.
     page를 소유한 Document가 열린 상태에서 호출해야 한다.
+    scan_max_dpi: 텍스트층 없는 페이지의 렌더링 DPI 상한(render_dpi). None이면 모든 페이지를 dpi로 렌더링한다.
     """
     # 잘못된 실행 설정은 페이지별 추출 실패로 숨기지 않는다.
     if type(dpi) is not int or dpi <= 0:
         raise ValueError("dpi는 0보다 큰 정수여야 합니다.")
+    if scan_max_dpi is not None and (type(scan_max_dpi) is not int or scan_max_dpi <= 0):
+        raise ValueError("scan_max_dpi는 None 또는 0보다 큰 정수여야 합니다.")
 
     record = {
         "geometry": {
@@ -199,13 +244,16 @@ def prepare_page(
             "error": error_info(exc),
         }
 
+    # 텍스트층·그림 정보를 읽은 뒤에 이 페이지의 렌더링 DPI를 정한다. 규칙을 쓰지 않으면 dpi 그대로다.
+    page_dpi, dpi_rule = render_dpi(record, dpi, scan_max_dpi)
+
     try:
         # PDF는 72포인트가 1인치이다.
-        # dpi/72 배율로 렌더링해 지정한 해상도의 이미지를 만든다.
+        # page_dpi/72 배율로 렌더링해 지정한 해상도의 이미지를 만든다.
         # DPI가 커지면 픽셀 수와 메모리/추론 비용이 증가한다.
         scale = pymupdf.Matrix(
-            dpi / 72,
-            dpi / 72,
+            page_dpi / POINTS_PER_INCH,
+            page_dpi / POINTS_PER_INCH,
         )
 
         # csRGB: RGB 색상으로 렌더링한다.
@@ -253,7 +301,9 @@ def prepare_page(
 
         record["render"] = {
             "status": "ok",
-            "dpi": dpi,
+            # 실제 렌더링 DPI다. 스캔 페이지 규칙을 적용했으면 dpi_rule에 기본 DPI·원본 해상도·상한이 있다.
+            "dpi": page_dpi,
+            "dpi_rule": dpi_rule,
             "width": pix.width,
             "height": pix.height,
             "coordinate_system": "rendered_page_image_pixels",

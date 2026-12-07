@@ -1,0 +1,1023 @@
+{
+  "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p44",
+  "id_origin": "project_generated",
+  "document_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2",
+  "document_name": "competitiveoutcomes-091006065143-phpapp01_95",
+  "page_number": 44,
+  "page_numbering": "pdf_viewer_1_based",
+  "page_index": 43,
+  "source_sha256": "964fc4748a7698dd5af398a714f97cf430ff93f8646b75021c43bfb392fae870",
+  "status": "ok",
+  "geometry": {
+    "coordinate_system": "pymupdf_unrotated_page_points",
+    "origin": "top_left_of_unrotated_page",
+    "unit": "point_1/72_inch",
+    "rotation_degrees": 0,
+    "mediabox": [
+      0.0,
+      0.0,
+      768.0,
+      576.0
+    ],
+    "cropbox": [
+      0.0,
+      0.0,
+      768.0,
+      576.0
+    ],
+    "rotated_page_rect": [
+      0.0,
+      0.0,
+      768.0,
+      576.0
+    ]
+  },
+  "native": {
+    "status": "empty",
+    "text": "",
+    "raw": {
+      "width": 768.0,
+      "height": 576.0,
+      "blocks": []
+    },
+    "extraction_flags": 195,
+    "sort": false
+  },
+  "images": {
+    "status": "ok",
+    "options": {
+      "hashes": true,
+      "xrefs": true
+    },
+    "digest_algorithm": "md5",
+    "digest_encoding": "hex",
+    "items": [
+      {
+        "number": 0,
+        "bbox": [
+          0.0,
+          0.0,
+          768.0,
+          576.0
+        ],
+        "transform": [
+          768.0,
+          0.0,
+          -0.0,
+          576.0,
+          0.0,
+          0.0
+        ],
+        "width": 1024,
+        "height": 768,
+        "colorspace": 3,
+        "cs-name": "DeviceRGB",
+        "xres": 96,
+        "yres": 96,
+        "bpc": 8,
+        "size": 113584,
+        "digest": "430a90806831f1fe6ed7342c30cfe7f8",
+        "has-mask": false,
+        "xref": 133
+      }
+    ]
+  },
+  "render": {
+    "status": "ok",
+    "dpi": 144,
+    "dpi_rule": null,
+    "width": 1536,
+    "height": 1152,
+    "coordinate_system": "rendered_page_image_pixels",
+    "origin": "top_left",
+    "unit": "pixel",
+    "render_color_order": "RGB",
+    "input_color_order": "BGR",
+    "annotation_included": true,
+    "pixmap_origin_pixels": [
+      0,
+      0
+    ],
+    "pixel_to_pdf_matrix": [
+      0.5,
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      0.0
+    ]
+  },
+  "page_image": {
+    "path": "documents/ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2/page_00044.png",
+    "sha256": "aebb8bc908d857c20daeb16945adebc11ba59091170c4bdccd0a460907bd83cf"
+  },
+  "parsing": {
+    "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p44",
+    "source": "pp_structure_v3",
+    "status": "ok",
+    "raw": {
+      "res": {
+        "input_path": null,
+        "page_index": null,
+        "page_count": null,
+        "width": 1536,
+        "height": 1152,
+        "model_settings": {
+          "use_doc_preprocessor": true,
+          "use_seal_recognition": false,
+          "use_table_recognition": true,
+          "use_formula_recognition": true,
+          "use_chart_recognition": true,
+          "use_region_detection": true,
+          "format_block_content": false,
+          "markdown_ignore_labels": []
+        },
+        "parsing_res_list": [
+          {
+            "block_label": "paragraph_title",
+            "block_content": "Wolfgang Amadeus Mozart ",
+            "block_bbox": [
+              247,
+              102,
+              1283,
+              188
+            ],
+            "block_id": 0,
+            "block_order": 1
+          },
+          {
+            "block_label": "text",
+            "block_content": "\"By the standards of mature composers, Mozart's early works were not that outstanding.... Of those concertos that only contain music original to Mozart, the earliest that is now regarded as a masterwork (No. 9, K 271) was not composed until he was 21.By that time Mozart had already been composing concertos for ten years.\"",
+            "block_bbox": [
+              81,
+              276,
+              1133,
+              892
+            ],
+            "block_id": 1,
+            "block_order": 2
+          },
+          {
+            "block_label": "text",
+            "block_content": "Michael Howe Genius Explained ",
+            "block_bbox": [
+              716,
+              916,
+              1164,
+              1059
+            ],
+            "block_id": 2,
+            "block_order": 3
+          },
+          {
+            "block_label": "image",
+            "block_content": "",
+            "block_bbox": [
+              1179,
+              266,
+              1535,
+              779
+            ],
+            "block_id": 3,
+            "block_order": null
+          }
+        ],
+        "doc_preprocessor_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_orientation_classify": false,
+            "use_doc_unwarping": false
+          },
+          "angle": -1
+        },
+        "layout_det_res": {
+          "input_path": null,
+          "page_index": null,
+          "boxes": [
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9757364392280579,
+              "coordinate": [
+                81.08831787109375,
+                276.7713623046875,
+                1133.226318359375,
+                892.5230712890625
+              ]
+            },
+            {
+              "cls_id": 1,
+              "label": "image",
+              "score": 0.8590236306190491,
+              "coordinate": [
+                1179.148681640625,
+                266.89617919921875,
+                1535.658447265625,
+                779.5698852539062
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.8507063984870911,
+              "coordinate": [
+                716.14404296875,
+                916.003662109375,
+                1164.793701171875,
+                1059.9051513671875
+              ]
+            },
+            {
+              "cls_id": 0,
+              "label": "paragraph_title",
+              "score": 0.6248040795326233,
+              "coordinate": [
+                247.77325439453125,
+                102.19912719726562,
+                1283.90771484375,
+                188.09844970703125
+              ]
+            }
+          ]
+        },
+        "overall_ocr_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_preprocessor": false,
+            "use_textline_orientation": true
+          },
+          "dt_polys": [
+            [
+              [
+                245,
+                96
+              ],
+              [
+                1295,
+                96
+              ],
+              [
+                1295,
+                197
+              ],
+              [
+                245,
+                197
+              ]
+            ],
+            [
+              [
+                90,
+                274
+              ],
+              [
+                826,
+                274
+              ],
+              [
+                826,
+                339
+              ],
+              [
+                90,
+                339
+              ]
+            ],
+            [
+              [
+                86,
+                349
+              ],
+              [
+                1089,
+                346
+              ],
+              [
+                1089,
+                407
+              ],
+              [
+                86,
+                410
+              ]
+            ],
+            [
+              [
+                87,
+                414
+              ],
+              [
+                928,
+                414
+              ],
+              [
+                928,
+                478
+              ],
+              [
+                87,
+                478
+              ]
+            ],
+            [
+              [
+                86,
+                486
+              ],
+              [
+                970,
+                484
+              ],
+              [
+                970,
+                545
+              ],
+              [
+                86,
+                547
+              ]
+            ],
+            [
+              [
+                88,
+                557
+              ],
+              [
+                1057,
+                555
+              ],
+              [
+                1057,
+                616
+              ],
+              [
+                88,
+                618
+              ]
+            ],
+            [
+              [
+                86,
+                624
+              ],
+              [
+                1135,
+                622
+              ],
+              [
+                1135,
+                686
+              ],
+              [
+                86,
+                688
+              ]
+            ],
+            [
+              [
+                86,
+                692
+              ],
+              [
+                1137,
+                692
+              ],
+              [
+                1137,
+                759
+              ],
+              [
+                86,
+                759
+              ]
+            ],
+            [
+              [
+                89,
+                761
+              ],
+              [
+                1078,
+                763
+              ],
+              [
+                1078,
+                824
+              ],
+              [
+                89,
+                822
+              ]
+            ],
+            [
+              [
+                86,
+                829
+              ],
+              [
+                1033,
+                829
+              ],
+              [
+                1033,
+                896
+              ],
+              [
+                86,
+                896
+              ]
+            ],
+            [
+              [
+                787,
+                914
+              ],
+              [
+                1164,
+                916
+              ],
+              [
+                1164,
+                975
+              ],
+              [
+                787,
+                973
+              ]
+            ],
+            [
+              [
+                719,
+                1001
+              ],
+              [
+                1169,
+                1001
+              ],
+              [
+                1169,
+                1063
+              ],
+              [
+                719,
+                1063
+              ]
+            ]
+          ],
+          "text_det_params": {
+            "limit_side_len": 736,
+            "limit_type": "min",
+            "thresh": 0.3,
+            "max_side_limit": 4000,
+            "box_thresh": 0.6,
+            "unclip_ratio": 1.5
+          },
+          "text_type": "general",
+          "textline_orientation_angles": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "text_rec_score_thresh": 0.0,
+          "return_word_box": false,
+          "rec_texts": [
+            "Wolfgang Amadeus Mozart",
+            "\"By the standards of mature",
+            "composers, Mozart's early works were",
+            "not that outstanding.... Of those",
+            "concertos that only contain music",
+            "original to Mozart, the earliest that is",
+            "now regarded as a masterwork (No. 9, K",
+            "271) was not composed until he was 21.",
+            "By that time Mozart had already been",
+            "composing concertos for ten years.\"",
+            "Michael Howe",
+            "Genius Explained"
+          ],
+          "rec_scores": [
+            0.9999852180480957,
+            0.9999918341636658,
+            0.9999799728393555,
+            0.9669209718704224,
+            0.9936100244522095,
+            0.9999769330024719,
+            0.9993478059768677,
+            0.9892867207527161,
+            0.9869412183761597,
+            0.9999943375587463,
+            0.9975196719169617,
+            0.9999825954437256
+          ],
+          "rec_polys": [
+            [
+              [
+                245,
+                96
+              ],
+              [
+                1295,
+                96
+              ],
+              [
+                1295,
+                197
+              ],
+              [
+                245,
+                197
+              ]
+            ],
+            [
+              [
+                90,
+                274
+              ],
+              [
+                826,
+                274
+              ],
+              [
+                826,
+                339
+              ],
+              [
+                90,
+                339
+              ]
+            ],
+            [
+              [
+                86,
+                349
+              ],
+              [
+                1089,
+                346
+              ],
+              [
+                1089,
+                407
+              ],
+              [
+                86,
+                410
+              ]
+            ],
+            [
+              [
+                87,
+                414
+              ],
+              [
+                928,
+                414
+              ],
+              [
+                928,
+                478
+              ],
+              [
+                87,
+                478
+              ]
+            ],
+            [
+              [
+                86,
+                486
+              ],
+              [
+                970,
+                484
+              ],
+              [
+                970,
+                545
+              ],
+              [
+                86,
+                547
+              ]
+            ],
+            [
+              [
+                88,
+                557
+              ],
+              [
+                1057,
+                555
+              ],
+              [
+                1057,
+                616
+              ],
+              [
+                88,
+                618
+              ]
+            ],
+            [
+              [
+                86,
+                624
+              ],
+              [
+                1135,
+                622
+              ],
+              [
+                1135,
+                686
+              ],
+              [
+                86,
+                688
+              ]
+            ],
+            [
+              [
+                86,
+                692
+              ],
+              [
+                1137,
+                692
+              ],
+              [
+                1137,
+                759
+              ],
+              [
+                86,
+                759
+              ]
+            ],
+            [
+              [
+                89,
+                761
+              ],
+              [
+                1078,
+                763
+              ],
+              [
+                1078,
+                824
+              ],
+              [
+                89,
+                822
+              ]
+            ],
+            [
+              [
+                86,
+                829
+              ],
+              [
+                1033,
+                829
+              ],
+              [
+                1033,
+                896
+              ],
+              [
+                86,
+                896
+              ]
+            ],
+            [
+              [
+                787,
+                914
+              ],
+              [
+                1164,
+                916
+              ],
+              [
+                1164,
+                975
+              ],
+              [
+                787,
+                973
+              ]
+            ],
+            [
+              [
+                719,
+                1001
+              ],
+              [
+                1169,
+                1001
+              ],
+              [
+                1169,
+                1063
+              ],
+              [
+                719,
+                1063
+              ]
+            ]
+          ],
+          "rec_boxes": [
+            [
+              245,
+              96,
+              1295,
+              197
+            ],
+            [
+              90,
+              274,
+              826,
+              339
+            ],
+            [
+              86,
+              346,
+              1089,
+              410
+            ],
+            [
+              87,
+              414,
+              928,
+              478
+            ],
+            [
+              86,
+              484,
+              970,
+              547
+            ],
+            [
+              88,
+              555,
+              1057,
+              618
+            ],
+            [
+              86,
+              622,
+              1135,
+              688
+            ],
+            [
+              86,
+              692,
+              1137,
+              759
+            ],
+            [
+              89,
+              761,
+              1078,
+              824
+            ],
+            [
+              86,
+              829,
+              1033,
+              896
+            ],
+            [
+              787,
+              914,
+              1164,
+              975
+            ],
+            [
+              719,
+              1001,
+              1169,
+              1063
+            ]
+          ]
+        }
+      }
+    },
+    "blocks": [
+      {
+        "element_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p44:structure:0",
+        "id_origin": "project_generated",
+        "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p44",
+        "source": "pp_structure_v3",
+        "source_list_index": 0,
+        "model_block_id": 0,
+        "model_block_order": 1,
+        "model_group_id": null,
+        "label": "paragraph_title",
+        "content": "Wolfgang Amadeus Mozart ",
+        "bbox_image_pixels": [
+          247.0,
+          102.0,
+          1283.0,
+          188.0
+        ],
+        "polygon_pdf_points": [
+          [
+            123.5,
+            51.0
+          ],
+          [
+            641.5,
+            51.0
+          ],
+          [
+            641.5,
+            94.0
+          ],
+          [
+            123.5,
+            94.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          123.5,
+          51.0,
+          641.5,
+          94.0
+        ]
+      },
+      {
+        "element_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p44:structure:1",
+        "id_origin": "project_generated",
+        "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p44",
+        "source": "pp_structure_v3",
+        "source_list_index": 1,
+        "model_block_id": 1,
+        "model_block_order": 2,
+        "model_group_id": null,
+        "label": "text",
+        "content": "\"By the standards of mature composers, Mozart's early works were not that outstanding.... Of those concertos that only contain music original to Mozart, the earliest that is now regarded as a masterwork (No. 9, K 271) was not composed until he was 21.By that time Mozart had already been composing concertos for ten years.\"",
+        "bbox_image_pixels": [
+          81.0,
+          276.0,
+          1133.0,
+          892.0
+        ],
+        "polygon_pdf_points": [
+          [
+            40.5,
+            138.0
+          ],
+          [
+            566.5,
+            138.0
+          ],
+          [
+            566.5,
+            446.0
+          ],
+          [
+            40.5,
+            446.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          40.5,
+          138.0,
+          566.5,
+          446.0
+        ]
+      },
+      {
+        "element_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p44:structure:2",
+        "id_origin": "project_generated",
+        "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p44",
+        "source": "pp_structure_v3",
+        "source_list_index": 2,
+        "model_block_id": 2,
+        "model_block_order": 3,
+        "model_group_id": null,
+        "label": "text",
+        "content": "Michael Howe Genius Explained ",
+        "bbox_image_pixels": [
+          716.0,
+          916.0,
+          1164.0,
+          1059.0
+        ],
+        "polygon_pdf_points": [
+          [
+            358.0,
+            458.0
+          ],
+          [
+            582.0,
+            458.0
+          ],
+          [
+            582.0,
+            529.5
+          ],
+          [
+            358.0,
+            529.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          358.0,
+          458.0,
+          582.0,
+          529.5
+        ]
+      },
+      {
+        "element_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p44:structure:3",
+        "id_origin": "project_generated",
+        "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p44",
+        "source": "pp_structure_v3",
+        "source_list_index": 3,
+        "model_block_id": 3,
+        "model_block_order": null,
+        "model_group_id": null,
+        "label": "image",
+        "content": "",
+        "bbox_image_pixels": [
+          1179.0,
+          266.0,
+          1535.0,
+          779.0
+        ],
+        "polygon_pdf_points": [
+          [
+            589.5,
+            133.0
+          ],
+          [
+            767.5,
+            133.0
+          ],
+          [
+            767.5,
+            389.5
+          ],
+          [
+            589.5,
+            389.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          589.5,
+          133.0,
+          767.5,
+          389.5
+        ]
+      }
+    ],
+    "block_count": 4,
+    "character_count": 375,
+    "input_image": {
+      "width": 1536,
+      "height": 1152,
+      "color_order": "BGR",
+      "coordinate_system": "rendered_page_image_pixels"
+    },
+    "result_images": {
+      "status": "ok",
+      "items": [
+        {
+          "reference": "imgs/img_in_image_box_1179_266_1535_779.jpg",
+          "path": "documents/ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2/page_00044/imgs/img_in_image_box_1179_266_1535_779.jpg",
+          "sha256": "fa2bf08b6255c4b566d9288a95ce408e80bec7856d46c66abc08954a4fd9a75e"
+        }
+      ]
+    },
+    "elapsed_seconds": 22.237305988091975,
+    "coordinate_status": "ok"
+  },
+  "review": {
+    "review_page_number": 44,
+    "status": "ok",
+    "drawn_count": 4,
+    "warnings": [],
+    "boundary_rounding": [],
+    "boundary_tolerance_points": 0.5,
+    "json_path": "documents/ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2/page_00044.json",
+    "path": "documents/ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2/review_structure.pdf"
+  },
+  "elapsed_seconds": 23.789173263008706,
+  "experiment": {
+    "run_id": "12963a77-bf50-4f4a-a1e6-2fb731d0c919",
+    "stage_run_id": "abe2140c-99ec-4850-90c9-d036d7fe6957"
+  }
+}

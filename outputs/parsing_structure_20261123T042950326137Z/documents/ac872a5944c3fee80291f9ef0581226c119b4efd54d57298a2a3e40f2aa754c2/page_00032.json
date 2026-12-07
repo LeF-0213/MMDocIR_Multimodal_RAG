@@ -1,0 +1,1618 @@
+{
+  "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p32",
+  "id_origin": "project_generated",
+  "document_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2",
+  "document_name": "competitiveoutcomes-091006065143-phpapp01_95",
+  "page_number": 32,
+  "page_numbering": "pdf_viewer_1_based",
+  "page_index": 31,
+  "source_sha256": "964fc4748a7698dd5af398a714f97cf430ff93f8646b75021c43bfb392fae870",
+  "status": "ok",
+  "geometry": {
+    "coordinate_system": "pymupdf_unrotated_page_points",
+    "origin": "top_left_of_unrotated_page",
+    "unit": "point_1/72_inch",
+    "rotation_degrees": 0,
+    "mediabox": [
+      0.0,
+      0.0,
+      768.0,
+      576.0
+    ],
+    "cropbox": [
+      0.0,
+      0.0,
+      768.0,
+      576.0
+    ],
+    "rotated_page_rect": [
+      0.0,
+      0.0,
+      768.0,
+      576.0
+    ]
+  },
+  "native": {
+    "status": "empty",
+    "text": "",
+    "raw": {
+      "width": 768.0,
+      "height": 576.0,
+      "blocks": []
+    },
+    "extraction_flags": 195,
+    "sort": false
+  },
+  "images": {
+    "status": "ok",
+    "options": {
+      "hashes": true,
+      "xrefs": true
+    },
+    "digest_algorithm": "md5",
+    "digest_encoding": "hex",
+    "items": [
+      {
+        "number": 0,
+        "bbox": [
+          0.0,
+          0.0,
+          768.0,
+          576.0
+        ],
+        "transform": [
+          768.0,
+          0.0,
+          -0.0,
+          576.0,
+          0.0,
+          0.0
+        ],
+        "width": 1024,
+        "height": 768,
+        "colorspace": 3,
+        "cs-name": "DeviceRGB",
+        "xres": 96,
+        "yres": 96,
+        "bpc": 8,
+        "size": 96975,
+        "digest": "2b227b6a98014adecffeb1a42bef32c9",
+        "has-mask": false,
+        "xref": 97
+      }
+    ]
+  },
+  "render": {
+    "status": "ok",
+    "dpi": 144,
+    "dpi_rule": null,
+    "width": 1536,
+    "height": 1152,
+    "coordinate_system": "rendered_page_image_pixels",
+    "origin": "top_left",
+    "unit": "pixel",
+    "render_color_order": "RGB",
+    "input_color_order": "BGR",
+    "annotation_included": true,
+    "pixmap_origin_pixels": [
+      0,
+      0
+    ],
+    "pixel_to_pdf_matrix": [
+      0.5,
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      0.0
+    ]
+  },
+  "page_image": {
+    "path": "documents/ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2/page_00032.png",
+    "sha256": "f730e02a940843969d3f86060e9b9cd4c1d2b806119bef2cd29d290fd70771ec"
+  },
+  "parsing": {
+    "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p32",
+    "source": "pp_structure_v3",
+    "status": "ok",
+    "raw": {
+      "res": {
+        "input_path": null,
+        "page_index": null,
+        "page_count": null,
+        "width": 1536,
+        "height": 1152,
+        "model_settings": {
+          "use_doc_preprocessor": true,
+          "use_seal_recognition": false,
+          "use_table_recognition": true,
+          "use_formula_recognition": true,
+          "use_chart_recognition": true,
+          "use_region_detection": true,
+          "format_block_content": false,
+          "markdown_ignore_labels": []
+        },
+        "parsing_res_list": [
+          {
+            "block_label": "doc_title",
+            "block_content": "What do you think? (Starters v. other players)",
+            "block_bbox": [
+              316,
+              5,
+              1188,
+              195
+            ],
+            "block_id": 0,
+            "block_order": 1
+          },
+          {
+            "block_label": "text",
+            "block_content": "3 factors were significant: age, one psychological subscale, and...\n1. Height in inches \n\n2.weight in pounds \n\n3.back squat maximum \n4.bench press maximum \n5.forty yard dash \n\n6.small high school (3A or below)\n7.state of competition \n8.mother's education level \n9. father's education level \n10. parental presence while living at home \n11. high school GPA \n\n12. SAT total \n\n",
+            "block_bbox": [
+              32,
+              274,
+              1032,
+              1103
+            ],
+            "block_id": 1,
+            "block_order": 2
+          },
+          {
+            "block_label": "text",
+            "block_content": "*stepwise discriminant analysis (compares otherwise similar players)",
+            "block_bbox": [
+              1176,
+              1088,
+              1518,
+              1141
+            ],
+            "block_id": 2,
+            "block_order": 3
+          }
+        ],
+        "doc_preprocessor_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_orientation_classify": false,
+            "use_doc_unwarping": false
+          },
+          "angle": -1
+        },
+        "layout_det_res": {
+          "input_path": null,
+          "page_index": null,
+          "boxes": [
+            {
+              "cls_id": 10,
+              "label": "doc_title",
+              "score": 0.6219014525413513,
+              "coordinate": [
+                316.7242431640625,
+                5.351921081542969,
+                1188.244140625,
+                195.54824829101562
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.5543593168258667,
+              "coordinate": [
+                1176.683837890625,
+                1088.055419921875,
+                1518.944580078125,
+                1141.925048828125
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.5198426842689514,
+              "coordinate": [
+                33.9327392578125,
+                269.1151428222656,
+                1432.438232421875,
+                330.3071594238281
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.4913811981678009,
+              "coordinate": [
+                37.38214111328125,
+                911.173095703125,
+                969.4846801757812,
+                970.180908203125
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.4731387495994568,
+              "coordinate": [
+                32.6419677734375,
+                274.68701171875,
+                1032.117431640625,
+                1103.765380859375
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.47200697660446167,
+              "coordinate": [
+                36.5228271484375,
+                782.3222045898438,
+                670.3112182617188,
+                836.9472045898438
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.4716215431690216,
+              "coordinate": [
+                36.62971496582031,
+                334.2853698730469,
+                482.299072265625,
+                393.8341369628906
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.45263975858688354,
+              "coordinate": [
+                36.516326904296875,
+                1039.01318359375,
+                321.2777404785156,
+                1090.78076171875
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.44992661476135254,
+              "coordinate": [
+                36.3323974609375,
+                845.9251708984375,
+                640.39404296875,
+                902.1112060546875
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.44970083236694336,
+              "coordinate": [
+                111.76104736328125,
+                653.06884765625,
+                808.3780517578125,
+                714.700927734375
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.44921180605888367,
+              "coordinate": [
+                36.87443542480469,
+                974.1334228515625,
+                478.80584716796875,
+                1030.6778564453125
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.4306904673576355,
+              "coordinate": [
+                119.99595642089844,
+                461.39385986328125,
+                599.0989990234375,
+                522.32421875
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.4201211631298065,
+              "coordinate": [
+                119.88671875,
+                526.9218139648438,
+                620.783447265625,
+                584.9697875976562
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.4085984528064728,
+              "coordinate": [
+                49.577880859375,
+                720.92431640625,
+                572.6822509765625,
+                774.94287109375
+              ]
+            }
+          ]
+        },
+        "overall_ocr_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_preprocessor": false,
+            "use_textline_orientation": true
+          },
+          "dt_polys": [
+            [
+              [
+                408,
+                3
+              ],
+              [
+                1098,
+                3
+              ],
+              [
+                1098,
+                95
+              ],
+              [
+                408,
+                95
+              ]
+            ],
+            [
+              [
+                317,
+                102
+              ],
+              [
+                1191,
+                104
+              ],
+              [
+                1191,
+                196
+              ],
+              [
+                317,
+                194
+              ]
+            ],
+            [
+              [
+                34,
+                268
+              ],
+              [
+                1431,
+                269
+              ],
+              [
+                1431,
+                329
+              ],
+              [
+                34,
+                328
+              ]
+            ],
+            [
+              [
+                33,
+                333
+              ],
+              [
+                479,
+                335
+              ],
+              [
+                479,
+                393
+              ],
+              [
+                33,
+                391
+              ]
+            ],
+            [
+              [
+                36,
+                400
+              ],
+              [
+                108,
+                400
+              ],
+              [
+                108,
+                453
+              ],
+              [
+                36,
+                453
+              ]
+            ],
+            [
+              [
+                117,
+                399
+              ],
+              [
+                503,
+                398
+              ],
+              [
+                503,
+                454
+              ],
+              [
+                117,
+                455
+              ]
+            ],
+            [
+              [
+                37,
+                464
+              ],
+              [
+                99,
+                464
+              ],
+              [
+                99,
+                516
+              ],
+              [
+                37,
+                516
+              ]
+            ],
+            [
+              [
+                120,
+                462
+              ],
+              [
+                591,
+                464
+              ],
+              [
+                591,
+                519
+              ],
+              [
+                120,
+                517
+              ]
+            ],
+            [
+              [
+                38,
+                530
+              ],
+              [
+                94,
+                530
+              ],
+              [
+                94,
+                579
+              ],
+              [
+                38,
+                579
+              ]
+            ],
+            [
+              [
+                121,
+                528
+              ],
+              [
+                616,
+                528
+              ],
+              [
+                616,
+                583
+              ],
+              [
+                121,
+                583
+              ]
+            ],
+            [
+              [
+                37,
+                590
+              ],
+              [
+                108,
+                590
+              ],
+              [
+                108,
+                643
+              ],
+              [
+                37,
+                643
+              ]
+            ],
+            [
+              [
+                116,
+                590
+              ],
+              [
+                457,
+                589
+              ],
+              [
+                457,
+                645
+              ],
+              [
+                116,
+                646
+              ]
+            ],
+            [
+              [
+                38,
+                657
+              ],
+              [
+                101,
+                657
+              ],
+              [
+                101,
+                708
+              ],
+              [
+                38,
+                708
+              ]
+            ],
+            [
+              [
+                115,
+                656
+              ],
+              [
+                803,
+                656
+              ],
+              [
+                803,
+                710
+              ],
+              [
+                115,
+                710
+              ]
+            ],
+            [
+              [
+                35,
+                719
+              ],
+              [
+                103,
+                719
+              ],
+              [
+                103,
+                773
+              ],
+              [
+                35,
+                773
+              ]
+            ],
+            [
+              [
+                111,
+                720
+              ],
+              [
+                568,
+                719
+              ],
+              [
+                568,
+                774
+              ],
+              [
+                111,
+                775
+              ]
+            ],
+            [
+              [
+                35,
+                784
+              ],
+              [
+                99,
+                784
+              ],
+              [
+                99,
+                835
+              ],
+              [
+                35,
+                835
+              ]
+            ],
+            [
+              [
+                119,
+                784
+              ],
+              [
+                663,
+                782
+              ],
+              [
+                663,
+                834
+              ],
+              [
+                119,
+                836
+              ]
+            ],
+            [
+              [
+                32,
+                843
+              ],
+              [
+                639,
+                843
+              ],
+              [
+                639,
+                904
+              ],
+              [
+                32,
+                904
+              ]
+            ],
+            [
+              [
+                37,
+                913
+              ],
+              [
+                966,
+                913
+              ],
+              [
+                966,
+                967
+              ],
+              [
+                37,
+                967
+              ]
+            ],
+            [
+              [
+                36,
+                975
+              ],
+              [
+                476,
+                975
+              ],
+              [
+                476,
+                1029
+              ],
+              [
+                36,
+                1029
+              ]
+            ],
+            [
+              [
+                37,
+                1039
+              ],
+              [
+                320,
+                1039
+              ],
+              [
+                320,
+                1091
+              ],
+              [
+                37,
+                1091
+              ]
+            ],
+            [
+              [
+                1179,
+                1089
+              ],
+              [
+                1467,
+                1089
+              ],
+              [
+                1467,
+                1112
+              ],
+              [
+                1179,
+                1112
+              ]
+            ],
+            [
+              [
+                1179,
+                1117
+              ],
+              [
+                1514,
+                1117
+              ],
+              [
+                1514,
+                1140
+              ],
+              [
+                1179,
+                1140
+              ]
+            ]
+          ],
+          "text_det_params": {
+            "limit_side_len": 736,
+            "limit_type": "min",
+            "thresh": 0.3,
+            "max_side_limit": 4000,
+            "box_thresh": 0.6,
+            "unclip_ratio": 1.5
+          },
+          "text_type": "general",
+          "textline_orientation_angles": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "text_rec_score_thresh": 0.0,
+          "return_word_box": false,
+          "rec_texts": [
+            "What do you think?",
+            "(Starters v. other players)",
+            "3 factors were significant: age, one psychological subscale, and...",
+            "1. Height in inches",
+            "2.",
+            "weight in pounds",
+            "3.",
+            "back squat maximum",
+            "4.",
+            "bench press maximum",
+            "5.",
+            "forty yard dash",
+            "6.",
+            "small high school (3A or below)",
+            "7.",
+            "state of competition",
+            "8.",
+            "mother's education level",
+            "9. father's education level",
+            "10. parental presence while living at home",
+            "11. high school GPA",
+            "12. SAT total",
+            "*stepwise discriminant analysis",
+            "(compares otherwise similar players)"
+          ],
+          "rec_scores": [
+            0.9999956488609314,
+            0.9999556541442871,
+            0.999570906162262,
+            0.9999201893806458,
+            0.999995231628418,
+            0.9780142307281494,
+            0.9999954104423523,
+            0.9999473094940186,
+            0.9999967813491821,
+            0.9991710782051086,
+            0.9999967813491821,
+            0.9999815821647644,
+            0.9999973773956299,
+            0.9939278364181519,
+            0.9999902844429016,
+            0.9964931607246399,
+            0.9999968409538269,
+            0.996711015701294,
+            0.9964065551757812,
+            0.9880919456481934,
+            0.999936044216156,
+            0.9998663663864136,
+            0.999947190284729,
+            0.9999856948852539
+          ],
+          "rec_polys": [
+            [
+              [
+                408,
+                3
+              ],
+              [
+                1098,
+                3
+              ],
+              [
+                1098,
+                95
+              ],
+              [
+                408,
+                95
+              ]
+            ],
+            [
+              [
+                317,
+                102
+              ],
+              [
+                1191,
+                104
+              ],
+              [
+                1191,
+                196
+              ],
+              [
+                317,
+                194
+              ]
+            ],
+            [
+              [
+                34,
+                268
+              ],
+              [
+                1431,
+                269
+              ],
+              [
+                1431,
+                329
+              ],
+              [
+                34,
+                328
+              ]
+            ],
+            [
+              [
+                33,
+                333
+              ],
+              [
+                479,
+                335
+              ],
+              [
+                479,
+                393
+              ],
+              [
+                33,
+                391
+              ]
+            ],
+            [
+              [
+                36,
+                400
+              ],
+              [
+                108,
+                400
+              ],
+              [
+                108,
+                453
+              ],
+              [
+                36,
+                453
+              ]
+            ],
+            [
+              [
+                117,
+                399
+              ],
+              [
+                503,
+                398
+              ],
+              [
+                503,
+                454
+              ],
+              [
+                117,
+                455
+              ]
+            ],
+            [
+              [
+                37,
+                464
+              ],
+              [
+                99,
+                464
+              ],
+              [
+                99,
+                516
+              ],
+              [
+                37,
+                516
+              ]
+            ],
+            [
+              [
+                120,
+                462
+              ],
+              [
+                591,
+                464
+              ],
+              [
+                591,
+                519
+              ],
+              [
+                120,
+                517
+              ]
+            ],
+            [
+              [
+                38,
+                530
+              ],
+              [
+                94,
+                530
+              ],
+              [
+                94,
+                579
+              ],
+              [
+                38,
+                579
+              ]
+            ],
+            [
+              [
+                121,
+                528
+              ],
+              [
+                616,
+                528
+              ],
+              [
+                616,
+                583
+              ],
+              [
+                121,
+                583
+              ]
+            ],
+            [
+              [
+                37,
+                590
+              ],
+              [
+                108,
+                590
+              ],
+              [
+                108,
+                643
+              ],
+              [
+                37,
+                643
+              ]
+            ],
+            [
+              [
+                116,
+                590
+              ],
+              [
+                457,
+                589
+              ],
+              [
+                457,
+                645
+              ],
+              [
+                116,
+                646
+              ]
+            ],
+            [
+              [
+                38,
+                657
+              ],
+              [
+                101,
+                657
+              ],
+              [
+                101,
+                708
+              ],
+              [
+                38,
+                708
+              ]
+            ],
+            [
+              [
+                115,
+                656
+              ],
+              [
+                803,
+                656
+              ],
+              [
+                803,
+                710
+              ],
+              [
+                115,
+                710
+              ]
+            ],
+            [
+              [
+                35,
+                719
+              ],
+              [
+                103,
+                719
+              ],
+              [
+                103,
+                773
+              ],
+              [
+                35,
+                773
+              ]
+            ],
+            [
+              [
+                111,
+                720
+              ],
+              [
+                568,
+                719
+              ],
+              [
+                568,
+                774
+              ],
+              [
+                111,
+                775
+              ]
+            ],
+            [
+              [
+                35,
+                784
+              ],
+              [
+                99,
+                784
+              ],
+              [
+                99,
+                835
+              ],
+              [
+                35,
+                835
+              ]
+            ],
+            [
+              [
+                119,
+                784
+              ],
+              [
+                663,
+                782
+              ],
+              [
+                663,
+                834
+              ],
+              [
+                119,
+                836
+              ]
+            ],
+            [
+              [
+                32,
+                843
+              ],
+              [
+                639,
+                843
+              ],
+              [
+                639,
+                904
+              ],
+              [
+                32,
+                904
+              ]
+            ],
+            [
+              [
+                37,
+                913
+              ],
+              [
+                966,
+                913
+              ],
+              [
+                966,
+                967
+              ],
+              [
+                37,
+                967
+              ]
+            ],
+            [
+              [
+                36,
+                975
+              ],
+              [
+                476,
+                975
+              ],
+              [
+                476,
+                1029
+              ],
+              [
+                36,
+                1029
+              ]
+            ],
+            [
+              [
+                37,
+                1039
+              ],
+              [
+                320,
+                1039
+              ],
+              [
+                320,
+                1091
+              ],
+              [
+                37,
+                1091
+              ]
+            ],
+            [
+              [
+                1179,
+                1089
+              ],
+              [
+                1467,
+                1089
+              ],
+              [
+                1467,
+                1112
+              ],
+              [
+                1179,
+                1112
+              ]
+            ],
+            [
+              [
+                1179,
+                1117
+              ],
+              [
+                1514,
+                1117
+              ],
+              [
+                1514,
+                1140
+              ],
+              [
+                1179,
+                1140
+              ]
+            ]
+          ],
+          "rec_boxes": [
+            [
+              408,
+              3,
+              1098,
+              95
+            ],
+            [
+              317,
+              102,
+              1191,
+              196
+            ],
+            [
+              34,
+              268,
+              1431,
+              329
+            ],
+            [
+              33,
+              333,
+              479,
+              393
+            ],
+            [
+              36,
+              400,
+              108,
+              453
+            ],
+            [
+              117,
+              398,
+              503,
+              455
+            ],
+            [
+              37,
+              464,
+              99,
+              516
+            ],
+            [
+              120,
+              462,
+              591,
+              519
+            ],
+            [
+              38,
+              530,
+              94,
+              579
+            ],
+            [
+              121,
+              528,
+              616,
+              583
+            ],
+            [
+              37,
+              590,
+              108,
+              643
+            ],
+            [
+              116,
+              589,
+              457,
+              646
+            ],
+            [
+              38,
+              657,
+              101,
+              708
+            ],
+            [
+              115,
+              656,
+              803,
+              710
+            ],
+            [
+              35,
+              719,
+              103,
+              773
+            ],
+            [
+              111,
+              719,
+              568,
+              775
+            ],
+            [
+              35,
+              784,
+              99,
+              835
+            ],
+            [
+              119,
+              782,
+              663,
+              836
+            ],
+            [
+              32,
+              843,
+              639,
+              904
+            ],
+            [
+              37,
+              913,
+              966,
+              967
+            ],
+            [
+              36,
+              975,
+              476,
+              1029
+            ],
+            [
+              37,
+              1039,
+              320,
+              1091
+            ],
+            [
+              1179,
+              1089,
+              1467,
+              1112
+            ],
+            [
+              1179,
+              1117,
+              1514,
+              1140
+            ]
+          ]
+        }
+      }
+    },
+    "blocks": [
+      {
+        "element_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p32:structure:0",
+        "id_origin": "project_generated",
+        "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p32",
+        "source": "pp_structure_v3",
+        "source_list_index": 0,
+        "model_block_id": 0,
+        "model_block_order": 1,
+        "model_group_id": null,
+        "label": "doc_title",
+        "content": "What do you think? (Starters v. other players)",
+        "bbox_image_pixels": [
+          316.0,
+          5.0,
+          1188.0,
+          195.0
+        ],
+        "polygon_pdf_points": [
+          [
+            158.0,
+            2.5
+          ],
+          [
+            594.0,
+            2.5
+          ],
+          [
+            594.0,
+            97.5
+          ],
+          [
+            158.0,
+            97.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          158.0,
+          2.5,
+          594.0,
+          97.5
+        ]
+      },
+      {
+        "element_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p32:structure:1",
+        "id_origin": "project_generated",
+        "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p32",
+        "source": "pp_structure_v3",
+        "source_list_index": 1,
+        "model_block_id": 1,
+        "model_block_order": 2,
+        "model_group_id": null,
+        "label": "text",
+        "content": "3 factors were significant: age, one psychological subscale, and...\n1. Height in inches \n\n2.weight in pounds \n\n3.back squat maximum \n4.bench press maximum \n5.forty yard dash \n\n6.small high school (3A or below)\n7.state of competition \n8.mother's education level \n9. father's education level \n10. parental presence while living at home \n11. high school GPA \n\n12. SAT total \n\n",
+        "bbox_image_pixels": [
+          32.0,
+          274.0,
+          1032.0,
+          1103.0
+        ],
+        "polygon_pdf_points": [
+          [
+            16.0,
+            137.0
+          ],
+          [
+            516.0,
+            137.0
+          ],
+          [
+            516.0,
+            551.5
+          ],
+          [
+            16.0,
+            551.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          16.0,
+          137.0,
+          516.0,
+          551.5
+        ]
+      },
+      {
+        "element_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p32:structure:2",
+        "id_origin": "project_generated",
+        "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p32",
+        "source": "pp_structure_v3",
+        "source_list_index": 2,
+        "model_block_id": 2,
+        "model_block_order": 3,
+        "model_group_id": null,
+        "label": "text",
+        "content": "*stepwise discriminant analysis (compares otherwise similar players)",
+        "bbox_image_pixels": [
+          1176.0,
+          1088.0,
+          1518.0,
+          1141.0
+        ],
+        "polygon_pdf_points": [
+          [
+            588.0,
+            544.0
+          ],
+          [
+            759.0,
+            544.0
+          ],
+          [
+            759.0,
+            570.5
+          ],
+          [
+            588.0,
+            570.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          588.0,
+          544.0,
+          759.0,
+          570.5
+        ]
+      }
+    ],
+    "block_count": 3,
+    "character_count": 484,
+    "input_image": {
+      "width": 1536,
+      "height": 1152,
+      "color_order": "BGR",
+      "coordinate_system": "rendered_page_image_pixels"
+    },
+    "result_images": {
+      "status": "ok",
+      "items": []
+    },
+    "elapsed_seconds": 25.408286188030615,
+    "project_textline_orientation": {
+      "classified_180": 0,
+      "kept_upright": 0,
+      "lines": []
+    },
+    "coordinate_status": "ok"
+  },
+  "review": {
+    "review_page_number": 32,
+    "status": "ok",
+    "drawn_count": 3,
+    "warnings": [],
+    "boundary_rounding": [],
+    "boundary_tolerance_points": 0.5,
+    "json_path": "documents/ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2/page_00032.json",
+    "path": "documents/ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2/review_structure.pdf"
+  },
+  "elapsed_seconds": 27.212271345080808,
+  "experiment": {
+    "run_id": "f7ec070b-d496-4b96-996a-84a707705dc7",
+    "stage_run_id": "cb53e22a-f4c5-4f9b-b29d-599536f42f54"
+  }
+}

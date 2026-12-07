@@ -1,0 +1,1636 @@
+{
+  "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p3",
+  "id_origin": "project_generated",
+  "document_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2",
+  "document_name": "competitiveoutcomes-091006065143-phpapp01_95",
+  "page_number": 3,
+  "page_numbering": "pdf_viewer_1_based",
+  "page_index": 2,
+  "source_sha256": "964fc4748a7698dd5af398a714f97cf430ff93f8646b75021c43bfb392fae870",
+  "status": "ok",
+  "geometry": {
+    "coordinate_system": "pymupdf_unrotated_page_points",
+    "origin": "top_left_of_unrotated_page",
+    "unit": "point_1/72_inch",
+    "rotation_degrees": 0,
+    "mediabox": [
+      0.0,
+      0.0,
+      768.0,
+      576.0
+    ],
+    "cropbox": [
+      0.0,
+      0.0,
+      768.0,
+      576.0
+    ],
+    "rotated_page_rect": [
+      0.0,
+      0.0,
+      768.0,
+      576.0
+    ]
+  },
+  "native": {
+    "status": "empty",
+    "text": "",
+    "raw": {
+      "width": 768.0,
+      "height": 576.0,
+      "blocks": []
+    },
+    "extraction_flags": 195,
+    "sort": false
+  },
+  "images": {
+    "status": "ok",
+    "options": {
+      "hashes": true,
+      "xrefs": true
+    },
+    "digest_algorithm": "md5",
+    "digest_encoding": "hex",
+    "items": [
+      {
+        "number": 0,
+        "bbox": [
+          0.0,
+          0.0,
+          768.0,
+          576.0
+        ],
+        "transform": [
+          768.0,
+          0.0,
+          -0.0,
+          576.0,
+          0.0,
+          0.0
+        ],
+        "width": 1024,
+        "height": 768,
+        "colorspace": 3,
+        "cs-name": "DeviceRGB",
+        "xres": 96,
+        "yres": 96,
+        "bpc": 8,
+        "size": 90597,
+        "digest": "1b231b2ab53b7d84296d66dcb56b3c80",
+        "has-mask": false,
+        "xref": 10
+      }
+    ]
+  },
+  "render": {
+    "status": "ok",
+    "dpi": 144,
+    "dpi_rule": null,
+    "width": 1536,
+    "height": 1152,
+    "coordinate_system": "rendered_page_image_pixels",
+    "origin": "top_left",
+    "unit": "pixel",
+    "render_color_order": "RGB",
+    "input_color_order": "BGR",
+    "annotation_included": true,
+    "pixmap_origin_pixels": [
+      0,
+      0
+    ],
+    "pixel_to_pdf_matrix": [
+      0.5,
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      0.0
+    ]
+  },
+  "page_image": {
+    "path": "documents/ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2/page_00003.png",
+    "sha256": "4015f85ac2b43001a141cae80317588bb37d07dbf6830007d0eaa38698d0fca0"
+  },
+  "parsing": {
+    "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p3",
+    "source": "pp_structure_v3",
+    "status": "ok",
+    "raw": {
+      "res": {
+        "input_path": null,
+        "page_index": null,
+        "page_count": null,
+        "width": 1536,
+        "height": 1152,
+        "model_settings": {
+          "use_doc_preprocessor": true,
+          "use_seal_recognition": false,
+          "use_table_recognition": true,
+          "use_formula_recognition": true,
+          "use_chart_recognition": true,
+          "use_region_detection": true,
+          "format_block_content": false,
+          "markdown_ignore_labels": []
+        },
+        "parsing_res_list": [
+          {
+            "block_label": "paragraph_title",
+            "block_content": "Focus in the dual-self model ",
+            "block_bbox": [
+              230,
+              102,
+              1300,
+              178
+            ],
+            "block_id": 0,
+            "block_order": 1
+          },
+          {
+            "block_label": "image",
+            "block_content": "Long-term The ride \nPatient the cum \nPlanner \n\nImpartial spectator of focus \nDeliberative \n\nCold state \n\nShort-term \n\nImpulsive \n\nDoer \n\nPassions \n\nAffective/Visceral \n\nHot state \n\n",
+            "block_bbox": [
+              28,
+              277,
+              1065,
+              1111
+            ],
+            "block_id": 1,
+            "block_order": null
+          },
+          {
+            "block_label": "vision_footnote",
+            "block_content": "the cumulatve bene ",
+            "block_bbox": [
+              891,
+              283,
+              1424,
+              454
+            ],
+            "block_id": 2,
+            "block_order": null
+          },
+          {
+            "block_label": "vision_footnote",
+            "block_content": "The elephant gets bored with repetition and wants to move on to the next new experience.\n",
+            "block_bbox": [
+              1071,
+              694,
+              1450,
+              1048
+            ],
+            "block_id": 3,
+            "block_order": null
+          }
+        ],
+        "doc_preprocessor_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_orientation_classify": false,
+            "use_doc_unwarping": false
+          },
+          "angle": -1
+        },
+        "layout_det_res": {
+          "input_path": null,
+          "page_index": null,
+          "boxes": [
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9533165693283081,
+              "coordinate": [
+                1071.5908203125,
+                694.3616943359375,
+                1450.27685546875,
+                1048.481201171875
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9424038529396057,
+              "coordinate": [
+                891.6510620117188,
+                283.744140625,
+                1424.765380859375,
+                454.4361572265625
+              ]
+            },
+            {
+              "cls_id": 1,
+              "label": "image",
+              "score": 0.5932802557945251,
+              "coordinate": [
+                28.62969970703125,
+                277.7895812988281,
+                1065.01171875,
+                1111.0419921875
+              ]
+            },
+            {
+              "cls_id": 0,
+              "label": "paragraph_title",
+              "score": 0.5727765560150146,
+              "coordinate": [
+                230.7347412109375,
+                102.12142944335938,
+                1300.3656005859375,
+                178.80868530273438
+              ]
+            }
+          ]
+        },
+        "overall_ocr_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_preprocessor": false,
+            "use_textline_orientation": true
+          },
+          "dt_polys": [
+            [
+              [
+                229,
+                101
+              ],
+              [
+                1307,
+                101
+              ],
+              [
+                1307,
+                186
+              ],
+              [
+                229,
+                186
+              ]
+            ],
+            [
+              [
+                36,
+                290
+              ],
+              [
+                227,
+                290
+              ],
+              [
+                227,
+                332
+              ],
+              [
+                36,
+                332
+              ]
+            ],
+            [
+              [
+                895,
+                284
+              ],
+              [
+                1421,
+                284
+              ],
+              [
+                1421,
+                328
+              ],
+              [
+                895,
+                328
+              ]
+            ],
+            [
+              [
+                35,
+                333
+              ],
+              [
+                173,
+                335
+              ],
+              [
+                172,
+                377
+              ],
+              [
+                34,
+                375
+              ]
+            ],
+            [
+              [
+                896,
+                347
+              ],
+              [
+                1391,
+                347
+              ],
+              [
+                1391,
+                391
+              ],
+              [
+                896,
+                391
+              ]
+            ],
+            [
+              [
+                36,
+                381
+              ],
+              [
+                181,
+                381
+              ],
+              [
+                181,
+                423
+              ],
+              [
+                36,
+                423
+              ]
+            ],
+            [
+              [
+                895,
+                406
+              ],
+              [
+                1424,
+                406
+              ],
+              [
+                1424,
+                454
+              ],
+              [
+                895,
+                454
+              ]
+            ],
+            [
+              [
+                35,
+                427
+              ],
+              [
+                383,
+                429
+              ],
+              [
+                383,
+                470
+              ],
+              [
+                35,
+                468
+              ]
+            ],
+            [
+              [
+                37,
+                475
+              ],
+              [
+                258,
+                475
+              ],
+              [
+                258,
+                513
+              ],
+              [
+                37,
+                513
+              ]
+            ],
+            [
+              [
+                35,
+                518
+              ],
+              [
+                220,
+                520
+              ],
+              [
+                220,
+                562
+              ],
+              [
+                35,
+                560
+              ]
+            ],
+            [
+              [
+                1074,
+                692
+              ],
+              [
+                1450,
+                695
+              ],
+              [
+                1450,
+                743
+              ],
+              [
+                1074,
+                740
+              ]
+            ],
+            [
+              [
+                1075,
+                754
+              ],
+              [
+                1307,
+                754
+              ],
+              [
+                1307,
+                802
+              ],
+              [
+                1075,
+                802
+              ]
+            ],
+            [
+              [
+                35,
+                825
+              ],
+              [
+                238,
+                827
+              ],
+              [
+                238,
+                869
+              ],
+              [
+                35,
+                867
+              ]
+            ],
+            [
+              [
+                1074,
+                818
+              ],
+              [
+                1377,
+                816
+              ],
+              [
+                1377,
+                864
+              ],
+              [
+                1074,
+                866
+              ]
+            ],
+            [
+              [
+                35,
+                872
+              ],
+              [
+                216,
+                872
+              ],
+              [
+                216,
+                918
+              ],
+              [
+                35,
+                918
+              ]
+            ],
+            [
+              [
+                1075,
+                881
+              ],
+              [
+                1449,
+                883
+              ],
+              [
+                1449,
+                925
+              ],
+              [
+                1075,
+                923
+              ]
+            ],
+            [
+              [
+                36,
+                919
+              ],
+              [
+                132,
+                919
+              ],
+              [
+                132,
+                960
+              ],
+              [
+                36,
+                960
+              ]
+            ],
+            [
+              [
+                1073,
+                939
+              ],
+              [
+                1407,
+                941
+              ],
+              [
+                1407,
+                986
+              ],
+              [
+                1073,
+                984
+              ]
+            ],
+            [
+              [
+                37,
+                967
+              ],
+              [
+                195,
+                967
+              ],
+              [
+                195,
+                1006
+              ],
+              [
+                37,
+                1006
+              ]
+            ],
+            [
+              [
+                37,
+                1011
+              ],
+              [
+                358,
+                1011
+              ],
+              [
+                358,
+                1052
+              ],
+              [
+                37,
+                1052
+              ]
+            ],
+            [
+              [
+                1075,
+                1005
+              ],
+              [
+                1318,
+                1005
+              ],
+              [
+                1318,
+                1050
+              ],
+              [
+                1075,
+                1050
+              ]
+            ],
+            [
+              [
+                37,
+                1059
+              ],
+              [
+                204,
+                1059
+              ],
+              [
+                204,
+                1097
+              ],
+              [
+                37,
+                1097
+              ]
+            ],
+            [
+              [
+                895,
+                284
+              ],
+              [
+                1065,
+                284
+              ],
+              [
+                1065,
+                328
+              ],
+              [
+                895,
+                328
+              ]
+            ],
+            [
+              [
+                896,
+                347
+              ],
+              [
+                1065,
+                347
+              ],
+              [
+                1065,
+                391
+              ],
+              [
+                896,
+                391
+              ]
+            ],
+            [
+              [
+                895,
+                406
+              ],
+              [
+                1065,
+                406
+              ],
+              [
+                1065,
+                458
+              ],
+              [
+                895,
+                458
+              ]
+            ]
+          ],
+          "text_det_params": {
+            "limit_side_len": 736,
+            "limit_type": "min",
+            "thresh": 0.3,
+            "max_side_limit": 4000,
+            "box_thresh": 0.6,
+            "unclip_ratio": 1.5
+          },
+          "text_type": "general",
+          "textline_orientation_angles": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "text_rec_score_thresh": 0.0,
+          "return_word_box": false,
+          "rec_texts": [
+            "Focus in the dual-self model",
+            "Long-term",
+            "",
+            "Patient",
+            "",
+            "Planner",
+            "",
+            "Impartial spectator",
+            "Deliberative",
+            "Cold state",
+            "The elephant gets",
+            "bored with",
+            "Short-term",
+            "repetition and",
+            "Impulsive",
+            "wants to move on",
+            "Doer",
+            "to the next new",
+            "Passions",
+            "Affective/Visceral",
+            "experience.",
+            "Hot state",
+            "The ride",
+            "the cum",
+            "of focus",
+            "the cumulatve bene"
+          ],
+          "rec_scores": [
+            0.9999922513961792,
+            0.9999938607215881,
+            0.9999945163726807,
+            0.9999969601631165,
+            0.9999874830245972,
+            0.9999796748161316,
+            0.9925678968429565,
+            0.9999638795852661,
+            0.9999973177909851,
+            0.9999926686286926,
+            0.9999959468841553,
+            0.9999953508377075,
+            0.999993622303009,
+            0.9999932050704956,
+            0.9999784827232361,
+            0.9999895095825195,
+            0.9999967813491821,
+            0.9999898076057434,
+            0.9999955892562866,
+            0.998706579208374,
+            0.9999964237213135,
+            0.9584615230560303,
+            0.999985933303833,
+            0.9781097173690796,
+            0.9999701380729675,
+            0.6680751442909241
+          ],
+          "rec_polys": [
+            [
+              [
+                229,
+                101
+              ],
+              [
+                1307,
+                101
+              ],
+              [
+                1307,
+                186
+              ],
+              [
+                229,
+                186
+              ]
+            ],
+            [
+              [
+                36,
+                290
+              ],
+              [
+                227,
+                290
+              ],
+              [
+                227,
+                332
+              ],
+              [
+                36,
+                332
+              ]
+            ],
+            [
+              [
+                895,
+                284
+              ],
+              [
+                1421,
+                284
+              ],
+              [
+                1421,
+                328
+              ],
+              [
+                895,
+                328
+              ]
+            ],
+            [
+              [
+                35,
+                333
+              ],
+              [
+                173,
+                335
+              ],
+              [
+                172,
+                377
+              ],
+              [
+                34,
+                375
+              ]
+            ],
+            [
+              [
+                896,
+                347
+              ],
+              [
+                1391,
+                347
+              ],
+              [
+                1391,
+                391
+              ],
+              [
+                896,
+                391
+              ]
+            ],
+            [
+              [
+                36,
+                381
+              ],
+              [
+                181,
+                381
+              ],
+              [
+                181,
+                423
+              ],
+              [
+                36,
+                423
+              ]
+            ],
+            [
+              [
+                895,
+                406
+              ],
+              [
+                1424,
+                406
+              ],
+              [
+                1424,
+                454
+              ],
+              [
+                895,
+                454
+              ]
+            ],
+            [
+              [
+                35,
+                427
+              ],
+              [
+                383,
+                429
+              ],
+              [
+                383,
+                470
+              ],
+              [
+                35,
+                468
+              ]
+            ],
+            [
+              [
+                37,
+                475
+              ],
+              [
+                258,
+                475
+              ],
+              [
+                258,
+                513
+              ],
+              [
+                37,
+                513
+              ]
+            ],
+            [
+              [
+                35,
+                518
+              ],
+              [
+                220,
+                520
+              ],
+              [
+                220,
+                562
+              ],
+              [
+                35,
+                560
+              ]
+            ],
+            [
+              [
+                1074,
+                692
+              ],
+              [
+                1450,
+                695
+              ],
+              [
+                1450,
+                743
+              ],
+              [
+                1074,
+                740
+              ]
+            ],
+            [
+              [
+                1075,
+                754
+              ],
+              [
+                1307,
+                754
+              ],
+              [
+                1307,
+                802
+              ],
+              [
+                1075,
+                802
+              ]
+            ],
+            [
+              [
+                35,
+                825
+              ],
+              [
+                238,
+                827
+              ],
+              [
+                238,
+                869
+              ],
+              [
+                35,
+                867
+              ]
+            ],
+            [
+              [
+                1074,
+                818
+              ],
+              [
+                1377,
+                816
+              ],
+              [
+                1377,
+                864
+              ],
+              [
+                1074,
+                866
+              ]
+            ],
+            [
+              [
+                35,
+                872
+              ],
+              [
+                216,
+                872
+              ],
+              [
+                216,
+                918
+              ],
+              [
+                35,
+                918
+              ]
+            ],
+            [
+              [
+                1075,
+                881
+              ],
+              [
+                1449,
+                883
+              ],
+              [
+                1449,
+                925
+              ],
+              [
+                1075,
+                923
+              ]
+            ],
+            [
+              [
+                36,
+                919
+              ],
+              [
+                132,
+                919
+              ],
+              [
+                132,
+                960
+              ],
+              [
+                36,
+                960
+              ]
+            ],
+            [
+              [
+                1073,
+                939
+              ],
+              [
+                1407,
+                941
+              ],
+              [
+                1407,
+                986
+              ],
+              [
+                1073,
+                984
+              ]
+            ],
+            [
+              [
+                37,
+                967
+              ],
+              [
+                195,
+                967
+              ],
+              [
+                195,
+                1006
+              ],
+              [
+                37,
+                1006
+              ]
+            ],
+            [
+              [
+                37,
+                1011
+              ],
+              [
+                358,
+                1011
+              ],
+              [
+                358,
+                1052
+              ],
+              [
+                37,
+                1052
+              ]
+            ],
+            [
+              [
+                1075,
+                1005
+              ],
+              [
+                1318,
+                1005
+              ],
+              [
+                1318,
+                1050
+              ],
+              [
+                1075,
+                1050
+              ]
+            ],
+            [
+              [
+                37,
+                1059
+              ],
+              [
+                204,
+                1059
+              ],
+              [
+                204,
+                1097
+              ],
+              [
+                37,
+                1097
+              ]
+            ],
+            [
+              [
+                895,
+                284
+              ],
+              [
+                1065,
+                284
+              ],
+              [
+                1065,
+                328
+              ],
+              [
+                895,
+                328
+              ]
+            ],
+            [
+              [
+                896,
+                347
+              ],
+              [
+                1065,
+                347
+              ],
+              [
+                1065,
+                391
+              ],
+              [
+                896,
+                391
+              ]
+            ],
+            [
+              [
+                895,
+                406
+              ],
+              [
+                1065,
+                406
+              ],
+              [
+                1065,
+                458
+              ],
+              [
+                895,
+                458
+              ]
+            ],
+            [
+              [
+                891,
+                283
+              ],
+              [
+                1424,
+                283
+              ],
+              [
+                1424,
+                454
+              ],
+              [
+                891,
+                454
+              ]
+            ]
+          ],
+          "rec_boxes": [
+            [
+              229.0,
+              101.0,
+              1307.0,
+              186.0
+            ],
+            [
+              36.0,
+              290.0,
+              227.0,
+              332.0
+            ],
+            [
+              895.0,
+              284.0,
+              1421.0,
+              328.0
+            ],
+            [
+              34.0,
+              333.0,
+              173.0,
+              377.0
+            ],
+            [
+              896.0,
+              347.0,
+              1391.0,
+              391.0
+            ],
+            [
+              36.0,
+              381.0,
+              181.0,
+              423.0
+            ],
+            [
+              895.0,
+              406.0,
+              1424.765380859375,
+              454.4361572265625
+            ],
+            [
+              35.0,
+              427.0,
+              383.0,
+              470.0
+            ],
+            [
+              37.0,
+              475.0,
+              258.0,
+              513.0
+            ],
+            [
+              35.0,
+              518.0,
+              220.0,
+              562.0
+            ],
+            [
+              1074.0,
+              692.0,
+              1450.0,
+              743.0
+            ],
+            [
+              1075.0,
+              754.0,
+              1307.0,
+              802.0
+            ],
+            [
+              35.0,
+              825.0,
+              238.0,
+              869.0
+            ],
+            [
+              1074.0,
+              816.0,
+              1377.0,
+              866.0
+            ],
+            [
+              35.0,
+              872.0,
+              216.0,
+              918.0
+            ],
+            [
+              1075.0,
+              881.0,
+              1449.0,
+              925.0
+            ],
+            [
+              36.0,
+              919.0,
+              132.0,
+              960.0
+            ],
+            [
+              1073.0,
+              939.0,
+              1407.0,
+              986.0
+            ],
+            [
+              37.0,
+              967.0,
+              195.0,
+              1006.0
+            ],
+            [
+              37.0,
+              1011.0,
+              358.0,
+              1052.0
+            ],
+            [
+              1075.0,
+              1005.0,
+              1318.0,
+              1050.0
+            ],
+            [
+              37.0,
+              1059.0,
+              204.0,
+              1097.0
+            ],
+            [
+              895.0,
+              284.0,
+              1065.01171875,
+              328.0
+            ],
+            [
+              896.0,
+              347.0,
+              1065.01171875,
+              391.0
+            ],
+            [
+              895.0,
+              406.0,
+              1065.01171875,
+              458.0
+            ],
+            [
+              891.6510620117188,
+              283.744140625,
+              1424.765380859375,
+              454.4361572265625
+            ]
+          ]
+        }
+      }
+    },
+    "blocks": [
+      {
+        "element_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p3:structure:0",
+        "id_origin": "project_generated",
+        "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p3",
+        "source": "pp_structure_v3",
+        "source_list_index": 0,
+        "model_block_id": 0,
+        "model_block_order": 1,
+        "model_group_id": null,
+        "label": "paragraph_title",
+        "content": "Focus in the dual-self model ",
+        "bbox_image_pixels": [
+          230.0,
+          102.0,
+          1300.0,
+          178.0
+        ],
+        "polygon_pdf_points": [
+          [
+            115.0,
+            51.0
+          ],
+          [
+            650.0,
+            51.0
+          ],
+          [
+            650.0,
+            89.0
+          ],
+          [
+            115.0,
+            89.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          115.0,
+          51.0,
+          650.0,
+          89.0
+        ]
+      },
+      {
+        "element_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p3:structure:1",
+        "id_origin": "project_generated",
+        "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p3",
+        "source": "pp_structure_v3",
+        "source_list_index": 1,
+        "model_block_id": 1,
+        "model_block_order": null,
+        "model_group_id": null,
+        "label": "image",
+        "content": "Long-term The ride \nPatient the cum \nPlanner \n\nImpartial spectator of focus \nDeliberative \n\nCold state \n\nShort-term \n\nImpulsive \n\nDoer \n\nPassions \n\nAffective/Visceral \n\nHot state \n\n",
+        "bbox_image_pixels": [
+          28.0,
+          277.0,
+          1065.0,
+          1111.0
+        ],
+        "polygon_pdf_points": [
+          [
+            14.0,
+            138.5
+          ],
+          [
+            532.5,
+            138.5
+          ],
+          [
+            532.5,
+            555.5
+          ],
+          [
+            14.0,
+            555.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          14.0,
+          138.5,
+          532.5,
+          555.5
+        ]
+      },
+      {
+        "element_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p3:structure:2",
+        "id_origin": "project_generated",
+        "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p3",
+        "source": "pp_structure_v3",
+        "source_list_index": 2,
+        "model_block_id": 2,
+        "model_block_order": null,
+        "model_group_id": null,
+        "label": "vision_footnote",
+        "content": "the cumulatve bene ",
+        "bbox_image_pixels": [
+          891.0,
+          283.0,
+          1424.0,
+          454.0
+        ],
+        "polygon_pdf_points": [
+          [
+            445.5,
+            141.5
+          ],
+          [
+            712.0,
+            141.5
+          ],
+          [
+            712.0,
+            227.0
+          ],
+          [
+            445.5,
+            227.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          445.5,
+          141.5,
+          712.0,
+          227.0
+        ]
+      },
+      {
+        "element_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p3:structure:3",
+        "id_origin": "project_generated",
+        "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p3",
+        "source": "pp_structure_v3",
+        "source_list_index": 3,
+        "model_block_id": 3,
+        "model_block_order": null,
+        "model_group_id": null,
+        "label": "vision_footnote",
+        "content": "The elephant gets bored with repetition and wants to move on to the next new experience.\n",
+        "bbox_image_pixels": [
+          1071.0,
+          694.0,
+          1450.0,
+          1048.0
+        ],
+        "polygon_pdf_points": [
+          [
+            535.5,
+            347.0
+          ],
+          [
+            725.0,
+            347.0
+          ],
+          [
+            725.0,
+            524.0
+          ],
+          [
+            535.5,
+            524.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          535.5,
+          347.0,
+          725.0,
+          524.0
+        ]
+      }
+    ],
+    "block_count": 4,
+    "character_count": 312,
+    "input_image": {
+      "width": 1536,
+      "height": 1152,
+      "color_order": "BGR",
+      "coordinate_system": "rendered_page_image_pixels"
+    },
+    "result_images": {
+      "status": "ok",
+      "items": [
+        {
+          "reference": "imgs/img_in_image_box_28_277_1065_1111.jpg",
+          "path": "documents/ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2/page_00003/imgs/img_in_image_box_28_277_1065_1111.jpg",
+          "sha256": "03a9804da97ffeda4e420f7670b7191b450aaff3509000e4d6a3be5bc2862e56"
+        }
+      ]
+    },
+    "elapsed_seconds": 22.70110431103967,
+    "project_textline_orientation": {
+      "classified_180": 0,
+      "kept_upright": 0,
+      "lines": []
+    },
+    "coordinate_status": "ok"
+  },
+  "review": {
+    "review_page_number": 3,
+    "status": "ok",
+    "drawn_count": 4,
+    "warnings": [],
+    "boundary_rounding": [],
+    "boundary_tolerance_points": 0.5,
+    "json_path": "documents/ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2/page_00003.json",
+    "path": "documents/ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2/review_structure.pdf"
+  },
+  "elapsed_seconds": 24.509054235881194,
+  "experiment": {
+    "run_id": "f7ec070b-d496-4b96-996a-84a707705dc7",
+    "stage_run_id": "cb53e22a-f4c5-4f9b-b29d-599536f42f54"
+  }
+}

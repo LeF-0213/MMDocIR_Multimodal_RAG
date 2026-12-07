@@ -1,0 +1,3794 @@
+{
+  "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p12",
+  "id_origin": "project_generated",
+  "document_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36",
+  "document_name": "3M_2018_10K",
+  "page_number": 12,
+  "page_numbering": "pdf_viewer_1_based",
+  "page_index": 11,
+  "source_sha256": "faf10c53fc6f1a8aa346ec3db79145e3ae6fbb3753c8064924e174d0a973934d",
+  "status": "ok",
+  "geometry": {
+    "coordinate_system": "pymupdf_unrotated_page_points",
+    "origin": "top_left_of_unrotated_page",
+    "unit": "point_1/72_inch",
+    "rotation_degrees": 0,
+    "mediabox": [
+      0.0,
+      0.0,
+      612.0,
+      792.0
+    ],
+    "cropbox": [
+      0.0,
+      0.0,
+      612.0,
+      792.0
+    ],
+    "rotated_page_rect": [
+      0.0,
+      0.0,
+      612.0,
+      792.0
+    ]
+  },
+  "native": {
+    "status": "ok",
+    "text": "Table of Contents \nassets, and relevant legislative or regulatory changes relating to defined benefit plan funding may increase the Company's funding obligations and\nadversely impact its results of operations and cash flows.\n \n* The Company’s future results may be affected by various legal and regulatory proceedings and legal compliance risks, including those involving product\nliability, antitrust, intellectual property, environmental, the U.S. Foreign Corrupt Practices Act and other anti-bribery, anti-corruption, or other matters.\nThe outcome of these legal proceedings may differ from the Company’s expectations because the outcomes of litigation, including regulatory matters, are\noften difficult to reliably predict. Various factors or developments can lead the Company to change current estimates of liabilities and related insurance\nreceivables where applicable, or make such estimates for matters previously not susceptible of reasonable estimates, such as a significant judicial ruling or\njudgment, a significant settlement, significant regulatory developments or changes in applicable law. A future adverse ruling, settlement or unfavorable\ndevelopment could result in future charges that could have a material adverse effect on the Company’s results of operations or cash flows in any particular\nperiod. For a more detailed discussion of the legal proceedings involving the Company and the associated accounting estimates, see the discussion in Note\n16 “Commitments and Contingencies” within the Notes to Consolidated Financial Statements.\n \nItem 1B. Unresolved Staff Comment s.\n \nNone.\n \nItem 2. Propertie s.\n \nIn the U.S., 3M’s general offices, corporate research laboratories, and certain division laboratories are located in St. Paul, Minnesota. The Company\noperates 75 manufacturing facilities in 29 states. Internationally, the Company operates 107 manufacturing and converting facilities in 36 countries.\n \n3M owns the majority of its physical properties. 3M’s physical facilities are highly suitable for the purposes for which they were designed. Because 3M is a\nglobal enterprise characterized by substantial intersegment cooperation, properties are often used by multiple business segments.\n \nItem 3. Legal Proceeding s.\n \nDiscussion of legal matters is incorporated by reference from Part II, Item 8, Note 16, “Commitments and Contingencies,” of this document, and should be\nconsidered an integral part of Part I, Item 3, “Legal Proceedings.”\n \nItem 4. Mine Safety  Disclosures.\n \nPursuant to Section 1503 of the Dodd-Frank Wall Street Reform and Consumer Protection Act (the “Act”), the Company is required to disclose, in\nconnection with the mines it operates, information concerning mine safety violations or other regulatory matters in its periodic reports filed with the SEC.\nFor the year 2018, the information concerning mine safety violations or other regulatory matters required by Section 1503(a) of the Act is included in\nExhibit 95 to this annual report.\n12\n ",
+    "raw": {
+      "width": 612.0,
+      "height": 792.0,
+      "blocks": [
+        {
+          "type": 0,
+          "number": 0,
+          "flags": 0,
+          "bbox": [
+            56.70000076293945,
+            19.74951171875,
+            114.43440246582031,
+            28.387401580810547
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 353217,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Table of Contents ",
+                  "origin": [
+                    56.70000076293945,
+                    26.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    19.74951171875,
+                    114.43440246582031,
+                    28.387401580810547
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                19.74951171875,
+                114.43440246582031,
+                28.387401580810547
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 1,
+          "flags": 0,
+          "bbox": [
+            56.70000076293945,
+            52.74951171875,
+            542.7008056640625,
+            376.38739013671875
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "assets, and relevant legislative or regulatory changes relating to defined benefit plan funding may increase the Company's funding obligations and",
+                  "origin": [
+                    56.70000076293945,
+                    59.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    52.74951171875,
+                    511.8719482421875,
+                    61.38740158081055
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                52.74951171875,
+                511.8719482421875,
+                61.38740158081055
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "adversely impact its results of operations and cash flows.",
+                  "origin": [
+                    56.70000076293945,
+                    68.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    61.74951171875,
+                    234.41566467285156,
+                    70.38740539550781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                61.74951171875,
+                234.41566467285156,
+                70.38740539550781
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    77.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    70.74951171875,
+                    58.6343994140625,
+                    79.38740539550781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                70.74951171875,
+                58.6343994140625,
+                79.38740539550781
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 6,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPS-ItalicMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "* The Company’s future results may be affected by various legal and regulatory proceedings and legal compliance risks, including those involving product",
+                  "origin": [
+                    56.70000076293945,
+                    86.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    79.74951171875,
+                    541.243408203125,
+                    88.38740539550781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                79.74951171875,
+                541.243408203125,
+                88.38740539550781
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 6,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPS-ItalicMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "liability, antitrust, intellectual property, environmental, the U.S. Foreign Corrupt Practices Act and other anti-bribery, anti-corruption, or other matters.",
+                  "origin": [
+                    56.70000076293945,
+                    95.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    88.74951171875,
+                    534.7437744140625,
+                    97.38740539550781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                88.74951171875,
+                534.7437744140625,
+                97.38740539550781
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "The outcome of these legal proceedings may differ from the Company’s expectations because the outcomes of litigation, including regulatory matters, are",
+                  "origin": [
+                    56.70000076293945,
+                    104.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    97.74951171875,
+                    536.87890625,
+                    106.38740539550781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                97.74951171875,
+                536.87890625,
+                106.38740539550781
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "often difficult to reliably predict. Various factors or developments can lead the Company to change current estimates of liabilities and related insurance",
+                  "origin": [
+                    56.70000076293945,
+                    113.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    106.74951171875,
+                    528.6195068359375,
+                    115.38740539550781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                106.74951171875,
+                528.6195068359375,
+                115.38740539550781
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "receivables where applicable, or make such estimates for matters previously not susceptible of reasonable estimates, such as a significant judicial ruling or",
+                  "origin": [
+                    56.70000076293945,
+                    122.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    115.74951171875,
+                    538.3364868164062,
+                    124.38740539550781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                115.74951171875,
+                538.3364868164062,
+                124.38740539550781
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "judgment, a significant settlement, significant regulatory developments or changes in applicable law. A future adverse ruling, settlement or unfavorable",
+                  "origin": [
+                    56.70000076293945,
+                    131.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    124.74951171875,
+                    529.078857421875,
+                    133.3874053955078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                124.74951171875,
+                529.078857421875,
+                133.3874053955078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "development could result in future charges that could have a material adverse effect on the Company’s results of operations or cash flows in any particular",
+                  "origin": [
+                    56.70000076293945,
+                    140.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    133.74951171875,
+                    538.589599609375,
+                    142.3874053955078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                133.74951171875,
+                538.589599609375,
+                142.3874053955078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "period. For a more detailed discussion of the legal proceedings involving the Company and the associated accounting estimates, see the discussion in Note",
+                  "origin": [
+                    56.70000076293945,
+                    149.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    142.74951171875,
+                    538.61328125,
+                    151.3874053955078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                142.74951171875,
+                538.61328125,
+                151.3874053955078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "16 “Commitments and Contingencies” within the Notes to Consolidated Financial Statements.",
+                  "origin": [
+                    56.70000076293945,
+                    158.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    151.74951171875,
+                    350.91876220703125,
+                    160.3874053955078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                151.74951171875,
+                350.91876220703125,
+                160.3874053955078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    167.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    160.74951171875,
+                    58.6343994140625,
+                    169.3874053955078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                160.74951171875,
+                58.6343994140625,
+                169.3874053955078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 20,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Item 1B. Unresolved Staff Comment s.",
+                  "origin": [
+                    56.70000076293945,
+                    176.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    169.74951171875,
+                    184.06253051757812,
+                    178.3874053955078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                169.74951171875,
+                184.06253051757812,
+                178.3874053955078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    185.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    178.74951171875,
+                    58.6343994140625,
+                    187.3874053955078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                178.74951171875,
+                58.6343994140625,
+                187.3874053955078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "None.",
+                  "origin": [
+                    56.70000076293945,
+                    194.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    187.74951171875,
+                    75.51878356933594,
+                    196.3874053955078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                187.74951171875,
+                75.51878356933594,
+                196.3874053955078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    203.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    196.74951171875,
+                    58.6343994140625,
+                    205.3874053955078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                196.74951171875,
+                58.6343994140625,
+                205.3874053955078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 20,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Item 2. Propertie s.",
+                  "origin": [
+                    56.70000076293945,
+                    212.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    205.74951171875,
+                    120.46253204345703,
+                    214.3874053955078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                205.74951171875,
+                120.46253204345703,
+                214.3874053955078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    221.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    214.74951171875,
+                    58.6343994140625,
+                    223.3874053955078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                214.74951171875,
+                58.6343994140625,
+                223.3874053955078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "In the U.S., 3M’s general offices, corporate research laboratories, and certain division laboratories are located in St. Paul, Minnesota. The Company",
+                  "origin": [
+                    56.70000076293945,
+                    230.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    223.74951171875,
+                    518.21875,
+                    232.3874053955078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                223.74951171875,
+                518.21875,
+                232.3874053955078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "operates 75 manufacturing facilities in 29 states. Internationally, the Company operates 107 manufacturing and converting facilities in 36 countries.",
+                  "origin": [
+                    56.70000076293945,
+                    239.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    232.74951171875,
+                    517.6343994140625,
+                    241.3874053955078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                232.74951171875,
+                517.6343994140625,
+                241.3874053955078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    248.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    241.74951171875,
+                    58.6343994140625,
+                    250.3874053955078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                241.74951171875,
+                58.6343994140625,
+                250.3874053955078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "3M owns the majority of its physical properties. 3M’s physical facilities are highly suitable for the purposes for which they were designed. Because 3M is a",
+                  "origin": [
+                    56.70000076293945,
+                    257.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    250.74951171875,
+                    542.7008056640625,
+                    259.38739013671875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                250.74951171875,
+                542.7008056640625,
+                259.38739013671875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "global enterprise characterized by substantial intersegment cooperation, properties are often used by multiple business segments.",
+                  "origin": [
+                    56.70000076293945,
+                    266.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    259.74951171875,
+                    458.0562744140625,
+                    268.38739013671875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                259.74951171875,
+                458.0562744140625,
+                268.38739013671875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    275.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    268.74951171875,
+                    58.6343994140625,
+                    277.38739013671875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                268.74951171875,
+                58.6343994140625,
+                277.38739013671875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 20,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Item 3. Legal Proceeding s.",
+                  "origin": [
+                    56.70000076293945,
+                    284.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    277.74951171875,
+                    146.2625274658203,
+                    286.38739013671875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                277.74951171875,
+                146.2625274658203,
+                286.38739013671875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    293.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    286.74951171875,
+                    58.6343994140625,
+                    295.38739013671875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                286.74951171875,
+                58.6343994140625,
+                295.38739013671875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Discussion of legal matters is incorporated by reference from Part II, Item 8, Note 16, “Commitments and Contingencies,” of this document, and should be",
+                  "origin": [
+                    56.70000076293945,
+                    302.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    295.74951171875,
+                    540.3570556640625,
+                    304.38739013671875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                295.74951171875,
+                540.3570556640625,
+                304.38739013671875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "considered an integral part of Part I, Item 3, “Legal Proceedings.”",
+                  "origin": [
+                    56.70000076293945,
+                    311.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    304.74951171875,
+                    261.68511962890625,
+                    313.38739013671875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                304.74951171875,
+                261.68511962890625,
+                313.38739013671875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    320.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    313.74951171875,
+                    58.6343994140625,
+                    322.38739013671875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                313.74951171875,
+                58.6343994140625,
+                322.38739013671875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 20,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Item 4. Mine Safety  Disclosures.",
+                  "origin": [
+                    56.70000076293945,
+                    329.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    322.74951171875,
+                    165.4344024658203,
+                    331.38739013671875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                322.74951171875,
+                165.4344024658203,
+                331.38739013671875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    338.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    331.74951171875,
+                    58.6343994140625,
+                    340.38739013671875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                331.74951171875,
+                58.6343994140625,
+                340.38739013671875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Pursuant to Section 1503 of the Dodd-Frank Wall Street Reform and Consumer Protection Act (the “Act”), the Company is required to disclose, in",
+                  "origin": [
+                    56.70000076293945,
+                    347.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    340.74951171875,
+                    514.8063354492188,
+                    349.38739013671875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                340.74951171875,
+                514.8063354492188,
+                349.38739013671875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "connection with the mines it operates, information concerning mine safety violations or other regulatory matters in its periodic reports filed with the SEC.",
+                  "origin": [
+                    56.70000076293945,
+                    356.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    349.74951171875,
+                    536.4781494140625,
+                    358.38739013671875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                349.74951171875,
+                536.4781494140625,
+                358.38739013671875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "For the year 2018, the information concerning mine safety violations or other regulatory matters required by Section 1503(a) of the Act is included in",
+                  "origin": [
+                    56.70000076293945,
+                    365.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    358.74951171875,
+                    523.065673828125,
+                    367.38739013671875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                358.74951171875,
+                523.065673828125,
+                367.38739013671875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Exhibit 95 to this annual report.",
+                  "origin": [
+                    56.70000076293945,
+                    374.7001953125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    367.74951171875,
+                    155.8719024658203,
+                    376.38739013671875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                367.74951171875,
+                155.8719024658203,
+                376.38739013671875
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 2,
+          "flags": 0,
+          "bbox": [
+            293.70001220703125,
+            395.94970703125,
+            301.46881103515625,
+            404.58758544921875
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "12",
+                  "origin": [
+                    293.70001220703125,
+                    402.900390625
+                  ],
+                  "bbox": [
+                    293.70001220703125,
+                    395.94970703125,
+                    301.46881103515625,
+                    404.58758544921875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                293.70001220703125,
+                395.94970703125,
+                301.46881103515625,
+                404.58758544921875
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 3,
+          "flags": 0,
+          "bbox": [
+            56.70000076293945,
+            420.7451171875,
+            59.08080291748047,
+            431.3763732910156
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 9.600000381469727,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    429.2998046875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    420.7451171875,
+                    59.08080291748047,
+                    431.3763732910156
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                420.7451171875,
+                59.08080291748047,
+                431.3763732910156
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "extraction_flags": 195,
+    "sort": false
+  },
+  "images": {
+    "status": "ok",
+    "options": {
+      "hashes": true,
+      "xrefs": true
+    },
+    "digest_algorithm": "md5",
+    "digest_encoding": "hex",
+    "items": []
+  },
+  "render": {
+    "status": "ok",
+    "dpi": 144,
+    "dpi_rule": null,
+    "width": 1224,
+    "height": 1584,
+    "coordinate_system": "rendered_page_image_pixels",
+    "origin": "top_left",
+    "unit": "pixel",
+    "render_color_order": "RGB",
+    "input_color_order": "BGR",
+    "annotation_included": true,
+    "pixmap_origin_pixels": [
+      0,
+      0
+    ],
+    "pixel_to_pdf_matrix": [
+      0.5,
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      0.0
+    ]
+  },
+  "page_image": {
+    "path": "documents/772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36/page_00012.png",
+    "sha256": "5b3912a2c344dbd8de52960fdb5f00c0171cafa2385b0f8f5a71dc33b19ac3ff"
+  },
+  "parsing": {
+    "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p12",
+    "source": "pp_structure_v3",
+    "status": "ok",
+    "raw": {
+      "res": {
+        "input_path": null,
+        "page_index": null,
+        "page_count": null,
+        "width": 1224,
+        "height": 1584,
+        "model_settings": {
+          "use_doc_preprocessor": true,
+          "use_seal_recognition": false,
+          "use_table_recognition": true,
+          "use_formula_recognition": true,
+          "use_chart_recognition": true,
+          "use_region_detection": true,
+          "format_block_content": false,
+          "markdown_ignore_labels": []
+        },
+        "parsing_res_list": [
+          {
+            "block_label": "header",
+            "block_content": "Table of Contents ",
+            "block_bbox": [
+              110,
+              39,
+              223,
+              53
+            ],
+            "block_id": 0,
+            "block_order": 1
+          },
+          {
+            "block_label": "text",
+            "block_content": "assets, and relevant legislative or regulatory changes relating to defined benefit plan funding may increase the Company's funding obligations and adversely impact its results of operations and cash flows.\n",
+            "block_bbox": [
+              107,
+              105,
+              1023,
+              138
+            ],
+            "block_id": 1,
+            "block_order": 2
+          },
+          {
+            "block_label": "text",
+            "block_content": "* The Company's future results may be affected by various legal and regulatory proceedings and legal compliance risks, including those involving product liability, antitrust, intellectual property, environmental, the U.S. Foreign Corrupt Practices Act and other anti-bribery, anti-corruption, or other matters.The outcome of these legal proceedings may differ from the Company's expectations because the outcomes of litigation, including regulatory matters, are often difficult to reliably predict. Various factors or developments can lead the Company to change current estimates of liabilities and related insurance receivables where applicable, or make such estimates for matters previously not susceptible of reasonable estimates, such as a significant judicial ruling or judgment, a significant settlement, significant regulatory developments or changes in applicable law. A future adverse ruling, settlement or unfavorable development could result in future charges that could have a material adverse effect on the Company's results of operations or cash flows in any particular period. For a more detailed discussion of the legal proceedings involving the Company and the associated accounting estimates, see the discussion in Note 16 \"Commitments and Contingencies\" within the Notes to Consolidated Financial Statements.\n",
+            "block_bbox": [
+              107,
+              159,
+              1079,
+              318
+            ],
+            "block_id": 2,
+            "block_order": 3
+          },
+          {
+            "block_label": "paragraph_title",
+            "block_content": "Item 1B. Unresolved Staff Comment s.",
+            "block_bbox": [
+              109,
+              339,
+              367,
+              353
+            ],
+            "block_id": 3,
+            "block_order": 4
+          },
+          {
+            "block_label": "paragraph_title",
+            "block_content": "None.",
+            "block_bbox": [
+              109,
+              375,
+              150,
+              389
+            ],
+            "block_id": 4,
+            "block_order": 5
+          },
+          {
+            "block_label": "paragraph_title",
+            "block_content": "Item 2. Propertie s.",
+            "block_bbox": [
+              109,
+              411,
+              240,
+              425
+            ],
+            "block_id": 5,
+            "block_order": 6
+          },
+          {
+            "block_label": "text",
+            "block_content": "In the U.S., 3M's general offices, corporate research laboratories, and certain division laboratories are located in St. Paul, Minnesota. The Company operates 75 manufacturing facilities in 29 states. Internationally, the Company operates 107 manufacturing and converting facilities in 36 countries.",
+            "block_bbox": [
+              108,
+              446,
+              1036,
+              481
+            ],
+            "block_id": 6,
+            "block_order": 7
+          },
+          {
+            "block_label": "text",
+            "block_content": "3M owns the majority of its physical properties. 3M's physical facilities are highly suitable for the purposes for which they were designed. Because 3M is a global enterprise characterized by substantial intersegment cooperation, properties are often used by multiple business segments.",
+            "block_bbox": [
+              108,
+              501,
+              1084,
+              535
+            ],
+            "block_id": 7,
+            "block_order": 8
+          },
+          {
+            "block_label": "paragraph_title",
+            "block_content": "Item 3. Legal Proceeding s.",
+            "block_bbox": [
+              110,
+              555,
+              291,
+              569
+            ],
+            "block_id": 8,
+            "block_order": 9
+          },
+          {
+            "block_label": "text",
+            "block_content": "Discussion of legal matters is incorporated by reference from Part II, Item 8, Note 16, \"Commitments and Contingencies,\" of this document, and should be considered an integral part of Part I, Item 3, \"Legal Proceedings.\"",
+            "block_bbox": [
+              108,
+              591,
+              1078,
+              624
+            ],
+            "block_id": 9,
+            "block_order": 10
+          },
+          {
+            "block_label": "paragraph_title",
+            "block_content": "Item 4. Mine Safety Disclosures.",
+            "block_bbox": [
+              110,
+              645,
+              329,
+              660
+            ],
+            "block_id": 10,
+            "block_order": 11
+          },
+          {
+            "block_label": "text",
+            "block_content": "Pursuant to Section 1503 of the Dodd-Frank Wall Street Reform and Consumer Protection Act (the \"Act\"), the Company is required to disclose, in connection with the mines it operates, information concerning mine safety violations or other regulatory matters in its periodic reports filed with the SEC.For the year 2018, the information concerning mine safety violations or other regulatory matters required by Section 1503(a) of the Act is included in Exhibit 95 to this annual report.\n",
+            "block_bbox": [
+              108,
+              680,
+              1070,
+              750
+            ],
+            "block_id": 11,
+            "block_order": 12
+          },
+          {
+            "block_label": "number",
+            "block_content": "12",
+            "block_bbox": [
+              586,
+              793,
+              601,
+              804
+            ],
+            "block_id": 12,
+            "block_order": 13
+          }
+        ],
+        "doc_preprocessor_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_orientation_classify": false,
+            "use_doc_unwarping": false
+          },
+          "angle": -1
+        },
+        "layout_det_res": {
+          "input_path": null,
+          "page_index": null,
+          "boxes": [
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9869564771652222,
+              "coordinate": [
+                107.91104125976562,
+                159.66610717773438,
+                1079.7562255859375,
+                318.18695068359375
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.978038489818573,
+              "coordinate": [
+                108.39208984375,
+                680.79541015625,
+                1070.83544921875,
+                750.29931640625
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9621905088424683,
+              "coordinate": [
+                108.39013671875,
+                501.10455322265625,
+                1084.3668212890625,
+                535.1677856445312
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9606227278709412,
+              "coordinate": [
+                108.56106567382812,
+                591.1153564453125,
+                1078.97021484375,
+                624.6337890625
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9603136777877808,
+              "coordinate": [
+                108.21875,
+                446.9093017578125,
+                1036.4239501953125,
+                481.2161865234375
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9589661359786987,
+              "coordinate": [
+                107.64859008789062,
+                105.01657104492188,
+                1023.31640625,
+                138.76150512695312
+              ]
+            },
+            {
+              "cls_id": 0,
+              "label": "paragraph_title",
+              "score": 0.9167347550392151,
+              "coordinate": [
+                110.26953887939453,
+                555.2761840820312,
+                291.5543212890625,
+                569.8319702148438
+              ]
+            },
+            {
+              "cls_id": 0,
+              "label": "paragraph_title",
+              "score": 0.9093384146690369,
+              "coordinate": [
+                110.09461975097656,
+                645.7523193359375,
+                329.8494873046875,
+                660.0013427734375
+              ]
+            },
+            {
+              "cls_id": 0,
+              "label": "paragraph_title",
+              "score": 0.8884884119033813,
+              "coordinate": [
+                109.93235778808594,
+                411.347900390625,
+                240.18934631347656,
+                425.90594482421875
+              ]
+            },
+            {
+              "cls_id": 12,
+              "label": "header",
+              "score": 0.875768780708313,
+              "coordinate": [
+                110.46743774414062,
+                39.299560546875,
+                223.07406616210938,
+                53.189788818359375
+              ]
+            },
+            {
+              "cls_id": 3,
+              "label": "number",
+              "score": 0.8446805477142334,
+              "coordinate": [
+                586.84521484375,
+                793.8411865234375,
+                601.88134765625,
+                804.682861328125
+              ]
+            },
+            {
+              "cls_id": 0,
+              "label": "paragraph_title",
+              "score": 0.8208069801330566,
+              "coordinate": [
+                109.94927978515625,
+                339.39276123046875,
+                367.56768798828125,
+                353.90081787109375
+              ]
+            },
+            {
+              "cls_id": 0,
+              "label": "paragraph_title",
+              "score": 0.5978859066963196,
+              "coordinate": [
+                109.91827392578125,
+                375.84246826171875,
+                150.65338134765625,
+                389.30682373046875
+              ]
+            }
+          ]
+        },
+        "overall_ocr_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_preprocessor": false,
+            "use_textline_orientation": true
+          },
+          "dt_polys": [
+            [
+              [
+                111,
+                40
+              ],
+              [
+                226,
+                40
+              ],
+              [
+                226,
+                56
+              ],
+              [
+                111,
+                56
+              ]
+            ],
+            [
+              [
+                113,
+                107
+              ],
+              [
+                1024,
+                107
+              ],
+              [
+                1024,
+                121
+              ],
+              [
+                113,
+                121
+              ]
+            ],
+            [
+              [
+                113,
+                125
+              ],
+              [
+                468,
+                125
+              ],
+              [
+                468,
+                139
+              ],
+              [
+                113,
+                139
+              ]
+            ],
+            [
+              [
+                112,
+                158
+              ],
+              [
+                1083,
+                159
+              ],
+              [
+                1083,
+                176
+              ],
+              [
+                112,
+                175
+              ]
+            ],
+            [
+              [
+                114,
+                179
+              ],
+              [
+                1068,
+                179
+              ],
+              [
+                1068,
+                193
+              ],
+              [
+                114,
+                193
+              ]
+            ],
+            [
+              [
+                114,
+                197
+              ],
+              [
+                1074,
+                197
+              ],
+              [
+                1074,
+                211
+              ],
+              [
+                114,
+                211
+              ]
+            ],
+            [
+              [
+                113,
+                215
+              ],
+              [
+                1058,
+                215
+              ],
+              [
+                1058,
+                229
+              ],
+              [
+                113,
+                229
+              ]
+            ],
+            [
+              [
+                112,
+                234
+              ],
+              [
+                1077,
+                234
+              ],
+              [
+                1077,
+                248
+              ],
+              [
+                112,
+                248
+              ]
+            ],
+            [
+              [
+                112,
+                250
+              ],
+              [
+                1057,
+                250
+              ],
+              [
+                1057,
+                264
+              ],
+              [
+                112,
+                264
+              ]
+            ],
+            [
+              [
+                113,
+                269
+              ],
+              [
+                1077,
+                269
+              ],
+              [
+                1077,
+                283
+              ],
+              [
+                113,
+                283
+              ]
+            ],
+            [
+              [
+                113,
+                287
+              ],
+              [
+                1077,
+                287
+              ],
+              [
+                1077,
+                301
+              ],
+              [
+                113,
+                301
+              ]
+            ],
+            [
+              [
+                114,
+                304
+              ],
+              [
+                700,
+                304
+              ],
+              [
+                700,
+                318
+              ],
+              [
+                114,
+                318
+              ]
+            ],
+            [
+              [
+                113,
+                340
+              ],
+              [
+                366,
+                340
+              ],
+              [
+                366,
+                353
+              ],
+              [
+                113,
+                353
+              ]
+            ],
+            [
+              [
+                110,
+                374
+              ],
+              [
+                153,
+                374
+              ],
+              [
+                153,
+                393
+              ],
+              [
+                110,
+                393
+              ]
+            ],
+            [
+              [
+                113,
+                413
+              ],
+              [
+                240,
+                413
+              ],
+              [
+                240,
+                427
+              ],
+              [
+                113,
+                427
+              ]
+            ],
+            [
+              [
+                112,
+                447
+              ],
+              [
+                1037,
+                447
+              ],
+              [
+                1037,
+                464
+              ],
+              [
+                112,
+                464
+              ]
+            ],
+            [
+              [
+                113,
+                467
+              ],
+              [
+                1035,
+                467
+              ],
+              [
+                1035,
+                481
+              ],
+              [
+                113,
+                481
+              ]
+            ],
+            [
+              [
+                113,
+                503
+              ],
+              [
+                1085,
+                503
+              ],
+              [
+                1085,
+                517
+              ],
+              [
+                113,
+                517
+              ]
+            ],
+            [
+              [
+                114,
+                522
+              ],
+              [
+                915,
+                522
+              ],
+              [
+                915,
+                536
+              ],
+              [
+                114,
+                536
+              ]
+            ],
+            [
+              [
+                112,
+                555
+              ],
+              [
+                293,
+                555
+              ],
+              [
+                293,
+                572
+              ],
+              [
+                112,
+                572
+              ]
+            ],
+            [
+              [
+                113,
+                593
+              ],
+              [
+                1080,
+                593
+              ],
+              [
+                1080,
+                607
+              ],
+              [
+                113,
+                607
+              ]
+            ],
+            [
+              [
+                113,
+                611
+              ],
+              [
+                522,
+                611
+              ],
+              [
+                522,
+                625
+              ],
+              [
+                113,
+                625
+              ]
+            ],
+            [
+              [
+                113,
+                646
+              ],
+              [
+                330,
+                646
+              ],
+              [
+                330,
+                660
+              ],
+              [
+                113,
+                660
+              ]
+            ],
+            [
+              [
+                112,
+                682
+              ],
+              [
+                1029,
+                682
+              ],
+              [
+                1029,
+                696
+              ],
+              [
+                112,
+                696
+              ]
+            ],
+            [
+              [
+                113,
+                701
+              ],
+              [
+                1071,
+                701
+              ],
+              [
+                1071,
+                715
+              ],
+              [
+                113,
+                715
+              ]
+            ],
+            [
+              [
+                113,
+                719
+              ],
+              [
+                1046,
+                719
+              ],
+              [
+                1046,
+                733
+              ],
+              [
+                113,
+                733
+              ]
+            ],
+            [
+              [
+                111,
+                735
+              ],
+              [
+                312,
+                736
+              ],
+              [
+                312,
+                752
+              ],
+              [
+                111,
+                751
+              ]
+            ],
+            [
+              [
+                585,
+                791
+              ],
+              [
+                605,
+                791
+              ],
+              [
+                605,
+                810
+              ],
+              [
+                585,
+                810
+              ]
+            ]
+          ],
+          "text_det_params": {
+            "limit_side_len": 736,
+            "limit_type": "min",
+            "thresh": 0.3,
+            "max_side_limit": 4000,
+            "box_thresh": 0.6,
+            "unclip_ratio": 1.5
+          },
+          "text_type": "general",
+          "textline_orientation_angles": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "text_rec_score_thresh": 0.0,
+          "return_word_box": false,
+          "rec_texts": [
+            "Table of Contents",
+            "assets, and relevant legislative or regulatory changes relating to defined benefit plan funding may increase the Company's funding obligations and",
+            "adversely impact its results of operations and cash flows.",
+            "* The Company's future results may be affected by various legal and regulatory proceedings and legal compliance risks, including those involving product",
+            "liability, antitrust, intellectual property, environmental, the U.S. Foreign Corrupt Practices Act and other anti-bribery, anti-corruption, or other matters.",
+            "The outcome of these legal proceedings may differ from the Company's expectations because the outcomes of litigation, including regulatory matters, are",
+            "often difficult to reliably predict. Various factors or developments can lead the Company to change current estimates of liabilities and related insurance",
+            "receivables where applicable, or make such estimates for matters previously not susceptible of reasonable estimates, such as a significant judicial ruling or",
+            "judgment, a significant settlement, significant regulatory developments or changes in applicable law. A future adverse ruling, settlement or unfavorable",
+            "development could result in future charges that could have a material adverse effect on the Company's results of operations or cash flows in any particular",
+            "period. For a more detailed discussion of the legal proceedings involving the Company and the associated accounting estimates, see the discussion in Note",
+            "16 \"Commitments and Contingencies\" within the Notes to Consolidated Financial Statements.",
+            "Item 1B. Unresolved Staff Comment s.",
+            "None.",
+            "Item 2. Propertie s.",
+            "In the U.S., 3M's general offices, corporate research laboratories, and certain division laboratories are located in St. Paul, Minnesota. The Company",
+            "operates 75 manufacturing facilities in 29 states. Internationally, the Company operates 107 manufacturing and converting facilities in 36 countries.",
+            "3M owns the majority of its physical properties. 3M's physical facilities are highly suitable for the purposes for which they were designed. Because 3M is a",
+            "global enterprise characterized by substantial intersegment cooperation, properties are often used by multiple business segments.",
+            "Item 3. Legal Proceeding s.",
+            "Discussion of legal matters is incorporated by reference from Part II, Item 8, Note 16, \"Commitments and Contingencies,\" of this document, and should be",
+            "considered an integral part of Part I, Item 3, \"Legal Proceedings.\"",
+            "Item 4. Mine Safety Disclosures.",
+            "Pursuant to Section 1503 of the Dodd-Frank Wall Street Reform and Consumer Protection Act (the \"Act\"), the Company is required to disclose, in",
+            "connection with the mines it operates, information concerning mine safety violations or other regulatory matters in its periodic reports filed with the SEC.",
+            "For the year 2018, the information concerning mine safety violations or other regulatory matters required by Section 1503(a) of the Act is included in",
+            "Exhibit 95 to this annual report.",
+            "12"
+          ],
+          "rec_scores": [
+            0.9998716711997986,
+            0.9976869225502014,
+            0.999979555606842,
+            0.9971122741699219,
+            0.9951826930046082,
+            0.9956123232841492,
+            0.9953773617744446,
+            0.995002031326294,
+            0.9997490048408508,
+            0.999274492263794,
+            0.9987216591835022,
+            0.9919338226318359,
+            0.9988119602203369,
+            0.9999715685844421,
+            0.9992172122001648,
+            0.9990646839141846,
+            0.9999672174453735,
+            0.9995478987693787,
+            0.9999890923500061,
+            0.9888771772384644,
+            0.9989698529243469,
+            0.9896051287651062,
+            0.9996613264083862,
+            0.9940677881240845,
+            0.9966433644294739,
+            0.9969533085823059,
+            0.9892090559005737,
+            0.9999961256980896
+          ],
+          "rec_polys": [
+            [
+              [
+                111,
+                40
+              ],
+              [
+                226,
+                40
+              ],
+              [
+                226,
+                56
+              ],
+              [
+                111,
+                56
+              ]
+            ],
+            [
+              [
+                113,
+                107
+              ],
+              [
+                1024,
+                107
+              ],
+              [
+                1024,
+                121
+              ],
+              [
+                113,
+                121
+              ]
+            ],
+            [
+              [
+                113,
+                125
+              ],
+              [
+                468,
+                125
+              ],
+              [
+                468,
+                139
+              ],
+              [
+                113,
+                139
+              ]
+            ],
+            [
+              [
+                112,
+                158
+              ],
+              [
+                1083,
+                159
+              ],
+              [
+                1083,
+                176
+              ],
+              [
+                112,
+                175
+              ]
+            ],
+            [
+              [
+                114,
+                179
+              ],
+              [
+                1068,
+                179
+              ],
+              [
+                1068,
+                193
+              ],
+              [
+                114,
+                193
+              ]
+            ],
+            [
+              [
+                114,
+                197
+              ],
+              [
+                1074,
+                197
+              ],
+              [
+                1074,
+                211
+              ],
+              [
+                114,
+                211
+              ]
+            ],
+            [
+              [
+                113,
+                215
+              ],
+              [
+                1058,
+                215
+              ],
+              [
+                1058,
+                229
+              ],
+              [
+                113,
+                229
+              ]
+            ],
+            [
+              [
+                112,
+                234
+              ],
+              [
+                1077,
+                234
+              ],
+              [
+                1077,
+                248
+              ],
+              [
+                112,
+                248
+              ]
+            ],
+            [
+              [
+                112,
+                250
+              ],
+              [
+                1057,
+                250
+              ],
+              [
+                1057,
+                264
+              ],
+              [
+                112,
+                264
+              ]
+            ],
+            [
+              [
+                113,
+                269
+              ],
+              [
+                1077,
+                269
+              ],
+              [
+                1077,
+                283
+              ],
+              [
+                113,
+                283
+              ]
+            ],
+            [
+              [
+                113,
+                287
+              ],
+              [
+                1077,
+                287
+              ],
+              [
+                1077,
+                301
+              ],
+              [
+                113,
+                301
+              ]
+            ],
+            [
+              [
+                114,
+                304
+              ],
+              [
+                700,
+                304
+              ],
+              [
+                700,
+                318
+              ],
+              [
+                114,
+                318
+              ]
+            ],
+            [
+              [
+                113,
+                340
+              ],
+              [
+                366,
+                340
+              ],
+              [
+                366,
+                353
+              ],
+              [
+                113,
+                353
+              ]
+            ],
+            [
+              [
+                110,
+                374
+              ],
+              [
+                153,
+                374
+              ],
+              [
+                153,
+                393
+              ],
+              [
+                110,
+                393
+              ]
+            ],
+            [
+              [
+                113,
+                413
+              ],
+              [
+                240,
+                413
+              ],
+              [
+                240,
+                427
+              ],
+              [
+                113,
+                427
+              ]
+            ],
+            [
+              [
+                112,
+                447
+              ],
+              [
+                1037,
+                447
+              ],
+              [
+                1037,
+                464
+              ],
+              [
+                112,
+                464
+              ]
+            ],
+            [
+              [
+                113,
+                467
+              ],
+              [
+                1035,
+                467
+              ],
+              [
+                1035,
+                481
+              ],
+              [
+                113,
+                481
+              ]
+            ],
+            [
+              [
+                113,
+                503
+              ],
+              [
+                1085,
+                503
+              ],
+              [
+                1085,
+                517
+              ],
+              [
+                113,
+                517
+              ]
+            ],
+            [
+              [
+                114,
+                522
+              ],
+              [
+                915,
+                522
+              ],
+              [
+                915,
+                536
+              ],
+              [
+                114,
+                536
+              ]
+            ],
+            [
+              [
+                112,
+                555
+              ],
+              [
+                293,
+                555
+              ],
+              [
+                293,
+                572
+              ],
+              [
+                112,
+                572
+              ]
+            ],
+            [
+              [
+                113,
+                593
+              ],
+              [
+                1080,
+                593
+              ],
+              [
+                1080,
+                607
+              ],
+              [
+                113,
+                607
+              ]
+            ],
+            [
+              [
+                113,
+                611
+              ],
+              [
+                522,
+                611
+              ],
+              [
+                522,
+                625
+              ],
+              [
+                113,
+                625
+              ]
+            ],
+            [
+              [
+                113,
+                646
+              ],
+              [
+                330,
+                646
+              ],
+              [
+                330,
+                660
+              ],
+              [
+                113,
+                660
+              ]
+            ],
+            [
+              [
+                112,
+                682
+              ],
+              [
+                1029,
+                682
+              ],
+              [
+                1029,
+                696
+              ],
+              [
+                112,
+                696
+              ]
+            ],
+            [
+              [
+                113,
+                701
+              ],
+              [
+                1071,
+                701
+              ],
+              [
+                1071,
+                715
+              ],
+              [
+                113,
+                715
+              ]
+            ],
+            [
+              [
+                113,
+                719
+              ],
+              [
+                1046,
+                719
+              ],
+              [
+                1046,
+                733
+              ],
+              [
+                113,
+                733
+              ]
+            ],
+            [
+              [
+                111,
+                735
+              ],
+              [
+                312,
+                736
+              ],
+              [
+                312,
+                752
+              ],
+              [
+                111,
+                751
+              ]
+            ],
+            [
+              [
+                585,
+                791
+              ],
+              [
+                605,
+                791
+              ],
+              [
+                605,
+                810
+              ],
+              [
+                585,
+                810
+              ]
+            ]
+          ],
+          "rec_boxes": [
+            [
+              111,
+              40,
+              226,
+              56
+            ],
+            [
+              113,
+              107,
+              1024,
+              121
+            ],
+            [
+              113,
+              125,
+              468,
+              139
+            ],
+            [
+              112,
+              158,
+              1083,
+              176
+            ],
+            [
+              114,
+              179,
+              1068,
+              193
+            ],
+            [
+              114,
+              197,
+              1074,
+              211
+            ],
+            [
+              113,
+              215,
+              1058,
+              229
+            ],
+            [
+              112,
+              234,
+              1077,
+              248
+            ],
+            [
+              112,
+              250,
+              1057,
+              264
+            ],
+            [
+              113,
+              269,
+              1077,
+              283
+            ],
+            [
+              113,
+              287,
+              1077,
+              301
+            ],
+            [
+              114,
+              304,
+              700,
+              318
+            ],
+            [
+              113,
+              340,
+              366,
+              353
+            ],
+            [
+              110,
+              374,
+              153,
+              393
+            ],
+            [
+              113,
+              413,
+              240,
+              427
+            ],
+            [
+              112,
+              447,
+              1037,
+              464
+            ],
+            [
+              113,
+              467,
+              1035,
+              481
+            ],
+            [
+              113,
+              503,
+              1085,
+              517
+            ],
+            [
+              114,
+              522,
+              915,
+              536
+            ],
+            [
+              112,
+              555,
+              293,
+              572
+            ],
+            [
+              113,
+              593,
+              1080,
+              607
+            ],
+            [
+              113,
+              611,
+              522,
+              625
+            ],
+            [
+              113,
+              646,
+              330,
+              660
+            ],
+            [
+              112,
+              682,
+              1029,
+              696
+            ],
+            [
+              113,
+              701,
+              1071,
+              715
+            ],
+            [
+              113,
+              719,
+              1046,
+              733
+            ],
+            [
+              111,
+              735,
+              312,
+              752
+            ],
+            [
+              585,
+              791,
+              605,
+              810
+            ]
+          ]
+        }
+      }
+    },
+    "blocks": [
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p12:structure:0",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p12",
+        "source": "pp_structure_v3",
+        "source_list_index": 0,
+        "model_block_id": 0,
+        "model_block_order": 1,
+        "model_group_id": null,
+        "label": "header",
+        "content": "Table of Contents ",
+        "bbox_image_pixels": [
+          110.0,
+          39.0,
+          223.0,
+          53.0
+        ],
+        "polygon_pdf_points": [
+          [
+            55.0,
+            19.5
+          ],
+          [
+            111.5,
+            19.5
+          ],
+          [
+            111.5,
+            26.5
+          ],
+          [
+            55.0,
+            26.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          55.0,
+          19.5,
+          111.5,
+          26.5
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p12:structure:1",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p12",
+        "source": "pp_structure_v3",
+        "source_list_index": 1,
+        "model_block_id": 1,
+        "model_block_order": 2,
+        "model_group_id": null,
+        "label": "text",
+        "content": "assets, and relevant legislative or regulatory changes relating to defined benefit plan funding may increase the Company's funding obligations and adversely impact its results of operations and cash flows.\n",
+        "bbox_image_pixels": [
+          107.0,
+          105.0,
+          1023.0,
+          138.0
+        ],
+        "polygon_pdf_points": [
+          [
+            53.5,
+            52.5
+          ],
+          [
+            511.5,
+            52.5
+          ],
+          [
+            511.5,
+            69.0
+          ],
+          [
+            53.5,
+            69.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          53.5,
+          52.5,
+          511.5,
+          69.0
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p12:structure:2",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p12",
+        "source": "pp_structure_v3",
+        "source_list_index": 2,
+        "model_block_id": 2,
+        "model_block_order": 3,
+        "model_group_id": null,
+        "label": "text",
+        "content": "* The Company's future results may be affected by various legal and regulatory proceedings and legal compliance risks, including those involving product liability, antitrust, intellectual property, environmental, the U.S. Foreign Corrupt Practices Act and other anti-bribery, anti-corruption, or other matters.The outcome of these legal proceedings may differ from the Company's expectations because the outcomes of litigation, including regulatory matters, are often difficult to reliably predict. Various factors or developments can lead the Company to change current estimates of liabilities and related insurance receivables where applicable, or make such estimates for matters previously not susceptible of reasonable estimates, such as a significant judicial ruling or judgment, a significant settlement, significant regulatory developments or changes in applicable law. A future adverse ruling, settlement or unfavorable development could result in future charges that could have a material adverse effect on the Company's results of operations or cash flows in any particular period. For a more detailed discussion of the legal proceedings involving the Company and the associated accounting estimates, see the discussion in Note 16 \"Commitments and Contingencies\" within the Notes to Consolidated Financial Statements.\n",
+        "bbox_image_pixels": [
+          107.0,
+          159.0,
+          1079.0,
+          318.0
+        ],
+        "polygon_pdf_points": [
+          [
+            53.5,
+            79.5
+          ],
+          [
+            539.5,
+            79.5
+          ],
+          [
+            539.5,
+            159.0
+          ],
+          [
+            53.5,
+            159.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          53.5,
+          79.5,
+          539.5,
+          159.0
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p12:structure:3",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p12",
+        "source": "pp_structure_v3",
+        "source_list_index": 3,
+        "model_block_id": 3,
+        "model_block_order": 4,
+        "model_group_id": null,
+        "label": "paragraph_title",
+        "content": "Item 1B. Unresolved Staff Comment s.",
+        "bbox_image_pixels": [
+          109.0,
+          339.0,
+          367.0,
+          353.0
+        ],
+        "polygon_pdf_points": [
+          [
+            54.5,
+            169.5
+          ],
+          [
+            183.5,
+            169.5
+          ],
+          [
+            183.5,
+            176.5
+          ],
+          [
+            54.5,
+            176.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          54.5,
+          169.5,
+          183.5,
+          176.5
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p12:structure:4",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p12",
+        "source": "pp_structure_v3",
+        "source_list_index": 4,
+        "model_block_id": 4,
+        "model_block_order": 5,
+        "model_group_id": null,
+        "label": "paragraph_title",
+        "content": "None.",
+        "bbox_image_pixels": [
+          109.0,
+          375.0,
+          150.0,
+          389.0
+        ],
+        "polygon_pdf_points": [
+          [
+            54.5,
+            187.5
+          ],
+          [
+            75.0,
+            187.5
+          ],
+          [
+            75.0,
+            194.5
+          ],
+          [
+            54.5,
+            194.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          54.5,
+          187.5,
+          75.0,
+          194.5
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p12:structure:5",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p12",
+        "source": "pp_structure_v3",
+        "source_list_index": 5,
+        "model_block_id": 5,
+        "model_block_order": 6,
+        "model_group_id": null,
+        "label": "paragraph_title",
+        "content": "Item 2. Propertie s.",
+        "bbox_image_pixels": [
+          109.0,
+          411.0,
+          240.0,
+          425.0
+        ],
+        "polygon_pdf_points": [
+          [
+            54.5,
+            205.5
+          ],
+          [
+            120.0,
+            205.5
+          ],
+          [
+            120.0,
+            212.5
+          ],
+          [
+            54.5,
+            212.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          54.5,
+          205.5,
+          120.0,
+          212.5
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p12:structure:6",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p12",
+        "source": "pp_structure_v3",
+        "source_list_index": 6,
+        "model_block_id": 6,
+        "model_block_order": 7,
+        "model_group_id": null,
+        "label": "text",
+        "content": "In the U.S., 3M's general offices, corporate research laboratories, and certain division laboratories are located in St. Paul, Minnesota. The Company operates 75 manufacturing facilities in 29 states. Internationally, the Company operates 107 manufacturing and converting facilities in 36 countries.",
+        "bbox_image_pixels": [
+          108.0,
+          446.0,
+          1036.0,
+          481.0
+        ],
+        "polygon_pdf_points": [
+          [
+            54.0,
+            223.0
+          ],
+          [
+            518.0,
+            223.0
+          ],
+          [
+            518.0,
+            240.5
+          ],
+          [
+            54.0,
+            240.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          54.0,
+          223.0,
+          518.0,
+          240.5
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p12:structure:7",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p12",
+        "source": "pp_structure_v3",
+        "source_list_index": 7,
+        "model_block_id": 7,
+        "model_block_order": 8,
+        "model_group_id": null,
+        "label": "text",
+        "content": "3M owns the majority of its physical properties. 3M's physical facilities are highly suitable for the purposes for which they were designed. Because 3M is a global enterprise characterized by substantial intersegment cooperation, properties are often used by multiple business segments.",
+        "bbox_image_pixels": [
+          108.0,
+          501.0,
+          1084.0,
+          535.0
+        ],
+        "polygon_pdf_points": [
+          [
+            54.0,
+            250.5
+          ],
+          [
+            542.0,
+            250.5
+          ],
+          [
+            542.0,
+            267.5
+          ],
+          [
+            54.0,
+            267.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          54.0,
+          250.5,
+          542.0,
+          267.5
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p12:structure:8",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p12",
+        "source": "pp_structure_v3",
+        "source_list_index": 8,
+        "model_block_id": 8,
+        "model_block_order": 9,
+        "model_group_id": null,
+        "label": "paragraph_title",
+        "content": "Item 3. Legal Proceeding s.",
+        "bbox_image_pixels": [
+          110.0,
+          555.0,
+          291.0,
+          569.0
+        ],
+        "polygon_pdf_points": [
+          [
+            55.0,
+            277.5
+          ],
+          [
+            145.5,
+            277.5
+          ],
+          [
+            145.5,
+            284.5
+          ],
+          [
+            55.0,
+            284.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          55.0,
+          277.5,
+          145.5,
+          284.5
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p12:structure:9",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p12",
+        "source": "pp_structure_v3",
+        "source_list_index": 9,
+        "model_block_id": 9,
+        "model_block_order": 10,
+        "model_group_id": null,
+        "label": "text",
+        "content": "Discussion of legal matters is incorporated by reference from Part II, Item 8, Note 16, \"Commitments and Contingencies,\" of this document, and should be considered an integral part of Part I, Item 3, \"Legal Proceedings.\"",
+        "bbox_image_pixels": [
+          108.0,
+          591.0,
+          1078.0,
+          624.0
+        ],
+        "polygon_pdf_points": [
+          [
+            54.0,
+            295.5
+          ],
+          [
+            539.0,
+            295.5
+          ],
+          [
+            539.0,
+            312.0
+          ],
+          [
+            54.0,
+            312.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          54.0,
+          295.5,
+          539.0,
+          312.0
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p12:structure:10",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p12",
+        "source": "pp_structure_v3",
+        "source_list_index": 10,
+        "model_block_id": 10,
+        "model_block_order": 11,
+        "model_group_id": null,
+        "label": "paragraph_title",
+        "content": "Item 4. Mine Safety Disclosures.",
+        "bbox_image_pixels": [
+          110.0,
+          645.0,
+          329.0,
+          660.0
+        ],
+        "polygon_pdf_points": [
+          [
+            55.0,
+            322.5
+          ],
+          [
+            164.5,
+            322.5
+          ],
+          [
+            164.5,
+            330.0
+          ],
+          [
+            55.0,
+            330.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          55.0,
+          322.5,
+          164.5,
+          330.0
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p12:structure:11",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p12",
+        "source": "pp_structure_v3",
+        "source_list_index": 11,
+        "model_block_id": 11,
+        "model_block_order": 12,
+        "model_group_id": null,
+        "label": "text",
+        "content": "Pursuant to Section 1503 of the Dodd-Frank Wall Street Reform and Consumer Protection Act (the \"Act\"), the Company is required to disclose, in connection with the mines it operates, information concerning mine safety violations or other regulatory matters in its periodic reports filed with the SEC.For the year 2018, the information concerning mine safety violations or other regulatory matters required by Section 1503(a) of the Act is included in Exhibit 95 to this annual report.\n",
+        "bbox_image_pixels": [
+          108.0,
+          680.0,
+          1070.0,
+          750.0
+        ],
+        "polygon_pdf_points": [
+          [
+            54.0,
+            340.0
+          ],
+          [
+            535.0,
+            340.0
+          ],
+          [
+            535.0,
+            375.0
+          ],
+          [
+            54.0,
+            375.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          54.0,
+          340.0,
+          535.0,
+          375.0
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p12:structure:12",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p12",
+        "source": "pp_structure_v3",
+        "source_list_index": 12,
+        "model_block_id": 12,
+        "model_block_order": 13,
+        "model_group_id": null,
+        "label": "number",
+        "content": "12",
+        "bbox_image_pixels": [
+          586.0,
+          793.0,
+          601.0,
+          804.0
+        ],
+        "polygon_pdf_points": [
+          [
+            293.0,
+            396.5
+          ],
+          [
+            300.5,
+            396.5
+          ],
+          [
+            300.5,
+            402.0
+          ],
+          [
+            293.0,
+            402.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          293.0,
+          396.5,
+          300.5,
+          402.0
+        ]
+      }
+    ],
+    "block_count": 13,
+    "character_count": 2959,
+    "input_image": {
+      "width": 1224,
+      "height": 1584,
+      "color_order": "BGR",
+      "coordinate_system": "rendered_page_image_pixels"
+    },
+    "result_images": {
+      "status": "ok",
+      "items": []
+    },
+    "elapsed_seconds": 65.16044071107171,
+    "project_textline_orientation": {
+      "classified_180": 0,
+      "kept_upright": 0,
+      "lines": []
+    },
+    "coordinate_status": "ok"
+  },
+  "review": {
+    "review_page_number": 12,
+    "status": "ok",
+    "drawn_count": 13,
+    "warnings": [],
+    "boundary_rounding": [],
+    "boundary_tolerance_points": 0.5,
+    "json_path": "documents/772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36/page_00012.json",
+    "path": "documents/772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36/review_structure.pdf"
+  },
+  "elapsed_seconds": 66.70646169013344,
+  "experiment": {
+    "run_id": "f7ec070b-d496-4b96-996a-84a707705dc7",
+    "stage_run_id": "cb53e22a-f4c5-4f9b-b29d-599536f42f54"
+  }
+}

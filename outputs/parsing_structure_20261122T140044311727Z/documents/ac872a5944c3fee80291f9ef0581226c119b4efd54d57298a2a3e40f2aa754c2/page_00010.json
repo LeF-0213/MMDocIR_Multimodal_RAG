@@ -1,0 +1,1152 @@
+{
+  "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p10",
+  "id_origin": "project_generated",
+  "document_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2",
+  "document_name": "competitiveoutcomes-091006065143-phpapp01_95",
+  "page_number": 10,
+  "page_numbering": "pdf_viewer_1_based",
+  "page_index": 9,
+  "source_sha256": "964fc4748a7698dd5af398a714f97cf430ff93f8646b75021c43bfb392fae870",
+  "status": "ok",
+  "geometry": {
+    "coordinate_system": "pymupdf_unrotated_page_points",
+    "origin": "top_left_of_unrotated_page",
+    "unit": "point_1/72_inch",
+    "rotation_degrees": 0,
+    "mediabox": [
+      0.0,
+      0.0,
+      768.0,
+      576.0
+    ],
+    "cropbox": [
+      0.0,
+      0.0,
+      768.0,
+      576.0
+    ],
+    "rotated_page_rect": [
+      0.0,
+      0.0,
+      768.0,
+      576.0
+    ]
+  },
+  "native": {
+    "status": "empty",
+    "text": "",
+    "raw": {
+      "width": 768.0,
+      "height": 576.0,
+      "blocks": []
+    },
+    "extraction_flags": 195,
+    "sort": false
+  },
+  "images": {
+    "status": "ok",
+    "options": {
+      "hashes": true,
+      "xrefs": true
+    },
+    "digest_algorithm": "md5",
+    "digest_encoding": "hex",
+    "items": [
+      {
+        "number": 0,
+        "bbox": [
+          0.0,
+          0.0,
+          768.0,
+          576.0
+        ],
+        "transform": [
+          768.0,
+          0.0,
+          -0.0,
+          576.0,
+          0.0,
+          0.0
+        ],
+        "width": 1024,
+        "height": 768,
+        "colorspace": 3,
+        "cs-name": "DeviceRGB",
+        "xres": 96,
+        "yres": 96,
+        "bpc": 8,
+        "size": 82471,
+        "digest": "36a6d7520dd0bd8f0d3260d8eba58b1c",
+        "has-mask": false,
+        "xref": 31
+      }
+    ]
+  },
+  "render": {
+    "status": "ok",
+    "dpi": 144,
+    "dpi_rule": null,
+    "width": 1536,
+    "height": 1152,
+    "coordinate_system": "rendered_page_image_pixels",
+    "origin": "top_left",
+    "unit": "pixel",
+    "render_color_order": "RGB",
+    "input_color_order": "BGR",
+    "annotation_included": true,
+    "pixmap_origin_pixels": [
+      0,
+      0
+    ],
+    "pixel_to_pdf_matrix": [
+      0.5,
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      0.0
+    ]
+  },
+  "page_image": {
+    "path": "documents/ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2/page_00010.png",
+    "sha256": "8bb8f9704a555fe17240df368aa9fc55b7f7ea9b2f840922c9affa26c6e1a6d8"
+  },
+  "parsing": {
+    "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p10",
+    "source": "pp_structure_v3",
+    "status": "ok",
+    "raw": {
+      "res": {
+        "input_path": null,
+        "page_index": null,
+        "page_count": null,
+        "width": 1536,
+        "height": 1152,
+        "model_settings": {
+          "use_doc_preprocessor": true,
+          "use_seal_recognition": false,
+          "use_table_recognition": true,
+          "use_formula_recognition": true,
+          "use_chart_recognition": true,
+          "use_region_detection": true,
+          "format_block_content": false,
+          "markdown_ignore_labels": []
+        },
+        "parsing_res_list": [
+          {
+            "block_label": "paragraph_title",
+            "block_content": "Talent on the violin ",
+            "block_bbox": [
+              7,
+              52,
+              742,
+              135
+            ],
+            "block_id": 0,
+            "block_order": 1
+          },
+          {
+            "block_label": "text",
+            "block_content": "1. Professional performers ",
+            "block_bbox": [
+              35,
+              246,
+              464,
+              393
+            ],
+            "block_id": 1,
+            "block_order": 2
+          },
+          {
+            "block_label": "text",
+            "block_content": "2. Performance track university violin students judged \"best\" by professors ",
+            "block_bbox": [
+              34,
+              428,
+              596,
+              819
+            ],
+            "block_id": 2,
+            "block_order": 3
+          },
+          {
+            "block_label": "text",
+            "block_content": "3. Performance track university violin students judged \"good\"by professors 4. Teacher track violin students ",
+            "block_bbox": [
+              983,
+              233,
+              1496,
+              806
+            ],
+            "block_id": 3,
+            "block_order": 4
+          }
+        ],
+        "doc_preprocessor_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_orientation_classify": false,
+            "use_doc_unwarping": false
+          },
+          "angle": -1
+        },
+        "layout_det_res": {
+          "input_path": null,
+          "page_index": null,
+          "boxes": [
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.8342475891113281,
+              "coordinate": [
+                34.1768798828125,
+                428.4014892578125,
+                596.5313720703125,
+                819.5789794921875
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.7190492749214172,
+              "coordinate": [
+                983.2180786132812,
+                233.38720703125,
+                1496.545166015625,
+                806.512939453125
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.5394216775894165,
+              "coordinate": [
+                35.08369445800781,
+                246.34451293945312,
+                464.34344482421875,
+                393.8640441894531
+              ]
+            },
+            {
+              "cls_id": 0,
+              "label": "paragraph_title",
+              "score": 0.5185567736625671,
+              "coordinate": [
+                7.20379638671875,
+                52.718135833740234,
+                742.8272705078125,
+                135.84332275390625
+              ]
+            }
+          ]
+        },
+        "overall_ocr_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_preprocessor": false,
+            "use_textline_orientation": true
+          },
+          "dt_polys": [
+            [
+              [
+                7,
+                52
+              ],
+              [
+                746,
+                52
+              ],
+              [
+                746,
+                140
+              ],
+              [
+                7,
+                140
+              ]
+            ],
+            [
+              [
+                982,
+                233
+              ],
+              [
+                1431,
+                235
+              ],
+              [
+                1431,
+                298
+              ],
+              [
+                982,
+                296
+              ]
+            ],
+            [
+              [
+                35,
+                247
+              ],
+              [
+                465,
+                247
+              ],
+              [
+                465,
+                312
+              ],
+              [
+                35,
+                312
+              ]
+            ],
+            [
+              [
+                1067,
+                316
+              ],
+              [
+                1500,
+                319
+              ],
+              [
+                1500,
+                385
+              ],
+              [
+                1067,
+                382
+              ]
+            ],
+            [
+              [
+                119,
+                330
+              ],
+              [
+                444,
+                328
+              ],
+              [
+                444,
+                398
+              ],
+              [
+                119,
+                400
+              ]
+            ],
+            [
+              [
+                1069,
+                401
+              ],
+              [
+                1482,
+                401
+              ],
+              [
+                1482,
+                462
+              ],
+              [
+                1069,
+                462
+              ]
+            ],
+            [
+              [
+                32,
+                426
+              ],
+              [
+                486,
+                428
+              ],
+              [
+                486,
+                493
+              ],
+              [
+                32,
+                491
+              ]
+            ],
+            [
+              [
+                1065,
+                478
+              ],
+              [
+                1474,
+                478
+              ],
+              [
+                1474,
+                550
+              ],
+              [
+                1065,
+                550
+              ]
+            ],
+            [
+              [
+                118,
+                511
+              ],
+              [
+                552,
+                513
+              ],
+              [
+                552,
+                579
+              ],
+              [
+                118,
+                577
+              ]
+            ],
+            [
+              [
+                1067,
+                563
+              ],
+              [
+                1447,
+                561
+              ],
+              [
+                1447,
+                630
+              ],
+              [
+                1067,
+                632
+              ]
+            ],
+            [
+              [
+                121,
+                593
+              ],
+              [
+                534,
+                593
+              ],
+              [
+                534,
+                654
+              ],
+              [
+                121,
+                654
+              ]
+            ],
+            [
+              [
+                981,
+                659
+              ],
+              [
+                1449,
+                661
+              ],
+              [
+                1449,
+                724
+              ],
+              [
+                981,
+                722
+              ]
+            ],
+            [
+              [
+                116,
+                672
+              ],
+              [
+                599,
+                672
+              ],
+              [
+                599,
+                747
+              ],
+              [
+                116,
+                747
+              ]
+            ],
+            [
+              [
+                1069,
+                744
+              ],
+              [
+                1480,
+                744
+              ],
+              [
+                1480,
+                806
+              ],
+              [
+                1069,
+                806
+              ]
+            ],
+            [
+              [
+                120,
+                756
+              ],
+              [
+                420,
+                756
+              ],
+              [
+                420,
+                825
+              ],
+              [
+                120,
+                825
+              ]
+            ]
+          ],
+          "text_det_params": {
+            "limit_side_len": 736,
+            "limit_type": "min",
+            "thresh": 0.3,
+            "max_side_limit": 4000,
+            "box_thresh": 0.6,
+            "unclip_ratio": 1.5
+          },
+          "text_type": "general",
+          "textline_orientation_angles": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "text_rec_score_thresh": 0.0,
+          "return_word_box": false,
+          "rec_texts": [
+            "Talent on the violin",
+            "3. Performance",
+            "1. Professional",
+            "track university",
+            "performers",
+            "violin students",
+            "2. Performance",
+            "judged \"good\"",
+            "track university",
+            "by professors",
+            "violin students",
+            "4. Teacher track",
+            "judged \"best\" by",
+            "violin students",
+            "professors"
+          ],
+          "rec_scores": [
+            0.9938152432441711,
+            0.9885591864585876,
+            0.999559223651886,
+            0.9999896287918091,
+            0.9999969601631165,
+            0.9999879002571106,
+            0.9836748242378235,
+            0.9765968322753906,
+            0.9999921917915344,
+            0.9999650120735168,
+            0.9999908208847046,
+            0.9753780364990234,
+            0.9620808959007263,
+            0.9999628663063049,
+            0.9999955296516418
+          ],
+          "rec_polys": [
+            [
+              [
+                7,
+                52
+              ],
+              [
+                746,
+                52
+              ],
+              [
+                746,
+                140
+              ],
+              [
+                7,
+                140
+              ]
+            ],
+            [
+              [
+                982,
+                233
+              ],
+              [
+                1431,
+                235
+              ],
+              [
+                1431,
+                298
+              ],
+              [
+                982,
+                296
+              ]
+            ],
+            [
+              [
+                35,
+                247
+              ],
+              [
+                465,
+                247
+              ],
+              [
+                465,
+                312
+              ],
+              [
+                35,
+                312
+              ]
+            ],
+            [
+              [
+                1067,
+                316
+              ],
+              [
+                1500,
+                319
+              ],
+              [
+                1500,
+                385
+              ],
+              [
+                1067,
+                382
+              ]
+            ],
+            [
+              [
+                119,
+                330
+              ],
+              [
+                444,
+                328
+              ],
+              [
+                444,
+                398
+              ],
+              [
+                119,
+                400
+              ]
+            ],
+            [
+              [
+                1069,
+                401
+              ],
+              [
+                1482,
+                401
+              ],
+              [
+                1482,
+                462
+              ],
+              [
+                1069,
+                462
+              ]
+            ],
+            [
+              [
+                32,
+                426
+              ],
+              [
+                486,
+                428
+              ],
+              [
+                486,
+                493
+              ],
+              [
+                32,
+                491
+              ]
+            ],
+            [
+              [
+                1065,
+                478
+              ],
+              [
+                1474,
+                478
+              ],
+              [
+                1474,
+                550
+              ],
+              [
+                1065,
+                550
+              ]
+            ],
+            [
+              [
+                118,
+                511
+              ],
+              [
+                552,
+                513
+              ],
+              [
+                552,
+                579
+              ],
+              [
+                118,
+                577
+              ]
+            ],
+            [
+              [
+                1067,
+                563
+              ],
+              [
+                1447,
+                561
+              ],
+              [
+                1447,
+                630
+              ],
+              [
+                1067,
+                632
+              ]
+            ],
+            [
+              [
+                121,
+                593
+              ],
+              [
+                534,
+                593
+              ],
+              [
+                534,
+                654
+              ],
+              [
+                121,
+                654
+              ]
+            ],
+            [
+              [
+                981,
+                659
+              ],
+              [
+                1449,
+                661
+              ],
+              [
+                1449,
+                724
+              ],
+              [
+                981,
+                722
+              ]
+            ],
+            [
+              [
+                116,
+                672
+              ],
+              [
+                599,
+                672
+              ],
+              [
+                599,
+                747
+              ],
+              [
+                116,
+                747
+              ]
+            ],
+            [
+              [
+                1069,
+                744
+              ],
+              [
+                1480,
+                744
+              ],
+              [
+                1480,
+                806
+              ],
+              [
+                1069,
+                806
+              ]
+            ],
+            [
+              [
+                120,
+                756
+              ],
+              [
+                420,
+                756
+              ],
+              [
+                420,
+                825
+              ],
+              [
+                120,
+                825
+              ]
+            ]
+          ],
+          "rec_boxes": [
+            [
+              7,
+              52,
+              746,
+              140
+            ],
+            [
+              982,
+              233,
+              1431,
+              298
+            ],
+            [
+              35,
+              247,
+              465,
+              312
+            ],
+            [
+              1067,
+              316,
+              1500,
+              385
+            ],
+            [
+              119,
+              328,
+              444,
+              400
+            ],
+            [
+              1069,
+              401,
+              1482,
+              462
+            ],
+            [
+              32,
+              426,
+              486,
+              493
+            ],
+            [
+              1065,
+              478,
+              1474,
+              550
+            ],
+            [
+              118,
+              511,
+              552,
+              579
+            ],
+            [
+              1067,
+              561,
+              1447,
+              632
+            ],
+            [
+              121,
+              593,
+              534,
+              654
+            ],
+            [
+              981,
+              659,
+              1449,
+              724
+            ],
+            [
+              116,
+              672,
+              599,
+              747
+            ],
+            [
+              1069,
+              744,
+              1480,
+              806
+            ],
+            [
+              120,
+              756,
+              420,
+              825
+            ]
+          ]
+        }
+      }
+    },
+    "blocks": [
+      {
+        "element_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p10:structure:0",
+        "id_origin": "project_generated",
+        "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p10",
+        "source": "pp_structure_v3",
+        "source_list_index": 0,
+        "model_block_id": 0,
+        "model_block_order": 1,
+        "model_group_id": null,
+        "label": "paragraph_title",
+        "content": "Talent on the violin ",
+        "bbox_image_pixels": [
+          7.0,
+          52.0,
+          742.0,
+          135.0
+        ],
+        "polygon_pdf_points": [
+          [
+            3.5,
+            26.0
+          ],
+          [
+            371.0,
+            26.0
+          ],
+          [
+            371.0,
+            67.5
+          ],
+          [
+            3.5,
+            67.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          3.5,
+          26.0,
+          371.0,
+          67.5
+        ]
+      },
+      {
+        "element_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p10:structure:1",
+        "id_origin": "project_generated",
+        "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p10",
+        "source": "pp_structure_v3",
+        "source_list_index": 1,
+        "model_block_id": 1,
+        "model_block_order": 2,
+        "model_group_id": null,
+        "label": "text",
+        "content": "1. Professional performers ",
+        "bbox_image_pixels": [
+          35.0,
+          246.0,
+          464.0,
+          393.0
+        ],
+        "polygon_pdf_points": [
+          [
+            17.5,
+            123.0
+          ],
+          [
+            232.0,
+            123.0
+          ],
+          [
+            232.0,
+            196.5
+          ],
+          [
+            17.5,
+            196.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          17.5,
+          123.0,
+          232.0,
+          196.5
+        ]
+      },
+      {
+        "element_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p10:structure:2",
+        "id_origin": "project_generated",
+        "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p10",
+        "source": "pp_structure_v3",
+        "source_list_index": 2,
+        "model_block_id": 2,
+        "model_block_order": 3,
+        "model_group_id": null,
+        "label": "text",
+        "content": "2. Performance track university violin students judged \"best\" by professors ",
+        "bbox_image_pixels": [
+          34.0,
+          428.0,
+          596.0,
+          819.0
+        ],
+        "polygon_pdf_points": [
+          [
+            17.0,
+            214.0
+          ],
+          [
+            298.0,
+            214.0
+          ],
+          [
+            298.0,
+            409.5
+          ],
+          [
+            17.0,
+            409.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          17.0,
+          214.0,
+          298.0,
+          409.5
+        ]
+      },
+      {
+        "element_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p10:structure:3",
+        "id_origin": "project_generated",
+        "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p10",
+        "source": "pp_structure_v3",
+        "source_list_index": 3,
+        "model_block_id": 3,
+        "model_block_order": 4,
+        "model_group_id": null,
+        "label": "text",
+        "content": "3. Performance track university violin students judged \"good\"by professors 4. Teacher track violin students ",
+        "bbox_image_pixels": [
+          983.0,
+          233.0,
+          1496.0,
+          806.0
+        ],
+        "polygon_pdf_points": [
+          [
+            491.5,
+            116.5
+          ],
+          [
+            748.0,
+            116.5
+          ],
+          [
+            748.0,
+            403.0
+          ],
+          [
+            491.5,
+            403.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          491.5,
+          116.5,
+          748.0,
+          403.0
+        ]
+      }
+    ],
+    "block_count": 4,
+    "character_count": 228,
+    "input_image": {
+      "width": 1536,
+      "height": 1152,
+      "color_order": "BGR",
+      "coordinate_system": "rendered_page_image_pixels"
+    },
+    "result_images": {
+      "status": "ok",
+      "items": []
+    },
+    "elapsed_seconds": 19.82054829003755,
+    "coordinate_status": "ok"
+  },
+  "review": {
+    "review_page_number": 10,
+    "status": "ok",
+    "drawn_count": 4,
+    "warnings": [],
+    "boundary_rounding": [],
+    "boundary_tolerance_points": 0.5,
+    "json_path": "documents/ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2/page_00010.json",
+    "path": "documents/ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2/review_structure.pdf"
+  },
+  "elapsed_seconds": 21.371348881046288,
+  "experiment": {
+    "run_id": "12963a77-bf50-4f4a-a1e6-2fb731d0c919",
+    "stage_run_id": "abe2140c-99ec-4850-90c9-d036d7fe6957"
+  }
+}

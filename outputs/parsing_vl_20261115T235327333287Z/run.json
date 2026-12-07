@@ -1,0 +1,131 @@
+{
+  "schema_version": "project.parsing.v1",
+  "status": "started",
+  "started_at_utc": "2026-11-15T23:53:27.433372+00:00",
+  "environment": {
+    "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+    "executable": "/home/yeeun-hwang/abs-sandbox/MMDocIR_Multimodal_RAG/.venv/bin/python",
+    "platform": "Linux-6.8.0-147-generic-x86_64-with-glibc2.39",
+    "packages": {
+      "paddleocr": "3.7.0",
+      "paddlex": "3.7.2",
+      "paddlepaddle": "3.3.1",
+      "paddlepaddle-gpu": null,
+      "PyMuPDF": "1.28.2",
+      "numpy": "2.3.5",
+      "pillow": "13.0.0",
+      "psutil": "7.2.2"
+    }
+  },
+  "parser": "vl",
+  "parser_options": {
+    "pipeline_version": "v1.6",
+    "engine": "paddle",
+    "device": "cpu",
+    "cpu_threads": 4,
+    "vl_rec_backend": "native",
+    "use_layout_detection": true,
+    "merge_layout_blocks": false,
+    "use_doc_orientation_classify": false,
+    "use_doc_unwarping": false,
+    "use_chart_recognition": true,
+    "use_ocr_for_image_block": true,
+    "use_seal_recognition": false,
+    "format_block_content": false,
+    "markdown_ignore_labels": [],
+    "use_queues": false,
+    "project_vlm_input_channel_order": "rgb"
+  },
+  "dpi": 144,
+  "http_timeout_seconds": 30.0,
+  "all_pages": false,
+  "base_url": null,
+  "source_kind": "local",
+  "pdf_directory": "/home/yeeun-hwang/abs-sandbox/MMDocIR_Multimodal_RAG/data/doc_pdfs",
+  "selection_sha256": "b24291db394bae2500e1382b9d8647716a6a6187e750f7b7bfe9e76052c2c261",
+  "model_weight_revision": null,
+  "quality_evaluation": "not_run",
+  "code_sha256": {
+    "__init__.py": "793ba5489b5cadd6152fb97117190e3ebd8278ad3d0983626b9b5e9b6b27b6a7",
+    "enrich.py": "36a22ac766f9efd5a3a1585663a4424604b05181c18c828c9b6212aecc4574c5",
+    "model_result.py": "62957e104fd79dfcf075bc90fc44f11f4456734db4f2740f894216bf66265b95",
+    "pdf_parser.py": "014d4fc6cc4f77aa53cf40cf8cfcdfebfd858ff15522a2a60f4c958dc28e2de7",
+    "pdf_source.py": "bf8f763de977872dd5a3b70e5e7b26891a1e1aef8c2d345e65302f14014e55e6",
+    "quality_checks.py": "8b6da3e3d82b8646b9ba80c2ad8197b3be04bffe66897bfd5c81e10833c461c2",
+    "rerecognize.py": "dc34842e28c378dbc51e62d23d163710777f90c5902a6643a5dd13dace568f66",
+    "result_store.py": "b8b7f637c281daaf057fac319eccff491a2a90dba7ba4517c1b29bbdeb5f2594",
+    "resume.py": "32fb3f69469a78008cfdb728bacffb6a12fcb4d79eb1e7861c7a684df586b381",
+    "review_pdf.py": "9bf28e1d13d3bb676cfb0da72f61566f5f5180083011b2dc4a717dc01fd94df6",
+    "run.py": "0939f48083162a203eac55df8daab44417e2722ed19d4bc1de3c25f00cf7fb23",
+    "structure_parser.py": "b3a1a8352a7a92d98a9f39cb4fa3e6a482b1ea41c4550f72deab30a938ed2d6b",
+    "table_resplit.py": "d267228a3d121d09b56696c1ea060ae3b011afce52248fc78df8e0c3d32f0394",
+    "text_layer.py": "02afad3396fbd4e8e9672c88995bd9d4266f7dad17aa92df3367d971de08465a",
+    "validate_run.py": "19453a4b54208c7334024bfe1abebe3d87db0a752bb577e65942e4efb8378a93",
+    "vl_parser.py": "05abf553185eed50b10720a64adfdad5035169ec7270bd1c1577d0ec7e3fe0fa",
+    "common/__init__.py": "c2c9f12cc6310f7d84a98fa585b2943a51efed69bb708260526d65f2f413635a",
+    "common/files.py": "298c1f68e948e8ee41f895788014e83dcd1374642132c3e30625992a48a07a99",
+    "common/redaction.py": "b155c293493e1643807eb8aaf696ba89202c431d6a67c09653effccc29831c93"
+  },
+  "predict_options": {
+    "layout_shape_mode": "rect"
+  },
+  "automatic_comparison": {
+    "schema_version": "project.parsing_auto_comparison.v1",
+    "status": "pending",
+    "candidate": "/home/yeeun-hwang/abs-sandbox/MMDocIR_Multimodal_RAG/outputs/parsing_vl_20261115T235327333287Z",
+    "mode": "latest_compatible_sibling",
+    "baseline": "/home/yeeun-hwang/abs-sandbox/MMDocIR_Multimodal_RAG/outputs/parsing_vl_20261110T233124280038Z",
+    "search_root": "/home/yeeun-hwang/abs-sandbox/MMDocIR_Multimodal_RAG/outputs",
+    "all_pages": false,
+    "ignored": [],
+    "gold": null,
+    "evaluation_config": null,
+    "baseline_evidence": {
+      "run.json": "619be8a1d2595b508f7c08c0e4a822ead50ef187dfd71c8315f40be182ac3900",
+      "summary.json": "83603368589ab7742c47f8f6feff27607fdf8d0167201f9ee4888e236f4907b7",
+      "selection.json": "430d945c6d1659cd2086dffa1ff9a00b313ba9732f35c25dd199a74f52c17401",
+      "experiment.json": "66328b01b50772e523b22724916e3b01acd3aaae6b833a64631929e3853972a8",
+      "experiment_finished.json": "4920c885881eca5029fcc0e6536863508918548c62870f07cfe4c4fd1785c474"
+    },
+    "output_dir": "/home/yeeun-hwang/abs-sandbox/MMDocIR_Multimodal_RAG/outputs/parsing_vl_20261115T235327333287Z_comparison"
+  },
+  "experiment_recording": {
+    "enabled": true,
+    "config_path": "/home/yeeun-hwang/abs-sandbox/MMDocIR_Multimodal_RAG/configs/experiment_recording.json"
+  },
+  "launch_config": {
+    "schema_version": "project.parsing_run.v1",
+    "path": "/home/yeeun-hwang/abs-sandbox/MMDocIR_Multimodal_RAG/configs/parsing_run_local_vl.json",
+    "sha256": "4e3b410cf738a8c0c1b42c1ca85ab0d98c9b563d5fe545584ac7a5f746006104",
+    "config": {
+      "schema_version": "project.parsing_run.v1",
+      "selection": "selection.json",
+      "input": {
+        "kind": "local",
+        "pdf_directory": "../data/doc_pdfs",
+        "base_url": null
+      },
+      "output_root": "../outputs",
+      "parser": "vl",
+      "device": "cpu",
+      "cpu_threads": 4,
+      "dpi": 144,
+      "http_timeout_seconds": 30,
+      "formula_model": null,
+      "all_pages": false,
+      "recording": {
+        "enabled": true,
+        "config": "experiment_recording.json"
+      },
+      "comparison": {
+        "enabled": true,
+        "baseline": null,
+        "output_directory": null,
+        "gold": null,
+        "evaluation_config": "experiment_evaluation.json"
+      }
+    },
+    "relative_path_base": "/home/yeeun-hwang/abs-sandbox/MMDocIR_Multimodal_RAG/configs"
+  },
+  "experiment_config_sha256": "98e9d30adea323178e95683619f819a86e103b829ce9134f24c88923c4ca2866"
+}

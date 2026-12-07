@@ -1,0 +1,583 @@
+{
+  "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p12",
+  "id_origin": "project_generated",
+  "document_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2",
+  "document_name": "competitiveoutcomes-091006065143-phpapp01_95",
+  "page_number": 12,
+  "page_numbering": "pdf_viewer_1_based",
+  "page_index": 11,
+  "source_sha256": "964fc4748a7698dd5af398a714f97cf430ff93f8646b75021c43bfb392fae870",
+  "status": "ok",
+  "geometry": {
+    "coordinate_system": "pymupdf_unrotated_page_points",
+    "origin": "top_left_of_unrotated_page",
+    "unit": "point_1/72_inch",
+    "rotation_degrees": 0,
+    "mediabox": [
+      0.0,
+      0.0,
+      768.0,
+      576.0
+    ],
+    "cropbox": [
+      0.0,
+      0.0,
+      768.0,
+      576.0
+    ],
+    "rotated_page_rect": [
+      0.0,
+      0.0,
+      768.0,
+      576.0
+    ]
+  },
+  "native": {
+    "status": "empty",
+    "text": "",
+    "raw": {
+      "width": 768.0,
+      "height": 576.0,
+      "blocks": []
+    },
+    "extraction_flags": 195,
+    "sort": false
+  },
+  "images": {
+    "status": "ok",
+    "options": {
+      "hashes": true,
+      "xrefs": true
+    },
+    "digest_algorithm": "md5",
+    "digest_encoding": "hex",
+    "items": [
+      {
+        "number": 0,
+        "bbox": [
+          0.0,
+          0.0,
+          768.0,
+          576.0
+        ],
+        "transform": [
+          768.0,
+          0.0,
+          -0.0,
+          576.0,
+          0.0,
+          0.0
+        ],
+        "width": 1024,
+        "height": 768,
+        "colorspace": 3,
+        "cs-name": "DeviceRGB",
+        "xres": 96,
+        "yres": 96,
+        "bpc": 8,
+        "size": 60451,
+        "digest": "7786a5a967953b070886daf9dcbb90b4",
+        "has-mask": false,
+        "xref": 37
+      }
+    ]
+  },
+  "render": {
+    "status": "ok",
+    "dpi": 144,
+    "dpi_rule": null,
+    "width": 1536,
+    "height": 1152,
+    "coordinate_system": "rendered_page_image_pixels",
+    "origin": "top_left",
+    "unit": "pixel",
+    "render_color_order": "RGB",
+    "input_color_order": "BGR",
+    "annotation_included": true,
+    "pixmap_origin_pixels": [
+      0,
+      0
+    ],
+    "pixel_to_pdf_matrix": [
+      0.5,
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      0.0
+    ]
+  },
+  "page_image": {
+    "path": "documents/ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2/page_00012.png",
+    "sha256": "54e12225afd5f4463c3eedfc140664f12c8d6ca69932141d73f88495ed22887c"
+  },
+  "parsing": {
+    "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p12",
+    "source": "pp_structure_v3",
+    "status": "ok",
+    "raw": {
+      "res": {
+        "input_path": null,
+        "page_index": null,
+        "page_count": null,
+        "width": 1536,
+        "height": 1152,
+        "model_settings": {
+          "use_doc_preprocessor": true,
+          "use_seal_recognition": false,
+          "use_table_recognition": true,
+          "use_formula_recognition": true,
+          "use_chart_recognition": true,
+          "use_region_detection": true,
+          "format_block_content": false,
+          "markdown_ignore_labels": []
+        },
+        "parsing_res_list": [
+          {
+            "block_label": "doc_title",
+            "block_content": "Adult piano players with 5-20+ years of  experience ",
+            "block_bbox": [
+              89,
+              52,
+              1442,
+              231
+            ],
+            "block_id": 0,
+            "block_order": 1
+          },
+          {
+            "block_label": "image",
+            "block_content": "Expert Level Ability \n\nV.\n\nAmateur Level Ability \n\n",
+            "block_bbox": [
+              28,
+              249,
+              1536,
+              1134
+            ],
+            "block_id": 1,
+            "block_order": null
+          }
+        ],
+        "doc_preprocessor_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_orientation_classify": false,
+            "use_doc_unwarping": false
+          },
+          "angle": -1
+        },
+        "layout_det_res": {
+          "input_path": null,
+          "page_index": null,
+          "boxes": [
+            {
+              "cls_id": 10,
+              "label": "doc_title",
+              "score": 0.7983036041259766,
+              "coordinate": [
+                89.82183837890625,
+                52.27112579345703,
+                1442.669189453125,
+                231.1063232421875
+              ]
+            },
+            {
+              "cls_id": 1,
+              "label": "image",
+              "score": 0.6722208857536316,
+              "coordinate": [
+                28.33782958984375,
+                249.06417846679688,
+                1536,
+                1134.895263671875
+              ]
+            }
+          ]
+        },
+        "overall_ocr_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_preprocessor": false,
+            "use_textline_orientation": true
+          },
+          "dt_polys": [
+            [
+              [
+                87,
+                50
+              ],
+              [
+                1452,
+                49
+              ],
+              [
+                1452,
+                138
+              ],
+              [
+                87,
+                139
+              ]
+            ],
+            [
+              [
+                571,
+                155
+              ],
+              [
+                962,
+                152
+              ],
+              [
+                963,
+                239
+              ],
+              [
+                572,
+                242
+              ]
+            ],
+            [
+              [
+                51,
+                880
+              ],
+              [
+                588,
+                877
+              ],
+              [
+                588,
+                949
+              ],
+              [
+                51,
+                952
+              ]
+            ],
+            [
+              [
+                291,
+                981
+              ],
+              [
+                345,
+                981
+              ],
+              [
+                345,
+                1038
+              ],
+              [
+                291,
+                1038
+              ]
+            ],
+            [
+              [
+                16,
+                1055
+              ],
+              [
+                620,
+                1060
+              ],
+              [
+                620,
+                1129
+              ],
+              [
+                16,
+                1124
+              ]
+            ]
+          ],
+          "text_det_params": {
+            "limit_side_len": 736,
+            "limit_type": "min",
+            "thresh": 0.3,
+            "max_side_limit": 4000,
+            "box_thresh": 0.6,
+            "unclip_ratio": 1.5
+          },
+          "text_type": "general",
+          "textline_orientation_angles": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "text_rec_score_thresh": 0.0,
+          "return_word_box": false,
+          "rec_texts": [
+            "Adult piano players with 5-20+ years of",
+            "experience",
+            "Expert Level Ability",
+            "V.",
+            "Amateur Level Ability"
+          ],
+          "rec_scores": [
+            0.9999624490737915,
+            0.9999974370002747,
+            0.9999794960021973,
+            0.9975572824478149,
+            0.9999871850013733
+          ],
+          "rec_polys": [
+            [
+              [
+                87,
+                50
+              ],
+              [
+                1452,
+                49
+              ],
+              [
+                1452,
+                138
+              ],
+              [
+                87,
+                139
+              ]
+            ],
+            [
+              [
+                571,
+                155
+              ],
+              [
+                962,
+                152
+              ],
+              [
+                963,
+                239
+              ],
+              [
+                572,
+                242
+              ]
+            ],
+            [
+              [
+                51,
+                880
+              ],
+              [
+                588,
+                877
+              ],
+              [
+                588,
+                949
+              ],
+              [
+                51,
+                952
+              ]
+            ],
+            [
+              [
+                291,
+                981
+              ],
+              [
+                345,
+                981
+              ],
+              [
+                345,
+                1038
+              ],
+              [
+                291,
+                1038
+              ]
+            ],
+            [
+              [
+                16,
+                1055
+              ],
+              [
+                620,
+                1060
+              ],
+              [
+                620,
+                1129
+              ],
+              [
+                16,
+                1124
+              ]
+            ]
+          ],
+          "rec_boxes": [
+            [
+              87,
+              49,
+              1452,
+              139
+            ],
+            [
+              571,
+              152,
+              963,
+              242
+            ],
+            [
+              51,
+              877,
+              588,
+              952
+            ],
+            [
+              291,
+              981,
+              345,
+              1038
+            ],
+            [
+              16,
+              1055,
+              620,
+              1129
+            ]
+          ]
+        }
+      }
+    },
+    "blocks": [
+      {
+        "element_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p12:structure:0",
+        "id_origin": "project_generated",
+        "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p12",
+        "source": "pp_structure_v3",
+        "source_list_index": 0,
+        "model_block_id": 0,
+        "model_block_order": 1,
+        "model_group_id": null,
+        "label": "doc_title",
+        "content": "Adult piano players with 5-20+ years of  experience ",
+        "bbox_image_pixels": [
+          89.0,
+          52.0,
+          1442.0,
+          231.0
+        ],
+        "polygon_pdf_points": [
+          [
+            44.5,
+            26.0
+          ],
+          [
+            721.0,
+            26.0
+          ],
+          [
+            721.0,
+            115.5
+          ],
+          [
+            44.5,
+            115.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          44.5,
+          26.0,
+          721.0,
+          115.5
+        ]
+      },
+      {
+        "element_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p12:structure:1",
+        "id_origin": "project_generated",
+        "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p12",
+        "source": "pp_structure_v3",
+        "source_list_index": 1,
+        "model_block_id": 1,
+        "model_block_order": null,
+        "model_group_id": null,
+        "label": "image",
+        "content": "Expert Level Ability \n\nV.\n\nAmateur Level Ability \n\n",
+        "bbox_image_pixels": [
+          28.0,
+          249.0,
+          1536.0,
+          1134.0
+        ],
+        "polygon_pdf_points": [
+          [
+            14.0,
+            124.5
+          ],
+          [
+            768.0,
+            124.5
+          ],
+          [
+            768.0,
+            567.0
+          ],
+          [
+            14.0,
+            567.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          14.0,
+          124.5,
+          768.0,
+          567.0
+        ]
+      }
+    ],
+    "block_count": 2,
+    "character_count": 99,
+    "input_image": {
+      "width": 1536,
+      "height": 1152,
+      "color_order": "BGR",
+      "coordinate_system": "rendered_page_image_pixels"
+    },
+    "result_images": {
+      "status": "ok",
+      "items": [
+        {
+          "reference": "imgs/img_in_image_box_28_249_1536_1134.jpg",
+          "path": "documents/ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2/page_00012/imgs/img_in_image_box_28_249_1536_1134.jpg",
+          "sha256": "1a531e67f970a366af2fd6011fe3ff10cd4150cd551540d7f1904989e1df1de6"
+        }
+      ]
+    },
+    "elapsed_seconds": 19.567966630216688,
+    "project_textline_orientation": {
+      "classified_180": 0,
+      "kept_upright": 0,
+      "lines": []
+    },
+    "coordinate_status": "ok"
+  },
+  "review": {
+    "review_page_number": 12,
+    "status": "ok",
+    "drawn_count": 2,
+    "warnings": [],
+    "boundary_rounding": [],
+    "boundary_tolerance_points": 0.5,
+    "json_path": "documents/ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2/page_00012.json",
+    "path": "documents/ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2/review_structure.pdf"
+  },
+  "elapsed_seconds": 21.484766773879528,
+  "experiment": {
+    "run_id": "f7ec070b-d496-4b96-996a-84a707705dc7",
+    "stage_run_id": "cb53e22a-f4c5-4f9b-b29d-599536f42f54"
+  }
+}

@@ -1,0 +1,1363 @@
+{
+  "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p23",
+  "id_origin": "project_generated",
+  "document_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2",
+  "document_name": "competitiveoutcomes-091006065143-phpapp01_95",
+  "page_number": 23,
+  "page_numbering": "pdf_viewer_1_based",
+  "page_index": 22,
+  "source_sha256": "964fc4748a7698dd5af398a714f97cf430ff93f8646b75021c43bfb392fae870",
+  "status": "ok",
+  "geometry": {
+    "coordinate_system": "pymupdf_unrotated_page_points",
+    "origin": "top_left_of_unrotated_page",
+    "unit": "point_1/72_inch",
+    "rotation_degrees": 0,
+    "mediabox": [
+      0.0,
+      0.0,
+      768.0,
+      576.0
+    ],
+    "cropbox": [
+      0.0,
+      0.0,
+      768.0,
+      576.0
+    ],
+    "rotated_page_rect": [
+      0.0,
+      0.0,
+      768.0,
+      576.0
+    ]
+  },
+  "native": {
+    "status": "empty",
+    "text": "",
+    "raw": {
+      "width": 768.0,
+      "height": 576.0,
+      "blocks": []
+    },
+    "extraction_flags": 195,
+    "sort": false
+  },
+  "images": {
+    "status": "ok",
+    "options": {
+      "hashes": true,
+      "xrefs": true
+    },
+    "digest_algorithm": "md5",
+    "digest_encoding": "hex",
+    "items": [
+      {
+        "number": 0,
+        "bbox": [
+          0.0,
+          0.0,
+          768.0,
+          576.0
+        ],
+        "transform": [
+          768.0,
+          0.0,
+          -0.0,
+          576.0,
+          0.0,
+          0.0
+        ],
+        "width": 1024,
+        "height": 768,
+        "colorspace": 3,
+        "cs-name": "DeviceRGB",
+        "xres": 96,
+        "yres": 96,
+        "bpc": 8,
+        "size": 153133,
+        "digest": "140a1bb570de0b0f39f4f57229c5d254",
+        "has-mask": false,
+        "xref": 70
+      }
+    ]
+  },
+  "render": {
+    "status": "ok",
+    "dpi": 144,
+    "dpi_rule": null,
+    "width": 1536,
+    "height": 1152,
+    "coordinate_system": "rendered_page_image_pixels",
+    "origin": "top_left",
+    "unit": "pixel",
+    "render_color_order": "RGB",
+    "input_color_order": "BGR",
+    "annotation_included": true,
+    "pixmap_origin_pixels": [
+      0,
+      0
+    ],
+    "pixel_to_pdf_matrix": [
+      0.5,
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      0.0
+    ]
+  },
+  "page_image": {
+    "path": "documents/ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2/page_00023.png",
+    "sha256": "ddca4785131db1090c45bd7c1e2253d894628d6484203250518579faaff37bc4"
+  },
+  "parsing": {
+    "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p23",
+    "source": "pp_structure_v3",
+    "status": "ok",
+    "raw": {
+      "res": {
+        "input_path": null,
+        "page_index": null,
+        "page_count": null,
+        "width": 1536,
+        "height": 1152,
+        "model_settings": {
+          "use_doc_preprocessor": true,
+          "use_seal_recognition": false,
+          "use_table_recognition": true,
+          "use_formula_recognition": true,
+          "use_chart_recognition": true,
+          "use_region_detection": true,
+          "format_block_content": false,
+          "markdown_ignore_labels": []
+        },
+        "parsing_res_list": [
+          {
+            "block_label": "text",
+            "block_content": "3 soccer activities: Individual practice, team practice, playful activities ",
+            "block_bbox": [
+              86,
+              21,
+              1445,
+              189
+            ],
+            "block_id": 0,
+            "block_order": 1
+          },
+          {
+            "block_label": "text",
+            "block_content": "Did national-level youth players a)Get more hours in all three activities \nb)Get more hours in practice but fewer hours in playful activities \nc)Get more hours only in playful activities \nd)Get more hours in team practice and playful activities,\nbut not in individual practice e)Get more hours in individual practice and playful activities,\nbut not in team practice ",
+            "block_bbox": [
+              621,
+              229,
+              1511,
+              1119
+            ],
+            "block_id": 1,
+            "block_order": 2
+          }
+        ],
+        "doc_preprocessor_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_orientation_classify": false,
+            "use_doc_unwarping": false
+          },
+          "angle": -1
+        },
+        "layout_det_res": {
+          "input_path": null,
+          "page_index": null,
+          "boxes": [
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.620166003704071,
+              "coordinate": [
+                749.7299194335938,
+                752.0035400390625,
+                1493.57861328125,
+                925.9566650390625
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.60519939661026,
+              "coordinate": [
+                625.4134521484375,
+                304.79693603515625,
+                1427.7139892578125,
+                416.59991455078125
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.5961611866950989,
+              "coordinate": [
+                749.4830322265625,
+                937.62060546875,
+                1492.4886474609375,
+                1107.52685546875
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.5882850885391235,
+              "coordinate": [
+                747.6815795898438,
+                620.6337890625,
+                1506.64892578125,
+                733.3590087890625
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.5673412084579468,
+              "coordinate": [
+                742.4488525390625,
+                434.51776123046875,
+                1511.4962158203125,
+                604.8335571289062
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.5308298468589783,
+              "coordinate": [
+                86.05072021484375,
+                21.332252502441406,
+                1445.03466796875,
+                189.9212646484375
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.510860025882721,
+              "coordinate": [
+                624.79150390625,
+                230.7135467529297,
+                1422.47998046875,
+                295.43707275390625
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.5019876956939697,
+              "coordinate": [
+                621.4700927734375,
+                229.760009765625,
+                1511.8980712890625,
+                1119.026611328125
+              ]
+            }
+          ]
+        },
+        "overall_ocr_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_preprocessor": false,
+            "use_textline_orientation": true
+          },
+          "dt_polys": [
+            [
+              [
+                83,
+                16
+              ],
+              [
+                1449,
+                21
+              ],
+              [
+                1449,
+                95
+              ],
+              [
+                83,
+                90
+              ]
+            ],
+            [
+              [
+                367,
+                116
+              ],
+              [
+                1168,
+                110
+              ],
+              [
+                1168,
+                184
+              ],
+              [
+                367,
+                190
+              ]
+            ],
+            [
+              [
+                624,
+                230
+              ],
+              [
+                1421,
+                233
+              ],
+              [
+                1421,
+                294
+              ],
+              [
+                624,
+                291
+              ]
+            ],
+            [
+              [
+                620,
+                300
+              ],
+              [
+                687,
+                300
+              ],
+              [
+                687,
+                371
+              ],
+              [
+                620,
+                371
+              ]
+            ],
+            [
+              [
+                750,
+                305
+              ],
+              [
+                1426,
+                305
+              ],
+              [
+                1426,
+                362
+              ],
+              [
+                750,
+                362
+              ]
+            ],
+            [
+              [
+                748,
+                361
+              ],
+              [
+                982,
+                363
+              ],
+              [
+                982,
+                419
+              ],
+              [
+                748,
+                417
+              ]
+            ],
+            [
+              [
+                620,
+                427
+              ],
+              [
+                688,
+                427
+              ],
+              [
+                688,
+                499
+              ],
+              [
+                620,
+                499
+              ]
+            ],
+            [
+              [
+                749,
+                432
+              ],
+              [
+                1517,
+                434
+              ],
+              [
+                1517,
+                492
+              ],
+              [
+                749,
+                490
+              ]
+            ],
+            [
+              [
+                747,
+                490
+              ],
+              [
+                1299,
+                493
+              ],
+              [
+                1299,
+                551
+              ],
+              [
+                747,
+                548
+              ]
+            ],
+            [
+              [
+                748,
+                548
+              ],
+              [
+                981,
+                550
+              ],
+              [
+                981,
+                606
+              ],
+              [
+                748,
+                604
+              ]
+            ],
+            [
+              [
+                621,
+                617
+              ],
+              [
+                682,
+                617
+              ],
+              [
+                682,
+                688
+              ],
+              [
+                621,
+                688
+              ]
+            ],
+            [
+              [
+                748,
+                619
+              ],
+              [
+                1510,
+                621
+              ],
+              [
+                1510,
+                682
+              ],
+              [
+                748,
+                680
+              ]
+            ],
+            [
+              [
+                751,
+                681
+              ],
+              [
+                980,
+                681
+              ],
+              [
+                980,
+                734
+              ],
+              [
+                751,
+                734
+              ]
+            ],
+            [
+              [
+                621,
+                744
+              ],
+              [
+                688,
+                744
+              ],
+              [
+                688,
+                816
+              ],
+              [
+                621,
+                816
+              ]
+            ],
+            [
+              [
+                751,
+                750
+              ],
+              [
+                1346,
+                750
+              ],
+              [
+                1346,
+                807
+              ],
+              [
+                751,
+                807
+              ]
+            ],
+            [
+              [
+                750,
+                809
+              ],
+              [
+                1495,
+                809
+              ],
+              [
+                1495,
+                867
+              ],
+              [
+                750,
+                867
+              ]
+            ],
+            [
+              [
+                749,
+                863
+              ],
+              [
+                1472,
+                867
+              ],
+              [
+                1472,
+                924
+              ],
+              [
+                749,
+                920
+              ]
+            ],
+            [
+              [
+                620,
+                930
+              ],
+              [
+                688,
+                930
+              ],
+              [
+                688,
+                1003
+              ],
+              [
+                620,
+                1003
+              ]
+            ],
+            [
+              [
+                750,
+                936
+              ],
+              [
+                1466,
+                936
+              ],
+              [
+                1466,
+                993
+              ],
+              [
+                750,
+                993
+              ]
+            ],
+            [
+              [
+                750,
+                996
+              ],
+              [
+                1494,
+                996
+              ],
+              [
+                1494,
+                1054
+              ],
+              [
+                750,
+                1054
+              ]
+            ],
+            [
+              [
+                749,
+                1050
+              ],
+              [
+                1355,
+                1054
+              ],
+              [
+                1355,
+                1112
+              ],
+              [
+                749,
+                1108
+              ]
+            ]
+          ],
+          "text_det_params": {
+            "limit_side_len": 736,
+            "limit_type": "min",
+            "thresh": 0.3,
+            "max_side_limit": 4000,
+            "box_thresh": 0.6,
+            "unclip_ratio": 1.5
+          },
+          "text_type": "general",
+          "textline_orientation_angles": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "text_rec_score_thresh": 0.0,
+          "return_word_box": false,
+          "rec_texts": [
+            "3 soccer activities: Individual practice, team",
+            "practice, playful activities",
+            "Did national-level youth players",
+            "a)",
+            "Get more hours in all three",
+            "activities",
+            "b)",
+            "Get more hours in practice but",
+            "fewer hours in playful",
+            "activities",
+            "c)",
+            "Get more hours only in playful",
+            "activities",
+            "d)",
+            "Get more hours in team",
+            "practice and playful activities,",
+            "but not in individual practice",
+            "e)",
+            "Get more hours in individual",
+            "practice and playful activities,",
+            "but not in team practice"
+          ],
+          "rec_scores": [
+            0.9953834414482117,
+            0.999117374420166,
+            0.9999905824661255,
+            0.9999209046363831,
+            0.994879424571991,
+            0.9999944567680359,
+            0.9998706579208374,
+            0.9947015047073364,
+            0.9999446272850037,
+            0.9999939203262329,
+            0.9989191293716431,
+            0.9979165196418762,
+            0.9999926686286926,
+            0.9997339248657227,
+            0.9996391534805298,
+            0.999131441116333,
+            0.9999751448631287,
+            0.9998733997344971,
+            0.9936109781265259,
+            0.9942786693572998,
+            0.9873089790344238
+          ],
+          "rec_polys": [
+            [
+              [
+                83,
+                16
+              ],
+              [
+                1449,
+                21
+              ],
+              [
+                1449,
+                95
+              ],
+              [
+                83,
+                90
+              ]
+            ],
+            [
+              [
+                367,
+                116
+              ],
+              [
+                1168,
+                110
+              ],
+              [
+                1168,
+                184
+              ],
+              [
+                367,
+                190
+              ]
+            ],
+            [
+              [
+                624,
+                230
+              ],
+              [
+                1421,
+                233
+              ],
+              [
+                1421,
+                294
+              ],
+              [
+                624,
+                291
+              ]
+            ],
+            [
+              [
+                620,
+                300
+              ],
+              [
+                687,
+                300
+              ],
+              [
+                687,
+                371
+              ],
+              [
+                620,
+                371
+              ]
+            ],
+            [
+              [
+                750,
+                305
+              ],
+              [
+                1426,
+                305
+              ],
+              [
+                1426,
+                362
+              ],
+              [
+                750,
+                362
+              ]
+            ],
+            [
+              [
+                748,
+                361
+              ],
+              [
+                982,
+                363
+              ],
+              [
+                982,
+                419
+              ],
+              [
+                748,
+                417
+              ]
+            ],
+            [
+              [
+                620,
+                427
+              ],
+              [
+                688,
+                427
+              ],
+              [
+                688,
+                499
+              ],
+              [
+                620,
+                499
+              ]
+            ],
+            [
+              [
+                749,
+                432
+              ],
+              [
+                1517,
+                434
+              ],
+              [
+                1517,
+                492
+              ],
+              [
+                749,
+                490
+              ]
+            ],
+            [
+              [
+                747,
+                490
+              ],
+              [
+                1299,
+                493
+              ],
+              [
+                1299,
+                551
+              ],
+              [
+                747,
+                548
+              ]
+            ],
+            [
+              [
+                748,
+                548
+              ],
+              [
+                981,
+                550
+              ],
+              [
+                981,
+                606
+              ],
+              [
+                748,
+                604
+              ]
+            ],
+            [
+              [
+                621,
+                617
+              ],
+              [
+                682,
+                617
+              ],
+              [
+                682,
+                688
+              ],
+              [
+                621,
+                688
+              ]
+            ],
+            [
+              [
+                748,
+                619
+              ],
+              [
+                1510,
+                621
+              ],
+              [
+                1510,
+                682
+              ],
+              [
+                748,
+                680
+              ]
+            ],
+            [
+              [
+                751,
+                681
+              ],
+              [
+                980,
+                681
+              ],
+              [
+                980,
+                734
+              ],
+              [
+                751,
+                734
+              ]
+            ],
+            [
+              [
+                621,
+                744
+              ],
+              [
+                688,
+                744
+              ],
+              [
+                688,
+                816
+              ],
+              [
+                621,
+                816
+              ]
+            ],
+            [
+              [
+                751,
+                750
+              ],
+              [
+                1346,
+                750
+              ],
+              [
+                1346,
+                807
+              ],
+              [
+                751,
+                807
+              ]
+            ],
+            [
+              [
+                750,
+                809
+              ],
+              [
+                1495,
+                809
+              ],
+              [
+                1495,
+                867
+              ],
+              [
+                750,
+                867
+              ]
+            ],
+            [
+              [
+                749,
+                863
+              ],
+              [
+                1472,
+                867
+              ],
+              [
+                1472,
+                924
+              ],
+              [
+                749,
+                920
+              ]
+            ],
+            [
+              [
+                620,
+                930
+              ],
+              [
+                688,
+                930
+              ],
+              [
+                688,
+                1003
+              ],
+              [
+                620,
+                1003
+              ]
+            ],
+            [
+              [
+                750,
+                936
+              ],
+              [
+                1466,
+                936
+              ],
+              [
+                1466,
+                993
+              ],
+              [
+                750,
+                993
+              ]
+            ],
+            [
+              [
+                750,
+                996
+              ],
+              [
+                1494,
+                996
+              ],
+              [
+                1494,
+                1054
+              ],
+              [
+                750,
+                1054
+              ]
+            ],
+            [
+              [
+                749,
+                1050
+              ],
+              [
+                1355,
+                1054
+              ],
+              [
+                1355,
+                1112
+              ],
+              [
+                749,
+                1108
+              ]
+            ]
+          ],
+          "rec_boxes": [
+            [
+              83,
+              16,
+              1449,
+              95
+            ],
+            [
+              367,
+              110,
+              1168,
+              190
+            ],
+            [
+              624,
+              230,
+              1421,
+              294
+            ],
+            [
+              620,
+              300,
+              687,
+              371
+            ],
+            [
+              750,
+              305,
+              1426,
+              362
+            ],
+            [
+              748,
+              361,
+              982,
+              419
+            ],
+            [
+              620,
+              427,
+              688,
+              499
+            ],
+            [
+              749,
+              432,
+              1517,
+              492
+            ],
+            [
+              747,
+              490,
+              1299,
+              551
+            ],
+            [
+              748,
+              548,
+              981,
+              606
+            ],
+            [
+              621,
+              617,
+              682,
+              688
+            ],
+            [
+              748,
+              619,
+              1510,
+              682
+            ],
+            [
+              751,
+              681,
+              980,
+              734
+            ],
+            [
+              621,
+              744,
+              688,
+              816
+            ],
+            [
+              751,
+              750,
+              1346,
+              807
+            ],
+            [
+              750,
+              809,
+              1495,
+              867
+            ],
+            [
+              749,
+              863,
+              1472,
+              924
+            ],
+            [
+              620,
+              930,
+              688,
+              1003
+            ],
+            [
+              750,
+              936,
+              1466,
+              993
+            ],
+            [
+              750,
+              996,
+              1494,
+              1054
+            ],
+            [
+              749,
+              1050,
+              1355,
+              1112
+            ]
+          ]
+        }
+      }
+    },
+    "blocks": [
+      {
+        "element_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p23:structure:0",
+        "id_origin": "project_generated",
+        "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p23",
+        "source": "pp_structure_v3",
+        "source_list_index": 0,
+        "model_block_id": 0,
+        "model_block_order": 1,
+        "model_group_id": null,
+        "label": "text",
+        "content": "3 soccer activities: Individual practice, team practice, playful activities ",
+        "bbox_image_pixels": [
+          86.0,
+          21.0,
+          1445.0,
+          189.0
+        ],
+        "polygon_pdf_points": [
+          [
+            43.0,
+            10.5
+          ],
+          [
+            722.5,
+            10.5
+          ],
+          [
+            722.5,
+            94.5
+          ],
+          [
+            43.0,
+            94.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          43.0,
+          10.5,
+          722.5,
+          94.5
+        ]
+      },
+      {
+        "element_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p23:structure:1",
+        "id_origin": "project_generated",
+        "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p23",
+        "source": "pp_structure_v3",
+        "source_list_index": 1,
+        "model_block_id": 1,
+        "model_block_order": 2,
+        "model_group_id": null,
+        "label": "text",
+        "content": "Did national-level youth players a)Get more hours in all three activities \nb)Get more hours in practice but fewer hours in playful activities \nc)Get more hours only in playful activities \nd)Get more hours in team practice and playful activities,\nbut not in individual practice e)Get more hours in individual practice and playful activities,\nbut not in team practice ",
+        "bbox_image_pixels": [
+          621.0,
+          229.0,
+          1511.0,
+          1119.0
+        ],
+        "polygon_pdf_points": [
+          [
+            310.5,
+            114.5
+          ],
+          [
+            755.5,
+            114.5
+          ],
+          [
+            755.5,
+            559.5
+          ],
+          [
+            310.5,
+            559.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          310.5,
+          114.5,
+          755.5,
+          559.5
+        ]
+      }
+    ],
+    "block_count": 2,
+    "character_count": 440,
+    "input_image": {
+      "width": 1536,
+      "height": 1152,
+      "color_order": "BGR",
+      "coordinate_system": "rendered_page_image_pixels"
+    },
+    "result_images": {
+      "status": "ok",
+      "items": []
+    },
+    "elapsed_seconds": 23.219993907026947,
+    "project_textline_orientation": {
+      "classified_180": 0,
+      "kept_upright": 0,
+      "lines": []
+    },
+    "coordinate_status": "ok"
+  },
+  "review": {
+    "review_page_number": 23,
+    "status": "ok",
+    "drawn_count": 2,
+    "warnings": [],
+    "boundary_rounding": [],
+    "boundary_tolerance_points": 0.5,
+    "json_path": "documents/ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2/page_00023.json",
+    "path": "documents/ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2/review_structure.pdf"
+  },
+  "elapsed_seconds": 25.109557789983228,
+  "experiment": {
+    "run_id": "f7ec070b-d496-4b96-996a-84a707705dc7",
+    "stage_run_id": "cb53e22a-f4c5-4f9b-b29d-599536f42f54"
+  }
+}

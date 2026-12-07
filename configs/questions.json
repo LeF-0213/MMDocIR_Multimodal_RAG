@@ -1,0 +1,8 @@
+{
+  "schema_version": "project.questions.v1",
+  "annotations": "../data/mmdocir_eval/bdcb36ecb3eee73667180ee3fb24fe433f6dd2a4/MMDocIR_annotations.jsonl",
+  "selection": "selection_full.json",
+  "pdf_directory": "../data/doc_pdfs",
+  "output_root": "../outputs",
+  "dev_documents": 3
+}

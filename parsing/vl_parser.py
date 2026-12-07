@@ -24,6 +24,13 @@ from copy import deepcopy
 # NumPy(별칭 np)는 pdf_parser.py가 만든 uint8 BGR 배열의 타입을 표현한다.
 import numpy as np
 
+# 프로젝트 보정 설정의 키 접두사다. 이 접두사가 붙은 키는 PaddleOCR 생성자 옵션이 아니라 이 모듈이 적용하는 보정이다.
+# parser_options()에 함께 두어 run.json 기록·실험 설정 덮어쓰기·재개 호환성 검사를 기존 경로 그대로 탄다.
+PROJECT_OPTION_PREFIX = "project_"
+# VLM 입력 채널 순서. "bgr"은 라이브러리 로컬 경로 그대로(페이지 BGR 배열에서 자른 블록을 변환 없이 넣음),
+# "rgb"는 넣기 직전에 채널을 뒤집는다.
+VLM_CHANNEL_ORDERS = ("bgr", "rgb")
+
 # 내부 결과 모듈: 모델 출력의 JSON 변환·영역 검증·실패 기록을 맡는다.
 # json_builtin도 이 모듈에서 가져올 수 있도록 기존 공개 이름을 유지한다.
 from .model_result import json_builtin, normalize_result_blocks, predict_page
@@ -117,6 +124,14 @@ def parser_options(device: str, cpu_threads: int, *, overrides: dict | None = No
         # 큐 비활성화의 품질·메모리·속도 이점은 측정하지 않았다. 전체 PDF 처리량이
         # 병목이면 다중 이미지 입력과 함께 큐 유무·최대 메모리를 통제 비교한다.
         "use_queues": False,
+
+        # 프로젝트 보정(P-05): PaddleX 3.7.2 로컬 경로는 BGR 페이지 배열에서 자른 블록을 채널 변환 없이
+        # VLM에 넣는다(paddleocr_vl/pipeline.py:301-353, doc_vlm/processors/common.py:447-464).
+        # 같은 라이브러리의 서버 경로(doc_vlm/predictor.py:485)와 모델 카드 예제는 RGB로 넣는다.
+        # 2026-11-15 결정: 공식 경로와 맞춰 RGB로 넣는다. 블록 실험에서 품질 영향의 방향이 일정하지 않았으므로
+        # (docs/parsing/log/2026-11-13_vl.md 2절) 이 설정으로 만든 27페이지 실행을 이전 BGR 실행과 비교해 판단한다.
+        # 레이아웃 검출 모델은 BGR 입력을 그대로 받는다. 바꾸는 것은 VLM 입력뿐이다.
+        "project_vlm_input_channel_order": "rgb",
     }
     # 기록 설정에서 받은 변경값을 실제 초기화와 manifest에 함께 사용한다.
     # 기존 기본값의 교체와 실험 설정의 추가를 구분한다.
@@ -137,15 +152,65 @@ def predict_options() -> dict:
     }
 
 
+def split_project_options(options: dict) -> tuple[dict, dict]:
+    """PaddleOCR 생성자 옵션과 프로젝트 보정 옵션을 나눈다. 보정 옵션은 생성자에 넘기면 오류가 난다."""
+    library = {k: v for k, v in options.items() if not k.startswith(PROJECT_OPTION_PREFIX)}
+    project = {k: v for k, v in options.items() if k.startswith(PROJECT_OPTION_PREFIX)}
+    return library, project
+
+
+def rgb_vlm_inputs(inputs) -> list[dict]:
+    """VLM predict 입력 목록의 image 배열을 BGR→RGB로 뒤집은 새 목록이다. 원래 배열은 바꾸지 않는다.
+
+    파이프라인은 블록 crop(높이×너비×3 uint8 배열)을 넣는다. 다른 형식이 오면 조용히 넘기지 않고 멈춘다.
+    라이브러리 버전이 바뀌어 입력 형식이 달라졌을 때 색 순서가 섞인 채 실행되는 것을 막기 위해서다.
+    """
+    converted = []
+    for item in inputs:
+        image = item.get("image") if isinstance(item, dict) else None
+        if not isinstance(image, np.ndarray) or image.ndim != 3 or image.shape[2] != 3:
+            raise TypeError("VLM 입력이 3채널 배열이 아닙니다. 라이브러리 버전과 입력 경로를 확인하세요.")
+        # [..., ::-1]은 마지막 축(채널)을 거꾸로 읽는 view다. copy()로 연속 배열을 만들어 원래 crop과 분리한다.
+        converted.append({**item, "image": image[..., ::-1].copy()})
+    return converted
+
+
+def apply_vlm_channel_order(parser, channel_order: str) -> None:
+    """VLM 인식 모델의 predict만 감싸 입력 채널 순서를 바꾼다. "bgr"이면 아무것도 바꾸지 않는다."""
+    if channel_order not in VLM_CHANNEL_ORDERS:
+        raise ValueError(f"project_vlm_input_channel_order는 {VLM_CHANNEL_ORDERS} 중 하나여야 합니다.")
+    if channel_order == "bgr":
+        return
+    # 경로: PaddleOCRVL.paddlex_pipeline(병렬 래퍼)._pipeline(_PaddleOCRVLPipeline).vl_rec_model.
+    # 파이프라인은 self.vl_rec_model.predict(...)를 직접 부른다(paddleocr_vl/pipeline.py:513-523).
+    # 경로가 없으면 버전이 바뀐 것이므로 보정 없이 실행하지 않고 멈춘다.
+    try:
+        model = parser.paddlex_pipeline._pipeline.vl_rec_model
+        original = model.predict
+    except AttributeError as exc:
+        raise RuntimeError("VLM 인식 모델 경로를 찾지 못했습니다. PaddleX 버전을 확인하세요.") from exc
+
+    def predict_rgb(inputs, *args, **kwargs):
+        return original(rgb_vlm_inputs(inputs), *args, **kwargs)
+
+    # 인스턴스 속성으로 덮어써 이 파서 객체의 이 모델에만 적용한다. 클래스와 다른 파이프라인은 그대로다.
+    model.predict = predict_rgb
+
+
 def build_parser(device: str, cpu_threads: int, *, overrides: dict | None = None):
-    """명시한 설정으로 모델을 한 번 로딩한다. 실패는 run.py에 전달한다."""
-    options = parser_options(device, cpu_threads, overrides=overrides)
+    """명시한 설정으로 모델을 한 번 로딩하고 프로젝트 보정을 적용한다. 실패는 run.py에 전달한다."""
+    library, project = split_project_options(parser_options(device, cpu_threads, overrides=overrides))
+    unknown = set(project) - {"project_vlm_input_channel_order"}
+    if unknown:
+        raise ValueError(f"알 수 없는 프로젝트 보정 옵션입니다: {sorted(unknown)}")
 
     # PaddleOCR는 문서 분석 도구 모음이며 PaddleOCRVL은 그 안의 파이프라인이다.
     # 지연 import를 사용해 --help와 설정 조회만으로 모델 의존성을 로딩하지 않는다.
     from paddleocr import PaddleOCRVL
 
-    return PaddleOCRVL(**options)
+    parser = PaddleOCRVL(**library)
+    apply_vlm_channel_order(parser, project["project_vlm_input_channel_order"])
+    return parser
 
 
 def normalize_blocks(raw: dict, page_id: str) -> list[dict]:

@@ -1,0 +1,37 @@
+{
+  "base_blocks": 1,
+  "blocks_jsonl_sha256": "74c0bedab5fa81c0ef882e77b45d93fa567efdf61ad4e8d981fe89dd32e0cde5",
+  "by_rule": {
+    "dropped_layout": {
+      "add": 1
+    },
+    "region_ocr": {
+      "replace": 30
+    },
+    "table_pdf_images": {
+      "annotate": 1
+    },
+    "table_text_layer": {
+      "replace": 7
+    },
+    "table_unplaced_ocr": {
+      "add": 1
+    },
+    "uncovered_text_layer": {
+      "add": 2
+    },
+    "visual_text_layer_lines": {
+      "add": 2
+    }
+  },
+  "elapsed_seconds": 0.2975806789472699,
+  "finished_at_utc": "2026-11-21T03:22:28.190427+00:00",
+  "input_parser": "structure",
+  "input_run": "/home/yeeun-hwang/abs-sandbox/MMDocIR_Multimodal_RAG/outputs/parsing_structure_20261115T230635858744Z",
+  "missing_pages": [],
+  "output_dir": "/home/yeeun-hwang/abs-sandbox/MMDocIR_Multimodal_RAG/outputs/enrichment_structure_20261121T032227892960Z",
+  "replaced_on_base": 0,
+  "rows": 44,
+  "schema_version": "project.enrichment.v2",
+  "status": "completed"
+}

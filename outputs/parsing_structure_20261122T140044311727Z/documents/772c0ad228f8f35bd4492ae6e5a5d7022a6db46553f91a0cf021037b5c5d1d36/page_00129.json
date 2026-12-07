@@ -1,0 +1,3914 @@
+{
+  "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p129",
+  "id_origin": "project_generated",
+  "document_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36",
+  "document_name": "3M_2018_10K",
+  "page_number": 129,
+  "page_numbering": "pdf_viewer_1_based",
+  "page_index": 128,
+  "source_sha256": "faf10c53fc6f1a8aa346ec3db79145e3ae6fbb3753c8064924e174d0a973934d",
+  "status": "ok",
+  "geometry": {
+    "coordinate_system": "pymupdf_unrotated_page_points",
+    "origin": "top_left_of_unrotated_page",
+    "unit": "point_1/72_inch",
+    "rotation_degrees": 0,
+    "mediabox": [
+      0.0,
+      0.0,
+      612.0,
+      792.0
+    ],
+    "cropbox": [
+      0.0,
+      0.0,
+      612.0,
+      792.0
+    ],
+    "rotated_page_rect": [
+      0.0,
+      0.0,
+      612.0,
+      792.0
+    ]
+  },
+  "native": {
+    "status": "ok",
+    "text": "Table of Contents \nPART II I\n \n \nDocuments Incorporated by Reference\n \nIn response to Part III, Items 10, 11, 12, 13 and 14, parts of the Company’s definitive proxy statement (to be filed pursuant to Regulation 14A within 120\ndays after Registrant’s fiscal year-end of December 31, 2018) for its annual meeting to be held on May 14, 2019, are incorporated by reference in this\nForm 10-K.\n \nItem 10. Director s, Executive Officers and Corporate Governance.\n \nThe information relating to directors and nominees of 3M is set forth under the caption “Proposal No. 1” in 3M’s proxy statement for its annual meeting of\nstockholders to be held on May 14, 2019 (“3M Proxy Statement”) and is incorporated by reference herein. Information about executive officers is included\nin Item 1 of this Annual Report on Form 10-K. The information required by Items 405, 407(c)(3), (d)(4) and (d)(5) of Regulation S-K is contained under\nthe captions “Section 16(a) Beneficial Ownership Reporting Compliance,” “Corporate Governance At 3M  — Board Membership Criteria — Identification,\nEvaluation, and Selection of Nominees,,” “—Nominees Proposed By Stockholders,”  “—Stockholder Nominations”, “—Proxy Access Nominations” and\n“—Role of the Nominating and Governance Committee”  and “Corporate Governance At 3M -- Board Committees – Audit Committee” of the 3M Proxy\nStatement and such information is incorporated by reference herein.\n \nCode of Ethics. All of our employees, including our Chief Executive Officer, Chief Financial Officer and Chief Accounting Officer and Controller, are\nrequired to abide by 3M’s long-standing business conduct policies to ensure that our business is conducted in a consistently legal and ethical manner. 3M\nhas posted the text of such code of ethics on its website (http://www.3M.com/businessconduct). At the same website, any future amendments to the code of\nethics will also be posted. Any person may request a copy of the code of ethics, at no cost, by writing to us at the following address:\n \n3M Company\n3M Center, Building 220-11W-09\nSt. Paul, MN  55144-1000\nAttention: Vice President, 3M Ethics & Compliance\n \nItem 11. Executive  Compensation.\n \nThe information required by Item 402 of Regulation S-K is contained under the captions “Executive Compensation” (excluding the information under the\ncaption “— Compensation Committee Report”) and “Director Compensation and Stock Ownership Guidelines” of the 3M Proxy Statement. Such\ninformation is incorporated by reference.\n \nThe information required by Items 407(e)(4) and (e)(5) of Regulation S-K is contained in the “Executive Compensation” section under the captions\n“Compensation Committee Report” and “Compensation Committee Interlocks and Insider Participation” of the 3M Proxy Statement. Such information\n(other than the Compensation Committee Report, which shall not be deemed to be “filed”) is incorporated by reference.\n129\n ",
+    "raw": {
+      "width": 612.0,
+      "height": 792.0,
+      "blocks": [
+        {
+          "type": 0,
+          "number": 0,
+          "flags": 0,
+          "bbox": [
+            56.70000076293945,
+            19.75244140625,
+            114.43440246582031,
+            28.390331268310547
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 353217,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Table of Contents ",
+                  "origin": [
+                    56.70000076293945,
+                    26.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    19.75244140625,
+                    114.43440246582031,
+                    28.390331268310547
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                19.75244140625,
+                114.43440246582031,
+                28.390331268310547
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 1,
+          "flags": 0,
+          "bbox": [
+            283.20001220703125,
+            52.75244140625,
+            317.41082763671875,
+            61.39033126831055
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 20,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "PART II I",
+                  "origin": [
+                    283.20001220703125,
+                    59.703125
+                  ],
+                  "bbox": [
+                    283.20001220703125,
+                    52.75244140625,
+                    317.41082763671875,
+                    61.39033126831055
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                283.20001220703125,
+                52.75244140625,
+                317.41082763671875,
+                61.39033126831055
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 2,
+          "flags": 0,
+          "bbox": [
+            56.70000076293945,
+            61.75244140625,
+            543.7813110351562,
+            268.39031982421875
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    299.4000244140625,
+                    68.703125
+                  ],
+                  "bbox": [
+                    299.4000244140625,
+                    61.75244140625,
+                    301.33441162109375,
+                    70.39033508300781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                299.4000244140625,
+                61.75244140625,
+                301.33441162109375,
+                70.39033508300781
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    77.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    70.75244140625,
+                    58.6343994140625,
+                    79.39033508300781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                70.75244140625,
+                58.6343994140625,
+                79.39033508300781
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 20,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Documents Incorporated by Reference",
+                  "origin": [
+                    56.70000076293945,
+                    86.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    79.75244140625,
+                    185.4476318359375,
+                    88.39033508300781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                79.75244140625,
+                185.4476318359375,
+                88.39033508300781
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    95.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    88.75244140625,
+                    58.6343994140625,
+                    97.39033508300781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                88.75244140625,
+                58.6343994140625,
+                97.39033508300781
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "In response to Part III, Items 10, 11, 12, 13 and 14, parts of the Company’s definitive proxy statement (to be filed pursuant to Regulation 14A within 120",
+                  "origin": [
+                    56.70000076293945,
+                    104.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    97.75244140625,
+                    534.362548828125,
+                    106.39033508300781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                97.75244140625,
+                534.362548828125,
+                106.39033508300781
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "days after Registrant’s fiscal year-end of December 31, 2018) for its annual meeting to be held on May 14, 2019, are incorporated by reference in this",
+                  "origin": [
+                    56.70000076293945,
+                    113.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    106.75244140625,
+                    523.8952026367188,
+                    115.39033508300781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                106.75244140625,
+                523.8952026367188,
+                115.39033508300781
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Form 10-K.",
+                  "origin": [
+                    56.70000076293945,
+                    122.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    115.75244140625,
+                    93.50003051757812,
+                    124.39033508300781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                115.75244140625,
+                93.50003051757812,
+                124.39033508300781
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    131.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    124.75244140625,
+                    58.6343994140625,
+                    133.3903350830078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                124.75244140625,
+                58.6343994140625,
+                133.3903350830078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 20,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Item 10. Director s, Executive Officers and Corporate Governance.",
+                  "origin": [
+                    56.70000076293945,
+                    140.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    133.75244140625,
+                    278.91876220703125,
+                    142.3903350830078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                133.75244140625,
+                278.91876220703125,
+                142.3903350830078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    149.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    142.75244140625,
+                    58.6343994140625,
+                    151.3903350830078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                142.75244140625,
+                58.6343994140625,
+                151.3903350830078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "The information relating to directors and nominees of 3M is set forth under the caption “Proposal No. 1” in 3M’s proxy statement for its annual meeting of",
+                  "origin": [
+                    56.70000076293945,
+                    158.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    151.75244140625,
+                    540.1740112304688,
+                    160.3903350830078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                151.75244140625,
+                540.1740112304688,
+                160.3903350830078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "stockholders to be held on May 14, 2019 (“3M Proxy Statement”) and is incorporated by reference herein. Information about executive officers is included",
+                  "origin": [
+                    56.70000076293945,
+                    167.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    160.75244140625,
+                    540.362548828125,
+                    169.3903350830078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                160.75244140625,
+                540.362548828125,
+                169.3903350830078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "in Item 1 of this Annual Report on Form 10-K. The information required by Items 405, 407(c)(3), (d)(4) and (d)(5) of Regulation S-K is contained under",
+                  "origin": [
+                    56.70000076293945,
+                    176.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    169.75244140625,
+                    533.4990234375,
+                    178.3903350830078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                169.75244140625,
+                533.4990234375,
+                178.3903350830078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "the captions “Section 16(a) Beneficial Ownership Reporting Compliance,” “Corporate Governance At 3M  — Board Membership Criteria — Identification,",
+                  "origin": [
+                    56.70000076293945,
+                    185.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    178.75244140625,
+                    543.7813110351562,
+                    187.3903350830078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                178.75244140625,
+                543.7813110351562,
+                187.3903350830078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Evaluation, and Selection of Nominees,,” “—Nominees Proposed By Stockholders,”  “—Stockholder Nominations”, “—Proxy Access Nominations” and",
+                  "origin": [
+                    56.70000076293945,
+                    194.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    187.75244140625,
+                    536.0219116210938,
+                    196.3903350830078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                187.75244140625,
+                536.0219116210938,
+                196.3903350830078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "“—Role of the Nominating and Governance Committee”  and “Corporate Governance At 3M -- Board Committees – Audit Committee” of the 3M Proxy",
+                  "origin": [
+                    56.70000076293945,
+                    203.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    196.75244140625,
+                    535.1500244140625,
+                    205.3903350830078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                196.75244140625,
+                535.1500244140625,
+                205.3903350830078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Statement and such information is incorporated by reference herein.",
+                  "origin": [
+                    56.70000076293945,
+                    212.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    205.75244140625,
+                    268.6343994140625,
+                    214.3903350830078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                205.75244140625,
+                268.6343994140625,
+                214.3903350830078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    221.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    214.75244140625,
+                    58.6343994140625,
+                    223.3903350830078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                214.75244140625,
+                58.6343994140625,
+                223.3903350830078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Code of Ethics. All of our employees, including our Chief Executive Officer, Chief Financial Officer and Chief Accounting Officer and Controller, are",
+                  "origin": [
+                    56.70000076293945,
+                    230.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    223.75244140625,
+                    527.97265625,
+                    232.3903350830078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                223.75244140625,
+                527.97265625,
+                232.3903350830078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "required to abide by 3M’s long-standing business conduct policies to ensure that our business is conducted in a consistently legal and ethical manner. 3M",
+                  "origin": [
+                    56.70000076293945,
+                    239.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    232.75244140625,
+                    535.1514282226562,
+                    241.3903350830078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                232.75244140625,
+                535.1514282226562,
+                241.3903350830078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "has posted the text of such code of ethics on its website (http://www.3M.com/businessconduct). At the same website, any future amendments to the code of",
+                  "origin": [
+                    56.70000076293945,
+                    248.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    241.75244140625,
+                    541.8521118164062,
+                    250.3903350830078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                241.75244140625,
+                541.8521118164062,
+                250.3903350830078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "ethics will also be posted. Any person may request a copy of the code of ethics, at no cost, by writing to us at the following address:",
+                  "origin": [
+                    56.70000076293945,
+                    257.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    250.75244140625,
+                    468.27783203125,
+                    259.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                250.75244140625,
+                468.27783203125,
+                259.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    266.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    259.75244140625,
+                    58.6343994140625,
+                    268.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                259.75244140625,
+                58.6343994140625,
+                268.39031982421875
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 3,
+          "flags": 0,
+          "bbox": [
+            56.70000076293945,
+            269.35400390625,
+            536.4945068359375,
+            396.18719482421875
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "3M Company",
+                  "origin": [
+                    90.30000305175781,
+                    276.3046875
+                  ],
+                  "bbox": [
+                    90.30000305175781,
+                    269.35400390625,
+                    133.36569213867188,
+                    277.99188232421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                90.30000305175781,
+                269.35400390625,
+                133.36569213867188,
+                277.99188232421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "3M Center, Building 220-11W-09",
+                  "origin": [
+                    90.30000305175781,
+                    285.3046875
+                  ],
+                  "bbox": [
+                    90.30000305175781,
+                    278.35400390625,
+                    196.81568908691406,
+                    286.99188232421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                90.30000305175781,
+                278.35400390625,
+                196.81568908691406,
+                286.99188232421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "St. Paul, MN  55144-1000",
+                  "origin": [
+                    90.30000305175781,
+                    294.3046875
+                  ],
+                  "bbox": [
+                    90.30000305175781,
+                    287.35400390625,
+                    172.57192993164062,
+                    295.99188232421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                90.30000305175781,
+                287.35400390625,
+                172.57192993164062,
+                295.99188232421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Attention: Vice President, 3M Ethics & Compliance",
+                  "origin": [
+                    90.30000305175781,
+                    303.3046875
+                  ],
+                  "bbox": [
+                    90.30000305175781,
+                    296.35400390625,
+                    253.2945098876953,
+                    304.99188232421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                90.30000305175781,
+                296.35400390625,
+                253.2945098876953,
+                304.99188232421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    313.5
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    306.54931640625,
+                    58.6343994140625,
+                    315.18719482421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                306.54931640625,
+                58.6343994140625,
+                315.18719482421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 20,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Item 11. Executive  Compensation.",
+                  "origin": [
+                    56.70000076293945,
+                    322.5
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    315.54931640625,
+                    171.65003967285156,
+                    324.18719482421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                315.54931640625,
+                171.65003967285156,
+                324.18719482421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    331.5
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    324.54931640625,
+                    58.6343994140625,
+                    333.18719482421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                324.54931640625,
+                58.6343994140625,
+                333.18719482421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "The information required by Item 402 of Regulation S-K is contained under the captions “Executive Compensation” (excluding the information under the",
+                  "origin": [
+                    56.70000076293945,
+                    340.5
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    333.54931640625,
+                    536.4945068359375,
+                    342.18719482421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                333.54931640625,
+                536.4945068359375,
+                342.18719482421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "caption “— Compensation Committee Report”) and “Director Compensation and Stock Ownership Guidelines” of the 3M Proxy Statement. Such",
+                  "origin": [
+                    56.70000076293945,
+                    349.5
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    342.54931640625,
+                    511.33758544921875,
+                    351.18719482421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                342.54931640625,
+                511.33758544921875,
+                351.18719482421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "information is incorporated by reference.",
+                  "origin": [
+                    56.70000076293945,
+                    358.5
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    351.54931640625,
+                    184.63441467285156,
+                    360.18719482421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                351.54931640625,
+                184.63441467285156,
+                360.18719482421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    367.5
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    360.54931640625,
+                    58.6343994140625,
+                    369.18719482421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                360.54931640625,
+                58.6343994140625,
+                369.18719482421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "The information required by Items 407(e)(4) and (e)(5) of Regulation S-K is contained in the “Executive Compensation” section under the captions",
+                  "origin": [
+                    56.70000076293945,
+                    376.5
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    369.54931640625,
+                    516.9857788085938,
+                    378.18719482421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                369.54931640625,
+                516.9857788085938,
+                378.18719482421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "“Compensation Committee Report” and “Compensation Committee Interlocks and Insider Participation” of the 3M Proxy Statement. Such information",
+                  "origin": [
+                    56.70000076293945,
+                    385.5
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    378.54931640625,
+                    528.456298828125,
+                    387.18719482421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                378.54931640625,
+                528.456298828125,
+                387.18719482421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "(other than the Compensation Committee Report, which shall not be deemed to be “filed”) is incorporated by reference.",
+                  "origin": [
+                    56.70000076293945,
+                    394.5
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    387.54931640625,
+                    430.14691162109375,
+                    396.18719482421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                387.54931640625,
+                430.14691162109375,
+                396.18719482421875
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 4,
+          "flags": 0,
+          "bbox": [
+            291.6000061035156,
+            415.75244140625,
+            303.2688293457031,
+            424.39031982421875
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "129",
+                  "origin": [
+                    291.6000061035156,
+                    422.703125
+                  ],
+                  "bbox": [
+                    291.6000061035156,
+                    415.75244140625,
+                    303.2688293457031,
+                    424.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                291.6000061035156,
+                415.75244140625,
+                303.2688293457031,
+                424.39031982421875
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 5,
+          "flags": 0,
+          "bbox": [
+            56.70000076293945,
+            440.546875,
+            59.08080291748047,
+            451.1781311035156
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 9.600000381469727,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    449.1015625
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    440.546875,
+                    59.08080291748047,
+                    451.1781311035156
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                440.546875,
+                59.08080291748047,
+                451.1781311035156
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "extraction_flags": 195,
+    "sort": false
+  },
+  "images": {
+    "status": "ok",
+    "options": {
+      "hashes": true,
+      "xrefs": true
+    },
+    "digest_algorithm": "md5",
+    "digest_encoding": "hex",
+    "items": []
+  },
+  "render": {
+    "status": "ok",
+    "dpi": 144,
+    "dpi_rule": null,
+    "width": 1224,
+    "height": 1584,
+    "coordinate_system": "rendered_page_image_pixels",
+    "origin": "top_left",
+    "unit": "pixel",
+    "render_color_order": "RGB",
+    "input_color_order": "BGR",
+    "annotation_included": true,
+    "pixmap_origin_pixels": [
+      0,
+      0
+    ],
+    "pixel_to_pdf_matrix": [
+      0.5,
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      0.0
+    ]
+  },
+  "page_image": {
+    "path": "documents/772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36/page_00129.png",
+    "sha256": "8e515ccf15725a151aa464507a9b7f58879f7d778791d068699d3ee5085abeca"
+  },
+  "parsing": {
+    "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p129",
+    "source": "pp_structure_v3",
+    "status": "ok",
+    "raw": {
+      "res": {
+        "input_path": null,
+        "page_index": null,
+        "page_count": null,
+        "width": 1224,
+        "height": 1584,
+        "model_settings": {
+          "use_doc_preprocessor": true,
+          "use_seal_recognition": false,
+          "use_table_recognition": true,
+          "use_formula_recognition": true,
+          "use_chart_recognition": true,
+          "use_region_detection": true,
+          "format_block_content": false,
+          "markdown_ignore_labels": []
+        },
+        "parsing_res_list": [
+          {
+            "block_label": "header",
+            "block_content": "Table of Contents ",
+            "block_bbox": [
+              110,
+              39,
+              223,
+              53
+            ],
+            "block_id": 0,
+            "block_order": 1
+          },
+          {
+            "block_label": "paragraph_title",
+            "block_content": "PART II I ",
+            "block_bbox": [
+              563,
+              105,
+              634,
+              118
+            ],
+            "block_id": 1,
+            "block_order": 2
+          },
+          {
+            "block_label": "paragraph_title",
+            "block_content": "Documents Incorporated by Reference ",
+            "block_bbox": [
+              110,
+              159,
+              370,
+              174
+            ],
+            "block_id": 2,
+            "block_order": 3
+          },
+          {
+            "block_label": "text",
+            "block_content": "In response to Part III, Items 10, 11, 12, 13 and 14, parts of the Company's definitive proxy statement (to be filed pursuant to Regulation 14A within 120days after Registrant's fiscal year-end of December 31, 2018) for its annual meeting to be held on May 14, 2019, are incorporated by reference in this Form 10-K.\n",
+            "block_bbox": [
+              107,
+              195,
+              1067,
+              245
+            ],
+            "block_id": 3,
+            "block_order": 4
+          },
+          {
+            "block_label": "paragraph_title",
+            "block_content": "Item 10. Director s, Executive Officers and Corporate Governance.",
+            "block_bbox": [
+              109,
+              267,
+              555,
+              282
+            ],
+            "block_id": 4,
+            "block_order": 5
+          },
+          {
+            "block_label": "text",
+            "block_content": "The information relating to directors and nominees of 3M is set forth under the caption \"Proposal No. 1\" in 3M's proxy statement for its annual meeting of stockholders to be held on May 14, 2019 (\"3M Proxy Statement\") and is incorporated by reference herein. Information about executive officers is included in Item 1 of this Annual Report on Form 10-K. The information required by Items 405, 407(c)(3), (d)(4) and (d)(5) of Regulation S-K is contained under the captions \"Section 16(a) Beneficial Ownership Reporting Compliance,\" \"Corporate Governance At 3M — Board Membership Criteria — Identification,Evaluation, and Selection of Nominees,,\" \"—Nominees Proposed By Stockholders,\" \"—Stockholder Nominations\", \"—Proxy Access Nominations\" and “—Role of the Nominating and Governance Committee\" and \"Corporate Governance At 3M -- Board Committees – Audit Committee\" of the 3M Proxy Statement and such information is incorporated by reference herein.\n",
+            "block_bbox": [
+              107,
+              303,
+              1086,
+              426
+            ],
+            "block_id": 5,
+            "block_order": 6
+          },
+          {
+            "block_label": "text",
+            "block_content": "Code of Ethics. All of our employees, including our Chief Executive Officer, Chief Financial Officer and Chief Accounting Officer and Controller, are required to abide by 3M's long-standing business conduct policies to ensure that our business is conducted in a consistently legal and ethical manner. 3M has posted the text of such code of ethics on its website (http://www.3M.com/businessconduct). At the same website, any future amendments to the code of ethics will also be posted. Any person may request a copy of the code of ethics, at no cost, by writing to us at the following address:",
+            "block_bbox": [
+              107,
+              446,
+              1084,
+              517
+            ],
+            "block_id": 6,
+            "block_order": 7
+          },
+          {
+            "block_label": "text",
+            "block_content": "3M Company \n\n3M Center, Building 220-11W-09\nSt. Paul, MN 55144-1000\nAttention: Vice President, 3M Ethics & Compliance \n",
+            "block_bbox": [
+              175,
+              539,
+              506,
+              609
+            ],
+            "block_id": 7,
+            "block_order": 8
+          },
+          {
+            "block_label": "paragraph_title",
+            "block_content": "Item 11. Executive Compensation.",
+            "block_bbox": [
+              109,
+              631,
+              342,
+              645
+            ],
+            "block_id": 8,
+            "block_order": 9
+          },
+          {
+            "block_label": "text",
+            "block_content": "The information required by Item 402 of Regulation S-K is contained under the captions \"Executive Compensation\" (excluding the information under the caption \"— Compensation Committee Report\") and \"Director Compensation and Stock Ownership Guidelines\" of the 3M Proxy Statement. Such information is incorporated by reference \n",
+            "block_bbox": [
+              107,
+              666,
+              1071,
+              718
+            ],
+            "block_id": 9,
+            "block_order": 10
+          },
+          {
+            "block_label": "text",
+            "block_content": "The information required by Items 407(e)(4) and (e)(5) of Regulation S-K is contained in the \"Executive Compensation\" section under the captions \"Compensation Committee Report\" and \"Compensation Committee Interlocks and Insider Participation\" of the 3M Proxy Statement. Such information (other than the Compensation Committee Report, which shall not be deemed to be \"filed\") is incorporated by reference.",
+            "block_bbox": [
+              107,
+              739,
+              1056,
+              790
+            ],
+            "block_id": 10,
+            "block_order": 11
+          },
+          {
+            "block_label": "number",
+            "block_content": "129",
+            "block_bbox": [
+              582,
+              832,
+              604,
+              844
+            ],
+            "block_id": 11,
+            "block_order": 12
+          }
+        ],
+        "doc_preprocessor_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_orientation_classify": false,
+            "use_doc_unwarping": false
+          },
+          "angle": -1
+        },
+        "layout_det_res": {
+          "input_path": null,
+          "page_index": null,
+          "boxes": [
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9863837361335754,
+              "coordinate": [
+                107.67205810546875,
+                303.12957763671875,
+                1086.44482421875,
+                426.3651123046875
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9821553826332092,
+              "coordinate": [
+                107.54074096679688,
+                446.54156494140625,
+                1084.274658203125,
+                517.277099609375
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9756914973258972,
+              "coordinate": [
+                107.4769287109375,
+                739.2752075195312,
+                1056.357421875,
+                790.7109985351562
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9752097725868225,
+              "coordinate": [
+                107.84814453125,
+                666.994384765625,
+                1071.6707763671875,
+                718.3812255859375
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9744681715965271,
+              "coordinate": [
+                107.68911743164062,
+                195.02145385742188,
+                1067.5738525390625,
+                245.28671264648438
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9273960590362549,
+              "coordinate": [
+                175.16925048828125,
+                539.7562255859375,
+                506.98822021484375,
+                609.1773681640625
+              ]
+            },
+            {
+              "cls_id": 0,
+              "label": "paragraph_title",
+              "score": 0.9260004758834839,
+              "coordinate": [
+                109.57351684570312,
+                267.5796203613281,
+                555.916015625,
+                282.0469665527344
+              ]
+            },
+            {
+              "cls_id": 0,
+              "label": "paragraph_title",
+              "score": 0.9192708134651184,
+              "coordinate": [
+                109.60868835449219,
+                631.749267578125,
+                342.14007568359375,
+                645.852294921875
+              ]
+            },
+            {
+              "cls_id": 0,
+              "label": "paragraph_title",
+              "score": 0.917503833770752,
+              "coordinate": [
+                110.06367492675781,
+                159.37481689453125,
+                370.38592529296875,
+                174.33599853515625
+              ]
+            },
+            {
+              "cls_id": 12,
+              "label": "header",
+              "score": 0.9009639024734497,
+              "coordinate": [
+                110.3638916015625,
+                39.267005920410156,
+                223.08493041992188,
+                53.03563690185547
+              ]
+            },
+            {
+              "cls_id": 3,
+              "label": "number",
+              "score": 0.88773512840271,
+              "coordinate": [
+                582.7108154296875,
+                832.20556640625,
+                604.9822998046875,
+                844.419677734375
+              ]
+            },
+            {
+              "cls_id": 0,
+              "label": "paragraph_title",
+              "score": 0.7141163945198059,
+              "coordinate": [
+                563.8975830078125,
+                105.44502258300781,
+                634.155029296875,
+                118.65499877929688
+              ]
+            }
+          ]
+        },
+        "overall_ocr_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_preprocessor": false,
+            "use_textline_orientation": true
+          },
+          "dt_polys": [
+            [
+              [
+                111,
+                40
+              ],
+              [
+                226,
+                40
+              ],
+              [
+                226,
+                56
+              ],
+              [
+                111,
+                56
+              ]
+            ],
+            [
+              [
+                565,
+                106
+              ],
+              [
+                636,
+                106
+              ],
+              [
+                636,
+                120
+              ],
+              [
+                565,
+                120
+              ]
+            ],
+            [
+              [
+                113,
+                160
+              ],
+              [
+                370,
+                160
+              ],
+              [
+                370,
+                174
+              ],
+              [
+                113,
+                174
+              ]
+            ],
+            [
+              [
+                113,
+                197
+              ],
+              [
+                1068,
+                197
+              ],
+              [
+                1068,
+                211
+              ],
+              [
+                113,
+                211
+              ]
+            ],
+            [
+              [
+                113,
+                215
+              ],
+              [
+                1047,
+                215
+              ],
+              [
+                1047,
+                229
+              ],
+              [
+                113,
+                229
+              ]
+            ],
+            [
+              [
+                112,
+                233
+              ],
+              [
+                186,
+                233
+              ],
+              [
+                186,
+                247
+              ],
+              [
+                112,
+                247
+              ]
+            ],
+            [
+              [
+                113,
+                268
+              ],
+              [
+                557,
+                268
+              ],
+              [
+                557,
+                282
+              ],
+              [
+                113,
+                282
+              ]
+            ],
+            [
+              [
+                114,
+                304
+              ],
+              [
+                1080,
+                304
+              ],
+              [
+                1080,
+                318
+              ],
+              [
+                114,
+                318
+              ]
+            ],
+            [
+              [
+                113,
+                322
+              ],
+              [
+                1080,
+                322
+              ],
+              [
+                1080,
+                336
+              ],
+              [
+                113,
+                336
+              ]
+            ],
+            [
+              [
+                112,
+                340
+              ],
+              [
+                1068,
+                340
+              ],
+              [
+                1068,
+                356
+              ],
+              [
+                112,
+                356
+              ]
+            ],
+            [
+              [
+                112,
+                357
+              ],
+              [
+                1087,
+                357
+              ],
+              [
+                1087,
+                374
+              ],
+              [
+                112,
+                374
+              ]
+            ],
+            [
+              [
+                112,
+                375
+              ],
+              [
+                1073,
+                375
+              ],
+              [
+                1073,
+                392
+              ],
+              [
+                112,
+                392
+              ]
+            ],
+            [
+              [
+                111,
+                392
+              ],
+              [
+                1071,
+                393
+              ],
+              [
+                1071,
+                410
+              ],
+              [
+                111,
+                409
+              ]
+            ],
+            [
+              [
+                113,
+                413
+              ],
+              [
+                537,
+                413
+              ],
+              [
+                537,
+                427
+              ],
+              [
+                113,
+                427
+              ]
+            ],
+            [
+              [
+                111,
+                446
+              ],
+              [
+                1056,
+                447
+              ],
+              [
+                1056,
+                464
+              ],
+              [
+                111,
+                463
+              ]
+            ],
+            [
+              [
+                111,
+                465
+              ],
+              [
+                1071,
+                464
+              ],
+              [
+                1071,
+                481
+              ],
+              [
+                111,
+                482
+              ]
+            ],
+            [
+              [
+                112,
+                485
+              ],
+              [
+                1085,
+                485
+              ],
+              [
+                1085,
+                499
+              ],
+              [
+                112,
+                499
+              ]
+            ],
+            [
+              [
+                113,
+                503
+              ],
+              [
+                936,
+                503
+              ],
+              [
+                936,
+                517
+              ],
+              [
+                113,
+                517
+              ]
+            ],
+            [
+              [
+                177,
+                537
+              ],
+              [
+                268,
+                540
+              ],
+              [
+                267,
+                558
+              ],
+              [
+                177,
+                555
+              ]
+            ],
+            [
+              [
+                179,
+                558
+              ],
+              [
+                393,
+                558
+              ],
+              [
+                393,
+                572
+              ],
+              [
+                179,
+                572
+              ]
+            ],
+            [
+              [
+                179,
+                576
+              ],
+              [
+                345,
+                576
+              ],
+              [
+                345,
+                590
+              ],
+              [
+                179,
+                590
+              ]
+            ],
+            [
+              [
+                180,
+                595
+              ],
+              [
+                506,
+                595
+              ],
+              [
+                506,
+                609
+              ],
+              [
+                180,
+                609
+              ]
+            ],
+            [
+              [
+                113,
+                632
+              ],
+              [
+                341,
+                632
+              ],
+              [
+                341,
+                645
+              ],
+              [
+                113,
+                645
+              ]
+            ],
+            [
+              [
+                114,
+                669
+              ],
+              [
+                1072,
+                669
+              ],
+              [
+                1072,
+                683
+              ],
+              [
+                114,
+                683
+              ]
+            ],
+            [
+              [
+                113,
+                687
+              ],
+              [
+                1023,
+                687
+              ],
+              [
+                1023,
+                701
+              ],
+              [
+                113,
+                701
+              ]
+            ],
+            [
+              [
+                113,
+                704
+              ],
+              [
+                367,
+                704
+              ],
+              [
+                367,
+                718
+              ],
+              [
+                113,
+                718
+              ]
+            ],
+            [
+              [
+                114,
+                741
+              ],
+              [
+                1034,
+                741
+              ],
+              [
+                1034,
+                754
+              ],
+              [
+                114,
+                754
+              ]
+            ],
+            [
+              [
+                114,
+                759
+              ],
+              [
+                1056,
+                759
+              ],
+              [
+                1056,
+                773
+              ],
+              [
+                114,
+                773
+              ]
+            ],
+            [
+              [
+                113,
+                777
+              ],
+              [
+                860,
+                777
+              ],
+              [
+                860,
+                791
+              ],
+              [
+                113,
+                791
+              ]
+            ],
+            [
+              [
+                580,
+                830
+              ],
+              [
+                609,
+                830
+              ],
+              [
+                609,
+                849
+              ],
+              [
+                580,
+                849
+              ]
+            ]
+          ],
+          "text_det_params": {
+            "limit_side_len": 736,
+            "limit_type": "min",
+            "thresh": 0.3,
+            "max_side_limit": 4000,
+            "box_thresh": 0.6,
+            "unclip_ratio": 1.5
+          },
+          "text_type": "general",
+          "textline_orientation_angles": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "text_rec_score_thresh": 0.0,
+          "return_word_box": false,
+          "rec_texts": [
+            "Table of Contents",
+            "PART II I",
+            "Documents Incorporated by Reference",
+            "In response to Part III, Items 10, 11, 12, 13 and 14, parts of the Company's definitive proxy statement (to be filed pursuant to Regulation 14A within 120",
+            "days after Registrant's fiscal year-end of December 31, 2018) for its annual meeting to be held on May 14, 2019, are incorporated by reference in this",
+            "Form 10-K.",
+            "Item 10. Director s, Executive Officers and Corporate Governance.",
+            "The information relating to directors and nominees of 3M is set forth under the caption \"Proposal No. 1\" in 3M's proxy statement for its annual meeting of",
+            "stockholders to be held on May 14, 2019 (\"3M Proxy Statement\") and is incorporated by reference herein. Information about executive officers is included",
+            "in Item 1 of this Annual Report on Form 10-K. The information required by Items 405, 407(c)(3), (d)(4) and (d)(5) of Regulation S-K is contained under",
+            "the captions \"Section 16(a) Beneficial Ownership Reporting Compliance,\" \"Corporate Governance At 3M — Board Membership Criteria — Identification,",
+            "Evaluation, and Selection of Nominees,,\" \"—Nominees Proposed By Stockholders,\" \"—Stockholder Nominations\", \"—Proxy Access Nominations\" and",
+            "“—Role of the Nominating and Governance Committee\" and \"Corporate Governance At 3M -- Board Committees – Audit Committee\" of the 3M Proxy",
+            "Statement and such information is incorporated by reference herein.",
+            "Code of Ethics. All of our employees, including our Chief Executive Officer, Chief Financial Officer and Chief Accounting Officer and Controller, are",
+            "required to abide by 3M's long-standing business conduct policies to ensure that our business is conducted in a consistently legal and ethical manner. 3M",
+            "has posted the text of such code of ethics on its website (http://www.3M.com/businessconduct). At the same website, any future amendments to the code of",
+            "ethics will also be posted. Any person may request a copy of the code of ethics, at no cost, by writing to us at the following address:",
+            "3M Company",
+            "3M Center, Building 220-11W-09",
+            "St. Paul, MN 55144-1000",
+            "Attention: Vice President, 3M Ethics & Compliance",
+            "Item 11. Executive Compensation.",
+            "The information required by Item 402 of Regulation S-K is contained under the captions \"Executive Compensation\" (excluding the information under the",
+            "caption \"— Compensation Committee Report\") and \"Director Compensation and Stock Ownership Guidelines\" of the 3M Proxy Statement. Such",
+            "information is incorporated by reference",
+            "The information required by Items 407(e)(4) and (e)(5) of Regulation S-K is contained in the \"Executive Compensation\" section under the captions",
+            "\"Compensation Committee Report\" and \"Compensation Committee Interlocks and Insider Participation\" of the 3M Proxy Statement. Such information",
+            "(other than the Compensation Committee Report, which shall not be deemed to be \"filed\") is incorporated by reference.",
+            "129"
+          ],
+          "rec_scores": [
+            0.9999150633811951,
+            0.9702141880989075,
+            0.9998967051506042,
+            0.9992271661758423,
+            0.9997453093528748,
+            0.9935895204544067,
+            0.9986332654953003,
+            0.9954010844230652,
+            0.9960293173789978,
+            0.9971601366996765,
+            0.9917990565299988,
+            0.9831036329269409,
+            0.9798046946525574,
+            0.999991238117218,
+            0.9994179010391235,
+            0.999337375164032,
+            0.9999485015869141,
+            0.9970123171806335,
+            0.9996050596237183,
+            0.9907689690589905,
+            0.9790509343147278,
+            0.9961179494857788,
+            0.9938863515853882,
+            0.9929994344711304,
+            0.9921998977661133,
+            0.9999286532402039,
+            0.9948645830154419,
+            0.9962443709373474,
+            0.9977675080299377,
+            0.9999982714653015
+          ],
+          "rec_polys": [
+            [
+              [
+                111,
+                40
+              ],
+              [
+                226,
+                40
+              ],
+              [
+                226,
+                56
+              ],
+              [
+                111,
+                56
+              ]
+            ],
+            [
+              [
+                565,
+                106
+              ],
+              [
+                636,
+                106
+              ],
+              [
+                636,
+                120
+              ],
+              [
+                565,
+                120
+              ]
+            ],
+            [
+              [
+                113,
+                160
+              ],
+              [
+                370,
+                160
+              ],
+              [
+                370,
+                174
+              ],
+              [
+                113,
+                174
+              ]
+            ],
+            [
+              [
+                113,
+                197
+              ],
+              [
+                1068,
+                197
+              ],
+              [
+                1068,
+                211
+              ],
+              [
+                113,
+                211
+              ]
+            ],
+            [
+              [
+                113,
+                215
+              ],
+              [
+                1047,
+                215
+              ],
+              [
+                1047,
+                229
+              ],
+              [
+                113,
+                229
+              ]
+            ],
+            [
+              [
+                112,
+                233
+              ],
+              [
+                186,
+                233
+              ],
+              [
+                186,
+                247
+              ],
+              [
+                112,
+                247
+              ]
+            ],
+            [
+              [
+                113,
+                268
+              ],
+              [
+                557,
+                268
+              ],
+              [
+                557,
+                282
+              ],
+              [
+                113,
+                282
+              ]
+            ],
+            [
+              [
+                114,
+                304
+              ],
+              [
+                1080,
+                304
+              ],
+              [
+                1080,
+                318
+              ],
+              [
+                114,
+                318
+              ]
+            ],
+            [
+              [
+                113,
+                322
+              ],
+              [
+                1080,
+                322
+              ],
+              [
+                1080,
+                336
+              ],
+              [
+                113,
+                336
+              ]
+            ],
+            [
+              [
+                112,
+                340
+              ],
+              [
+                1068,
+                340
+              ],
+              [
+                1068,
+                356
+              ],
+              [
+                112,
+                356
+              ]
+            ],
+            [
+              [
+                112,
+                357
+              ],
+              [
+                1087,
+                357
+              ],
+              [
+                1087,
+                374
+              ],
+              [
+                112,
+                374
+              ]
+            ],
+            [
+              [
+                112,
+                375
+              ],
+              [
+                1073,
+                375
+              ],
+              [
+                1073,
+                392
+              ],
+              [
+                112,
+                392
+              ]
+            ],
+            [
+              [
+                111,
+                392
+              ],
+              [
+                1071,
+                393
+              ],
+              [
+                1071,
+                410
+              ],
+              [
+                111,
+                409
+              ]
+            ],
+            [
+              [
+                113,
+                413
+              ],
+              [
+                537,
+                413
+              ],
+              [
+                537,
+                427
+              ],
+              [
+                113,
+                427
+              ]
+            ],
+            [
+              [
+                111,
+                446
+              ],
+              [
+                1056,
+                447
+              ],
+              [
+                1056,
+                464
+              ],
+              [
+                111,
+                463
+              ]
+            ],
+            [
+              [
+                111,
+                465
+              ],
+              [
+                1071,
+                464
+              ],
+              [
+                1071,
+                481
+              ],
+              [
+                111,
+                482
+              ]
+            ],
+            [
+              [
+                112,
+                485
+              ],
+              [
+                1085,
+                485
+              ],
+              [
+                1085,
+                499
+              ],
+              [
+                112,
+                499
+              ]
+            ],
+            [
+              [
+                113,
+                503
+              ],
+              [
+                936,
+                503
+              ],
+              [
+                936,
+                517
+              ],
+              [
+                113,
+                517
+              ]
+            ],
+            [
+              [
+                177,
+                537
+              ],
+              [
+                268,
+                540
+              ],
+              [
+                267,
+                558
+              ],
+              [
+                177,
+                555
+              ]
+            ],
+            [
+              [
+                179,
+                558
+              ],
+              [
+                393,
+                558
+              ],
+              [
+                393,
+                572
+              ],
+              [
+                179,
+                572
+              ]
+            ],
+            [
+              [
+                179,
+                576
+              ],
+              [
+                345,
+                576
+              ],
+              [
+                345,
+                590
+              ],
+              [
+                179,
+                590
+              ]
+            ],
+            [
+              [
+                180,
+                595
+              ],
+              [
+                506,
+                595
+              ],
+              [
+                506,
+                609
+              ],
+              [
+                180,
+                609
+              ]
+            ],
+            [
+              [
+                113,
+                632
+              ],
+              [
+                341,
+                632
+              ],
+              [
+                341,
+                645
+              ],
+              [
+                113,
+                645
+              ]
+            ],
+            [
+              [
+                114,
+                669
+              ],
+              [
+                1072,
+                669
+              ],
+              [
+                1072,
+                683
+              ],
+              [
+                114,
+                683
+              ]
+            ],
+            [
+              [
+                113,
+                687
+              ],
+              [
+                1023,
+                687
+              ],
+              [
+                1023,
+                701
+              ],
+              [
+                113,
+                701
+              ]
+            ],
+            [
+              [
+                113,
+                704
+              ],
+              [
+                367,
+                704
+              ],
+              [
+                367,
+                718
+              ],
+              [
+                113,
+                718
+              ]
+            ],
+            [
+              [
+                114,
+                741
+              ],
+              [
+                1034,
+                741
+              ],
+              [
+                1034,
+                754
+              ],
+              [
+                114,
+                754
+              ]
+            ],
+            [
+              [
+                114,
+                759
+              ],
+              [
+                1056,
+                759
+              ],
+              [
+                1056,
+                773
+              ],
+              [
+                114,
+                773
+              ]
+            ],
+            [
+              [
+                113,
+                777
+              ],
+              [
+                860,
+                777
+              ],
+              [
+                860,
+                791
+              ],
+              [
+                113,
+                791
+              ]
+            ],
+            [
+              [
+                580,
+                830
+              ],
+              [
+                609,
+                830
+              ],
+              [
+                609,
+                849
+              ],
+              [
+                580,
+                849
+              ]
+            ]
+          ],
+          "rec_boxes": [
+            [
+              111,
+              40,
+              226,
+              56
+            ],
+            [
+              565,
+              106,
+              636,
+              120
+            ],
+            [
+              113,
+              160,
+              370,
+              174
+            ],
+            [
+              113,
+              197,
+              1068,
+              211
+            ],
+            [
+              113,
+              215,
+              1047,
+              229
+            ],
+            [
+              112,
+              233,
+              186,
+              247
+            ],
+            [
+              113,
+              268,
+              557,
+              282
+            ],
+            [
+              114,
+              304,
+              1080,
+              318
+            ],
+            [
+              113,
+              322,
+              1080,
+              336
+            ],
+            [
+              112,
+              340,
+              1068,
+              356
+            ],
+            [
+              112,
+              357,
+              1087,
+              374
+            ],
+            [
+              112,
+              375,
+              1073,
+              392
+            ],
+            [
+              111,
+              392,
+              1071,
+              410
+            ],
+            [
+              113,
+              413,
+              537,
+              427
+            ],
+            [
+              111,
+              446,
+              1056,
+              464
+            ],
+            [
+              111,
+              464,
+              1071,
+              482
+            ],
+            [
+              112,
+              485,
+              1085,
+              499
+            ],
+            [
+              113,
+              503,
+              936,
+              517
+            ],
+            [
+              177,
+              537,
+              268,
+              558
+            ],
+            [
+              179,
+              558,
+              393,
+              572
+            ],
+            [
+              179,
+              576,
+              345,
+              590
+            ],
+            [
+              180,
+              595,
+              506,
+              609
+            ],
+            [
+              113,
+              632,
+              341,
+              645
+            ],
+            [
+              114,
+              669,
+              1072,
+              683
+            ],
+            [
+              113,
+              687,
+              1023,
+              701
+            ],
+            [
+              113,
+              704,
+              367,
+              718
+            ],
+            [
+              114,
+              741,
+              1034,
+              754
+            ],
+            [
+              114,
+              759,
+              1056,
+              773
+            ],
+            [
+              113,
+              777,
+              860,
+              791
+            ],
+            [
+              580,
+              830,
+              609,
+              849
+            ]
+          ]
+        }
+      }
+    },
+    "blocks": [
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p129:structure:0",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p129",
+        "source": "pp_structure_v3",
+        "source_list_index": 0,
+        "model_block_id": 0,
+        "model_block_order": 1,
+        "model_group_id": null,
+        "label": "header",
+        "content": "Table of Contents ",
+        "bbox_image_pixels": [
+          110.0,
+          39.0,
+          223.0,
+          53.0
+        ],
+        "polygon_pdf_points": [
+          [
+            55.0,
+            19.5
+          ],
+          [
+            111.5,
+            19.5
+          ],
+          [
+            111.5,
+            26.5
+          ],
+          [
+            55.0,
+            26.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          55.0,
+          19.5,
+          111.5,
+          26.5
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p129:structure:1",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p129",
+        "source": "pp_structure_v3",
+        "source_list_index": 1,
+        "model_block_id": 1,
+        "model_block_order": 2,
+        "model_group_id": null,
+        "label": "paragraph_title",
+        "content": "PART II I ",
+        "bbox_image_pixels": [
+          563.0,
+          105.0,
+          634.0,
+          118.0
+        ],
+        "polygon_pdf_points": [
+          [
+            281.5,
+            52.5
+          ],
+          [
+            317.0,
+            52.5
+          ],
+          [
+            317.0,
+            59.0
+          ],
+          [
+            281.5,
+            59.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          281.5,
+          52.5,
+          317.0,
+          59.0
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p129:structure:2",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p129",
+        "source": "pp_structure_v3",
+        "source_list_index": 2,
+        "model_block_id": 2,
+        "model_block_order": 3,
+        "model_group_id": null,
+        "label": "paragraph_title",
+        "content": "Documents Incorporated by Reference ",
+        "bbox_image_pixels": [
+          110.0,
+          159.0,
+          370.0,
+          174.0
+        ],
+        "polygon_pdf_points": [
+          [
+            55.0,
+            79.5
+          ],
+          [
+            185.0,
+            79.5
+          ],
+          [
+            185.0,
+            87.0
+          ],
+          [
+            55.0,
+            87.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          55.0,
+          79.5,
+          185.0,
+          87.0
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p129:structure:3",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p129",
+        "source": "pp_structure_v3",
+        "source_list_index": 3,
+        "model_block_id": 3,
+        "model_block_order": 4,
+        "model_group_id": null,
+        "label": "text",
+        "content": "In response to Part III, Items 10, 11, 12, 13 and 14, parts of the Company's definitive proxy statement (to be filed pursuant to Regulation 14A within 120days after Registrant's fiscal year-end of December 31, 2018) for its annual meeting to be held on May 14, 2019, are incorporated by reference in this Form 10-K.\n",
+        "bbox_image_pixels": [
+          107.0,
+          195.0,
+          1067.0,
+          245.0
+        ],
+        "polygon_pdf_points": [
+          [
+            53.5,
+            97.5
+          ],
+          [
+            533.5,
+            97.5
+          ],
+          [
+            533.5,
+            122.5
+          ],
+          [
+            53.5,
+            122.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          53.5,
+          97.5,
+          533.5,
+          122.5
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p129:structure:4",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p129",
+        "source": "pp_structure_v3",
+        "source_list_index": 4,
+        "model_block_id": 4,
+        "model_block_order": 5,
+        "model_group_id": null,
+        "label": "paragraph_title",
+        "content": "Item 10. Director s, Executive Officers and Corporate Governance.",
+        "bbox_image_pixels": [
+          109.0,
+          267.0,
+          555.0,
+          282.0
+        ],
+        "polygon_pdf_points": [
+          [
+            54.5,
+            133.5
+          ],
+          [
+            277.5,
+            133.5
+          ],
+          [
+            277.5,
+            141.0
+          ],
+          [
+            54.5,
+            141.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          54.5,
+          133.5,
+          277.5,
+          141.0
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p129:structure:5",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p129",
+        "source": "pp_structure_v3",
+        "source_list_index": 5,
+        "model_block_id": 5,
+        "model_block_order": 6,
+        "model_group_id": null,
+        "label": "text",
+        "content": "The information relating to directors and nominees of 3M is set forth under the caption \"Proposal No. 1\" in 3M's proxy statement for its annual meeting of stockholders to be held on May 14, 2019 (\"3M Proxy Statement\") and is incorporated by reference herein. Information about executive officers is included in Item 1 of this Annual Report on Form 10-K. The information required by Items 405, 407(c)(3), (d)(4) and (d)(5) of Regulation S-K is contained under the captions \"Section 16(a) Beneficial Ownership Reporting Compliance,\" \"Corporate Governance At 3M — Board Membership Criteria — Identification,Evaluation, and Selection of Nominees,,\" \"—Nominees Proposed By Stockholders,\" \"—Stockholder Nominations\", \"—Proxy Access Nominations\" and “—Role of the Nominating and Governance Committee\" and \"Corporate Governance At 3M -- Board Committees – Audit Committee\" of the 3M Proxy Statement and such information is incorporated by reference herein.\n",
+        "bbox_image_pixels": [
+          107.0,
+          303.0,
+          1086.0,
+          426.0
+        ],
+        "polygon_pdf_points": [
+          [
+            53.5,
+            151.5
+          ],
+          [
+            543.0,
+            151.5
+          ],
+          [
+            543.0,
+            213.0
+          ],
+          [
+            53.5,
+            213.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          53.5,
+          151.5,
+          543.0,
+          213.0
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p129:structure:6",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p129",
+        "source": "pp_structure_v3",
+        "source_list_index": 6,
+        "model_block_id": 6,
+        "model_block_order": 7,
+        "model_group_id": null,
+        "label": "text",
+        "content": "Code of Ethics. All of our employees, including our Chief Executive Officer, Chief Financial Officer and Chief Accounting Officer and Controller, are required to abide by 3M's long-standing business conduct policies to ensure that our business is conducted in a consistently legal and ethical manner. 3M has posted the text of such code of ethics on its website (http://www.3M.com/businessconduct). At the same website, any future amendments to the code of ethics will also be posted. Any person may request a copy of the code of ethics, at no cost, by writing to us at the following address:",
+        "bbox_image_pixels": [
+          107.0,
+          446.0,
+          1084.0,
+          517.0
+        ],
+        "polygon_pdf_points": [
+          [
+            53.5,
+            223.0
+          ],
+          [
+            542.0,
+            223.0
+          ],
+          [
+            542.0,
+            258.5
+          ],
+          [
+            53.5,
+            258.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          53.5,
+          223.0,
+          542.0,
+          258.5
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p129:structure:7",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p129",
+        "source": "pp_structure_v3",
+        "source_list_index": 7,
+        "model_block_id": 7,
+        "model_block_order": 8,
+        "model_group_id": null,
+        "label": "text",
+        "content": "3M Company \n\n3M Center, Building 220-11W-09\nSt. Paul, MN 55144-1000\nAttention: Vice President, 3M Ethics & Compliance \n",
+        "bbox_image_pixels": [
+          175.0,
+          539.0,
+          506.0,
+          609.0
+        ],
+        "polygon_pdf_points": [
+          [
+            87.5,
+            269.5
+          ],
+          [
+            253.0,
+            269.5
+          ],
+          [
+            253.0,
+            304.5
+          ],
+          [
+            87.5,
+            304.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          87.5,
+          269.5,
+          253.0,
+          304.5
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p129:structure:8",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p129",
+        "source": "pp_structure_v3",
+        "source_list_index": 8,
+        "model_block_id": 8,
+        "model_block_order": 9,
+        "model_group_id": null,
+        "label": "paragraph_title",
+        "content": "Item 11. Executive Compensation.",
+        "bbox_image_pixels": [
+          109.0,
+          631.0,
+          342.0,
+          645.0
+        ],
+        "polygon_pdf_points": [
+          [
+            54.5,
+            315.5
+          ],
+          [
+            171.0,
+            315.5
+          ],
+          [
+            171.0,
+            322.5
+          ],
+          [
+            54.5,
+            322.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          54.5,
+          315.5,
+          171.0,
+          322.5
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p129:structure:9",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p129",
+        "source": "pp_structure_v3",
+        "source_list_index": 9,
+        "model_block_id": 9,
+        "model_block_order": 10,
+        "model_group_id": null,
+        "label": "text",
+        "content": "The information required by Item 402 of Regulation S-K is contained under the captions \"Executive Compensation\" (excluding the information under the caption \"— Compensation Committee Report\") and \"Director Compensation and Stock Ownership Guidelines\" of the 3M Proxy Statement. Such information is incorporated by reference \n",
+        "bbox_image_pixels": [
+          107.0,
+          666.0,
+          1071.0,
+          718.0
+        ],
+        "polygon_pdf_points": [
+          [
+            53.5,
+            333.0
+          ],
+          [
+            535.5,
+            333.0
+          ],
+          [
+            535.5,
+            359.0
+          ],
+          [
+            53.5,
+            359.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          53.5,
+          333.0,
+          535.5,
+          359.0
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p129:structure:10",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p129",
+        "source": "pp_structure_v3",
+        "source_list_index": 10,
+        "model_block_id": 10,
+        "model_block_order": 11,
+        "model_group_id": null,
+        "label": "text",
+        "content": "The information required by Items 407(e)(4) and (e)(5) of Regulation S-K is contained in the \"Executive Compensation\" section under the captions \"Compensation Committee Report\" and \"Compensation Committee Interlocks and Insider Participation\" of the 3M Proxy Statement. Such information (other than the Compensation Committee Report, which shall not be deemed to be \"filed\") is incorporated by reference.",
+        "bbox_image_pixels": [
+          107.0,
+          739.0,
+          1056.0,
+          790.0
+        ],
+        "polygon_pdf_points": [
+          [
+            53.5,
+            369.5
+          ],
+          [
+            528.0,
+            369.5
+          ],
+          [
+            528.0,
+            395.0
+          ],
+          [
+            53.5,
+            395.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          53.5,
+          369.5,
+          528.0,
+          395.0
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p129:structure:11",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p129",
+        "source": "pp_structure_v3",
+        "source_list_index": 11,
+        "model_block_id": 11,
+        "model_block_order": 12,
+        "model_group_id": null,
+        "label": "number",
+        "content": "129",
+        "bbox_image_pixels": [
+          582.0,
+          832.0,
+          604.0,
+          844.0
+        ],
+        "polygon_pdf_points": [
+          [
+            291.0,
+            416.0
+          ],
+          [
+            302.0,
+            416.0
+          ],
+          [
+            302.0,
+            422.0
+          ],
+          [
+            291.0,
+            422.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          291.0,
+          416.0,
+          302.0,
+          422.0
+        ]
+      }
+    ],
+    "block_count": 12,
+    "character_count": 2860,
+    "input_image": {
+      "width": 1224,
+      "height": 1584,
+      "color_order": "BGR",
+      "coordinate_system": "rendered_page_image_pixels"
+    },
+    "result_images": {
+      "status": "ok",
+      "items": []
+    },
+    "elapsed_seconds": 66.55175824696198,
+    "coordinate_status": "ok"
+  },
+  "review": {
+    "review_page_number": 129,
+    "status": "ok",
+    "drawn_count": 12,
+    "warnings": [],
+    "boundary_rounding": [],
+    "boundary_tolerance_points": 0.5,
+    "json_path": "documents/772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36/page_00129.json",
+    "path": "documents/772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36/review_structure.pdf"
+  },
+  "elapsed_seconds": 68.11416191898752,
+  "experiment": {
+    "run_id": "12963a77-bf50-4f4a-a1e6-2fb731d0c919",
+    "stage_run_id": "abe2140c-99ec-4850-90c9-d036d7fe6957"
+  }
+}

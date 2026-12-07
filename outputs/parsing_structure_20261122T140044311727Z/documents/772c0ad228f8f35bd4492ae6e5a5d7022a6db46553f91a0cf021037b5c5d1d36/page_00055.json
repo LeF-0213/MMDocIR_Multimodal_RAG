@@ -1,0 +1,1557 @@
+{
+  "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p55",
+  "id_origin": "project_generated",
+  "document_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36",
+  "document_name": "3M_2018_10K",
+  "page_number": 55,
+  "page_numbering": "pdf_viewer_1_based",
+  "page_index": 54,
+  "source_sha256": "faf10c53fc6f1a8aa346ec3db79145e3ae6fbb3753c8064924e174d0a973934d",
+  "status": "ok",
+  "geometry": {
+    "coordinate_system": "pymupdf_unrotated_page_points",
+    "origin": "top_left_of_unrotated_page",
+    "unit": "point_1/72_inch",
+    "rotation_degrees": 0,
+    "mediabox": [
+      0.0,
+      0.0,
+      612.0,
+      792.0
+    ],
+    "cropbox": [
+      0.0,
+      0.0,
+      612.0,
+      792.0
+    ],
+    "rotated_page_rect": [
+      0.0,
+      0.0,
+      612.0,
+      792.0
+    ]
+  },
+  "native": {
+    "status": "ok",
+    "text": "Table of Contents \n \nBecause of its inherent limitations, internal control over financial reporting may not prevent or detect misstatements.  Also, projections of any evaluation of\neffectiveness to future periods are subject to the risk that controls may become inadequate because of changes in conditions, or that the degree of\ncompliance with the policies or procedures may deteriorate.\n \n \n \n \n/s/ PricewaterhouseCoopers LLP\nMinneapolis, Minnesota\nFebruary 7, 2019\n \nWe have served as the Company’s auditor since 1975.\n \n55\n ",
+    "raw": {
+      "width": 612.0,
+      "height": 792.0,
+      "blocks": [
+        {
+          "type": 0,
+          "number": 0,
+          "flags": 0,
+          "bbox": [
+            56.70000076293945,
+            19.74853515625,
+            114.43440246582031,
+            28.386425018310547
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 353217,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Table of Contents ",
+                  "origin": [
+                    56.70000076293945,
+                    26.69921875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    19.74853515625,
+                    114.43440246582031,
+                    28.386425018310547
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                19.74853515625,
+                114.43440246582031,
+                28.386425018310547
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 1,
+          "flags": 0,
+          "bbox": [
+            56.70000076293945,
+            52.74853515625,
+            541.870849609375,
+            169.3864288330078
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    59.69921875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    52.74853515625,
+                    58.6343994140625,
+                    61.38642501831055
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                52.74853515625,
+                58.6343994140625,
+                61.38642501831055
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Because of its inherent limitations, internal control over financial reporting may not prevent or detect misstatements.  Also, projections of any evaluation of",
+                  "origin": [
+                    56.70000076293945,
+                    68.69921875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    61.74853515625,
+                    541.870849609375,
+                    70.38642883300781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                61.74853515625,
+                541.870849609375,
+                70.38642883300781
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "effectiveness to future periods are subject to the risk that controls may become inadequate because of changes in conditions, or that the degree of",
+                  "origin": [
+                    56.70000076293945,
+                    77.69921875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    70.74853515625,
+                    508.7115173339844,
+                    79.38642883300781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                70.74853515625,
+                508.7115173339844,
+                79.38642883300781
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "compliance with the policies or procedures may deteriorate.",
+                  "origin": [
+                    56.70000076293945,
+                    86.69921875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    79.74853515625,
+                    243.29379272460938,
+                    88.38642883300781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                79.74853515625,
+                243.29379272460938,
+                88.38642883300781
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    95.69921875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    88.74853515625,
+                    58.6343994140625,
+                    97.38642883300781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                88.74853515625,
+                58.6343994140625,
+                97.38642883300781
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    104.69921875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    97.74853515625,
+                    58.6343994140625,
+                    106.38642883300781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                97.74853515625,
+                58.6343994140625,
+                106.38642883300781
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    113.69921875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    106.74853515625,
+                    58.6343994140625,
+                    115.38642883300781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                106.74853515625,
+                58.6343994140625,
+                115.38642883300781
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    122.69921875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    115.74853515625,
+                    58.6343994140625,
+                    124.38642883300781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                115.74853515625,
+                58.6343994140625,
+                124.38642883300781
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "/s/ PricewaterhouseCoopers LLP",
+                  "origin": [
+                    56.70000076293945,
+                    131.69921875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    124.74853515625,
+                    159.27435302734375,
+                    133.3864288330078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                124.74853515625,
+                159.27435302734375,
+                133.3864288330078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Minneapolis, Minnesota",
+                  "origin": [
+                    56.70000076293945,
+                    140.69921875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    133.74853515625,
+                    132.4507598876953,
+                    142.3864288330078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                133.74853515625,
+                132.4507598876953,
+                142.3864288330078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "February 7, 2019",
+                  "origin": [
+                    56.70000076293945,
+                    149.69921875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    142.74853515625,
+                    110.16255187988281,
+                    151.3864288330078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                142.74853515625,
+                110.16255187988281,
+                151.3864288330078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    158.69921875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    151.74853515625,
+                    58.6343994140625,
+                    160.3864288330078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                151.74853515625,
+                58.6343994140625,
+                160.3864288330078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "We have served as the Company’s auditor since 1975.",
+                  "origin": [
+                    56.70000076293945,
+                    167.69921875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    160.74853515625,
+                    225.77191162109375,
+                    169.3864288330078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                160.74853515625,
+                225.77191162109375,
+                169.3864288330078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.200000286102295,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    300.3000183105469,
+                    167.1015625
+                  ],
+                  "bbox": [
+                    300.3000183105469,
+                    160.685546875,
+                    302.08563232421875,
+                    168.6589813232422
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                300.3000183105469,
+                160.685546875,
+                302.08563232421875,
+                168.6589813232422
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 2,
+          "flags": 0,
+          "bbox": [
+            293.70001220703125,
+            190.15087890625,
+            301.46881103515625,
+            198.7887725830078
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "55",
+                  "origin": [
+                    293.70001220703125,
+                    197.1015625
+                  ],
+                  "bbox": [
+                    293.70001220703125,
+                    190.15087890625,
+                    301.46881103515625,
+                    198.7887725830078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                293.70001220703125,
+                190.15087890625,
+                301.46881103515625,
+                198.7887725830078
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 3,
+          "flags": 0,
+          "bbox": [
+            56.70000076293945,
+            214.9453125,
+            59.08080291748047,
+            225.57656860351562
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 9.600000381469727,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    223.5
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    214.9453125,
+                    59.08080291748047,
+                    225.57656860351562
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                214.9453125,
+                59.08080291748047,
+                225.57656860351562
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "extraction_flags": 195,
+    "sort": false
+  },
+  "images": {
+    "status": "ok",
+    "options": {
+      "hashes": true,
+      "xrefs": true
+    },
+    "digest_algorithm": "md5",
+    "digest_encoding": "hex",
+    "items": []
+  },
+  "render": {
+    "status": "ok",
+    "dpi": 144,
+    "dpi_rule": null,
+    "width": 1224,
+    "height": 1584,
+    "coordinate_system": "rendered_page_image_pixels",
+    "origin": "top_left",
+    "unit": "pixel",
+    "render_color_order": "RGB",
+    "input_color_order": "BGR",
+    "annotation_included": true,
+    "pixmap_origin_pixels": [
+      0,
+      0
+    ],
+    "pixel_to_pdf_matrix": [
+      0.5,
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      0.0
+    ]
+  },
+  "page_image": {
+    "path": "documents/772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36/page_00055.png",
+    "sha256": "cbf2f2895fe89bc3fe1e28bd292884bf084221697a2c0328d73fbc39a908b005"
+  },
+  "parsing": {
+    "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p55",
+    "source": "pp_structure_v3",
+    "status": "ok",
+    "raw": {
+      "res": {
+        "input_path": null,
+        "page_index": null,
+        "page_count": null,
+        "width": 1224,
+        "height": 1584,
+        "model_settings": {
+          "use_doc_preprocessor": true,
+          "use_seal_recognition": false,
+          "use_table_recognition": true,
+          "use_formula_recognition": true,
+          "use_chart_recognition": true,
+          "use_region_detection": true,
+          "format_block_content": false,
+          "markdown_ignore_labels": []
+        },
+        "parsing_res_list": [
+          {
+            "block_label": "header",
+            "block_content": "Table of Contents ",
+            "block_bbox": [
+              110,
+              39,
+              223,
+              53
+            ],
+            "block_id": 0,
+            "block_order": 1
+          },
+          {
+            "block_label": "text",
+            "block_content": "Because of its inherent limitations, internal control over financial reporting may not prevent or detect misstatements. Also, projections of any evaluation of effectiveness to future periods are subject to the risk that controls may become inadequate because of changes in conditions, or that the degree of compliance with the policies or procedures may deteriorate.\n",
+            "block_bbox": [
+              108,
+              122,
+              1083,
+              175
+            ],
+            "block_id": 1,
+            "block_order": 2
+          },
+          {
+            "block_label": "text",
+            "block_content": "/s/ PricewaterhouseCoopers LLP \nMinneapolis, Minnesota \n\nFebruary 7,2019\n\nWe have served as the Company's auditor since 1975.\n",
+            "block_bbox": [
+              110,
+              248,
+              449,
+              337
+            ],
+            "block_id": 2,
+            "block_order": 3
+          },
+          {
+            "block_label": "number",
+            "block_content": "55",
+            "block_bbox": [
+              586,
+              381,
+              601,
+              392
+            ],
+            "block_id": 3,
+            "block_order": 4
+          }
+        ],
+        "doc_preprocessor_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_orientation_classify": false,
+            "use_doc_unwarping": false
+          },
+          "angle": -1
+        },
+        "layout_det_res": {
+          "input_path": null,
+          "page_index": null,
+          "boxes": [
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9509704113006592,
+              "coordinate": [
+                108.0130615234375,
+                122.86293029785156,
+                1083.6785888671875,
+                175.55299377441406
+              ]
+            },
+            {
+              "cls_id": 3,
+              "label": "number",
+              "score": 0.8501632213592529,
+              "coordinate": [
+                586.127197265625,
+                381.79962158203125,
+                601.64794921875,
+                392.6251220703125
+              ]
+            },
+            {
+              "cls_id": 12,
+              "label": "header",
+              "score": 0.8469473123550415,
+              "coordinate": [
+                110.50184631347656,
+                39.356842041015625,
+                223.3425750732422,
+                53.32820129394531
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.7556544542312622,
+              "coordinate": [
+                110.17979431152344,
+                248.69610595703125,
+                318.14202880859375,
+                300.963623046875
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.6621334552764893,
+              "coordinate": [
+                110.77378845214844,
+                321.1142272949219,
+                449.23443603515625,
+                337.1673278808594
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.4058128297328949,
+              "coordinate": [
+                110.19499206542969,
+                248.39227294921875,
+                449.75567626953125,
+                337.80224609375
+              ]
+            }
+          ]
+        },
+        "overall_ocr_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_preprocessor": false,
+            "use_textline_orientation": true
+          },
+          "dt_polys": [
+            [
+              [
+                111,
+                39
+              ],
+              [
+                226,
+                39
+              ],
+              [
+                226,
+                55
+              ],
+              [
+                111,
+                55
+              ]
+            ],
+            [
+              [
+                111,
+                122
+              ],
+              [
+                1085,
+                122
+              ],
+              [
+                1085,
+                139
+              ],
+              [
+                111,
+                139
+              ]
+            ],
+            [
+              [
+                113,
+                143
+              ],
+              [
+                1019,
+                143
+              ],
+              [
+                1019,
+                156
+              ],
+              [
+                113,
+                156
+              ]
+            ],
+            [
+              [
+                112,
+                159
+              ],
+              [
+                487,
+                159
+              ],
+              [
+                487,
+                176
+              ],
+              [
+                112,
+                176
+              ]
+            ],
+            [
+              [
+                111,
+                247
+              ],
+              [
+                319,
+                249
+              ],
+              [
+                319,
+                266
+              ],
+              [
+                111,
+                265
+              ]
+            ],
+            [
+              [
+                111,
+                267
+              ],
+              [
+                267,
+                267
+              ],
+              [
+                267,
+                284
+              ],
+              [
+                111,
+                284
+              ]
+            ],
+            [
+              [
+                111,
+                285
+              ],
+              [
+                221,
+                285
+              ],
+              [
+                221,
+                302
+              ],
+              [
+                111,
+                302
+              ]
+            ],
+            [
+              [
+                113,
+                323
+              ],
+              [
+                450,
+                323
+              ],
+              [
+                450,
+                337
+              ],
+              [
+                113,
+                337
+              ]
+            ],
+            [
+              [
+                583,
+                378
+              ],
+              [
+                607,
+                378
+              ],
+              [
+                607,
+                399
+              ],
+              [
+                583,
+                399
+              ]
+            ]
+          ],
+          "text_det_params": {
+            "limit_side_len": 736,
+            "limit_type": "min",
+            "thresh": 0.3,
+            "max_side_limit": 4000,
+            "box_thresh": 0.6,
+            "unclip_ratio": 1.5
+          },
+          "text_type": "general",
+          "textline_orientation_angles": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "text_rec_score_thresh": 0.0,
+          "return_word_box": false,
+          "rec_texts": [
+            "Table of Contents",
+            "Because of its inherent limitations, internal control over financial reporting may not prevent or detect misstatements. Also, projections of any evaluation of",
+            "effectiveness to future periods are subject to the risk that controls may become inadequate because of changes in conditions, or that the degree of",
+            "compliance with the policies or procedures may deteriorate.",
+            "/s/ PricewaterhouseCoopers LLP",
+            "Minneapolis, Minnesota",
+            "February 7,2019",
+            "We have served as the Company's auditor since 1975.",
+            "55"
+          ],
+          "rec_scores": [
+            0.9935574531555176,
+            0.9976279139518738,
+            0.9953298568725586,
+            0.9900012016296387,
+            0.9912588000297546,
+            0.9950660467147827,
+            0.9712591767311096,
+            0.9898990392684937,
+            0.9993230104446411
+          ],
+          "rec_polys": [
+            [
+              [
+                111,
+                39
+              ],
+              [
+                226,
+                39
+              ],
+              [
+                226,
+                55
+              ],
+              [
+                111,
+                55
+              ]
+            ],
+            [
+              [
+                111,
+                122
+              ],
+              [
+                1085,
+                122
+              ],
+              [
+                1085,
+                139
+              ],
+              [
+                111,
+                139
+              ]
+            ],
+            [
+              [
+                113,
+                143
+              ],
+              [
+                1019,
+                143
+              ],
+              [
+                1019,
+                156
+              ],
+              [
+                113,
+                156
+              ]
+            ],
+            [
+              [
+                112,
+                159
+              ],
+              [
+                487,
+                159
+              ],
+              [
+                487,
+                176
+              ],
+              [
+                112,
+                176
+              ]
+            ],
+            [
+              [
+                111,
+                247
+              ],
+              [
+                319,
+                249
+              ],
+              [
+                319,
+                266
+              ],
+              [
+                111,
+                265
+              ]
+            ],
+            [
+              [
+                111,
+                267
+              ],
+              [
+                267,
+                267
+              ],
+              [
+                267,
+                284
+              ],
+              [
+                111,
+                284
+              ]
+            ],
+            [
+              [
+                111,
+                285
+              ],
+              [
+                221,
+                285
+              ],
+              [
+                221,
+                302
+              ],
+              [
+                111,
+                302
+              ]
+            ],
+            [
+              [
+                113,
+                323
+              ],
+              [
+                450,
+                323
+              ],
+              [
+                450,
+                337
+              ],
+              [
+                113,
+                337
+              ]
+            ],
+            [
+              [
+                583,
+                378
+              ],
+              [
+                607,
+                378
+              ],
+              [
+                607,
+                399
+              ],
+              [
+                583,
+                399
+              ]
+            ]
+          ],
+          "rec_boxes": [
+            [
+              111,
+              39,
+              226,
+              55
+            ],
+            [
+              111,
+              122,
+              1085,
+              139
+            ],
+            [
+              113,
+              143,
+              1019,
+              156
+            ],
+            [
+              112,
+              159,
+              487,
+              176
+            ],
+            [
+              111,
+              247,
+              319,
+              266
+            ],
+            [
+              111,
+              267,
+              267,
+              284
+            ],
+            [
+              111,
+              285,
+              221,
+              302
+            ],
+            [
+              113,
+              323,
+              450,
+              337
+            ],
+            [
+              583,
+              378,
+              607,
+              399
+            ]
+          ]
+        }
+      }
+    },
+    "blocks": [
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p55:structure:0",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p55",
+        "source": "pp_structure_v3",
+        "source_list_index": 0,
+        "model_block_id": 0,
+        "model_block_order": 1,
+        "model_group_id": null,
+        "label": "header",
+        "content": "Table of Contents ",
+        "bbox_image_pixels": [
+          110.0,
+          39.0,
+          223.0,
+          53.0
+        ],
+        "polygon_pdf_points": [
+          [
+            55.0,
+            19.5
+          ],
+          [
+            111.5,
+            19.5
+          ],
+          [
+            111.5,
+            26.5
+          ],
+          [
+            55.0,
+            26.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          55.0,
+          19.5,
+          111.5,
+          26.5
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p55:structure:1",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p55",
+        "source": "pp_structure_v3",
+        "source_list_index": 1,
+        "model_block_id": 1,
+        "model_block_order": 2,
+        "model_group_id": null,
+        "label": "text",
+        "content": "Because of its inherent limitations, internal control over financial reporting may not prevent or detect misstatements. Also, projections of any evaluation of effectiveness to future periods are subject to the risk that controls may become inadequate because of changes in conditions, or that the degree of compliance with the policies or procedures may deteriorate.\n",
+        "bbox_image_pixels": [
+          108.0,
+          122.0,
+          1083.0,
+          175.0
+        ],
+        "polygon_pdf_points": [
+          [
+            54.0,
+            61.0
+          ],
+          [
+            541.5,
+            61.0
+          ],
+          [
+            541.5,
+            87.5
+          ],
+          [
+            54.0,
+            87.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          54.0,
+          61.0,
+          541.5,
+          87.5
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p55:structure:2",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p55",
+        "source": "pp_structure_v3",
+        "source_list_index": 2,
+        "model_block_id": 2,
+        "model_block_order": 3,
+        "model_group_id": null,
+        "label": "text",
+        "content": "/s/ PricewaterhouseCoopers LLP \nMinneapolis, Minnesota \n\nFebruary 7,2019\n\nWe have served as the Company's auditor since 1975.\n",
+        "bbox_image_pixels": [
+          110.0,
+          248.0,
+          449.0,
+          337.0
+        ],
+        "polygon_pdf_points": [
+          [
+            55.0,
+            124.0
+          ],
+          [
+            224.5,
+            124.0
+          ],
+          [
+            224.5,
+            168.5
+          ],
+          [
+            55.0,
+            168.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          55.0,
+          124.0,
+          224.5,
+          168.5
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p55:structure:3",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p55",
+        "source": "pp_structure_v3",
+        "source_list_index": 3,
+        "model_block_id": 3,
+        "model_block_order": 4,
+        "model_group_id": null,
+        "label": "number",
+        "content": "55",
+        "bbox_image_pixels": [
+          586.0,
+          381.0,
+          601.0,
+          392.0
+        ],
+        "polygon_pdf_points": [
+          [
+            293.0,
+            190.5
+          ],
+          [
+            300.5,
+            190.5
+          ],
+          [
+            300.5,
+            196.0
+          ],
+          [
+            293.0,
+            196.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          293.0,
+          190.5,
+          300.5,
+          196.0
+        ]
+      }
+    ],
+    "block_count": 4,
+    "character_count": 510,
+    "input_image": {
+      "width": 1224,
+      "height": 1584,
+      "color_order": "BGR",
+      "coordinate_system": "rendered_page_image_pixels"
+    },
+    "result_images": {
+      "status": "ok",
+      "items": []
+    },
+    "elapsed_seconds": 33.63797521602828,
+    "coordinate_status": "ok"
+  },
+  "review": {
+    "review_page_number": 55,
+    "status": "ok",
+    "drawn_count": 4,
+    "warnings": [],
+    "boundary_rounding": [],
+    "boundary_tolerance_points": 0.5,
+    "json_path": "documents/772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36/page_00055.json",
+    "path": "documents/772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36/review_structure.pdf"
+  },
+  "elapsed_seconds": 34.90733756509144,
+  "experiment": {
+    "run_id": "12963a77-bf50-4f4a-a1e6-2fb731d0c919",
+    "stage_run_id": "abe2140c-99ec-4850-90c9-d036d7fe6957"
+  }
+}

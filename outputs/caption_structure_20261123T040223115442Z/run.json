@@ -1,0 +1,117 @@
+{
+  "code_sha256": {
+    "common/__init__.py": "c2c9f12cc6310f7d84a98fa585b2943a51efed69bb708260526d65f2f413635a",
+    "common/files.py": "298c1f68e948e8ee41f895788014e83dcd1374642132c3e30625992a48a07a99",
+    "common/redaction.py": "b155c293493e1643807eb8aaf696ba89202c431d6a67c09653effccc29831c93",
+    "parsing/caption.py": "f97f1040577fd6bc78bafd78341437c10ab1b156eb1ce3d9a3b73c14f4ea6330",
+    "parsing/enrich.py": "96ba3078c8e9deaa0e5bbebd2c91d575a6712e345c9ff06d8b87133f695bffc3",
+    "parsing/ocr_agreement.py": "46616e32ac88cc6221fd4aa90d0fb04a80d6bef26d606a3800c7c32492824309",
+    "parsing/pdf_source.py": "bf8f763de977872dd5a3b70e5e7b26891a1e1aef8c2d345e65302f14014e55e6",
+    "parsing/quality_checks.py": "4b2e9c6605d37576f79af2c8c931c468632d810699d850776ba89881022a2628",
+    "parsing/rerecognize.py": "556a6d28a0ee985540c153027d09c9dfaaa279ad007c3ea7c71e321fd3335705",
+    "parsing/result_store.py": "b8b7f637c281daaf057fac319eccff491a2a90dba7ba4517c1b29bbdeb5f2594",
+    "parsing/table_text_layer.py": "75d4580dccc78d46840b502450970b64da7a889fb941e5c699b6dd74ccb52447",
+    "parsing/text_layer.py": "98be65c93a7ca279f867a92c286e076c36bc616e4b43e182fcbcda210f756008"
+  },
+  "config": {
+    "block_label": "image",
+    "dpi": 144,
+    "grounding": {
+      "min_similarity": 0.8
+    },
+    "input_run": "../outputs/parsing_structure_20261123T004101886702Z",
+    "labels": [
+      "image",
+      "chart"
+    ],
+    "max_dpi": 300,
+    "max_new_tokens": 512,
+    "max_pixels": 1003520,
+    "min_pixels": 65536,
+    "model": {
+      "cpu_threads": 8,
+      "device": "cpu",
+      "dtype": "float32",
+      "repo_id": "Qwen/Qwen3-VL-2B-Instruct",
+      "revision": "89644892e4d85e24eaac8bacfd4f463576704203"
+    },
+    "ocr_agreement": {
+      "min_similarity": 0.5,
+      "min_support": 1,
+      "run": "../outputs/ocr_agreement_structure_20261123T031434034333Z"
+    },
+    "output_root": "../outputs",
+    "prompt": "This image is a figure cropped from a document page. Text that OCR found inside the figure:\n{visible_text}\n\nReturn only a JSON object with exactly these keys:\n\"figure_type\": one of photo, diagram, chart, screenshot, icon, logo, map, table image, other.\n\"visible_text\": a list of the text strings you can actually read in the image, copied exactly. Use the OCR text above when it matches the image. Leave out text you cannot read.\n\"description\": at most 3 short sentences saying what the figure shows. Use only what is visible in the image or written in the visible text. Do not name icons, people, places, dates or numbers that are not readable in the image. If something is unclear, say that it is unclear.",
+    "raster_min_coverage": 0.5,
+    "rejection_rules": [
+      "dominant_token",
+      "repeated_trigrams",
+      "long_number_sequence",
+      "output_length",
+      "long_arithmetic_run"
+    ],
+    "schema_version": "project.caption.v2"
+  },
+  "config_path": "/home/yeeun-hwang/abs-sandbox/MMDocIR_Multimodal_RAG/configs/caption.json",
+  "config_sha256": "6e647d5be9fcf370fe44d45b42629e45a70bda6ae239ba535cd86f3ba316a48e",
+  "environment": {
+    "packages": {
+      "huggingface_hub": "2.4.0",
+      "pillow": "13.0.0",
+      "pymupdf": "1.28.2",
+      "torch": "2.15.0+cpu",
+      "transformers": "5.23.0"
+    },
+    "platform": "Linux-6.8.0-147-generic-x86_64-with-glibc2.39",
+    "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]"
+  },
+  "input_parser": "structure",
+  "input_run": "/home/yeeun-hwang/abs-sandbox/MMDocIR_Multimodal_RAG/outputs/parsing_structure_20261123T004101886702Z",
+  "input_run_json_sha256": "7365fa7253ed39fd8ba79043664dc1cefafdb0a12f0cfdfeac2b1d0dde77a05e",
+  "max_targets": null,
+  "ocr_agreement_run": "/home/yeeun-hwang/abs-sandbox/MMDocIR_Multimodal_RAG/outputs/ocr_agreement_structure_20261123T031434034333Z",
+  "prompt_sha256": "b4be8f6318bcecd68ec498b3a3c5a3e22e0c25dbded195677db83f52c5ef7a2f",
+  "quality_checks": {
+    "limits": {
+      "arithmetic_row_min_values": 5,
+      "arithmetic_run_length": 50,
+      "cjk_min_latin_tokens": 20,
+      "cjk_minority_ratio": 0.05,
+      "coordinate_tolerance": 1e-05,
+      "dominant_token_ratio": 0.5,
+      "icon_token_max_chars": 2,
+      "icon_token_max_score": 0.5,
+      "long_sequence_length": 50,
+      "maximum_characters": 10000,
+      "maximum_grid_slots": 20000,
+      "maximum_sequence_digits": 9,
+      "minimum_tokens": 40,
+      "ocr_line_min_score": 0.5,
+      "repeated_trigram_ratio": 0.7,
+      "span_join_max_gap_em": 0.1,
+      "table_candidate_min_word_coverage": 0.9,
+      "table_cell_fix_min_edge_similarity": 0.3,
+      "table_cell_fix_min_match_tokens": 2,
+      "table_cell_gap": 6.0,
+      "table_row_y_tolerance": 3.0,
+      "table_structure_tokens": 500,
+      "table_text_layer_min_numbers": 5,
+      "text_block_min_tokens": 5,
+      "text_block_text_layer_recall": 0.5,
+      "truncated_word_max_overlap": 0.7,
+      "truncated_word_min_overlap": 0.1,
+      "uncovered_text_lines": 10,
+      "visual_text_layer_min_font_points": 4.0,
+      "visual_text_layer_min_words": 20,
+      "visual_text_layer_recall": 0.9,
+      "year_range": [
+        1900,
+        2100
+      ]
+    },
+    "path": "/home/yeeun-hwang/abs-sandbox/MMDocIR_Multimodal_RAG/configs/quality_checks.json",
+    "sha256": "194e53523ad1cbfd517792f0cd16542c327e7d2de639a2159088c5d3057cad17"
+  },
+  "schema_version": "project.caption.v2",
+  "started_at_utc": "2026-11-23T04:02:23.115681+00:00"
+}

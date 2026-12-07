@@ -37,3 +37,14 @@
   `apt`로 설치한 파일은 루트 쪽에 들어가므로 재시작하면 사라진다. 비밀번호 없는 `sudo`는 동작한다.
 - 템플릿 권한 없이 할 수 있는 대응 후보: `apt-get download`와 `dpkg -x`로 패키지를 홈 폴더 아래에 풀고 가상환경의 `LD_LIBRARY_PATH`로 연결한다.
   2026-11-12에 그림 검사 도구(헤드리스 브라우저)의 시스템 라이브러리를 이 방식으로 scratchpad에 풀어 실행했다. 홈 폴더에 두면 재시작해도 남는다(미적용).
+
+후속(2026-11-16): 홈 폴더 방식을 적용했다. 재시작 뒤에도 남는지는 아직 확인하지 않았다.
+- 2026-11-15에 다시 `libGL.so.1`이 없어 `import cv2`가 실패했다. 이번에는 `apt-get`도 동작하지 않았다.
+  `/proc/sys/crypto/fips_enabled`를 읽으면 `Transport endpoint is not connected`가 나오고(sysbox가 연결한 `/proc/sys` FUSE가 끊김),
+  apt의 libgcrypt가 이 파일을 읽다 멈춘다(사실, 같은 명령으로 확인).
+- 대응: Ubuntu noble 저장소 색인(`Packages.gz`)에서 필요한 .deb의 경로와 SHA-256을 찾아 받고, 해시를 맞춘 뒤 `dpkg -x`로
+  `~/.local/syslibs/`에 풀었다. 받은 패키지는 `libgl1`, `libglvnd0`, `libglx0`, `libx11-6`, `libx11-data`, `libxcb1`, `libxau6`,
+  `libxdmcp6`, `libglib2.0-0t64`다. 실행할 때 `LD_LIBRARY_PATH=$HOME/.local/syslibs/usr/lib/x86_64-linux-gnu`를 준다(루트 README 실행 준비).
+- 결과: 이 설정으로 VL·Structure 27페이지 재파싱(2026-11-15~16)과 재인식·표 재분할이 끝났다.
+- 같은 원인으로 루트 쪽에 설치했던 GitHub CLI(`gh`)도 사라졌다. 공식 릴리스 2.62.0을 체크섬 확인 뒤 `~/.local/bin/gh`에 두었다.
+- 남은 문제: 컨테이너를 다시 시작한 뒤 이 라이브러리와 `gh`가 그대로 동작하는지 확인해야 한다. 이미지에 넣는 근본 대응은 여전히 템플릿 권한이 필요하다.

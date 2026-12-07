@@ -14,7 +14,7 @@ PDF의 텍스트·표·수식·그림을 원본 위치와 연결하고, 검색 �
 | 항목 | 상태 |
 |---|---|
 | 입력 | 영어 PDF 9개 문서·27페이지의 특성별 표본 |
-| 파싱 | PaddleOCR-VL v1.6 주 경로·PP-StructureV3 비교 경로, 좌표 연결·저장·실행 코드 |
+| 파싱 | PP-StructureV3 주 경로·PaddleOCR-VL v1.6 비교 경로(2026-11-21 변경, [주 파서 선택](docs/planning/MAIN_PARSER_DECISION.md)), 좌표 연결·저장·실행 코드 |
 | 실행 연결 | VL의 `parser_options()`·`build_parser()` 인자를 `run.py`와 맞추고 공통 추론 모듈 사용 |
 | 검증 | 모델 없는 모의 결과·PDF 텍스트 추출·회전·CropBox 좌표 검증 수행 |
 | 실제 실행 | 기존 VL 실행의 27페이지 처리 기록: `ok` 26개·`partial` 1개. 처리 상태이며 품질 판정이 아님 |
@@ -22,16 +22,20 @@ PDF의 텍스트·표·수식·그림을 원본 위치와 연결하고, 검색 �
 | Structure 실행 | PP-StructureV3 27페이지(3M 8·9·15 포함) 처리 기록: `ok` 27개. 처리 상태이며 품질 판정이 아님 |
 | 품질 검토 | 2026-10-30 선정 27페이지의 이미지·JSON 정성 비교. 반복·원문에 없는 내용, 문장–bbox 불일치, 표 행·열 대응 오류 확인. 정확도 점수는 미측정 |
 | 남은 확인 | VL 영역 병합 옵션 비교, 반복·환각 식별, 문장 위치 복구와 표 구조 검증. 2026-11-08 VL 병합 기본값을 끄고 그림 crop 저장을 추가했으나 재실행은 미수행 |
-| 규칙 검사 구현 | `parsing.validate_run`: 입력 해시·ID·좌표·반복·병합 그룹·표 격자·표 구조 토큰 상한·그림 참조 검사(규칙 0.3.1, 판정은 0.3.0과 같음). 실제 54페이지 실행 확인은 0.1.0 기준. 원문 의미 정확도는 미측정 |
+| 규칙 검사 구현 | `parsing.validate_run`: 입력 해시·ID·좌표·반복·병합 그룹·표 격자·표 구조 토큰 상한·그림 참조 검사에 텍스트층 대조 신호(잘린 단어, 표 숫자·열 수, 그림 단어 재현율, 블록 밖 줄, 영문 블록의 한중일 문자, 행·열 방향 등차 숫자)를 더함(규칙 0.4.0, 2026-11-15). 0.5.0(2026-11-21)에서 읽힌 단어를 잘린 단어에서 빼고 표 행 정렬·그림 속 빠진 줄 신호를 더함. 실제 54페이지 실행 확인은 0.1.0 기준. 원문 의미 정확도는 미측정 |
 | 실행 기록·전후 비교 | 파싱 시 기본 기록과 최근 호환 실행의 자동 비교. 공통 manifest·소스 diff·모델 파일·RSS·정답 기반 문장/위치/표 평가·JSON/Markdown 보고서. 실제 원문 품질 개선은 미측정 |
 | 기본 진입점 | 루트 `main.py`가 실행 설정을 읽어 HTTP·로컬 PDF 파싱·기록·자동 비교 실행. 모의 모델로 연속 실행 검증, 실제 신규 OCR 추론은 미수행 |
-| 실행 재개 | `main.py --resume`으로 중단된 실행의 유효 페이지를 재사용하고 남은 페이지만 `run.py`의 같은 처리 경로로 처리. 처음 실행에 고정한 비교 기준을 이어 씀. 모의 테스트만 확인. 이 기능 추가 전에 중단된 실행은 코드가 달라 재개 불가(새로 실행) |
+| 실행 재개 | `main.py --resume`으로 중단된 실행의 유효 페이지를 재사용하고 남은 페이지만 `run.py`의 같은 처리 경로로 처리. 처음 실행에 고정한 비교 기준을 이어 씀. 모의 테스트만 확인. 이 기능 추가 전에 중단된 실행은 코드가 달라 재개 불가(새로 실행). 2026-12-02 모델을 쓰는 단계(`parsing.ocr_agreement`·`table_resplit`·`caption`, `embedding.run`, `retrieval.run`)에도 `--resume <출력 폴더>`를 더함(`common/resume.py`): 처리 단위마다 바로 남긴 중간 결과에 없는 단위만 다시 처리. 단위 테스트만 확인. 보강·청킹·인덱싱·평가는 모델 없이 수 분이라 다시 실행 |
 | 재파싱 | 병합 해제 후 VL·Structure 27페이지 재파싱 완료(컨테이너, VL은 한 번 중단 후 재개). VL 병합 그룹 22→0, 빈 text 블록 23→0, 규칙 검사 검토 페이지 14→3. bbox·라벨은 같음. Structure 블록 출력은 기준과 같음. 정답 대조는 미수행 ([병합 해제 재파싱](docs/parsing/log/2026-11-11_vl.md)) |
-| 재인식 | VL 출력이 생성 한도(4,096토큰)에 닿은 블록만 576 DPI로 다시 인식(`parsing.rerecognize`). 3개 중 Toyota p2·p7 채택, 슬라이드 p6 미복구. 원래 파싱 결과는 그대로 두고 별도 폴더에 저장 ([VL 생성 한도 반복](docs/parsing/log/2026-11-11_vl.md#4-vlm-영역-인식-생성-한도까지-반복된-출력)) |
-| 청킹 | 레이아웃 블록 구조 기반 청킹. 재파싱 결과 + 재인식 적용으로 VL 170개(신호 12)·Structure 147개(신호 28) 청크, 미배정 블록 0, 512토큰 초과 0. 복구 못 한 반복 블록은 사유와 함께 제외. 근거 보존은 미측정 ([청킹 README](docs/chunking/README.md)) |
+| 이슈 수정 재파싱 | 2026-11-15 VL(VLM 입력 RGB)·Structure(표 인식에 수식 칠하기 전 페이지) 27페이지 재파싱 완료(`ok` 27개씩). VL은 445블록 중 30블록 내용이 바뀌었고 방향은 일정하지 않음. Structure는 DETR p13 표 하나만 바뀜 ([VL](docs/parsing/log/2026-11-16_vl.md) · [Structure](docs/parsing/log/2026-11-16_structure.md)) |
+| 재인식 | VL 블록 중 최대 생성 길이, 잘린 단어, 영문 블록의 한중일 문자, 낮은 표 숫자 재현율 신호가 있는 블록만 다시 인식(`parsing.rerecognize`). 대상 신호마다 해소·나쁘지 않음·나빠짐을 매겨 채택하고, 큰 그림은 타일(한도에 닿은 타일은 4등분)로 나눔. 차트는 VLM 시도가 실패하거나 등차 수치 신호가 나면 PP-OCR(PP-OCRv6)로 다시 읽음. 2026-11-21 실행 대상 10개 중 9개 채택(슬라이드 p6·p15·산점도 p16 차트는 PP-OCR). 원래 파싱 결과는 그대로 두고 별도 폴더에 저장 ([VL 재인식](docs/parsing/log/2026-11-16_vl.md#7-후처리-재인식) · [2026-11-21](docs/parsing/log/2026-11-21_vl.md)) |
+| 보강(enrichment)·표 재분할 | `parsing.enrich`: 저장된 원시 OCR·레이아웃 상자·텍스트층으로 그림 속 글자 다시 묶기, 지어낸 차트 표 대체, 지워진 상자·블록 밖 줄·표에 못 들어간 글자 보존, 표 안 PDF 이미지 참조, 텍스트층으로 다시 만든 표로 표 바꾸기·기호 칸·빈 머리글 채우기(`table_text_layer`), 그림 속 빠진 줄 보충, XY-cut 순서(모델 없음). 재인식·표 재분할 결과 위에서 계산(`base_runs`). `parsing.table_resplit`: 구조 토큰 상한에 닿은 Structure 표를 나눠 다시 인식(RAG p6 표 63→72행)하고, 셀이 없는 자리가 있는 표는 흰 여백 기준 표 분할을 시도(Toyota p32 탈락) ([2026-11-16](docs/parsing/log/2026-11-16_structure.md) · [2026-11-21](docs/parsing/log/2026-11-21_structure.md)). 2026-11-22 [부분 해결·한계 이슈 계획](docs/planning/PARSING_PARTIAL_ISSUES_PLAN.md#9-적용-상태와-계획에서-달라진-점2026-11-22)을 코드에 적용: 표 처리 순서(후보 A → 선 기준 후보 B → 칸 글자 교정), 벡터 그래픽 표 분할, 인식기 일치(`parsing.ocr_agreement`)로 아이콘 글자 거르기, 스캔 페이지 원본 해상도 렌더링 설정(실험 E2에서 F1이 나빠져 끔), 낮은 점수 OCR 신호(규칙 0.7.0). 2026-11-23 OCR 줄 방향 판정 수정(P-23) 뒤 27쪽 후처리 기준 B 통과, 404쪽 재파싱 진행 중([기록](docs/parsing/log/2026-11-22_structure.md#6-27쪽-후처리-기준-b)) |
+| 그림 설명 | `parsing.caption`: 그림·차트 블록을 `Qwen/Qwen3-VL-2B-Instruct`로 설명해 위치 없는 파생 그림 블록(`vlm_generated`)으로 더함. 비교 실험용(2026-11-22). 첫 실행 37블록은 모두 채택됐으나 연도·버튼 이름·붓글씨를 지어냈다. 설정 v2(원본 해상도, 그림 영역 글자 제공, JSON 출력, 근거 검사)는 코드·단위 테스트만 ([파싱 README](docs/parsing/README.md#2-결정-사항과-이유)) |
+| 사람 대조 없는 판정·채점 | `parsing.ocr_agreement`: 그림 속 OCR 줄을 PP-OCR·Qwen3-VL로 다시 읽어 일치를 기록하고 보강 규칙 `ocr_agreement`가 일치하지 않는 줄을 뺌. `parsing.render_check`: 실험 E2(그림 페이지 원본 해상도 렌더링)를 텍스트층 정답으로 채점. 404쪽 파싱 시작·27쪽 만족 기준을 [계획 7.1절](docs/planning/PARSING_PARTIAL_ISSUES_PLAN.md#71-404쪽-파싱으로-넘어가는-기준2026-11-22-확정)에 확정(2026-11-22). 실행 중 |
+| 청킹 | 레이아웃 블록 구조 기반 청킹. 2026-11-21 남은 파싱 이슈 수정 후처리 적용으로 VL 165개(신호 24, 규칙 0.5.0)·Structure 136개(신호 9, 규칙 0.6.0, 반복 머리말·꼬리말 9블록 제외) 청크, 미배정 블록 0, 512토큰 초과 0. 신호 수는 규칙 버전이 달라 이전 실행과 바로 비교하지 않음. 제목 단독 청크·캡션 오연결 0. 복구 못 한 반복 블록 0. 2026-11-23 줄 방향 수정 재파싱 입력으로 Structure 133개(신호 8, 규칙 0.7.0), 값이 없는 열의 머리글 글이 빠지던 표 변환 수정(C-15) ([청킹 README](docs/chunking/README.md), [기록](docs/chunking/log/2026-11-23_structure.md)) |
 | 임베딩 | 텍스트 `qwen/qwen3-embedding-8b`(OpenRouter API)·이미지 `Qwen3-VL-Embedding-2B`(로컬 CPU). 이미지 채널 27페이지 → 2048차원 벡터 27개. 텍스트 채널은 API 키가 없어 미실행 ([임베딩 README](docs/embedding/README.md)) |
 | 인덱싱 | Qdrant 로컬 모드, 임베딩 실행 하나당 컬렉션 하나. 이미지 컬렉션 적재와 개수·왕복·자기 검색 확인. 로컬 모드라 ANN 비교는 미수행 ([인덱싱 README](docs/indexing/README.md)) |
-| 검색·평가 | 문서 범위 필터 → 채널별 검색 → 페이지 집계 → RRF → Qwen3-VL-Reranker-2B, 페이지 단위 Recall·Hit·MRR·nDCG와 질의별 실패 단계. 코드·단위 테스트만 작성, 질문·정답 파일이 없어 미실행 ([검색 README](docs/retrieval/README.md)) |
+| 검색·평가 | 문서 범위 필터 → 채널별 검색 → 페이지 집계 → 결합(RRF·CombSUM·CombMNZ·DBSF·Tri-CHEF 제곱합 중 여러 설정) → Qwen3-VL-Reranker-2B(이미지·글·둘 다 입력, 여러 설정) 비교, 페이지 단위 Recall·Hit·MRR·nDCG와 질의별 실패 단계. 코드·단위 테스트만 작성. 질문·정답 파일은 2026-11-22 준비(9개 문서, 문서 단위로 개발용 26·평가용 28문항), 검색·평가 설정이 없어 미실행 ([검색 README](docs/retrieval/README.md)) |
 
 이전 PyMuPDF 실행은 8개 문서·24페이지 기록이다. 현재 27페이지나 새 모델 파이프라인의 검증 결과로 취급하지 않는다.
 선정 목록은 [configs/selection.json](configs/selection.json), 문서별 관찰은 [DATA_SPEC.md](docs/data/DATA_SPEC.md)에 기록했다.
@@ -84,37 +88,19 @@ PP-StructureV3 비교 경로를 다시 복구했다. 이전 27페이지 실패 �
 [환경 기록](docs/environment/log/README.md)에 있고, ID를 누르면 상세 기록으로 넘어간다.
 이슈 상태가 바뀌면 이 표도 같은 커밋에서 고친다([docs/AGENTS.md](docs/AGENTS.md#남은-이슈)).
 
-현재 27개: 미해결 20, 부분 해결 2, 표시만 4, 한계 1.
+현재 9개: 미해결 2, 부분 해결 5, 한계 2.
 
 | ID | 단계 · 모듈 | 이슈 | 케이스 | 상태 | 현재 대응 |
 |---|---|---|---|---|---|
-| [C-01](docs/parsing/log/2026-11-13_vl.md#72-toyota-p7-부분-전사) | 청킹 · 입력·재인식 적용 | 재인식으로 바꾼 글자가 부분 전사 | VL · Toyota p7 그림(P-04) | 미해결 | 반복 없이 끝나 채택했지만 원뿔 안 일본어 대부분이 빠짐. 원인은 해상도가 아니라 큰 그림을 한 번에 넣은 것(타일 하나로 일본어 204자 회복). 타일 재인식과 부분 전사 신호가 후보(미적용) |
-| [C-09](docs/chunking/log/2026-11-13_structure.md#3-제목-묶음-읽기-순서-오류-3건) | 청킹 · 제목 묶음 | 다단 본문에서 읽기 순서가 틀리면 제목 묶음도 틀림 | Structure · 4K p8, Toyota p21, NUS p22 | 미해결 | 파서의 읽기 순서 예측 오류. 제목 위치만 bbox로 국소 보정하는 규칙이 정확히 3건만 고치는 것을 확인(미적용) |
-| [C-12](docs/chunking/log/2026-11-13_vl.md#51-th-없는-다단-머리글) | 청킹 · 표 변환·길이 맞추기 | `<th>` 없는 다단 머리글의 둘째 줄 이하가 데이터 행이 됨 | VL·Structure · 표 7개(3M p15, Toyota p34 Table 3·4, DETR p13, 3M p8) | 미해결 | 선정 표 27개 모두 `<th>`가 없어 머리글이 1행으로 처리됨. rowspan·빈 행·연도 행 규칙이 피해 7개만 고치는 것을 확인(미적용) |
-| [C-14](docs/chunking/log/2026-11-13_vl.md#3-캡션-연결-세로-간격만-보고-붙임) | 청킹 · 캡션 연결 | 캡션이 가로로 겹치지 않는 대상에 붙음 | VL 7/20 · Structure 5/21, Toyota p34 `Table 3` 캡션이 Table 1에 붙음 | 미해결 | 캡션 연결이 세로 간격만 보고 가로 위치는 보지 않음. 가로 겹침 조건 추가가 후보(효과 미측정) |
 | [E-01](docs/environment/log/2026-11-11_container-termination.md) | 실행 환경 | VL 재파싱 중 컨테이너 종료 | — | 미해결 | Docker 호스트 쪽 작업으로 컨테이너가 종료·삭제된 것으로 본다. 주체는 권한이 없어 미확인. 실행은 재개로 끝냈다. 같은 날 02:08 무렵 호스트가 다시 부팅된 흔적을 2026-11-13에 확인 |
-| [E-03](docs/environment/log/2026-11-11_system-packages-lost.md) | 실행 환경 | 재시작 때 시스템 라이브러리 소실 | — | 미해결 | 시작할 때마다 이미지에서 새 컨테이너를 만들어 apt 설치분이 사라진다. 이미지 변경에는 템플릿 관리자 권한이 필요하다. 권한 없이는 홈 폴더에 패키지를 풀어 연결하는 방법이 후보 |
-| [P-02](docs/parsing/log/2026-11-13_structure.md#3-레이아웃-검출-toyota-p32-표와-목록을-하나로-묶음) | 파싱 · 레이아웃 검출·병합 | 서로 다른 구조를 표 상자 하나로 검출 | Structure · Toyota p32(연표 표 + 두 열 목록) | 미해결 | 레이아웃 모델이 세 구조를 상자 하나로 냄(구조별 후보 점수 0.065~0.105). 모델 수준에서 못 고침. 표 결과에서 빠진 글자 15개 보존과 상자 분할 규칙이 후보(미적용). 청크에 표 격자 신호 |
-| [P-03](docs/parsing/log/2026-11-13_structure.md#2-레이아웃-검출-toyota-p21-도식-누락) | 파싱 · 레이아웃 검출·병합 | 도식 누락·영역 혼합 | VL·Structure · Toyota p21 | 미해결 | Structure는 겹침 제거 규칙이 그림 상자를 지우고, 다른 상자는 점수가 기준(0.5)에 못 미침. VL은 상자를 내지 않음. 텍스트층 대조 신호와 원시 OCR 보완이 후보(미적용) |
-| [P-05](docs/parsing/log/2026-11-13_vl.md#2-입력렌더링-vlm-입력-색-순서) | 파싱 · 영역 인식 (VLM·OCR) | VLM 입력의 빨강·파랑 채널이 바뀜 | VL · 모든 페이지 | 미해결 | PaddleX 로컬 실행 경로만 색 순서를 바꾸지 않음. 블록 실험에서 품질 영향의 방향이 일정하지 않아 27페이지 비교 뒤 적용 |
-| [P-06](docs/parsing/log/2026-11-13_vl.md#41-3m-p9-elected를-executed로-읽음) | 파싱 · 영역 인식 (VLM·OCR) | 단어 오인식·정보 누락 | VL · 3M p9 `Elected`→`Executed`, NUS p9 전공 조합 누락 | 미해결 | 3M p9는 레이아웃 상자가 머리글 윗줄을 잘라 반쪽 글자가 입력됨(상자를 넓히면 고쳐짐). NUS p9는 생성 중 항목 누락으로 탐지만 가능 |
-| [P-07](docs/parsing/log/2026-11-13_vl.md#43-rag-p3-dismissal을-原始로-읽음) | 파싱 · 영역 인식 (VLM·OCR) | 그림 내부 문자 오인식 | VL · RAG p3 `dismissal`→`原始` | 미해결 | 원본 그림(약 308 DPI)을 144 DPI로 2.1배 축소. 288 DPI 재인식에서 고쳐짐(미적용) |
-| [P-08](docs/parsing/log/2026-11-13_structure.md#4-영역-인식-그림-속-글자의-줄-묶기) | 파싱 · 영역 인식 (VLM·OCR) | 그림 속 문장이 다른 상자와 섞임 | Structure · RAG p3, NUS p9 | 미해결 | 블록 안 줄 묶기에 가로 간격 제한이 없어 떨어진 조각이 한 줄이 됨. 원시 OCR 줄 다시 묶기가 후보(미적용) |
-| [P-09](docs/parsing/log/2026-11-13_structure.md#56-uhd-설명서-p8-아이콘-칸) | 파싱 · 영역 인식 (VLM·OCR) | 표의 아이콘 셀 정보 누락 | Structure · UHD 설명서 p8 | 미해결 | 칸에 글자가 없고 아이콘 그림만 있음(OCR 실패 아님). PDF 이미지 위치로 그림 참조를 붙이는 것이 후보(미적용) |
-| [P-10](docs/parsing/log/2026-11-13_vl.md#51-표-열머리글-손상) | 파싱 · 표 인식 | 표 열·머리글 대응 손상 | VL · DETR p13 Table 3(마지막 Δ열 손실), 3M p15(여분 빈 열) | 미해결 | 모델이 열 수를 처음부터 틀리게 생성. 빈 열 정리와 텍스트층 숫자 대조가 후보(미적용). 빠진 값은 복구하지 못함 |
-| [P-11](docs/parsing/log/2026-11-13_structure.md#54-3m-p15-값의-행-이동) | 파싱 · 표 인식 | 표 값이 다른 행으로 이동 | Structure · 3M p15 `0.85` | 미해결 | 구조 모델의 칸 상자가 어긋나 다음 행 칸에 배정됨. predict 옵션으로 3M p15가 바로 서는 것을 확인했으나 RAG p6는 나빠져 미적용 |
-| [P-13](docs/parsing/log/2026-11-13_structure.md#53-detr-p13-table-4-머리글과-체크-표시) | 파싱 · 표 인식 | 머리글 칸 수 부족·체크 표시 오인식 | Structure · DETR p13 Table 4 | 미해결 | 수식 영역을 흰색으로 지운 이미지로 표를 인식해 머리글 절반이 빔(지우지 않으면 10칸). `J`는 기울어진 글자를 바로 세워 자른 탓 |
-| [P-14](docs/parsing/log/2026-11-13_structure.md#55-3m-p8-age와-year-elected-누락) | 파싱 · 표 인식 | 표 머리글 누락 | Structure · 3M 인명·직책 표 `Age` | 미해결 | 칸 검출과 행 묶음이 어긋나고 70% 배정 규칙이 글자를 버림. 글자는 원시 OCR에 남아 보존·표시만 가능 |
-| [P-15](docs/parsing/log/2026-11-13_vl.md#52-슬라이드-p15-그래프-수치표) | 파싱 · 차트·수식 인식 | 원본 막대와 맞지 않는 그래프 수치표 | VL · 슬라이드 p15 | 미해결 | 값 라벨이 없는 차트에서 수치를 생성(9개국이 매년 정확히 +100,000). 탐지와 수치 검색 제외만 가능 |
-| [P-16](docs/parsing/log/2026-11-13_structure.md#6-차트-인식-연표를-표로-바꾸며-값을-지어냄) | 파싱 · 차트·수식 인식 | 데이터 표가 없는 그림을 표로 바꾸며 값을 지어냄 | Structure · 슬라이드 p6 연표 | 미해결 | 프로젝트가 켠 차트→표 변환(PP-Chart2Table)에 결과 검증 장치가 없음. 원시 OCR 91줄로 대체가 후보(미적용). 청크에 번호 나열 신호 |
-| [P-19](docs/parsing/log/2026-11-13_vl.md#6-결과-변환저장-bbox-경계-초과와-partial) | 파싱 · 결과 변환·저장 | bbox가 PDF 경계를 약 0.11pt 넘어 `partial` | VL · Toyota p21 | 미해결 | 렌더링 크기 올림으로 생긴 0.11pt 초과를 검토 PDF가 경고로 처리. 렌더링 1픽셀을 허용 오차로 쓰는 것이 후보(미적용) |
-| [C-02](docs/parsing/log/2026-11-13_vl.md#71-생성-한도-반복이-576-dpi로-남은-이유) | 청킹 · 입력·재인식 적용 | 재인식으로도 복구하지 못한 반복 블록 | VL · 슬라이드 p6 차트(P-04) | 부분 해결 | 원문이 아닌 반복 글자는 청크에서 빼고 `excluded.jsonl`에 `generation_limit_unrecovered`로 남김. 그림 내용은 잃음. 원인은 차트 프롬프트의 숫자 이어 세기와 해상도 상한. `OCR:` 프롬프트 대체 시도가 후보(미적용) |
-| [P-04](docs/parsing/log/2026-11-11_vl.md#4-vlm-영역-인식-생성-한도까지-반복된-출력) | 파싱 · 영역 인식 (VLM·OCR) | 생성 한도(4,096토큰)까지 반복 출력 | VL · Toyota p2 그림, Toyota p7 그림, 슬라이드 p6 차트 | 부분 해결 | 원인은 입력 해상도 부족(p2 실험). 한도에 닿은 블록만 576 DPI로 재인식: p2 채택, p7 채택(부분 전사), p6 미복구 → 청크에서 제외. p6·p7이 남은 이유는 모델 입력 해상도 상한, 원본 그림 해상도, 차트 프롬프트의 숫자 이어 세기 |
-| [C-05](docs/chunking/log/2026-11-11_structure.md#2-검사-신호-표-구조-상한-신호-6개-추가) | 청킹 · 검사 신호 | 파서의 표 구조 오류가 청크에 그대로 들어감 | Structure · RAG p6(P-12), DETR p13(P-13), Toyota p32(P-02), 3M p15 행 이동(P-11) | 표시만 | 표 격자·표 구조 상한 신호를 청크에 붙임. 3M p15 행 이동은 신호도 없음 |
-| [C-06](docs/chunking/log/2026-11-10_structure.md#2-검사-신호-표-격자와-번호-나열) | 청킹 · 검사 신호 | 지어낸 차트 값이 청크에 들어감 | Structure · 슬라이드 p6(P-16) | 표시만 | 번호 나열 신호가 붙은 청크 4개. 원문일 가능성을 규칙으로 가를 수 없어 지우지 않음 |
-| [C-08](docs/chunking/log/2026-11-13_vl.md#4-제목-묶음-제목-단독-청크-10개의-원인) | 청킹 · 제목 묶음 | 뒤따르는 내용이 없는 제목 단독 청크 | VL 10개 · Structure 12개(`Contents`, `MISSION` 등, 2토큰 안팎) | 표시만 | `title_only`로 표시해 검색에서 걸러 낼 수 있게 함. 원인은 같은 단계 제목이 연속될 때 앞 제목을 지우는 규칙. 연속 제목 쌓기로 0개가 되는 것을 확인(미적용) |
-| [P-12](docs/parsing/log/2026-11-13_structure.md#52-구조-토큰-상한-501) | 파싱 · 표 인식 | 구조 토큰 상한(500)에서 잘려 마지막 행에 11행이 합쳐짐 | Structure · RAG 논문 p6 Table I | 표시만 | 규칙 0.3.0 `table_structure_limit`로 표시. 표 내용은 그대로. 상한 501은 모델 그래프에 고정돼 있고, 표를 3분할해 다시 인식하면 72행이 회복됨(미적용) |
+| [E-03](docs/environment/log/2026-11-11_system-packages-lost.md) | 실행 환경 | 재시작 때 시스템 라이브러리 소실 | — | 미해결 | 시작할 때마다 이미지에서 새 컨테이너를 만들어 apt 설치분이 사라진다. 이미지 변경에는 템플릿 관리자 권한이 필요하다. 2026-11-15부터 홈 폴더에 패키지를 풀어 `LD_LIBRARY_PATH`로 연결해 쓴다(재시작 뒤 유지는 미확인) |
+| [C-01](docs/parsing/log/2026-11-16_vl.md#72-최대-생성-길이에-닿은-블록-타일-재분할) | 청킹 · 입력·재인식 적용 | 재인식으로 바꾼 글자가 부분 전사 | VL · Toyota p7 그림(P-04) | 부분 해결 | 타일 재인식(한도에 닿은 타일은 4등분)으로 이 페이지 청크의 한중일 문자 112→467자. 오인식이 많고 타일 겹침으로 같은 줄이 두 번 들어간 곳이 있음. 텍스트층이 있는 영어 줄 3개만 그림 뒤에 보충됨 |
+| [C-05](docs/chunking/log/2026-11-21_structure.md#3-검사-신호) | 청킹 · 검사 신호 | 파서의 표 구조 오류가 청크에 그대로 들어감 | Structure · RAG p6(P-12), DETR p13(P-13), Toyota p32(P-02), 3M p15 행 이동(P-11) | 부분 해결 | RAG p6·DETR p13·3M p15는 표 내용이 고쳐져 신호가 사라짐. Toyota p32는 2026-11-23 표를 세 조각으로 나눠 표 격자 신호 0 |
+| [P-02](docs/parsing/log/2026-11-21_structure.md#22-toyota-p32-표-분할-시도) | 파싱 · 레이아웃 검출·병합 | 서로 다른 구조를 표 상자 하나로 검출 | Structure · Toyota p32(연표 표 + 두 열 목록) | 부분 해결 | 레이아웃 모델이 세 구조를 상자 하나로 냄. 빠진 글자는 표 바로 뒤 파생 블록으로 보존(`table_unplaced_ocr`, 12줄). 흰 여백 기준 표 분할은 셀이 없는 자리 합이 11→18로 늘어 탈락. 2026-11-22 벡터 그래픽 덩어리 간격으로 세 조각으로 나눠 셀이 없는 자리 11→4, 27쪽 청크의 표 격자 신호 5→0([기록](docs/parsing/log/2026-11-22_structure.md#4-toyota-p32-벡터-그래픽-기준-표-분할p-02)). 놓친 숫자 11개는 표 뒤 파생 블록이 보존 |
+| [P-09](docs/parsing/log/2026-11-21_structure.md#44-uhd-설명서-p8-아이콘-칸) | 파싱 · 영역 인식 (VLM·OCR) | 표의 아이콘 셀 정보 누락 | Structure · UHD 설명서 p8 | 부분 해결 | 표 영역 안 PDF 이미지 참조(`table_pdf_images`)와 아이콘 칸 그림 표시(청크에서 `[image]`). 아이콘의 뜻은 글자가 없어 검색 텍스트에 들어가지 않음. 외부 VLM API 사용 여부는 미정. 2026-11-22 그림·차트 블록의 VLM 그림 설명 단계(`parsing/caption.py`)를 비교 실험용으로 구현([계획](docs/planning/PARSING_PARTIAL_ISSUES_PLAN.md#6-아이콘그림의-뜻p-09) 6절). 표 칸 아이콘은 대상이 아님. 27쪽 37블록 중 31개 채택, 확인 못 한 말 14.4% |
+| [P-24](docs/parsing/log/2026-11-22_structure.md#61-판정-결과) | 파싱 · 영역 인식 (VLM·OCR) | Structure OCR이 그림 속 아이콘을 한자로 읽음 | Structure · RAG p4, UHD p8 | 부분 해결 | 그림 영역을 PP-OCR과 Qwen3-VL로 다시 읽어 어느 쪽도 지지하지 않고 텍스트층 단어도 없는 줄을 그림 글에서 뺌(`ocr_agreement`). 27쪽에서 `圆`·`园`·`次`·`围`가 빠지고 텍스트층 있는 줄 215개 중 잘못 뺀 줄 0. 아이콘 쪽 정답은 없음. VLM 반복 출력 수정 뒤 27쪽 재실행 전 |
 | [C-13](docs/chunking/log/2026-11-13_vl.md#52-약어에서-문장-분할) | 청킹 · 표 변환·길이 맞추기 | 영어 문장 규칙이 약어에서 잘못 나눌 수 있음 | 전체 · 실제 사례 0건 | 한계 | 영어 문장 경계 정규식 사용. 최신 실행에서 이 규칙을 탄 조각은 1개이고 실제 잘못 나눈 곳은 0건. 상한을 128토큰까지 낮춰도 0건 |
+| [P-20](docs/parsing/log/2026-11-21_vl.md#52-pp-ocr-오인식) | 파싱 · 차트·수식 인식 | 차트 PP-OCR 오인식 | VL · 슬라이드 p6·p15, 산점도 p16 | 한계 | 텍스트층이 없는 스캔 슬라이드라 대조할 원문이 없어 탐지·수정하지 않음. p6은 한중일 문자 신호로만 드러남. 2026-11-22 Structure 스캔 페이지 원본 해상도 렌더링은 실험 E2에서 F1이 나빠져 끔([기록](docs/parsing/log/2026-11-22_structure.md#2-e2-스캔-페이지-렌더링-해상도)). 낮은 점수 OCR 신호는 적용 |
 
 ## 구조와 코드 읽는 순서
 
@@ -126,9 +112,15 @@ PP-StructureV3 비교 경로를 다시 복구했다. 이전 27페이지 실패 �
 │  ├─ docs_check.py        # PR 문서 갱신·링크·이슈 상태 일치 검사. 표준 라이브러리만 사용
 │  ├─ diagram_check.py     # Mermaid 그림 렌더링·선 교차·상자/라벨 겹침 검사
 │  ├─ limits_distribution.py # 저장된 파싱 실행에서 규칙 검사 임계값(LIMITS) 측정값 분포. 읽기만 함
+│  ├─ night_run.py         # 모델 단계를 정한 시간대(예: 0~6시)에만 차례로 실행하고, 끝 시각에 멈춘 단계를 다음 시간대에 이어 함
 │  └─ diagram/             # 그림 검사용 npm 의존성 고정(package.json·lock), 좌표 측정 스크립트, 브라우저 옵션
 ├─ configs/
 │  ├─ parsing_run.json       # 입력·파서·장치·출력·기록·비교 설정
+│  ├─ parsing_run_local_vl.json·parsing_run_local_structure.json # 로컬 PDF 입력 실행 설정
+│  ├─ rerecognition.json     # 재인식 대상·시도 목록·채택·타일 설정
+│  ├─ enrichment.json        # 보강 규칙별 설정·앞 단계 실행(base_runs)
+│  ├─ table_resplit.json     # 표 재분할 조각 수·흰 여백 기준·표 분할 기준
+│  ├─ quality_checks.json    # 규칙 검사 기준값(반복·텍스트층 대조·표 격자). 여러 단계가 함께 읽음
 │  ├─ selection.json
 │  ├─ experiment_recording.json # 기록·소스·메모리·모델 객체·실험 옵션
 │  ├─ experiment_evaluation.json # 매칭·위치·표 평가 설정
@@ -160,7 +152,15 @@ PP-StructureV3 비교 경로를 다시 복구했다. 이전 27페이지 실패 �
 │  ├─ run.py               # 8. 파싱 실행 본체, 기록 없는 진입점
 │  ├─ resume.py            # 중단 실행의 설정 복원·호환성 검사·재개 세션. 처리는 run.py가 맡음
 │  ├─ quality_checks.py    # 저장된 페이지의 순수 규칙 검사
-│  ├─ rerecognize.py       # 생성 한도에 닿은 VL 블록의 고해상도 재인식(후처리, 별도 폴더 저장)
+│  ├─ text_layer.py        # PDF 텍스트층 단어·줄·숫자·문자 체계 추출과 블록 대조용 기하 계산·XY-cut 영역 나누기
+│  ├─ table_text_layer.py  # 텍스트층 표 격자·행 정렬·기호 칸·빈 머리글·칸 글자 교정·후보 표 채택 검사(규칙 검사·보강이 사용)
+│  ├─ vector_graphics.py   # 원본 사본의 그리기 경로·덩어리·선 기준 표 추출(표 재분할·보강이 사용)
+│  ├─ rerecognize.py       # 문제 신호가 있는 VL 블록만 다시 인식(후처리, 별도 폴더 저장)
+│  ├─ enrich.py            # 원시 결과·텍스트층·앞 단계 결과로 파생 블록·대체 내용 계산(후처리, 모델 없음)
+│  ├─ table_resplit.py     # 상한에 닿았거나 셀이 없는 자리가 생긴 Structure 표를 벡터 그래픽 간격·흰 여백에서 나눠 다시 인식(후처리)
+│  ├─ caption.py           # 그림·차트 블록의 VLM 그림 설명을 근거 검사 뒤 파생 블록으로 저장(후처리, 비교 실험용)
+│  ├─ ocr_agreement.py     # 그림 속 OCR 줄을 다른 인식기로 다시 읽어 일치 기록(후처리, 보강·캡션이 읽음)
+│  ├─ render_check.py      # 그림 페이지 렌더링 해상도 규칙(E2)을 텍스트층 정답으로 채점(실험)
 │  ├─ validate_run.py      # 검사 실행·입력 조회·별도 보고서 저장
 │  └─ __init__.py
 ├─ chunking/               # 파싱 블록 → 구조 기반 청크. chunking → parsing(규칙 검사) → common
@@ -178,7 +178,7 @@ PP-StructureV3 비교 경로를 다시 복구했다. 이전 27페이지 실패 �
 │  ├─ run.py               # 적재·라벨 없는 저장 확인 진입점
 │  └─ __init__.py
 ├─ retrieval/              # 질문 → 채널별 검색·결합·리랭킹 순위. retrieval → embedding·indexing·parsing → common
-│  ├─ fusion.py            # 청크 → 페이지 집계(max)·RRF 결합
+│  ├─ fusion.py            # 청크 → 페이지 집계(max)·결합 방식(RRF·CombSUM·CombMNZ·DBSF·Tri-CHEF 제곱합)
 │  ├─ rerank.py            # Qwen3-VL-Reranker 점수
 │  ├─ run.py               # 검색 실행 진입점. 정답 파일을 읽지 않음
 │  └─ __init__.py
@@ -190,6 +190,10 @@ PP-StructureV3 비교 경로를 다시 복구했다. 이전 27페이지 실패 �
 │  ├─ planning/
 │  │  ├─ PROJECT_PLAN.md  # 설계·기술 선정 근거·실험 계획
 │  │  ├─ PARSING_VALIDATION_PLAN.md # 파싱 품질 검증 구현 계획
+│  │  ├─ PARSING_REMAINING_ISSUES_PLAN.md # 남은 파싱 이슈의 원인·수정 계획(2026-11-21)
+│  │  ├─ MAIN_PARSER_DECISION.md # 주 파서를 Structure로 바꾼 경위·근거·재검토 조건(2026-11-21)
+│  │  ├─ PARSING_SIGNAL_FOLLOWUP_PLAN.md # 남은 신호 원인과 수정 계획(2026-11-21, 적용)
+│  │  ├─ PARSING_PARTIAL_ISSUES_PLAN.md # 부분 해결·한계 파싱 이슈의 원인과 해결 방안(2026-11-21, 2026-11-22 코드 적용·실행 전)
 │  │  ├─ EXPERIMENT_COMPARISON_PLAN.md # 공통 실행 기록·단계별 전후 비교 설계
 │  │  ├─ EXPERIMENT_COMPARISON_USAGE.md # 현재 기록·비교·평가 사용법과 한계
 │  │  └─ RAG_LEARNING_PLAN.md # 기본 학습 커리큘럼
@@ -214,9 +218,12 @@ PP-StructureV3 비교 경로를 다시 복구했다. 이전 27페이지 실패 �
 │  ├─ test_parsing_adapters.py # 병합 설정·그룹 번호·그림 저장과 참조 검사
 │  ├─ test_experiments.py    # 기록·diff·복구/퇴행·모델/자원·파싱 연결 검증
 │  ├─ test_parsing_resume.py # 중단 재개·잔여 파일 보존·코드/원본/모델 불일치 거부·비교 기준 유지 검증
-│  ├─ test_parsing_rerecognize.py # 재인식 대상 선택·DPI 재시도·채택/거부·원본 미변경 검증
+│  ├─ test_parsing_rerecognize.py # 재인식 대상 선택·DPI 재시도·등급 채택·타일 재분할·원본 미변경 검증
+│  ├─ test_parsing_enrich.py # 보강·텍스트층 신호·열 방향 등차·청킹 재검사 검증
+│  ├─ test_parsing_table_text_layer.py # 텍스트층으로 다시 만든 표 채택·기호 칸·머리글·XY-cut·빠진 줄·표 분할·이어서 바꾸기 검증
+│  ├─ test_parsing_partial_issues.py # 칸 글자 교정·후보 검사·벡터 그래픽 표 분할·아이콘 글자·스캔 DPI·낮은 OCR 점수·그림 설명 청크 검증
 │  ├─ test_chunking.py       # 표 변환·제목 묶음·캡션·길이 분할·겹침·누락 보고·재인식 적용 검증
-│  └─ test_retrieval.py      # 정규화·포인트 ID·질문 파일·문서 필터·페이지 집계·RRF·검색 지표·실패 단계 검증
+│  └─ test_retrieval.py      # 정규화·포인트 ID·질문 파일·문서 필터·페이지 집계·결합 방식·점수 채우기·리랭킹 설정·검색 지표·실패 단계 검증
 └─ outputs/
 ```
 
@@ -346,6 +353,13 @@ python -m pip install -r requirements.txt --extra-index-url https://download.pyt
 `sudo apt-get install libgl1 libglib2.0-0t64`로 시스템 라이브러리를 추가했다. 설치 확인은 import·`main.py --check`·테스트까지이며
 이 환경에서 모델 가중치를 받거나 실제 추론을 실행하지는 않았다. 기존 결과는 모두 Windows 11에서 만든 것이다.
 
+컨테이너를 다시 시작하면 apt로 설치한 라이브러리가 사라지고, 2026-11-15에는 apt 자체가 동작하지 않았다([E-03](docs/environment/log/2026-11-11_system-packages-lost.md)).
+그래서 같은 라이브러리의 .deb를 해시를 확인해 홈 폴더 `~/.local/syslibs/`에 풀어 두었다. 이 경우 실행 명령 앞에 다음을 준다.
+
+```bash
+export LD_LIBRARY_PATH=$HOME/.local/syslibs/usr/lib/x86_64-linux-gnu
+```
+
 기록한 PaddlePaddle은 CPU 버전이다. GPU 실행은 검증하지 않았으며, GPU에는 대응 Paddle 패키지와 드라이버가 필요하다.
 설치 방식과 Python 지원 범위는 [PaddleOCR-VL 공식 실행 안내](https://www.paddleocr.ai/main/en/version3.x/pipeline_usage/PaddleOCR-VL.html)를 참고한다.
 
@@ -426,7 +440,7 @@ python -B -m experiments.parsing_stage \
 재개 처리를 넣으며 `parsing/run.py`가 바뀌었으므로 2026-11-10 이전에 중단된 실행은 `--check`에서 코드 불일치로 거부된다.
 모의 실행 테스트만 확인했고, 실제 모델 추론을 이어서 실행한 결과는 아직 없다.
 
-PP-StructureV3는 다음 명령으로 실행한다. 문자 OCR은 PP-OCRv6 medium,
+PP-StructureV3는 다음 명령으로 실행한다. PP-OCR은 PP-OCRv6 medium,
 수식은 비교 후보인 `PP-FormulaNet_plus-L`을 사용한다. 이 선택이 VL보다 정확하다는 실측 결론은 아니다.
 
 ```bash
@@ -568,9 +582,9 @@ python3 -B -m tools.limits_distribution \
 표 격자가 정상이어도 숫자가 잘못된 행에 있을 수 있다. 원문 줄·셀 정렬과 개선 모델 재실행은 이후 단계다.
 VLM/API 검토는 선택지로 유지하며 현재 검사에는 사용하지 않는다.
 
-## 생성 한도 블록 재인식
+## 최대 생성 길이에 닿은 블록 재인식
 
-VL 출력이 생성 한도에 닿아 잘린 블록(반복 출력)만 원본 PDF 영역을 높은 DPI로 다시 렌더링해 같은 모델로 다시 인식한다.
+VL 블록 중 문제 신호(최대 생성 길이, 잘린 단어, 영문 블록의 한중일 문자, 낮은 표 숫자 재현율)가 있는 블록만 원본 PDF 영역을 대상별 DPI로 다시 렌더링해 같은 모델로 다시 인식한다.
 입력 실행·모델·DPI·채택 규칙은 [configs/rerecognition.json](configs/rerecognition.json)에서 정한다.
 입력 실행 폴더는 읽기만 하고 `outputs/rerecognition_vl_<UTC>/`를 새로 만든다. 실행하면 VL 인식 모델(약 2GB)을 불러오고
 블록당 수 분~수십 분 CPU 추론을 한다. 실행 폴더의 원본 PDF 사본(`source.pdf`)이 있어야 한다.
@@ -580,14 +594,99 @@ VL 출력이 생성 한도에 닿아 잘린 블록(반복 출력)만 원본 PDF 
 .venv/bin/python -B -m parsing.rerecognize
 ```
 
-문제 발견부터 원인·해결책 선택·결과까지는 [VL 생성 한도 반복](docs/parsing/log/2026-11-11_vl.md#4-vlm-영역-인식-생성-한도까지-반복된-출력)에 정리했다.
+문제 발견부터 원인·해결책 선택·결과까지는 [VL 최대 생성 길이까지 반복](docs/parsing/log/2026-11-11_vl.md#4-vlm-영역-인식-최대-생성-길이까지-반복된-출력)과
+[이슈 수정 재파싱 VL 7절](docs/parsing/log/2026-11-16_vl.md#7-후처리-재인식)에 정리했다.
+
+보강과 표 재분할도 같은 방식으로 끝난 파싱 실행을 읽기만 하고 새 폴더(`outputs/enrichment_<파서>_<UTC>/`, `outputs/table_resplit_structure_<UTC>/`)에 쓴다.
+입력 실행은 [configs/enrichment.json](configs/enrichment.json)·[configs/table_resplit.json](configs/table_resplit.json)의 `input_run`이나 `--input-run`으로 정한다.
+보강은 모델을 불러오지 않고, 표 재분할은 Structure 표 모델을 불러와 조각당 수십 초 CPU 추론을 한다.
+2026-11-21부터 순서는 재인식·표 재분할 → 보강이다. 보강 설정의 `base_runs`에 앞 두 단계 실행을 적으면 바뀐 내용을 기준으로 규칙을 계산한다
+(입력 실행 해시가 다른 실행은 건너뛴다). 재인식의 PP-OCR 시도는 처음 쓸 때 PP-OCRv6 모델을 캐시(`~/.paddlex/official_models`)에서 불러온다.
+
+```bash
+.venv/bin/python -B -m parsing.enrich --input-run outputs/<파싱 실행 폴더>
+.venv/bin/python -B -m parsing.table_resplit --check   # 대상 표만 출력, 모델 로딩·파일 생성 없음
+.venv/bin/python -B -m parsing.table_resplit
+```
+
+2026-11-22부터 표 재분할의 벡터 그래픽 분할과 보강의 선 기준 표 후보는 입력 실행의 원본 사본(`documents/<문서 ID>/source.pdf`)을 열고,
+페이지 JSON의 `source_sha256`과 다르면 멈춘다.
+
+그림 설명은 [configs/caption.json](configs/caption.json)의 입력 실행에서 그림·차트 블록을 원본 사본에서 렌더링해 VLM으로 설명하고
+`outputs/caption_<파서>_<UTC>/`에 쓴다(`blocks.jsonl`은 보강과 같은 형식이라 청킹의 `enrichment_runs`에 넣어 읽는다).
+처음 실행하면 모델 가중치(약 4.3GB)를 Hugging Face 캐시에 내려받고, 블록당 CPU 추론 수십 초~수 분이 든다.
+`--max-targets N`은 앞의 N개만 처리한다(동작 확인용, 실행 기록에 남는다). 2026-12-02부터 이 시험 실행은 `--output-root`로
+`outputs/` 밖의 폴더를 지정해야 한다. 기록으로 보관하는 `outputs/`에 동작 확인용 폴더가 쌓이지 않게 하기 위해서다.
+
+```bash
+.venv/bin/python -B -m parsing.caption --check   # 대상 블록 수만 출력, 모델 로딩·다운로드·파일 생성 없음
+.venv/bin/python -B -m parsing.caption
+```
+
+2026-11-22부터 캡션 설정 v2의 `ocr_agreement.run`에 인식기 일치 실행을 적으면 믿지 않는 OCR 줄을 근거에서 뺀다.
+인식기 일치 기록은 [configs/ocr_agreement.json](configs/ocr_agreement.json)의 입력 실행에서 그림 영역을 PP-OCR과 Qwen3-VL로 다시 읽고
+`outputs/ocr_agreement_structure_<UTC>/`에 쓴다. 보강 설정에서 규칙 `ocr_agreement`를 켜고 `ocr_agreement.run`에 이 폴더를 적으면 판정한다
+(`icon_ocr_tokens`와 함께 켤 수 없다). PaddleOCR이 OpenCV를 불러오므로 이 컨테이너에서는 홈 폴더에 푼 시스템 라이브러리를 지정한다([E-03](docs/environment/log/2026-11-11_system-packages-lost.md)).
+
+```bash
+.venv/bin/python -B -m parsing.ocr_agreement --check   # 대상 영역·줄 수만 출력, 모델 로딩·파일 생성 없음
+LD_LIBRARY_PATH=$HOME/.local/syslibs/usr/lib/x86_64-linux-gnu .venv/bin/python -B -m parsing.ocr_agreement
+```
+
+2026-11-30부터 인식기 일치 기록은 인식기마다 자식 프로세스를 하나씩 차례로 띄운다. 두 모델을 한 프로세스에 함께 올리던 실행이
+컨테이너 메모리 한도(16GiB)에서 강제 종료됐기 때문이다(Qwen3-VL-2B float32만 돌 때도 다른 작업이 메모리를 쓰면 종료됨, 2026-11-30).
+
+2026-12-02부터 그림 설명과 인식기 일치의 Qwen3-VL 설정에 `quantization`이 있다. `null`이면 `dtype`으로 그대로 올리고,
+`"dynamic_int8"`이면 배포된 bfloat16 가중치를 올린 뒤 선형 층을 하나씩 int8로 바꾼다(PyTorch 동적 양자화, 출력 채널마다 배율,
+CPU·`dtype` float32만). 가중치 메모리를 줄이려는 것이고, 품질 변화는 27쪽 float32 실행과 비교해 정한다(아직 실제 모델로 실행하지 않음).
+이 API는 PyTorch가 제거 예정으로 표시했다([pytorch#184982](https://github.com/pytorch/pytorch/issues/184982), torch 2.15는 경고만 냄).
+두 단계는 처리 단위마다 프로세스의 최대 메모리(`peak_rss_kib`)를 남기고 요약에 최댓값을 적는다.
+
+모델을 쓰는 단계(표 재분할, 그림 설명, 인식기 일치, 임베딩, 검색)는 도중에 멈추면 같은 명령에 `--resume <멈춘 출력 폴더>`를 붙여
+끝나지 않은 단위(표·그림·영역·배치·리랭킹 쌍)만 이어서 처리한다. 설정·입력이 처음 실행과 다르거나 이미 끝난 폴더는 거부하고,
+이어 한 시각과 코드 해시는 그 폴더의 `resumes.jsonl`에 남는다. 이 기능 이전 코드로 만든 폴더는 이어 할 수 없다.
+
+```bash
+LD_LIBRARY_PATH=$HOME/.local/syslibs/usr/lib/x86_64-linux-gnu .venv/bin/python -B -m parsing.ocr_agreement --resume outputs/<멈춘 폴더>
+```
+
+모델 단계는 다른 작업과 메모리를 나눠 쓰지 않도록 한국 시각 0~6시에만 돌린다(2026-12-02). 이 컨테이너에는 cron·at이 없어
+[tools/night_run.py](tools/night_run.py)를 띄워 둔다. 띄우자마자 단계마다 `--check`로 설정을 확인하고, 시작 시각까지 기다린 뒤
+단계를 순서대로 하나씩 실행한다. 끝 시각에는 단계의 프로세스 그룹 전체에 SIGTERM(기다린 뒤 SIGKILL)을 보내고, 다음 날 같은 시각에
+단계가 출력한 폴더로 `--resume`을 붙여 이어 한다. 오류로 끝난 단계는 다음 날 다시 해 보고 `--max-failures`번을 넘으면 멈춘다.
+기억한 폴더는 프로세스 메모리에만 있으므로, 컨테이너가 다시 시작되면 로그의 `output_dir` 줄을 보고 단계 명령에 `--resume <폴더>`를
+붙여 다시 띄운다. 로그는 파일 하나에 계속 덧붙인다(`logs/`는 git에서 뺀다).
+
+```bash
+mkdir -p logs
+LD_LIBRARY_PATH=$HOME/.local/syslibs/usr/lib/x86_64-linux-gnu setsid nohup .venv/bin/python -B tools/night_run.py \
+  --start 00:00 --end 06:00 --timezone Asia/Seoul \
+  --step ".venv/bin/python -B -m parsing.ocr_agreement" \
+  --step ".venv/bin/python -B -m parsing.caption" >> logs/night_run.log 2>&1 &
+tail -f logs/night_run.log   # 진행 확인(Ctrl+C는 보기만 끝내고 실행은 계속된다)
+```
+
+실험 E2 채점은 [configs/render_check.json](configs/render_check.json)의 입력 실행에서 텍스트층 있는 페이지를 그림 페이지 상태로 바꿔
+Structure 모델로 두 번씩 파싱하고 `outputs/render_check_structure_<UTC>/`에 쓴다(조건 2 × 20쪽 × 2회).
+
+```bash
+.venv/bin/python -B -m parsing.render_check --check   # 시험 조건·대상 수만 출력
+LD_LIBRARY_PATH=$HOME/.local/syslibs/usr/lib/x86_64-linux-gnu .venv/bin/python -B -m parsing.render_check
+```
+
+스캔 페이지를 원본 해상도로 렌더링하는 실험 E2는 설정 하나로 실행한다(선정 목록: 스캔 2쪽, 상한 300 DPI). Structure 모델을 불러와 새 파싱 실행 폴더를 만든다.
+
+```bash
+.venv/bin/python -B main.py --config configs/parsing_run_local_structure_e2.json --check
+.venv/bin/python -B main.py --config configs/parsing_run_local_structure_e2.json
+```
 
 ## 청킹 실행
 
 파싱 실행 폴더의 페이지 JSON을 읽어 구조 기반 청크를 만든다. 입력·크기·라벨 역할·토크나이저는
 [configs/chunking.json](configs/chunking.json)에서 정하고, 입력 실행마다 `outputs/chunking_<파서>_<UTC>/`를 새로 만든다.
 처음 실행하면 Qwen3-Embedding-8B의 토크나이저·설정 JSON만 Hugging Face 캐시에 내려받는다(가중치 제외).
-`rerecognition_runs`의 재인식 결과는 입력 실행 `run.json` 해시가 같을 때만 적용한다. Windows에서 `core.autocrlf=true`로 받은 결과 JSON은 CRLF로 바뀌어 해시가 달라지므로 적용되지 않는다.
+`rerecognition_runs`의 재인식 결과와 `enrichment_runs`의 보강·표 재분할 결과는 입력 실행 `run.json` 해시가 같을 때만 적용한다. Windows에서 `core.autocrlf=true`로 받은 결과 JSON은 CRLF로 바뀌어 해시가 달라지므로 적용되지 않는다.
 
 ```bash
 .venv/bin/python -B -m chunking.run --check   # 설정·입력 확인, 파일 생성 없음
@@ -672,16 +771,20 @@ python3 -I tools/diagram_check.py --config .github/docs-check.json
 | [EXPERIMENT_COMPARISON_USAGE.md](docs/planning/EXPERIMENT_COMPARISON_USAGE.md) | 현재 기록·비교 CLI, 설정값의 의미, 정답 파일 구조, 검증 방법·제한 |
 | [DATA_SPEC.md](docs/data/DATA_SPEC.md) | 선정 문서·페이지·관찰 특성 |
 | [PARSING_VALIDATION_PLAN.md](docs/planning/PARSING_VALIDATION_PLAN.md) | 공통 품질 검증 단계의 입력·출력, 규칙·원본 대조·재인식, 지표·완료 기준 |
+| [PARSING_REMAINING_ISSUES_PLAN.md](docs/planning/PARSING_REMAINING_ISSUES_PLAN.md) | 해결 상태가 아닌 파싱 이슈 10개의 남은 원인, 텍스트층 표 대조·XY-cut·PP-OCR·표 분할 수정안, 버린 대안, 검증 방법 |
+| [MAIN_PARSER_DECISION.md](docs/planning/MAIN_PARSER_DECISION.md) | 주 파서를 VL에서 Structure로 바꾼 경위, 27쪽 근거(시간·메모리·고칠 수 없는 실수), 검토한 하이브리드 선택지, 다시 검토할 조건 |
+| [PARSING_SIGNAL_FOLLOWUP_PLAN.md](docs/planning/PARSING_SIGNAL_FOLLOWUP_PLAN.md) | 규칙 0.5.0 뒤 남은 신호의 원인, 반복 목차 탭 제외·깨진 각주 교체·span 단위 칸 규칙·거짓 신호 수정(적용) |
+| [PARSING_PARTIAL_ISSUES_PLAN.md](docs/planning/PARSING_PARTIAL_ISSUES_PLAN.md) | 부분 해결·한계 이슈(P-23 표 칸, P-02, P-24, 스캔 페이지 OCR, P-09)의 원인과 해결 방안: 공백·선 기준 표 후보와 칸 글자 교정, 벡터 그래픽으로 표 상자 나누기, 아이콘 OCR 글자 거르기, 스캔 페이지 렌더링 해상도. 미적용 |
 | [파싱 README](docs/parsing/README.md) | 파서·옵션·DPI·재인식 등 설계 결정과 이유, 페이지 JSON을 읽는 코드, 현재 상태 |
-| [파싱 기록](docs/parsing/log/README.md) | 실행 묶음(첫 실행, 병합 해제 재파싱)·모델(VL, Structure)별 기록, 타임라인, 이슈 목록(모듈 > 유형 > 케이스, 상태·해결 방법). 영역 병합, 생성 한도 반복과 재인식, 색 순서, Structure 표·차트 문제 |
+| [파싱 기록](docs/parsing/log/README.md) | 실행 묶음(첫 실행, 병합 해제 재파싱, 원인 조사, 이슈 수정 재파싱)·모델(VL, Structure)별 기록, 타임라인, 이슈 목록(모듈 > 유형 > 케이스, 상태·해결 방법). 영역 병합, 최대 생성 길이까지 반복과 재인식, 색 순서, Structure 표·차트 문제 |
 | [청킹 README](docs/chunking/README.md) | 구조 기반 청킹의 결정·데이터 흐름·강제 분할·설정·출력 형식·한계 |
-| [청킹 기록](docs/chunking/log/README.md) | 실행 묶음(첫 청킹, 재파싱·재인식 입력)·모델별 기록, 타임라인, 이슈 목록과 같은 묶음의 VL·Structure 비교 표 |
+| [청킹 기록](docs/chunking/log/README.md) | 실행 묶음(첫 청킹, 재파싱·재인식 입력, 원인 조사, 이슈 수정 재파싱 입력)·모델별 기록, 타임라인, 이슈 목록과 같은 묶음의 VL·Structure 비교 표 |
 | [환경 기록](docs/environment/log/README.md) | 컨테이너 종료, 시스템 패키지 소실, Windows CRLF 해시 불일치 |
 | [2026-11-06_code-review.md](docs/reviews/2026-11-06_code-review.md) | 코드 리뷰 지적 사항, 수정 내용과 검증, 남은 항목 |
 | [RAG_LEARNING_PLAN.md](docs/planning/RAG_LEARNING_PLAN.md) | 별도로 보존하는 기본 학습 커리큘럼 |
 | [AGENTS.md](AGENTS.md) | 탑다운 학습, 코드·주석·글쓰기, 하드코딩 금지, 파일 변경·커밋·푸시 규칙 |
 | [docs/AGENTS.md](docs/AGENTS.md) | docs 안의 폴더 구조, 단계 README, 실행 묶음·모델별 기록(log), 타임라인·이슈 목록·남은 이슈 관리, 그림 종류와 렌더링 확인, 이전 형식 문서의 이동 규칙 |
-| [outputs/AGENTS.md](outputs/AGENTS.md) | 실행 결과 폴더의 생성·보존 규칙, 줄바꿈과 해시, 커밋할 파일과 50MB 초과 파일 처리 |
+| [outputs/AGENTS.md](outputs/AGENTS.md) | 실행 결과 폴더의 생성·보존 규칙, 끝나지 못한 폴더를 지우는 조건, 줄바꿈과 해시, 커밋할 파일과 50MB 초과 파일 처리 |
 
 현재 범위의 전체 코드를 먼저 보고 주석을 따라 이해·실행·수정한다.
 전체 데이터 흐름과 실제 코드의 입력·출력 예시를 먼저 확인하고, 상세 설명은 실행 진입점부터 호출 순서대로 나눠 진행한다.

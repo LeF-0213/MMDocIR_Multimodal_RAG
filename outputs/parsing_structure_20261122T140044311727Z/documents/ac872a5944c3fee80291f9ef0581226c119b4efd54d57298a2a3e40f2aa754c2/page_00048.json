@@ -1,0 +1,1158 @@
+{
+  "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p48",
+  "id_origin": "project_generated",
+  "document_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2",
+  "document_name": "competitiveoutcomes-091006065143-phpapp01_95",
+  "page_number": 48,
+  "page_numbering": "pdf_viewer_1_based",
+  "page_index": 47,
+  "source_sha256": "964fc4748a7698dd5af398a714f97cf430ff93f8646b75021c43bfb392fae870",
+  "status": "ok",
+  "geometry": {
+    "coordinate_system": "pymupdf_unrotated_page_points",
+    "origin": "top_left_of_unrotated_page",
+    "unit": "point_1/72_inch",
+    "rotation_degrees": 0,
+    "mediabox": [
+      0.0,
+      0.0,
+      768.0,
+      576.0
+    ],
+    "cropbox": [
+      0.0,
+      0.0,
+      768.0,
+      576.0
+    ],
+    "rotated_page_rect": [
+      0.0,
+      0.0,
+      768.0,
+      576.0
+    ]
+  },
+  "native": {
+    "status": "empty",
+    "text": "",
+    "raw": {
+      "width": 768.0,
+      "height": 576.0,
+      "blocks": []
+    },
+    "extraction_flags": 195,
+    "sort": false
+  },
+  "images": {
+    "status": "ok",
+    "options": {
+      "hashes": true,
+      "xrefs": true
+    },
+    "digest_algorithm": "md5",
+    "digest_encoding": "hex",
+    "items": [
+      {
+        "number": 0,
+        "bbox": [
+          0.0,
+          0.0,
+          768.0,
+          576.0
+        ],
+        "transform": [
+          768.0,
+          0.0,
+          -0.0,
+          576.0,
+          0.0,
+          0.0
+        ],
+        "width": 1024,
+        "height": 768,
+        "colorspace": 3,
+        "cs-name": "DeviceRGB",
+        "xres": 96,
+        "yres": 96,
+        "bpc": 8,
+        "size": 107301,
+        "digest": "681ae5b119ce3ed6539c15f30d4b2f6b",
+        "has-mask": false,
+        "xref": 145
+      }
+    ]
+  },
+  "render": {
+    "status": "ok",
+    "dpi": 144,
+    "dpi_rule": null,
+    "width": 1536,
+    "height": 1152,
+    "coordinate_system": "rendered_page_image_pixels",
+    "origin": "top_left",
+    "unit": "pixel",
+    "render_color_order": "RGB",
+    "input_color_order": "BGR",
+    "annotation_included": true,
+    "pixmap_origin_pixels": [
+      0,
+      0
+    ],
+    "pixel_to_pdf_matrix": [
+      0.5,
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      0.0
+    ]
+  },
+  "page_image": {
+    "path": "documents/ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2/page_00048.png",
+    "sha256": "1a258f7a8c79a3fb11a3c9dafe46ba3d7c520c83567ea950c2808becd2f18b86"
+  },
+  "parsing": {
+    "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p48",
+    "source": "pp_structure_v3",
+    "status": "ok",
+    "raw": {
+      "res": {
+        "input_path": null,
+        "page_index": null,
+        "page_count": null,
+        "width": 1536,
+        "height": 1152,
+        "model_settings": {
+          "use_doc_preprocessor": true,
+          "use_seal_recognition": false,
+          "use_table_recognition": true,
+          "use_formula_recognition": true,
+          "use_chart_recognition": true,
+          "use_region_detection": true,
+          "format_block_content": false,
+          "markdown_ignore_labels": []
+        },
+        "parsing_res_list": [
+          {
+            "block_label": "text",
+            "block_content": "Slides by:\nRussell James III, J.D., Ph.D., CFP®\nAssociate Professor \nDivision of Personal Financial Planning \nTexas Tech University \nrussell.james@ttu.edu \n",
+            "block_bbox": [
+              28,
+              2,
+              836,
+              358
+            ],
+            "block_id": 0,
+            "block_order": 1
+          },
+          {
+            "block_label": "image",
+            "block_content": "",
+            "block_bbox": [
+              1177,
+              0,
+              1535,
+              497
+            ],
+            "block_id": 1,
+            "block_order": null
+          },
+          {
+            "block_label": "text",
+            "block_content": "Please use these slides!\nIf you think you might use anything here in a classroom,please CLICK HÉRE to let me know.Thanks!\n",
+            "block_bbox": [
+              29,
+              442,
+              1337,
+              766
+            ],
+            "block_id": 2,
+            "block_order": 2
+          },
+          {
+            "block_label": "text",
+            "block_content": "The outline for this behavioral economics series is at http://www.slideshare.net/rnja8c/outline-for-behavioraleconomics-course-component ",
+            "block_bbox": [
+              31,
+              852,
+              1376,
+              1028
+            ],
+            "block_id": 3,
+            "block_order": 3
+          }
+        ],
+        "doc_preprocessor_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_orientation_classify": false,
+            "use_doc_unwarping": false
+          },
+          "angle": -1
+        },
+        "layout_det_res": {
+          "input_path": null,
+          "page_index": null,
+          "boxes": [
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9375885725021362,
+              "coordinate": [
+                31.16485595703125,
+                852.14990234375,
+                1376.64013671875,
+                1028.4017333984375
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.8749022483825684,
+              "coordinate": [
+                28.938568115234375,
+                2.3398590087890625,
+                836.0648193359375,
+                358.40814208984375
+              ]
+            },
+            {
+              "cls_id": 1,
+              "label": "image",
+              "score": 0.781536340713501,
+              "coordinate": [
+                1177.243896484375,
+                0.244232177734375,
+                1535.348876953125,
+                497.9788513183594
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.6133006811141968,
+              "coordinate": [
+                29.05548095703125,
+                442.8297119140625,
+                1337.062744140625,
+                766.815185546875
+              ]
+            }
+          ]
+        },
+        "overall_ocr_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_preprocessor": false,
+            "use_textline_orientation": true
+          },
+          "dt_polys": [
+            [
+              [
+                36,
+                2
+              ],
+              [
+                238,
+                2
+              ],
+              [
+                238,
+                55
+              ],
+              [
+                36,
+                55
+              ]
+            ],
+            [
+              [
+                35,
+                66
+              ],
+              [
+                730,
+                62
+              ],
+              [
+                730,
+                113
+              ],
+              [
+                35,
+                117
+              ]
+            ],
+            [
+              [
+                38,
+                129
+              ],
+              [
+                446,
+                129
+              ],
+              [
+                446,
+                173
+              ],
+              [
+                38,
+                173
+              ]
+            ],
+            [
+              [
+                36,
+                186
+              ],
+              [
+                836,
+                190
+              ],
+              [
+                836,
+                240
+              ],
+              [
+                36,
+                236
+              ]
+            ],
+            [
+              [
+                36,
+                249
+              ],
+              [
+                479,
+                252
+              ],
+              [
+                479,
+                300
+              ],
+              [
+                36,
+                297
+              ]
+            ],
+            [
+              [
+                36,
+                313
+              ],
+              [
+                512,
+                313
+              ],
+              [
+                512,
+                360
+              ],
+              [
+                36,
+                360
+              ]
+            ],
+            [
+              [
+                39,
+                444
+              ],
+              [
+                589,
+                444
+              ],
+              [
+                589,
+                495
+              ],
+              [
+                39,
+                495
+              ]
+            ],
+            [
+              [
+                36,
+                512
+              ],
+              [
+                1343,
+                513
+              ],
+              [
+                1343,
+                570
+              ],
+              [
+                36,
+                569
+              ]
+            ],
+            [
+              [
+                201,
+                565
+              ],
+              [
+                938,
+                565
+              ],
+              [
+                938,
+                703
+              ],
+              [
+                201,
+                703
+              ]
+            ],
+            [
+              [
+                34,
+                635
+              ],
+              [
+                198,
+                635
+              ],
+              [
+                198,
+                696
+              ],
+              [
+                34,
+                696
+              ]
+            ],
+            [
+              [
+                958,
+                636
+              ],
+              [
+                1325,
+                638
+              ],
+              [
+                1325,
+                690
+              ],
+              [
+                958,
+                688
+              ]
+            ],
+            [
+              [
+                34,
+                713
+              ],
+              [
+                228,
+                713
+              ],
+              [
+                228,
+                769
+              ],
+              [
+                34,
+                769
+              ]
+            ],
+            [
+              [
+                36,
+                853
+              ],
+              [
+                1262,
+                854
+              ],
+              [
+                1262,
+                905
+              ],
+              [
+                36,
+                904
+              ]
+            ],
+            [
+              [
+                37,
+                922
+              ],
+              [
+                1379,
+                922
+              ],
+              [
+                1379,
+                976
+              ],
+              [
+                37,
+                976
+              ]
+            ],
+            [
+              [
+                95,
+                982
+              ],
+              [
+                810,
+                984
+              ],
+              [
+                810,
+                1031
+              ],
+              [
+                95,
+                1029
+              ]
+            ]
+          ],
+          "text_det_params": {
+            "limit_side_len": 736,
+            "limit_type": "min",
+            "thresh": 0.3,
+            "max_side_limit": 4000,
+            "box_thresh": 0.6,
+            "unclip_ratio": 1.5
+          },
+          "text_type": "general",
+          "textline_orientation_angles": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "text_rec_score_thresh": 0.0,
+          "return_word_box": false,
+          "rec_texts": [
+            "Slides by:",
+            "Russell James III, J.D., Ph.D., CFP®",
+            "Associate Professor",
+            "Division of Personal Financial Planning",
+            "Texas Tech University",
+            "russell.james@ttu.edu",
+            "Please use these slides!",
+            "If you think you might use anything here in a classroom,",
+            "CLICK HÉRE",
+            "please",
+            "to let me know.",
+            "Thanks!",
+            "The outline for this behavioral economics series is at",
+            "http://www.slideshare.net/rnja8c/outline-for-behavioral-",
+            "economics-course-component"
+          ],
+          "rec_scores": [
+            0.9999869465827942,
+            0.9802110195159912,
+            0.9999958872795105,
+            0.999989926815033,
+            0.9999906420707703,
+            0.9999955296516418,
+            0.9999892115592957,
+            0.9997039437294006,
+            0.8982410430908203,
+            0.9999988079071045,
+            0.985970675945282,
+            0.9999775886535645,
+            0.995429515838623,
+            0.9999871850013733,
+            0.999985933303833
+          ],
+          "rec_polys": [
+            [
+              [
+                36,
+                2
+              ],
+              [
+                238,
+                2
+              ],
+              [
+                238,
+                55
+              ],
+              [
+                36,
+                55
+              ]
+            ],
+            [
+              [
+                35,
+                66
+              ],
+              [
+                730,
+                62
+              ],
+              [
+                730,
+                113
+              ],
+              [
+                35,
+                117
+              ]
+            ],
+            [
+              [
+                38,
+                129
+              ],
+              [
+                446,
+                129
+              ],
+              [
+                446,
+                173
+              ],
+              [
+                38,
+                173
+              ]
+            ],
+            [
+              [
+                36,
+                186
+              ],
+              [
+                836,
+                190
+              ],
+              [
+                836,
+                240
+              ],
+              [
+                36,
+                236
+              ]
+            ],
+            [
+              [
+                36,
+                249
+              ],
+              [
+                479,
+                252
+              ],
+              [
+                479,
+                300
+              ],
+              [
+                36,
+                297
+              ]
+            ],
+            [
+              [
+                36,
+                313
+              ],
+              [
+                512,
+                313
+              ],
+              [
+                512,
+                360
+              ],
+              [
+                36,
+                360
+              ]
+            ],
+            [
+              [
+                39,
+                444
+              ],
+              [
+                589,
+                444
+              ],
+              [
+                589,
+                495
+              ],
+              [
+                39,
+                495
+              ]
+            ],
+            [
+              [
+                36,
+                512
+              ],
+              [
+                1343,
+                513
+              ],
+              [
+                1343,
+                570
+              ],
+              [
+                36,
+                569
+              ]
+            ],
+            [
+              [
+                201,
+                565
+              ],
+              [
+                938,
+                565
+              ],
+              [
+                938,
+                703
+              ],
+              [
+                201,
+                703
+              ]
+            ],
+            [
+              [
+                34,
+                635
+              ],
+              [
+                198,
+                635
+              ],
+              [
+                198,
+                696
+              ],
+              [
+                34,
+                696
+              ]
+            ],
+            [
+              [
+                958,
+                636
+              ],
+              [
+                1325,
+                638
+              ],
+              [
+                1325,
+                690
+              ],
+              [
+                958,
+                688
+              ]
+            ],
+            [
+              [
+                34,
+                713
+              ],
+              [
+                228,
+                713
+              ],
+              [
+                228,
+                769
+              ],
+              [
+                34,
+                769
+              ]
+            ],
+            [
+              [
+                36,
+                853
+              ],
+              [
+                1262,
+                854
+              ],
+              [
+                1262,
+                905
+              ],
+              [
+                36,
+                904
+              ]
+            ],
+            [
+              [
+                37,
+                922
+              ],
+              [
+                1379,
+                922
+              ],
+              [
+                1379,
+                976
+              ],
+              [
+                37,
+                976
+              ]
+            ],
+            [
+              [
+                95,
+                982
+              ],
+              [
+                810,
+                984
+              ],
+              [
+                810,
+                1031
+              ],
+              [
+                95,
+                1029
+              ]
+            ]
+          ],
+          "rec_boxes": [
+            [
+              36,
+              2,
+              238,
+              55
+            ],
+            [
+              35,
+              62,
+              730,
+              117
+            ],
+            [
+              38,
+              129,
+              446,
+              173
+            ],
+            [
+              36,
+              186,
+              836,
+              240
+            ],
+            [
+              36,
+              249,
+              479,
+              300
+            ],
+            [
+              36,
+              313,
+              512,
+              360
+            ],
+            [
+              39,
+              444,
+              589,
+              495
+            ],
+            [
+              36,
+              512,
+              1343,
+              570
+            ],
+            [
+              201,
+              565,
+              938,
+              703
+            ],
+            [
+              34,
+              635,
+              198,
+              696
+            ],
+            [
+              958,
+              636,
+              1325,
+              690
+            ],
+            [
+              34,
+              713,
+              228,
+              769
+            ],
+            [
+              36,
+              853,
+              1262,
+              905
+            ],
+            [
+              37,
+              922,
+              1379,
+              976
+            ],
+            [
+              95,
+              982,
+              810,
+              1031
+            ]
+          ]
+        }
+      }
+    },
+    "blocks": [
+      {
+        "element_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p48:structure:0",
+        "id_origin": "project_generated",
+        "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p48",
+        "source": "pp_structure_v3",
+        "source_list_index": 0,
+        "model_block_id": 0,
+        "model_block_order": 1,
+        "model_group_id": null,
+        "label": "text",
+        "content": "Slides by:\nRussell James III, J.D., Ph.D., CFP®\nAssociate Professor \nDivision of Personal Financial Planning \nTexas Tech University \nrussell.james@ttu.edu \n",
+        "bbox_image_pixels": [
+          28.0,
+          2.0,
+          836.0,
+          358.0
+        ],
+        "polygon_pdf_points": [
+          [
+            14.0,
+            1.0
+          ],
+          [
+            418.0,
+            1.0
+          ],
+          [
+            418.0,
+            179.0
+          ],
+          [
+            14.0,
+            179.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          14.0,
+          1.0,
+          418.0,
+          179.0
+        ]
+      },
+      {
+        "element_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p48:structure:1",
+        "id_origin": "project_generated",
+        "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p48",
+        "source": "pp_structure_v3",
+        "source_list_index": 1,
+        "model_block_id": 1,
+        "model_block_order": null,
+        "model_group_id": null,
+        "label": "image",
+        "content": "",
+        "bbox_image_pixels": [
+          1177.0,
+          0.0,
+          1535.0,
+          497.0
+        ],
+        "polygon_pdf_points": [
+          [
+            588.5,
+            0.0
+          ],
+          [
+            767.5,
+            0.0
+          ],
+          [
+            767.5,
+            248.5
+          ],
+          [
+            588.5,
+            248.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          588.5,
+          0.0,
+          767.5,
+          248.5
+        ]
+      },
+      {
+        "element_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p48:structure:2",
+        "id_origin": "project_generated",
+        "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p48",
+        "source": "pp_structure_v3",
+        "source_list_index": 2,
+        "model_block_id": 2,
+        "model_block_order": 2,
+        "model_group_id": null,
+        "label": "text",
+        "content": "Please use these slides!\nIf you think you might use anything here in a classroom,please CLICK HÉRE to let me know.Thanks!\n",
+        "bbox_image_pixels": [
+          29.0,
+          442.0,
+          1337.0,
+          766.0
+        ],
+        "polygon_pdf_points": [
+          [
+            14.5,
+            221.0
+          ],
+          [
+            668.5,
+            221.0
+          ],
+          [
+            668.5,
+            383.0
+          ],
+          [
+            14.5,
+            383.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          14.5,
+          221.0,
+          668.5,
+          383.0
+        ]
+      },
+      {
+        "element_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p48:structure:3",
+        "id_origin": "project_generated",
+        "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p48",
+        "source": "pp_structure_v3",
+        "source_list_index": 3,
+        "model_block_id": 3,
+        "model_block_order": 3,
+        "model_group_id": null,
+        "label": "text",
+        "content": "The outline for this behavioral economics series is at http://www.slideshare.net/rnja8c/outline-for-behavioraleconomics-course-component ",
+        "bbox_image_pixels": [
+          31.0,
+          852.0,
+          1376.0,
+          1028.0
+        ],
+        "polygon_pdf_points": [
+          [
+            15.5,
+            426.0
+          ],
+          [
+            688.0,
+            426.0
+          ],
+          [
+            688.0,
+            514.0
+          ],
+          [
+            15.5,
+            514.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          15.5,
+          426.0,
+          688.0,
+          514.0
+        ]
+      }
+    ],
+    "block_count": 4,
+    "character_count": 411,
+    "input_image": {
+      "width": 1536,
+      "height": 1152,
+      "color_order": "BGR",
+      "coordinate_system": "rendered_page_image_pixels"
+    },
+    "result_images": {
+      "status": "ok",
+      "items": [
+        {
+          "reference": "imgs/img_in_image_box_1177_0_1535_497.jpg",
+          "path": "documents/ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2/page_00048/imgs/img_in_image_box_1177_0_1535_497.jpg",
+          "sha256": "c9a577c14d80a3b5c4f0fca540c270cd052c4e07b9e6a59547aa35c80a8a4cb5"
+        }
+      ]
+    },
+    "elapsed_seconds": 24.04499515099451,
+    "coordinate_status": "ok"
+  },
+  "review": {
+    "review_page_number": 48,
+    "status": "ok",
+    "drawn_count": 4,
+    "warnings": [],
+    "boundary_rounding": [],
+    "boundary_tolerance_points": 0.5,
+    "json_path": "documents/ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2/page_00048.json",
+    "path": "documents/ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2/review_structure.pdf"
+  },
+  "elapsed_seconds": 25.59715042100288,
+  "experiment": {
+    "run_id": "12963a77-bf50-4f4a-a1e6-2fb731d0c919",
+    "stage_run_id": "abe2140c-99ec-4850-90c9-d036d7fe6957"
+  }
+}

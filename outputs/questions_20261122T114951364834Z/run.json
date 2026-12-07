@@ -1,0 +1,18 @@
+{
+  "annotations": "/home/yeeun-hwang/abs-sandbox/MMDocIR_Multimodal_RAG/data/mmdocir_eval/bdcb36ecb3eee73667180ee3fb24fe433f6dd2a4/MMDocIR_annotations.jsonl",
+  "annotations_sha256": "812d14b22d92389a1d9b288c0143b0ffc31fba6d114322e2e75cab2528833e09",
+  "config": {
+    "annotations": "../data/mmdocir_eval/bdcb36ecb3eee73667180ee3fb24fe433f6dd2a4/MMDocIR_annotations.jsonl",
+    "dev_documents": 3,
+    "output_root": "../outputs",
+    "pdf_directory": "../data/doc_pdfs",
+    "schema_version": "project.questions.v1",
+    "selection": "selection_full.json"
+  },
+  "config_path": "/home/yeeun-hwang/abs-sandbox/MMDocIR_Multimodal_RAG/configs/questions.json",
+  "config_sha256": "49e477fb9dcc4c3d573ff4e7408aba444187a91091f602f121e2047de231f71d",
+  "created_at_utc": "2026-11-22T11:49:51.367129+00:00",
+  "page_id_convention": "zero_based_position_in_document",
+  "schema_version": "project.questions.v1",
+  "selection_sha256": "69ea29c770cfa9db4c41483a29add357511901ca9db5e91119e77e2ece176182"
+}

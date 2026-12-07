@@ -1,0 +1,599 @@
+{
+  "environment": {
+    "cpu_quota": null,
+    "executable": "/home/yeeun-hwang/abs-sandbox/MMDocIR_Multimodal_RAG/.venv/bin/python",
+    "machine": "x86_64",
+    "packages": {
+      "PyMuPDF": "1.28.2",
+      "numpy": "2.3.5",
+      "paddleocr": "3.7.0",
+      "paddlepaddle": "3.3.1",
+      "paddlepaddle-gpu": null,
+      "paddlex": "3.7.2",
+      "pillow": "13.0.0",
+      "psutil": "7.2.2"
+    },
+    "platform": "Linux-6.8.0-147-generic-x86_64-with-glibc2.39",
+    "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+    "visible_logical_cpu_count": 72
+  },
+  "experiment": {
+    "changed_variables": [],
+    "controlled_conditions": [],
+    "expected_effect": null,
+    "purpose": "파싱 실행 조건과 결과·비용의 비교 기록"
+  },
+  "git": {
+    "branch": {
+      "status": "ok",
+      "text": "fix/parsing-issues"
+    },
+    "commit": {
+      "status": "ok",
+      "text": "ba11204fc1f19bcdcbca5186e735d89ba52d55cd"
+    },
+    "staged_diff": {
+      "status": "ok",
+      "text": ""
+    },
+    "status": {
+      "status": "ok",
+      "text": " M parsing/resume.py\n M parsing/review_pdf.py\n M parsing/run.py\n M parsing/structure_parser.py\n M parsing/vl_parser.py\n?? configs/parsing_run_local_structure.json\n?? configs/parsing_run_local_vl.json"
+    },
+    "unstaged_diff": {
+      "status": "ok",
+      "text": "diff --git a/parsing/resume.py b/parsing/resume.py\nindex b4f217e..39a2b44 100644\n--- a/parsing/resume.py\n+++ b/parsing/resume.py\n@@ -357,13 +357,16 @@ class ResumeSession:\n \n     def reuse_page(self, context, number: int, document, review, record: dict, report: dict) -> dict:\n         \"\"\"저장된 블록으로 검토 PDF 페이지를 다시 만들고 결과물로 등록한 뒤 문서 요약 항목을 반환한다.\"\"\"\n-        from .review_pdf import add_review_page\n+        from .review_pdf import add_review_page, pixel_size_points\n \n         if number <= len(document):\n+            # 처음 처리할 때와 같은 허용 오차(렌더링 1픽셀)로 다시 만들어야 저장된 검토 기록과 비교할 수 있다.\n             rebuilt = add_review_page(review, document, number,\n                                       {\"status\": record[\"status\"],\n                                        \"blocks\": (record.get(\"parsing\") or {}).get(\"blocks\", [])},\n-                                      document_path(context.doc_id, f\"{page_stem(number)}.json\"))\n+                                      document_path(context.doc_id, f\"{page_stem(number)}.json\"),\n+                                      boundary_tolerance_points=pixel_size_points(\n+                                          (record.get(\"render\") or {}).get(\"pixel_to_pdf_matrix\")))\n             saved = record.get(\"review\") or {}\n             keys = (\"review_page_number\", \"status\", \"drawn_count\", \"warnings\")\n             if any(rebuilt.get(key) != saved.get(key) for key in keys):\ndiff --git a/parsing/review_pdf.py b/parsing/review_pdf.py\nindex 96ab4ad..d823ab9 100644\n--- a/parsing/review_pdf.py\n+++ b/parsing/review_pdf.py\n@@ -26,14 +26,38 @@ LABEL_OFFSET_Y = 7\n LABEL_BOTTOM_MARGIN = 2\n \n \n+def pixel_size_points(pixel_to_pdf_matrix: list | None) -> float:\n+    \"\"\"렌더링 이미지 1픽셀이 PDF에서 차지하는 길이(point)다. 행렬이 없으면 0(허용 오차 없음)이다.\n+\n+    행렬 (a, b, c, d, e, f)에서 x로 1픽셀 움직이면 (a, b), y로 1픽셀 움직이면 (c, d)만큼 PDF 좌표가 바뀐다.\n+    회전이 있어도 두 벡터 길이 중 큰 값을 쓰면 어느 방향의 1픽셀도 덮는다.\n+    \"\"\"\n+    if not pixel_to_pdf_matrix:\n+        return 0.0\n+    a, b, c, d = pixel_to_pdf_matrix[:4]\n+    return max((a * a + b * b) ** 0.5, (c * c + d * d) ** 0.5)\n+\n+\n+def boundary_overshoot(rect: pymupdf.Rect, bounds: pymupdf.Rect) -> float:\n+    \"\"\"상자가 페이지 경계 밖으로 나간 최대 길이(point)다. 안에 있으면 0이다.\"\"\"\n+    return max(0.0, bounds.x0 - rect.x0, bounds.y0 - rect.y0, rect.x1 - bounds.x1, rect.y1 - bounds.y1)\n+\n+\n def add_review_page(\n     review: pymupdf.Document,\n     source: pymupdf.Document,\n     page_number: int,\n     result: dict,\n     json_reference: str,\n+    boundary_tolerance_points: float = 0.0,\n ) -> dict:\n-    \"\"\"선택 페이지 한 장을 복사하고 PDF 좌표 기준의 영역을 표시한다.\"\"\"\n+    \"\"\"선택 페이지 한 장을 복사하고 PDF 좌표 기준의 영역을 표시한다.\n+\n+    boundary_tolerance_points: 경계 초과를 경고로 보지 않는 최대 길이(point). 호출부는 렌더링 1픽셀의 PDF 크기를 넘긴다.\n+    PyMuPDF가 렌더링 크기를 정수 픽셀로 올림해 이미지 오른쪽·아래 끝이 페이지보다 1픽셀 미만 넓다. 모델 상자가\n+    이미지 끝에 닿으면 PDF 좌표가 그만큼 넘는다(docs/parsing/log/2026-11-13_vl.md 6절, P-19). 이 크기 이하의 초과는\n+    좌표 오류가 아니므로 경고 대신 `boundary_rounding`에 초과량만 남긴다. 원래 좌표는 자르지 않는다.\n+    \"\"\"\n     # 원본의 내용·회전·주석을 복사한다. 원본 파일에 save하지 않는다.\n     review.insert_pdf(\n         source,\n@@ -48,6 +72,8 @@ def add_review_page(\n         \"status\": \"ok\",\n         \"drawn_count\": 0,\n         \"warnings\": [],\n+        \"boundary_rounding\": [],\n+        \"boundary_tolerance_points\": boundary_tolerance_points,\n         \"json_path\": json_reference,\n     }\n \n@@ -77,8 +103,12 @@ def add_review_page(\n \n         # 경계 초과는 경고로 남긴다. JSON의 원래 좌표를 잘라 정상처럼 숨기지 않는다.\n         visible = rect & bounds\n-        if not bounds.contains(rect):\n-            report[\"warnings\"].append({\"element_id\": element_id, \"reason\": \"페이지 경계 초과\"})\n+        overshoot = boundary_overshoot(rect, bounds)\n+        if overshoot > boundary_tolerance_points:\n+            report[\"warnings\"].append({\"element_id\": element_id, \"reason\": \"페이지 경계 초과\",\n+                                       \"overshoot_points\": overshoot})\n+        elif overshoot > 0:\n+            report[\"boundary_rounding\"].append({\"element_id\": element_id, \"overshoot_points\": overshoot})\n         if visible.is_empty:\n             continue\n \ndiff --git a/parsing/run.py b/parsing/run.py\nindex bb893d8..35c1a9a 100644\n--- a/parsing/run.py\n+++ b/parsing/run.py\n@@ -312,7 +312,7 @@ def parse_page(context: DocumentContext, number: int, document, record: dict) ->\n def add_page_review(context: DocumentContext, number: int, document, review, record: dict) -> None:\n     \"\"\"원본 페이지 복사본에 bbox를 표시해 검토 PDF에 추가하고, 실패를 페이지 상태에 반영한다.\"\"\"\n     from .pdf_parser import error_info\n-    from .review_pdf import add_review_page\n+    from .review_pdf import add_review_page, pixel_size_points\n \n     try:\n         record[\"review\"] = add_review_page(\n@@ -328,6 +328,8 @@ def add_page_review(context: DocumentContext, number: int, document, review, rec\n                 \"blocks\": record.get(\"parsing\", {}).get(\"blocks\", []),\n             },\n             document_path(context.doc_id, f\"{page_stem(number)}.json\"),\n+            # 렌더링 1픽셀의 PDF 크기를 경계 허용 오차로 쓴다. 고정값이 아니라 이 페이지의 행렬에서 계산한다.\n+            boundary_tolerance_points=pixel_size_points((record.get(\"render\") or {}).get(\"pixel_to_pdf_matrix\")),\n         )\n         record[\"review\"][\"path\"] = context.review_pdf\n         if (\ndiff --git a/parsing/structure_parser.py b/parsing/structure_parser.py\nindex 6aa10c4..9989898 100644\n--- a/parsing/structure_parser.py\n+++ b/parsing/structure_parser.py\n@@ -6,6 +6,7 @@ run.py가 전달한 BGR 페이지 이미지를 model_result.py의 저장 규칙\n 모델 초기화 시 다운로드와 캐시 생성이 발생할 수 있다.\n 생성자 설정은 parser_options(), 페이지별 predict 설정은 predict_options()가 정하며\n run.py는 같은 함수의 반환값을 run.json에 기록한다.\n+`project_`로 시작하는 옵션은 PaddleOCR 생성자 옵션이 아니라 이 모듈이 모델 로딩 뒤 적용하는 프로젝트 보정이다.\n \n 옵션 근거는 설치된 PaddleOCR 3.7.0의 PPStructureV3 생성자와 predict다.\n https://github.com/PaddlePaddle/PaddleOCR/blob/v3.7.0/paddleocr/_pipelines/pp_structurev3.py\n@@ -17,6 +18,12 @@ from copy import deepcopy\n # NumPy(별칭 np)는 PDF 렌더링에서 받은 uint8 BGR 배열의 타입을 표현한다.\n import numpy as np\n \n+# 프로젝트 보정 옵션의 키 접두사와 표 입력 이미지 선택지다(P-13).\n+# \"library_default\": 라이브러리 그대로, 수식 영역을 흰색으로 칠한 페이지로 표를 인식한다.\n+# \"restore_formula_regions\": 수식 영역을 칠하기 전 픽셀로 되돌린 사본으로 표를 인식한다.\n+PROJECT_OPTION_PREFIX = \"project_\"\n+TABLE_INPUT_MODES = (\"library_default\", \"restore_formula_regions\")\n+\n # 내부 결과 모듈은 JSON 변환·영역 검증·오류·시간 기록을 맡는다.\n # VL과 같은 형식으로 저장하되 source와 요소 ID 접두사는 구분한다.\n from .model_result import predict_page\n@@ -68,6 +75,13 @@ def parser_options(device: str, formula_model: str, cpu_threads: int, *, overrid\n         # 원본 라벨·내용을 비교할 수 있도록 추가 서식화와 Markdown 라벨 제외를 끈다.\n         \"format_block_content\": False,\n         \"markdown_ignore_labels\": [],\n+        # 프로젝트 보정(P-13): 라이브러리는 수식 인식 뒤 페이지 이미지의 수식 영역을 흰색(255)으로 칠하고,\n+        # 그 이미지로 OCR과 표 인식을 한 다음에야 원래 픽셀로 되돌린다(layout_parsing/pipeline_v2.py:1102-1105, 1297-1301).\n+        # 표 머리글에 수식(ℓ1, AP50 등)이 있으면 표 구조 모델이 머리글 절반이 빈 이미지를 본다.\n+        # DETR p13 Table 4는 칠하지 않으면 머리글이 원본대로 10칸이 됐다(docs/parsing/log/2026-11-13_structure.md 5.3절).\n+        # 2026-11-15 결정: 표 인식에만 칠하기 전 이미지를 넣는다. OCR은 그대로 칠한 이미지를 써서 수식 글자를\n+        # 두 번 읽지 않고, 표 칸에 넣는 글자 후보(OCR 줄 + $수식$)도 라이브러리 그대로다.\n+        \"project_table_input_image\": \"restore_formula_regions\",\n     }\n     options.update(deepcopy(overrides or {}))\n     return options\n@@ -81,13 +95,75 @@ def predict_options() -> dict:\n     return {}\n \n \n+class _Delegate:\n+    \"\"\"하위 파이프라인 객체를 감싸 호출만 바꾸고 나머지 속성은 원래 객체에서 읽는다.\n+\n+    실행 기록(experiments)이 formula_recognition_pipeline.formula_rec_model 같은 속성 경로로 모델 정보를 읽으므로\n+    함수로 바꿔 끼우면 그 경로가 끊긴다. __getattr__은 이 객체에 없는 속성을 원래 객체로 넘긴다.\n+    \"\"\"\n+\n+    def __init__(self, wrapped, call):\n+        self._wrapped = wrapped\n+        self._call = call\n+\n+    def __call__(self, *args, **kwargs):\n+        return self._call(self._wrapped, *args, **kwargs)\n+\n+    def __getattr__(self, name):\n+        return getattr(self._wrapped, name)\n+\n+\n+def apply_table_input_image(parser, mode: str) -> None:\n+    \"\"\"표 인식 하위 파이프라인이 수식을 칠하기 전 페이지 사본을 받게 한다. library_default면 바꾸지 않는다.\n+\n+    수식 인식이 불릴 때(아직 칠하기 전) 입력 페이지의 사본을 객체 id로 보관하고, 표 인식이 같은 페이지\n+    배열로 불리면 그 사본을 대신 넘긴다. 수식 인식을 끄면 보관한 것이 없어 라이브러리 동작 그대로다.\n+    \"\"\"\n+    if mode not in TABLE_INPUT_MODES:\n+        raise ValueError(f\"project_table_input_image는 {TABLE_INPUT_MODES} 중 하나여야 합니다.\")\n+    if mode == \"library_default\":\n+        return\n+    # 경로: PPStructureV3.paddlex_pipeline(병렬 래퍼)._pipeline(LayoutParsingPipelineV2).\n+    # 파이프라인은 self.formula_recognition_pipeline(images, ...)와 self.table_recognition_pipeline(image, ...)를 부른다.\n+    # 경로가 없으면 버전이 바뀐 것이므로 보정 없이 실행하지 않고 멈춘다.\n+    try:\n+        pipeline = parser.paddlex_pipeline._pipeline\n+        formula, table = pipeline.formula_recognition_pipeline, pipeline.table_recognition_pipeline\n+    except AttributeError as exc:\n+        raise RuntimeError(\"수식·표 인식 하위 파이프라인 경로를 찾지 못했습니다. PaddleX 버전을 확인하세요.\") from exc\n+    unpainted = {}\n+\n+    def formula_call(original, images, *args, **kwargs):\n+        # 페이지 묶음마다 새로 채운다. 이전 페이지 사본이 메모리를 잡거나 재사용된 id와 섞이지 않게 한다.\n+        unpainted.clear()\n+        for image in images:\n+            if isinstance(image, np.ndarray):\n+                unpainted[id(image)] = image.copy()\n+        return original(images, *args, **kwargs)\n+\n+    def table_call(original, image, *args, **kwargs):\n+        return original(unpainted.get(id(image), image), *args, **kwargs)\n+\n+    pipeline.formula_recognition_pipeline = _Delegate(formula, formula_call)\n+    pipeline.table_recognition_pipeline = _Delegate(table, table_call)\n+\n+\n def build_parser(device: str, formula_model: str, cpu_threads: int, *, overrides: dict | None = None):\n-    \"\"\"명시한 설정으로 모델을 로딩한다. 초기화 실패는 실행부에 전달한다.\"\"\"\n+    \"\"\"명시한 설정으로 모델을 로딩하고 프로젝트 보정을 적용한다. 초기화 실패는 실행부에 전달한다.\"\"\"\n+    options = parser_options(device, formula_model, cpu_threads, overrides=overrides)\n+    library = {k: v for k, v in options.items() if not k.startswith(PROJECT_OPTION_PREFIX)}\n+    project = {k: v for k, v in options.items() if k.startswith(PROJECT_OPTION_PREFIX)}\n+    unknown = set(project) - {\"project_table_input_image\"}\n+    if unknown:\n+        raise ValueError(f\"알 수 없는 프로젝트 보정 옵션입니다: {sorted(unknown)}\")\n+\n     # PaddleOCR의 PPStructureV3는 레이아웃·OCR·표·수식 모델을 연결한다.\n     # 지연 import로 도움말·설정 조회만으로 모델을 로딩하지 않게 한다.\n     from paddleocr import PPStructureV3\n \n-    return PPStructureV3(**parser_options(device, formula_model, cpu_threads, overrides=overrides))\n+    parser = PPStructureV3(**library)\n+    apply_table_input_image(parser, project[\"project_table_input_image\"])\n+    return parser\n \n \n def parse_image(parser, image: np.ndarray, page_id: str, *, predict_overrides: dict | None = None) -> dict:\ndiff --git a/parsing/vl_parser.py b/parsing/vl_parser.py\nindex f9205f9..071d958 100644\n--- a/parsing/vl_parser.py\n+++ b/parsing/vl_parser.py\n@@ -24,6 +24,13 @@ from copy import deepcopy\n # NumPy(별칭 np)는 pdf_parser.py가 만든 uint8 BGR 배열의 타입을 표현한다.\n import numpy as np\n \n+# 프로젝트 보정 설정의 키 접두사다. 이 접두사가 붙은 키는 PaddleOCR 생성자 옵션이 아니라 이 모듈이 적용하는 보정이다.\n+# parser_options()에 함께 두어 run.json 기록·실험 설정 덮어쓰기·재개 호환성 검사를 기존 경로 그대로 탄다.\n+PROJECT_OPTION_PREFIX = \"project_\"\n+# VLM 입력 채널 순서. \"bgr\"은 라이브러리 로컬 경로 그대로(페이지 BGR 배열에서 자른 블록을 변환 없이 넣음),\n+# \"rgb\"는 넣기 직전에 채널을 뒤집는다.\n+VLM_CHANNEL_ORDERS = (\"bgr\", \"rgb\")\n+\n # 내부 결과 모듈: 모델 출력의 JSON 변환·영역 검증·실패 기록을 맡는다.\n # json_builtin도 이 모듈에서 가져올 수 있도록 기존 공개 이름을 유지한다.\n from .model_result import json_builtin, normalize_result_blocks, predict_page\n@@ -117,6 +124,14 @@ def parser_options(device: str, cpu_threads: int, *, overrides: dict | None = No\n         # 큐 비활성화의 품질·메모리·속도 이점은 측정하지 않았다. 전체 PDF 처리량이\n         # 병목이면 다중 이미지 입력과 함께 큐 유무·최대 메모리를 통제 비교한다.\n         \"use_queues\": False,\n+\n+        # 프로젝트 보정(P-05): PaddleX 3.7.2 로컬 경로는 BGR 페이지 배열에서 자른 블록을 채널 변환 없이\n+        # VLM에 넣는다(paddleocr_vl/pipeline.py:301-353, doc_vlm/processors/common.py:447-464).\n+        # 같은 라이브러리의 서버 경로(doc_vlm/predictor.py:485)와 모델 카드 예제는 RGB로 넣는다.\n+        # 2026-11-15 결정: 공식 경로와 맞춰 RGB로 넣는다. 블록 실험에서 품질 영향의 방향이 일정하지 않았으므로\n+        # (docs/parsing/log/2026-11-13_vl.md 2절) 이 설정으로 만든 27페이지 실행을 이전 BGR 실행과 비교해 판단한다.\n+        # 레이아웃 검출 모델은 BGR 입력을 그대로 받는다. 바꾸는 것은 VLM 입력뿐이다.\n+        \"project_vlm_input_channel_order\": \"rgb\",\n     }\n     # 기록 설정에서 받은 변경값을 실제 초기화와 manifest에 함께 사용한다.\n     # 기존 기본값의 교체와 실험 설정의 추가를 구분한다.\n@@ -137,15 +152,65 @@ def predict_options() -> dict:\n     }\n \n \n+def split_project_options(options: dict) -> tuple[dict, dict]:\n+    \"\"\"PaddleOCR 생성자 옵션과 프로젝트 보정 옵션을 나눈다. 보정 옵션은 생성자에 넘기면 오류가 난다.\"\"\"\n+    library = {k: v for k, v in options.items() if not k.startswith(PROJECT_OPTION_PREFIX)}\n+    project = {k: v for k, v in options.items() if k.startswith(PROJECT_OPTION_PREFIX)}\n+    return library, project\n+\n+\n+def rgb_vlm_inputs(inputs) -> list[dict]:\n+    \"\"\"VLM predict 입력 목록의 image 배열을 BGR→RGB로 뒤집은 새 목록이다. 원래 배열은 바꾸지 않는다.\n+\n+    파이프라인은 블록 crop(높이×너비×3 uint8 배열)을 넣는다. 다른 형식이 오면 조용히 넘기지 않고 멈춘다.\n+    라이브러리 버전이 바뀌어 입력 형식이 달라졌을 때 색 순서가 섞인 채 실행되는 것을 막기 위해서다.\n+    \"\"\"\n+    converted = []\n+    for item in inputs:\n+        image = item.get(\"image\") if isinstance(item, dict) else None\n+        if not isinstance(image, np.ndarray) or image.ndim != 3 or image.shape[2] != 3:\n+            raise TypeError(\"VLM 입력이 3채널 배열이 아닙니다. 라이브러리 버전과 입력 경로를 확인하세요.\")\n+        # [..., ::-1]은 마지막 축(채널)을 거꾸로 읽는 view다. copy()로 연속 배열을 만들어 원래 crop과 분리한다.\n+        converted.append({**item, \"image\": image[..., ::-1].copy()})\n+    return converted\n+\n+\n+def apply_vlm_channel_order(parser, channel_order: str) -> None:\n+    \"\"\"VLM 인식 모델의 predict만 감싸 입력 채널 순서를 바꾼다. \"bgr\"이면 아무것도 바꾸지 않는다.\"\"\"\n+    if channel_order not in VLM_CHANNEL_ORDERS:\n+        raise ValueError(f\"project_vlm_input_channel_order는 {VLM_CHANNEL_ORDERS} 중 하나여야 합니다.\")\n+    if channel_order == \"bgr\":\n+        return\n+    # 경로: PaddleOCRVL.paddlex_pipeline(병렬 래퍼)._pipeline(_PaddleOCRVLPipeline).vl_rec_model.\n+    # 파이프라인은 self.vl_rec_model.predict(...)를 직접 부른다(paddleocr_vl/pipeline.py:513-523).\n+    # 경로가 없으면 버전이 바뀐 것이므로 보정 없이 실행하지 않고 멈춘다.\n+    try:\n+        model = parser.paddlex_pipeline._pipeline.vl_rec_model\n+        original = model.predict\n+    except AttributeError as exc:\n+        raise RuntimeError(\"VLM 인식 모델 경로를 찾지 못했습니다. PaddleX 버전을 확인하세요.\") from exc\n+\n+    def predict_rgb(inputs, *args, **kwargs):\n+        return original(rgb_vlm_inputs(inputs), *args, **kwargs)\n+\n+    # 인스턴스 속성으로 덮어써 이 파서 객체의 이 모델에만 적용한다. 클래스와 다른 파이프라인은 그대로다.\n+    model.predict = predict_rgb\n+\n+\n def build_parser(device: str, cpu_threads: int, *, overrides: dict | None = None):\n-    \"\"\"명시한 설정으로 모델을 한 번 로딩한다. 실패는 run.py에 전달한다.\"\"\"\n-    options = parser_options(device, cpu_threads, overrides=overrides)\n+    \"\"\"명시한 설정으로 모델을 한 번 로딩하고 프로젝트 보정을 적용한다. 실패는 run.py에 전달한다.\"\"\"\n+    library, project = split_project_options(parser_options(device, cpu_threads, overrides=overrides))\n+    unknown = set(project) - {\"project_vlm_input_channel_order\"}\n+    if unknown:\n+        raise ValueError(f\"알 수 없는 프로젝트 보정 옵션입니다: {sorted(unknown)}\")\n \n     # PaddleOCR는 문서 분석 도구 모음이며 PaddleOCRVL은 그 안의 파이프라인이다.\n     # 지연 import를 사용해 --help와 설정 조회만으로 모델 의존성을 로딩하지 않는다.\n     from paddleocr import PaddleOCRVL\n \n-    return PaddleOCRVL(**options)\n+    parser = PaddleOCRVL(**library)\n+    apply_vlm_channel_order(parser, project[\"project_vlm_input_channel_order\"])\n+    return parser\n \n \n def normalize_blocks(raw: dict, page_id: str) -> list[dict]:"
+    },
+    "untracked": {
+      "status": "ok",
+      "text": "configs/parsing_run_local_structure.json\nconfigs/parsing_run_local_vl.json"
+    }
+  },
+  "record_scope": "entire_run",
+  "recording_config": {
+    "experiment": {
+      "changed_variables": [],
+      "controlled_conditions": [],
+      "expected_effect": null,
+      "purpose": "파싱 실행 조건과 결과·비용의 비교 기록"
+    },
+    "git_timeout_seconds": 10,
+    "memory": {
+      "gpu_device": null,
+      "include_children": true,
+      "interval_seconds": 0.1
+    },
+    "model_bindings": [
+      {
+        "directory_attribute": "model_dir",
+        "name_attribute": "model_name",
+        "object_path": [
+          "paddlex_pipeline",
+          "_pipeline",
+          "layout_det_model"
+        ],
+        "parser": "vl",
+        "role": "layout"
+      },
+      {
+        "directory_attribute": "model_dir",
+        "name_attribute": "model_name",
+        "object_path": [
+          "paddlex_pipeline",
+          "_pipeline",
+          "vl_rec_model"
+        ],
+        "parser": "vl",
+        "role": "vl_recognition"
+      },
+      {
+        "directory_attribute": "model_dir",
+        "name_attribute": "model_name",
+        "object_path": [
+          "paddlex_pipeline",
+          "_pipeline",
+          "layout_det_model"
+        ],
+        "parser": "structure",
+        "role": "layout"
+      },
+      {
+        "directory_attribute": "model_dir",
+        "name_attribute": "model_name",
+        "object_path": [
+          "paddlex_pipeline",
+          "_pipeline",
+          "general_ocr_pipeline",
+          "text_det_model"
+        ],
+        "parser": "structure",
+        "role": "text_detection"
+      },
+      {
+        "directory_attribute": "model_dir",
+        "name_attribute": "model_name",
+        "object_path": [
+          "paddlex_pipeline",
+          "_pipeline",
+          "general_ocr_pipeline",
+          "text_rec_model"
+        ],
+        "parser": "structure",
+        "role": "text_recognition"
+      },
+      {
+        "directory_attribute": "model_dir",
+        "name_attribute": "model_name",
+        "object_path": [
+          "paddlex_pipeline",
+          "_pipeline",
+          "general_ocr_pipeline",
+          "textline_orientation_model"
+        ],
+        "parser": "structure",
+        "role": "textline_orientation"
+      },
+      {
+        "directory_attribute": "model_dir",
+        "name_attribute": "model_name",
+        "object_path": [
+          "paddlex_pipeline",
+          "_pipeline",
+          "table_recognition_pipeline",
+          "table_cls_model"
+        ],
+        "parser": "structure",
+        "role": "table_classification"
+      },
+      {
+        "directory_attribute": "model_dir",
+        "name_attribute": "model_name",
+        "object_path": [
+          "paddlex_pipeline",
+          "_pipeline",
+          "table_recognition_pipeline",
+          "wired_table_rec_model"
+        ],
+        "parser": "structure",
+        "role": "wired_table_structure"
+      },
+      {
+        "directory_attribute": "model_dir",
+        "name_attribute": "model_name",
+        "object_path": [
+          "paddlex_pipeline",
+          "_pipeline",
+          "table_recognition_pipeline",
+          "wireless_table_rec_model"
+        ],
+        "parser": "structure",
+        "role": "wireless_table_structure"
+      },
+      {
+        "directory_attribute": "model_dir",
+        "name_attribute": "model_name",
+        "object_path": [
+          "paddlex_pipeline",
+          "_pipeline",
+          "table_recognition_pipeline",
+          "wired_table_cells_detection_model"
+        ],
+        "parser": "structure",
+        "role": "wired_cells"
+      },
+      {
+        "directory_attribute": "model_dir",
+        "name_attribute": "model_name",
+        "object_path": [
+          "paddlex_pipeline",
+          "_pipeline",
+          "table_recognition_pipeline",
+          "wireless_table_cells_detection_model"
+        ],
+        "parser": "structure",
+        "role": "wireless_cells"
+      },
+      {
+        "directory_attribute": "model_dir",
+        "name_attribute": "model_name",
+        "object_path": [
+          "paddlex_pipeline",
+          "_pipeline",
+          "formula_recognition_pipeline",
+          "formula_rec_model"
+        ],
+        "parser": "structure",
+        "role": "formula"
+      },
+      {
+        "directory_attribute": "model_dir",
+        "name_attribute": "model_name",
+        "object_path": [
+          "paddlex_pipeline",
+          "_pipeline",
+          "chart_recognition_model"
+        ],
+        "parser": "structure",
+        "role": "chart"
+      }
+    ],
+    "pipeline_options": {},
+    "predict_options": {},
+    "project_root": "/home/yeeun-hwang/abs-sandbox/MMDocIR_Multimodal_RAG",
+    "schema_version": "project.experiment.v1",
+    "secret_environment_names": [],
+    "source_paths": [
+      "main.py",
+      "common",
+      "parsing",
+      "experiments",
+      "configs",
+      "requirements.txt"
+    ],
+    "source_suffixes": [
+      ".py",
+      ".json",
+      ".txt"
+    ]
+  },
+  "requested": {
+    "all_pages": false,
+    "automatic_comparison": {
+      "all_pages": false,
+      "baseline": "/home/yeeun-hwang/abs-sandbox/MMDocIR_Multimodal_RAG/outputs/parsing_structure_20261111T073737685789Z",
+      "baseline_evidence": {
+        "experiment.json": "ba697cb82ec605fe2d768b94ec6c8c2fb41e7f9d19e3db094001282ff7c1cd1d",
+        "experiment_finished.json": "09287c79f7e5ac556312b4ac279f4579a3c56d97bc7d80df51e4fc44305e952d",
+        "run.json": "e1ca7d62a3b7a7306b93150ee05ca7e97c69bb875b3003e5233d86f9356f5581",
+        "selection.json": "430d945c6d1659cd2086dffa1ff9a00b313ba9732f35c25dd199a74f52c17401",
+        "summary.json": "8aa71b7927f14563f0f911e1ede42b1ddc573aae2c032635d8870c235465bb5f"
+      },
+      "candidate": "/home/yeeun-hwang/abs-sandbox/MMDocIR_Multimodal_RAG/outputs/parsing_structure_20261115T230635858744Z",
+      "evaluation_config": null,
+      "gold": null,
+      "ignored": [],
+      "mode": "latest_compatible_sibling",
+      "output_dir": "/home/yeeun-hwang/abs-sandbox/MMDocIR_Multimodal_RAG/outputs/parsing_structure_20261115T230635858744Z_comparison",
+      "schema_version": "project.parsing_auto_comparison.v1",
+      "search_root": "/home/yeeun-hwang/abs-sandbox/MMDocIR_Multimodal_RAG/outputs",
+      "status": "pending"
+    },
+    "base_url": null,
+    "code_sha256": {
+      "__init__.py": "793ba5489b5cadd6152fb97117190e3ebd8278ad3d0983626b9b5e9b6b27b6a7",
+      "common/__init__.py": "c2c9f12cc6310f7d84a98fa585b2943a51efed69bb708260526d65f2f413635a",
+      "common/files.py": "298c1f68e948e8ee41f895788014e83dcd1374642132c3e30625992a48a07a99",
+      "common/redaction.py": "b155c293493e1643807eb8aaf696ba89202c431d6a67c09653effccc29831c93",
+      "model_result.py": "62957e104fd79dfcf075bc90fc44f11f4456734db4f2740f894216bf66265b95",
+      "pdf_parser.py": "014d4fc6cc4f77aa53cf40cf8cfcdfebfd858ff15522a2a60f4c958dc28e2de7",
+      "pdf_source.py": "bf8f763de977872dd5a3b70e5e7b26891a1e1aef8c2d345e65302f14014e55e6",
+      "quality_checks.py": "e517d81a96754c33724b859aff9d20a98af8088a51b4021505135e68caefc7d9",
+      "rerecognize.py": "8e9a11c897e91e6473f3a51c422f668b15997a1c125f99d5589c59b174231da9",
+      "result_store.py": "b8b7f637c281daaf057fac319eccff491a2a90dba7ba4517c1b29bbdeb5f2594",
+      "resume.py": "32fb3f69469a78008cfdb728bacffb6a12fcb4d79eb1e7861c7a684df586b381",
+      "review_pdf.py": "9bf28e1d13d3bb676cfb0da72f61566f5f5180083011b2dc4a717dc01fd94df6",
+      "run.py": "0939f48083162a203eac55df8daab44417e2722ed19d4bc1de3c25f00cf7fb23",
+      "structure_parser.py": "b3a1a8352a7a92d98a9f39cb4fa3e6a482b1ea41c4550f72deab30a938ed2d6b",
+      "validate_run.py": "19453a4b54208c7334024bfe1abebe3d87db0a752bb577e65942e4efb8378a93",
+      "vl_parser.py": "05abf553185eed50b10720a64adfdad5035169ec7270bd1c1577d0ec7e3fe0fa"
+    },
+    "dpi": 144,
+    "environment": {
+      "executable": "/home/yeeun-hwang/abs-sandbox/MMDocIR_Multimodal_RAG/.venv/bin/python",
+      "packages": {
+        "PyMuPDF": "1.28.2",
+        "numpy": "2.3.5",
+        "paddleocr": "3.7.0",
+        "paddlepaddle": "3.3.1",
+        "paddlepaddle-gpu": null,
+        "paddlex": "3.7.2",
+        "pillow": "13.0.0",
+        "psutil": "7.2.2"
+      },
+      "platform": "Linux-6.8.0-147-generic-x86_64-with-glibc2.39",
+      "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]"
+    },
+    "experiment_config_sha256": "98e9d30adea323178e95683619f819a86e103b829ce9134f24c88923c4ca2866",
+    "experiment_recording": {
+      "config_path": "/home/yeeun-hwang/abs-sandbox/MMDocIR_Multimodal_RAG/configs/experiment_recording.json",
+      "enabled": true
+    },
+    "http_timeout_seconds": 30.0,
+    "launch_config": {
+      "config": {
+        "all_pages": false,
+        "comparison": {
+          "baseline": null,
+          "enabled": true,
+          "evaluation_config": "experiment_evaluation.json",
+          "gold": null,
+          "output_directory": null
+        },
+        "cpu_threads": 4,
+        "device": "cpu",
+        "dpi": 144,
+        "formula_model": "PP-FormulaNet_plus-L",
+        "http_timeout_seconds": 30,
+        "input": {
+          "base_url": null,
+          "kind": "local",
+          "pdf_directory": "../data/doc_pdfs"
+        },
+        "output_root": "../outputs",
+        "parser": "structure",
+        "recording": {
+          "config": "experiment_recording.json",
+          "enabled": true
+        },
+        "schema_version": "project.parsing_run.v1",
+        "selection": "selection.json"
+      },
+      "path": "/home/yeeun-hwang/abs-sandbox/MMDocIR_Multimodal_RAG/configs/parsing_run_local_structure.json",
+      "relative_path_base": "/home/yeeun-hwang/abs-sandbox/MMDocIR_Multimodal_RAG/configs",
+      "schema_version": "project.parsing_run.v1",
+      "sha256": "34f4e91d329566e973c546e1c40fbc2b87a85b92f8ee73897d99a09cb81bf8b8"
+    },
+    "model_weight_revision": null,
+    "parser": "structure",
+    "parser_options": {
+      "cpu_threads": 4,
+      "device": "cpu",
+      "enable_mkldnn": false,
+      "engine": "paddle",
+      "format_block_content": false,
+      "formula_recognition_model_name": "PP-FormulaNet_plus-L",
+      "markdown_ignore_labels": [],
+      "project_table_input_image": "restore_formula_regions",
+      "text_detection_model_name": "PP-OCRv6_medium_det",
+      "text_recognition_model_name": "PP-OCRv6_medium_rec",
+      "use_chart_recognition": true,
+      "use_doc_orientation_classify": false,
+      "use_doc_unwarping": false,
+      "use_formula_recognition": true,
+      "use_seal_recognition": false,
+      "use_table_recognition": true,
+      "use_textline_orientation": true
+    },
+    "pdf_directory": "/home/yeeun-hwang/abs-sandbox/MMDocIR_Multimodal_RAG/data/doc_pdfs",
+    "predict_options": {},
+    "quality_evaluation": "not_run",
+    "schema_version": "project.parsing.v1",
+    "selection_sha256": "b24291db394bae2500e1382b9d8647716a6a6187e750f7b7bfe9e76052c2c261",
+    "source_kind": "local",
+    "started_at_utc": "2026-11-15T23:06:35.952683+00:00",
+    "status": "started"
+  },
+  "run_id": "80bb7555-0b97-44ff-9612-cdbc576d4e8d",
+  "schema_version": "project.experiment.v1",
+  "sources": {
+    "collection_seconds": 0.10888264898676425,
+    "files": {
+      "common/__init__.py": {
+        "sha256": "c2c9f12cc6310f7d84a98fa585b2943a51efed69bb708260526d65f2f413635a",
+        "size": 372,
+        "snapshot": "source_snapshot/common/__init__.py",
+        "status": "ok"
+      },
+      "common/files.py": {
+        "sha256": "298c1f68e948e8ee41f895788014e83dcd1374642132c3e30625992a48a07a99",
+        "size": 3049,
+        "snapshot": "source_snapshot/common/files.py",
+        "status": "ok"
+      },
+      "common/redaction.py": {
+        "sha256": "b155c293493e1643807eb8aaf696ba89202c431d6a67c09653effccc29831c93",
+        "size": 5785,
+        "snapshot": "source_snapshot/common/redaction.py",
+        "status": "ok"
+      },
+      "configs/chunking.json": {
+        "sha256": "48e08cab110704f4cc4bd5bea12932000a5262da5fbf1c336921d662c9c810e3",
+        "size": 1375,
+        "snapshot": "source_snapshot/configs/chunking.json",
+        "status": "ok"
+      },
+      "configs/embedding.json": {
+        "sha256": "6fc8b6e13a390c97d1ef094fb7302f7744bae1b898eae3f6ce1bd464ebfc2666",
+        "size": 1136,
+        "snapshot": "source_snapshot/configs/embedding.json",
+        "status": "ok"
+      },
+      "configs/experiment_evaluation.json": {
+        "sha256": "779684fe27ad5c916b5d769d9b0cbba4457e8072c7d031210a3041b958ca4504",
+        "size": 514,
+        "snapshot": "source_snapshot/configs/experiment_evaluation.json",
+        "status": "ok"
+      },
+      "configs/experiment_recording.json": {
+        "sha256": "98e9d30adea323178e95683619f819a86e103b829ce9134f24c88923c4ca2866",
+        "size": 3449,
+        "snapshot": "source_snapshot/configs/experiment_recording.json",
+        "status": "ok"
+      },
+      "configs/indexing.json": {
+        "sha256": "911d2eed8c0fb449eb1547fd0357c819b542ad003f133816ac5e49b12350a07e",
+        "size": 404,
+        "snapshot": "source_snapshot/configs/indexing.json",
+        "status": "ok"
+      },
+      "configs/parsing_run.json": {
+        "sha256": "0a368703fa427f71f6b90954a9e3e548a4c9221bd77509af626c20064c625726",
+        "size": 656,
+        "snapshot": "source_snapshot/configs/parsing_run.json",
+        "status": "ok"
+      },
+      "configs/parsing_run_local_structure.json": {
+        "sha256": "34f4e91d329566e973c546e1c40fbc2b87a85b92f8ee73897d99a09cb81bf8b8",
+        "size": 640,
+        "snapshot": "source_snapshot/configs/parsing_run_local_structure.json",
+        "status": "ok"
+      },
+      "configs/parsing_run_local_vl.json": {
+        "sha256": "4e3b410cf738a8c0c1b42c1ca85ab0d98c9b563d5fe545584ac7a5f746006104",
+        "size": 615,
+        "snapshot": "source_snapshot/configs/parsing_run_local_vl.json",
+        "status": "ok"
+      },
+      "configs/rerecognition.json": {
+        "sha256": "33893d4f4394f150327b90234e7ea383db46ad12a35a0bdbc38691dee1e377a0",
+        "size": 836,
+        "snapshot": "source_snapshot/configs/rerecognition.json",
+        "status": "ok"
+      },
+      "configs/selection.json": {
+        "sha256": "b24291db394bae2500e1382b9d8647716a6a6187e750f7b7bfe9e76052c2c261",
+        "size": 962,
+        "snapshot": "source_snapshot/configs/selection.json",
+        "status": "ok"
+      },
+      "experiments/__init__.py": {
+        "sha256": "aec70ac3bf7208878a1c9286f497050be8c1ac0f1163c1ffa1a4950d64a6627b",
+        "size": 407,
+        "snapshot": "source_snapshot/experiments/__init__.py",
+        "status": "ok"
+      },
+      "experiments/automatic.py": {
+        "sha256": "68bd512248f9600aed1ad3e4fc27fdc0fee7a4b0655abcbc31d96d4b6f54539f",
+        "size": 12355,
+        "snapshot": "source_snapshot/experiments/automatic.py",
+        "status": "ok"
+      },
+      "experiments/compare.py": {
+        "sha256": "060af87941eb4063ce09c7f0021d252bb164c3748ffffd6b33307ab100e99386",
+        "size": 28294,
+        "snapshot": "source_snapshot/experiments/compare.py",
+        "status": "ok"
+      },
+      "experiments/evaluate.py": {
+        "sha256": "4b6350dff2eac77799b99beb4ba5729e8da7c754c6da1aeb0ec26d178b87b813",
+        "size": 29591,
+        "snapshot": "source_snapshot/experiments/evaluate.py",
+        "status": "ok"
+      },
+      "experiments/parsing_stage.py": {
+        "sha256": "e2e5f2ceb77311598248695b4f6482fdacae4798c2bfb8640178a8db115c4e19",
+        "size": 7000,
+        "snapshot": "source_snapshot/experiments/parsing_stage.py",
+        "status": "ok"
+      },
+      "experiments/record.py": {
+        "sha256": "b01661d276070852aeeefec550012cfc72670b44baf225d2829bb441868abcf3",
+        "size": 24680,
+        "snapshot": "source_snapshot/experiments/record.py",
+        "status": "ok"
+      },
+      "experiments/resources.py": {
+        "sha256": "9e8ab3781bf63b5b4ef65db3c5aadacc99004192cfb298f6d730214c417f0786",
+        "size": 8918,
+        "snapshot": "source_snapshot/experiments/resources.py",
+        "status": "ok"
+      },
+      "experiments/resume_stage.py": {
+        "sha256": "3fcd1c7b2c0d39e5559b2676147c87b1af03f882722e2870588944cd428a7aa8",
+        "size": 10690,
+        "snapshot": "source_snapshot/experiments/resume_stage.py",
+        "status": "ok"
+      },
+      "experiments/schema.py": {
+        "sha256": "9254aecafb393702c20c00b21bfacdbfd2ee9e15007d77187eb24fe29ef0ed99",
+        "size": 837,
+        "snapshot": "source_snapshot/experiments/schema.py",
+        "status": "ok"
+      },
+      "main.py": {
+        "sha256": "28ee124147fbc4948afb1b992a641d9f8aa2469bbb81554e225c92ab5ce5bf6e",
+        "size": 9449,
+        "snapshot": "source_snapshot/main.py",
+        "status": "ok"
+      },
+      "parsing/__init__.py": {
+        "sha256": "793ba5489b5cadd6152fb97117190e3ebd8278ad3d0983626b9b5e9b6b27b6a7",
+        "size": 337,
+        "snapshot": "source_snapshot/parsing/__init__.py",
+        "status": "ok"
+      },
+      "parsing/model_result.py": {
+        "sha256": "62957e104fd79dfcf075bc90fc44f11f4456734db4f2740f894216bf66265b95",
+        "size": 11933,
+        "snapshot": "source_snapshot/parsing/model_result.py",
+        "status": "ok"
+      },
+      "parsing/pdf_parser.py": {
+        "sha256": "014d4fc6cc4f77aa53cf40cf8cfcdfebfd858ff15522a2a60f4c958dc28e2de7",
+        "size": 14112,
+        "snapshot": "source_snapshot/parsing/pdf_parser.py",
+        "status": "ok"
+      },
+      "parsing/pdf_source.py": {
+        "sha256": "bf8f763de977872dd5a3b70e5e7b26891a1e1aef8c2d345e65302f14014e55e6",
+        "size": 5033,
+        "snapshot": "source_snapshot/parsing/pdf_source.py",
+        "status": "ok"
+      },
+      "parsing/quality_checks.py": {
+        "reason": "비밀 값이 의심되는 소스",
+        "sha256": "e517d81a96754c33724b859aff9d20a98af8088a51b4021505135e68caefc7d9",
+        "size": 22036,
+        "status": "withheld"
+      },
+      "parsing/rerecognize.py": {
+        "sha256": "8e9a11c897e91e6473f3a51c422f668b15997a1c125f99d5589c59b174231da9",
+        "size": 20790,
+        "snapshot": "source_snapshot/parsing/rerecognize.py",
+        "status": "ok"
+      },
+      "parsing/result_store.py": {
+        "sha256": "b8b7f637c281daaf057fac319eccff491a2a90dba7ba4517c1b29bbdeb5f2594",
+        "size": 4049,
+        "snapshot": "source_snapshot/parsing/result_store.py",
+        "status": "ok"
+      },
+      "parsing/resume.py": {
+        "sha256": "32fb3f69469a78008cfdb728bacffb6a12fcb4d79eb1e7861c7a684df586b381",
+        "size": 24920,
+        "snapshot": "source_snapshot/parsing/resume.py",
+        "status": "ok"
+      },
+      "parsing/review_pdf.py": {
+        "sha256": "9bf28e1d13d3bb676cfb0da72f61566f5f5180083011b2dc4a717dc01fd94df6",
+        "size": 7042,
+        "snapshot": "source_snapshot/parsing/review_pdf.py",
+        "status": "ok"
+      },
+      "parsing/run.py": {
+        "sha256": "0939f48083162a203eac55df8daab44417e2722ed19d4bc1de3c25f00cf7fb23",
+        "size": 32765,
+        "snapshot": "source_snapshot/parsing/run.py",
+        "status": "ok"
+      },
+      "parsing/structure_parser.py": {
+        "sha256": "b3a1a8352a7a92d98a9f39cb4fa3e6a482b1ea41c4550f72deab30a938ed2d6b",
+        "size": 10902,
+        "snapshot": "source_snapshot/parsing/structure_parser.py",
+        "status": "ok"
+      },
+      "parsing/validate_run.py": {
+        "sha256": "19453a4b54208c7334024bfe1abebe3d87db0a752bb577e65942e4efb8378a93",
+        "size": 15027,
+        "snapshot": "source_snapshot/parsing/validate_run.py",
+        "status": "ok"
+      },
+      "parsing/vl_parser.py": {
+        "sha256": "05abf553185eed50b10720a64adfdad5035169ec7270bd1c1577d0ec7e3fe0fa",
+        "size": 15002,
+        "snapshot": "source_snapshot/parsing/vl_parser.py",
+        "status": "ok"
+      },
+      "requirements.txt": {
+        "sha256": "0c8bd1ce48f63eda9fb58603444358aa62b0600132b97e031ebb58fed5d8da80",
+        "size": 1708,
+        "snapshot": "source_snapshot/requirements.txt",
+        "status": "ok"
+      }
+    }
+  },
+  "stage": "parsing",
+  "stage_run_id": "2f8e71f8-3330-462f-97a2-e490c1c1aa63",
+  "started_at_utc": "2026-11-15T23:06:35.975808+00:00",
+  "status": "started"
+}

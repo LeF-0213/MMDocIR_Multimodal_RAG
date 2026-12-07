@@ -1,0 +1,1233 @@
+{
+  "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p28",
+  "id_origin": "project_generated",
+  "document_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2",
+  "document_name": "competitiveoutcomes-091006065143-phpapp01_95",
+  "page_number": 28,
+  "page_numbering": "pdf_viewer_1_based",
+  "page_index": 27,
+  "source_sha256": "964fc4748a7698dd5af398a714f97cf430ff93f8646b75021c43bfb392fae870",
+  "status": "ok",
+  "geometry": {
+    "coordinate_system": "pymupdf_unrotated_page_points",
+    "origin": "top_left_of_unrotated_page",
+    "unit": "point_1/72_inch",
+    "rotation_degrees": 0,
+    "mediabox": [
+      0.0,
+      0.0,
+      768.0,
+      576.0
+    ],
+    "cropbox": [
+      0.0,
+      0.0,
+      768.0,
+      576.0
+    ],
+    "rotated_page_rect": [
+      0.0,
+      0.0,
+      768.0,
+      576.0
+    ]
+  },
+  "native": {
+    "status": "empty",
+    "text": "",
+    "raw": {
+      "width": 768.0,
+      "height": 576.0,
+      "blocks": []
+    },
+    "extraction_flags": 195,
+    "sort": false
+  },
+  "images": {
+    "status": "ok",
+    "options": {
+      "hashes": true,
+      "xrefs": true
+    },
+    "digest_algorithm": "md5",
+    "digest_encoding": "hex",
+    "items": [
+      {
+        "number": 0,
+        "bbox": [
+          0.0,
+          0.0,
+          768.0,
+          576.0
+        ],
+        "transform": [
+          768.0,
+          0.0,
+          -0.0,
+          576.0,
+          0.0,
+          0.0
+        ],
+        "width": 1024,
+        "height": 768,
+        "colorspace": 3,
+        "cs-name": "DeviceRGB",
+        "xres": 96,
+        "yres": 96,
+        "bpc": 8,
+        "size": 147586,
+        "digest": "0af91f1cd8153f7fab7a303b25d172e5",
+        "has-mask": false,
+        "xref": 85
+      }
+    ]
+  },
+  "render": {
+    "status": "ok",
+    "dpi": 144,
+    "dpi_rule": null,
+    "width": 1536,
+    "height": 1152,
+    "coordinate_system": "rendered_page_image_pixels",
+    "origin": "top_left",
+    "unit": "pixel",
+    "render_color_order": "RGB",
+    "input_color_order": "BGR",
+    "annotation_included": true,
+    "pixmap_origin_pixels": [
+      0,
+      0
+    ],
+    "pixel_to_pdf_matrix": [
+      0.5,
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      0.0
+    ]
+  },
+  "page_image": {
+    "path": "documents/ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2/page_00028.png",
+    "sha256": "376718dcabc9eb6d5e59ab02d41f916b809b4f54811aa40d1cb8f04b681b3092"
+  },
+  "parsing": {
+    "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p28",
+    "source": "pp_structure_v3",
+    "status": "ok",
+    "raw": {
+      "res": {
+        "input_path": null,
+        "page_index": null,
+        "page_count": null,
+        "width": 1536,
+        "height": 1152,
+        "model_settings": {
+          "use_doc_preprocessor": true,
+          "use_seal_recognition": false,
+          "use_table_recognition": true,
+          "use_formula_recognition": true,
+          "use_chart_recognition": true,
+          "use_region_detection": true,
+          "format_block_content": false,
+          "markdown_ignore_labels": []
+        },
+        "parsing_res_list": [
+          {
+            "block_label": "paragraph_title",
+            "block_content": "Focus v. variety in medical skills ",
+            "block_bbox": [
+              165,
+              102,
+              1363,
+              181
+            ],
+            "block_id": 0,
+            "block_order": 1
+          },
+          {
+            "block_label": "text",
+            "block_content": "Doctors listened to recordings of heart sounds and murmurs of healthy and sick patients to diagnose the difference. Who was most accurate: new physicians completing residency (Residents), general practitioner physicians (GP), or cardiologists (Specialists)?\n",
+            "block_bbox": [
+              3,
+              272,
+              1506,
+              544
+            ],
+            "block_id": 1,
+            "block_order": 2
+          },
+          {
+            "block_label": "image",
+            "block_content": "",
+            "block_bbox": [
+              1074,
+              514,
+              1534,
+              1036
+            ],
+            "block_id": 2,
+            "block_order": null
+          },
+          {
+            "block_label": "text",
+            "block_content": "a) Specialists 1st, GPs 2nd, Residents 3rd b) Specialists 1st, Residents 2nd, GPs 3rd c) GPs 1st, Specialists 2nd, Residents 3rd d) Residents 1st, Specialists 2nd, GPs 3rd e) Residents 1st, GPs 2nd, Specialists 3rd.",
+            "block_bbox": [
+              5,
+              628,
+              940,
+              962
+            ],
+            "block_id": 3,
+            "block_order": 3
+          },
+          {
+            "block_label": "text",
+            "block_content": "Butterworth, J. (NYU), Reppert, E. (NYU), 1960, Auscultatory acumen in the general medical population. Journal of the American Medical Association, 174, 32-34. Graph from Ericsson, K. A. (Florida State U.), 2004, Deliberate practice and the acquisition and maintenance of expert performance in medicine and related disciplines. Academic Medicine, 79, S70-S81",
+            "block_bbox": [
+              6,
+              1052,
+              1490,
+              1139
+            ],
+            "block_id": 4,
+            "block_order": 4
+          }
+        ],
+        "doc_preprocessor_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_orientation_classify": false,
+            "use_doc_unwarping": false
+          },
+          "angle": -1
+        },
+        "layout_det_res": {
+          "input_path": null,
+          "page_index": null,
+          "boxes": [
+            {
+              "cls_id": 1,
+              "label": "image",
+              "score": 0.9554225206375122,
+              "coordinate": [
+                1074.634033203125,
+                514.377685546875,
+                1534.755615234375,
+                1036.0555419921875
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9546383023262024,
+              "coordinate": [
+                3.88336181640625,
+                272.42120361328125,
+                1506.681640625,
+                544.9672241210938
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.8060755133628845,
+              "coordinate": [
+                5.772125244140625,
+                628.939453125,
+                940.00244140625,
+                962.83056640625
+              ]
+            },
+            {
+              "cls_id": 0,
+              "label": "paragraph_title",
+              "score": 0.6973956227302551,
+              "coordinate": [
+                165.77392578125,
+                102.994873046875,
+                1363.212890625,
+                181.07968139648438
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.6122312545776367,
+              "coordinate": [
+                6.42181396484375,
+                1052.322998046875,
+                1490.73974609375,
+                1139.825927734375
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.4954761266708374,
+              "coordinate": [
+                8.887908935546875,
+                907.038818359375,
+                945.223388671875,
+                961.562255859375
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.47141894698143005,
+              "coordinate": [
+                8.71539306640625,
+                837.2030029296875,
+                938.0341186523438,
+                892.6513671875
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.46494168043136597,
+              "coordinate": [
+                5.622711181640625,
+                629.5557861328125,
+                937.705322265625,
+                684.7012939453125
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.45868006348609924,
+              "coordinate": [
+                7.30419921875,
+                698.8275756835938,
+                936.9993896484375,
+                753.1077270507812
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.4453580379486084,
+              "coordinate": [
+                7.43499755859375,
+                768.3770751953125,
+                937.757568359375,
+                822.8983154296875
+              ]
+            }
+          ]
+        },
+        "overall_ocr_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_preprocessor": false,
+            "use_textline_orientation": true
+          },
+          "dt_polys": [
+            [
+              [
+                160,
+                94
+              ],
+              [
+                1375,
+                96
+              ],
+              [
+                1375,
+                197
+              ],
+              [
+                160,
+                195
+              ]
+            ],
+            [
+              [
+                12,
+                273
+              ],
+              [
+                1483,
+                273
+              ],
+              [
+                1483,
+                327
+              ],
+              [
+                12,
+                327
+              ]
+            ],
+            [
+              [
+                10,
+                327
+              ],
+              [
+                1465,
+                328
+              ],
+              [
+                1465,
+                385
+              ],
+              [
+                10,
+                384
+              ]
+            ],
+            [
+              [
+                10,
+                388
+              ],
+              [
+                1238,
+                388
+              ],
+              [
+                1238,
+                439
+              ],
+              [
+                10,
+                439
+              ]
+            ],
+            [
+              [
+                11,
+                439
+              ],
+              [
+                1516,
+                439
+              ],
+              [
+                1516,
+                499
+              ],
+              [
+                11,
+                499
+              ]
+            ],
+            [
+              [
+                13,
+                495
+              ],
+              [
+                320,
+                495
+              ],
+              [
+                320,
+                550
+              ],
+              [
+                13,
+                550
+              ]
+            ],
+            [
+              [
+                5,
+                630
+              ],
+              [
+                942,
+                622
+              ],
+              [
+                942,
+                687
+              ],
+              [
+                5,
+                695
+              ]
+            ],
+            [
+              [
+                6,
+                699
+              ],
+              [
+                943,
+                691
+              ],
+              [
+                943,
+                755
+              ],
+              [
+                6,
+                763
+              ]
+            ],
+            [
+              [
+                6,
+                767
+              ],
+              [
+                944,
+                760
+              ],
+              [
+                944,
+                825
+              ],
+              [
+                6,
+                832
+              ]
+            ],
+            [
+              [
+                6,
+                836
+              ],
+              [
+                943,
+                830
+              ],
+              [
+                943,
+                895
+              ],
+              [
+                6,
+                901
+              ]
+            ],
+            [
+              [
+                6,
+                906
+              ],
+              [
+                950,
+                900
+              ],
+              [
+                950,
+                964
+              ],
+              [
+                6,
+                970
+              ]
+            ],
+            [
+              [
+                12,
+                1053
+              ],
+              [
+                1431,
+                1053
+              ],
+              [
+                1431,
+                1080
+              ],
+              [
+                12,
+                1080
+              ]
+            ],
+            [
+              [
+                11,
+                1084
+              ],
+              [
+                1489,
+                1084
+              ],
+              [
+                1489,
+                1111
+              ],
+              [
+                11,
+                1111
+              ]
+            ],
+            [
+              [
+                10,
+                1116
+              ],
+              [
+                864,
+                1113
+              ],
+              [
+                864,
+                1140
+              ],
+              [
+                10,
+                1143
+              ]
+            ]
+          ],
+          "text_det_params": {
+            "limit_side_len": 736,
+            "limit_type": "min",
+            "thresh": 0.3,
+            "max_side_limit": 4000,
+            "box_thresh": 0.6,
+            "unclip_ratio": 1.5
+          },
+          "text_type": "general",
+          "textline_orientation_angles": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "text_rec_score_thresh": 0.0,
+          "return_word_box": false,
+          "rec_texts": [
+            "Focus v. variety in medical skills",
+            "Doctors listened to recordings of heart sounds and murmurs of",
+            "healthy and sick patients to diagnose the difference. Who was",
+            "most accurate: new physicians completing residency",
+            "(Residents), general practitioner physicians (GP), or cardiologists",
+            "(Specialists)?",
+            "a) Specialists 1st, GPs 2nd, Residents 3rd",
+            "b) Specialists 1st, Residents 2nd, GPs 3rd",
+            "c) GPs 1st, Specialists 2nd, Residents 3rd",
+            "d) Residents 1st, Specialists 2nd, GPs 3rd",
+            "e) Residents 1st, GPs 2nd, Specialists 3rd.",
+            "Butterworth, J. (NYU), Reppert, E. (NYU), 1960, Auscultatory acumen in the general medical population. Journal of the American Medical",
+            "Association, 174, 32-34. Graph from Ericsson, K. A. (Florida State U.), 2004, Deliberate practice and the acquisition and maintenance of expert",
+            "performance in medicine and related disciplines. Academic Medicine, 79, S70-S81"
+          ],
+          "rec_scores": [
+            0.9999806880950928,
+            0.9999898672103882,
+            0.9979937672615051,
+            0.999977707862854,
+            0.9919277429580688,
+            0.9999765753746033,
+            0.9875977635383606,
+            0.9871630072593689,
+            0.9652930498123169,
+            0.992040753364563,
+            0.9921802282333374,
+            0.9965241551399231,
+            0.998115062713623,
+            0.9984441995620728
+          ],
+          "rec_polys": [
+            [
+              [
+                160,
+                94
+              ],
+              [
+                1375,
+                96
+              ],
+              [
+                1375,
+                197
+              ],
+              [
+                160,
+                195
+              ]
+            ],
+            [
+              [
+                12,
+                273
+              ],
+              [
+                1483,
+                273
+              ],
+              [
+                1483,
+                327
+              ],
+              [
+                12,
+                327
+              ]
+            ],
+            [
+              [
+                10,
+                327
+              ],
+              [
+                1465,
+                328
+              ],
+              [
+                1465,
+                385
+              ],
+              [
+                10,
+                384
+              ]
+            ],
+            [
+              [
+                10,
+                388
+              ],
+              [
+                1238,
+                388
+              ],
+              [
+                1238,
+                439
+              ],
+              [
+                10,
+                439
+              ]
+            ],
+            [
+              [
+                11,
+                439
+              ],
+              [
+                1516,
+                439
+              ],
+              [
+                1516,
+                499
+              ],
+              [
+                11,
+                499
+              ]
+            ],
+            [
+              [
+                13,
+                495
+              ],
+              [
+                320,
+                495
+              ],
+              [
+                320,
+                550
+              ],
+              [
+                13,
+                550
+              ]
+            ],
+            [
+              [
+                5,
+                630
+              ],
+              [
+                942,
+                622
+              ],
+              [
+                942,
+                687
+              ],
+              [
+                5,
+                695
+              ]
+            ],
+            [
+              [
+                6,
+                699
+              ],
+              [
+                943,
+                691
+              ],
+              [
+                943,
+                755
+              ],
+              [
+                6,
+                763
+              ]
+            ],
+            [
+              [
+                6,
+                767
+              ],
+              [
+                944,
+                760
+              ],
+              [
+                944,
+                825
+              ],
+              [
+                6,
+                832
+              ]
+            ],
+            [
+              [
+                6,
+                836
+              ],
+              [
+                943,
+                830
+              ],
+              [
+                943,
+                895
+              ],
+              [
+                6,
+                901
+              ]
+            ],
+            [
+              [
+                6,
+                906
+              ],
+              [
+                950,
+                900
+              ],
+              [
+                950,
+                964
+              ],
+              [
+                6,
+                970
+              ]
+            ],
+            [
+              [
+                12,
+                1053
+              ],
+              [
+                1431,
+                1053
+              ],
+              [
+                1431,
+                1080
+              ],
+              [
+                12,
+                1080
+              ]
+            ],
+            [
+              [
+                11,
+                1084
+              ],
+              [
+                1489,
+                1084
+              ],
+              [
+                1489,
+                1111
+              ],
+              [
+                11,
+                1111
+              ]
+            ],
+            [
+              [
+                10,
+                1116
+              ],
+              [
+                864,
+                1113
+              ],
+              [
+                864,
+                1140
+              ],
+              [
+                10,
+                1143
+              ]
+            ]
+          ],
+          "rec_boxes": [
+            [
+              160,
+              94,
+              1375,
+              197
+            ],
+            [
+              12,
+              273,
+              1483,
+              327
+            ],
+            [
+              10,
+              327,
+              1465,
+              385
+            ],
+            [
+              10,
+              388,
+              1238,
+              439
+            ],
+            [
+              11,
+              439,
+              1516,
+              499
+            ],
+            [
+              13,
+              495,
+              320,
+              550
+            ],
+            [
+              5,
+              622,
+              942,
+              695
+            ],
+            [
+              6,
+              691,
+              943,
+              763
+            ],
+            [
+              6,
+              760,
+              944,
+              832
+            ],
+            [
+              6,
+              830,
+              943,
+              901
+            ],
+            [
+              6,
+              900,
+              950,
+              970
+            ],
+            [
+              12,
+              1053,
+              1431,
+              1080
+            ],
+            [
+              11,
+              1084,
+              1489,
+              1111
+            ],
+            [
+              10,
+              1113,
+              864,
+              1143
+            ]
+          ]
+        }
+      }
+    },
+    "blocks": [
+      {
+        "element_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p28:structure:0",
+        "id_origin": "project_generated",
+        "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p28",
+        "source": "pp_structure_v3",
+        "source_list_index": 0,
+        "model_block_id": 0,
+        "model_block_order": 1,
+        "model_group_id": null,
+        "label": "paragraph_title",
+        "content": "Focus v. variety in medical skills ",
+        "bbox_image_pixels": [
+          165.0,
+          102.0,
+          1363.0,
+          181.0
+        ],
+        "polygon_pdf_points": [
+          [
+            82.5,
+            51.0
+          ],
+          [
+            681.5,
+            51.0
+          ],
+          [
+            681.5,
+            90.5
+          ],
+          [
+            82.5,
+            90.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          82.5,
+          51.0,
+          681.5,
+          90.5
+        ]
+      },
+      {
+        "element_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p28:structure:1",
+        "id_origin": "project_generated",
+        "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p28",
+        "source": "pp_structure_v3",
+        "source_list_index": 1,
+        "model_block_id": 1,
+        "model_block_order": 2,
+        "model_group_id": null,
+        "label": "text",
+        "content": "Doctors listened to recordings of heart sounds and murmurs of healthy and sick patients to diagnose the difference. Who was most accurate: new physicians completing residency (Residents), general practitioner physicians (GP), or cardiologists (Specialists)?\n",
+        "bbox_image_pixels": [
+          3.0,
+          272.0,
+          1506.0,
+          544.0
+        ],
+        "polygon_pdf_points": [
+          [
+            1.5,
+            136.0
+          ],
+          [
+            753.0,
+            136.0
+          ],
+          [
+            753.0,
+            272.0
+          ],
+          [
+            1.5,
+            272.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          1.5,
+          136.0,
+          753.0,
+          272.0
+        ]
+      },
+      {
+        "element_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p28:structure:2",
+        "id_origin": "project_generated",
+        "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p28",
+        "source": "pp_structure_v3",
+        "source_list_index": 2,
+        "model_block_id": 2,
+        "model_block_order": null,
+        "model_group_id": null,
+        "label": "image",
+        "content": "",
+        "bbox_image_pixels": [
+          1074.0,
+          514.0,
+          1534.0,
+          1036.0
+        ],
+        "polygon_pdf_points": [
+          [
+            537.0,
+            257.0
+          ],
+          [
+            767.0,
+            257.0
+          ],
+          [
+            767.0,
+            518.0
+          ],
+          [
+            537.0,
+            518.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          537.0,
+          257.0,
+          767.0,
+          518.0
+        ]
+      },
+      {
+        "element_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p28:structure:3",
+        "id_origin": "project_generated",
+        "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p28",
+        "source": "pp_structure_v3",
+        "source_list_index": 3,
+        "model_block_id": 3,
+        "model_block_order": 3,
+        "model_group_id": null,
+        "label": "text",
+        "content": "a) Specialists 1st, GPs 2nd, Residents 3rd b) Specialists 1st, Residents 2nd, GPs 3rd c) GPs 1st, Specialists 2nd, Residents 3rd d) Residents 1st, Specialists 2nd, GPs 3rd e) Residents 1st, GPs 2nd, Specialists 3rd.",
+        "bbox_image_pixels": [
+          5.0,
+          628.0,
+          940.0,
+          962.0
+        ],
+        "polygon_pdf_points": [
+          [
+            2.5,
+            314.0
+          ],
+          [
+            470.0,
+            314.0
+          ],
+          [
+            470.0,
+            481.0
+          ],
+          [
+            2.5,
+            481.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          2.5,
+          314.0,
+          470.0,
+          481.0
+        ]
+      },
+      {
+        "element_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p28:structure:4",
+        "id_origin": "project_generated",
+        "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p28",
+        "source": "pp_structure_v3",
+        "source_list_index": 4,
+        "model_block_id": 4,
+        "model_block_order": 4,
+        "model_group_id": null,
+        "label": "text",
+        "content": "Butterworth, J. (NYU), Reppert, E. (NYU), 1960, Auscultatory acumen in the general medical population. Journal of the American Medical Association, 174, 32-34. Graph from Ericsson, K. A. (Florida State U.), 2004, Deliberate practice and the acquisition and maintenance of expert performance in medicine and related disciplines. Academic Medicine, 79, S70-S81",
+        "bbox_image_pixels": [
+          6.0,
+          1052.0,
+          1490.0,
+          1139.0
+        ],
+        "polygon_pdf_points": [
+          [
+            3.0,
+            526.0
+          ],
+          [
+            745.0,
+            526.0
+          ],
+          [
+            745.0,
+            569.5
+          ],
+          [
+            3.0,
+            569.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          3.0,
+          526.0,
+          745.0,
+          569.5
+        ]
+      }
+    ],
+    "block_count": 5,
+    "character_count": 864,
+    "input_image": {
+      "width": 1536,
+      "height": 1152,
+      "color_order": "BGR",
+      "coordinate_system": "rendered_page_image_pixels"
+    },
+    "result_images": {
+      "status": "ok",
+      "items": [
+        {
+          "reference": "imgs/img_in_image_box_1074_514_1534_1036.jpg",
+          "path": "documents/ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2/page_00028/imgs/img_in_image_box_1074_514_1534_1036.jpg",
+          "sha256": "7fa60530aac11197257a58e36fbb3ec7c13d17399598bfefd119c9face73d51d"
+        }
+      ]
+    },
+    "elapsed_seconds": 31.7733927029185,
+    "coordinate_status": "ok"
+  },
+  "review": {
+    "review_page_number": 28,
+    "status": "ok",
+    "drawn_count": 5,
+    "warnings": [],
+    "boundary_rounding": [],
+    "boundary_tolerance_points": 0.5,
+    "json_path": "documents/ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2/page_00028.json",
+    "path": "documents/ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2/review_structure.pdf"
+  },
+  "elapsed_seconds": 33.243147136992775,
+  "experiment": {
+    "run_id": "12963a77-bf50-4f4a-a1e6-2fb731d0c919",
+    "stage_run_id": "abe2140c-99ec-4850-90c9-d036d7fe6957"
+  }
+}

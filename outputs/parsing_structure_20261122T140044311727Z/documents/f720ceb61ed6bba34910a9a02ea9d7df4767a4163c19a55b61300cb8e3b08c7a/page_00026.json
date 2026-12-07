@@ -1,0 +1,6016 @@
+{
+  "page_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p26",
+  "id_origin": "project_generated",
+  "document_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a",
+  "document_name": "91521110100M_4K_UHD_Display_User_Manual_V1.1",
+  "page_number": 26,
+  "page_numbering": "pdf_viewer_1_based",
+  "page_index": 25,
+  "source_sha256": "a3dfbac95e5c99ea9aa9fb830bd5f338d3278c7df28a775bc314acedc22b20d5",
+  "status": "ok",
+  "geometry": {
+    "coordinate_system": "pymupdf_unrotated_page_points",
+    "origin": "top_left_of_unrotated_page",
+    "unit": "point_1/72_inch",
+    "rotation_degrees": 0,
+    "mediabox": [
+      0.0,
+      0.0,
+      612.0,
+      792.0
+    ],
+    "cropbox": [
+      0.0,
+      0.0,
+      612.0,
+      792.0
+    ],
+    "rotated_page_rect": [
+      0.0,
+      0.0,
+      612.0,
+      792.0
+    ]
+  },
+  "native": {
+    "status": "ok",
+    "text": " \n25 \n4K UHD Display User Manual \naware of and abide by the following precautions: \n• \nBefore actually using this device for healthcare practice, please check and confirm that you do not \nexperience any discomfort in the use of this monitor \n• \nIf you experience or are likely to experience discomfort, please refrain from using this device. \n• \nGenerally, discomfort (such as eye strain, fatigue, nausea, or motion sickness) can be provoked by \nquick movements of video picture, focal positioning of video images, distances between moving \nobjects and changing image colors. \n• \nBefore prolonged use, make sure the image of the connected healthcare device is displayed \nproperly. \n3.5.5 Use with an electrosurgical knife, etc. \nIf this unit is used together with an electrosurgical knife, etc., the picture may be disturbed, warped or \notherwise abnormal because of strong radio waves or voltages from the device. This is not a \nmalfunction. When you use this unit simultaneously with a device from which strong radio waves or \nvoltages are emitted, confirm the effect of this before using such devices, and install this unit in a way \nthat minimizes the effect of radio wave interference. \n3.5.6 Precautions for using this unit safely \n• \nSome people may experience discomfort (such as eye strain, fatigue, or nausea) while watching \nvideo images. It is recommended that all viewers take regular breaks while watching video images. \nThe length and frequency of necessary breaks will vary from person to person. You must decide \nwhat works best. \n• \nAvoid watching the display in environments where your head may shake, because there is a higher \npossibility that you experience discomfort. \n3.5.7 Recommendation to use more than one unit \nAs problems, can occasionally occur, when the monitor is used under critical conditions, we strongly \nrecommend you use more than one unit or prepare a spare unit for replacement. \n3.6 About the LCD Display Panel \n• \nThe LCD panel fitted to this unit is manufactured with high precision technology, giving a \nfunctioning pixel ratio of at least 99.99%. Thus, a very small proportion of pixels may be “stuck”, \neither always off (black), always on (red, green, or blue), or flashing. In addition, over a long \nperiod of use, because of the physical characteristics of the liquid crystal display, such “stuck” \npixels may appear spontaneously. These problems are not a malfunction. \n• \nDo not leave the LCD screen facing the sun as it can damage the LCD screen. Take care when \nyou place the unit by a window. \n• \nDo not store the monitor FACE DOWN. \n• \nDo not push or scratch the LCD screen.  \n• \nDo not place a heavy object on the LCD screen. This may cause the screen to lose uniformity. \n• \nIf the unit is used in a cold place, a residual image may appear on the screen. This is not a \nmalfunction. When the monitor becomes warm, the screen returns to normal. \n• \nThe screen and the cabinet become warm during operation. This is not a malfunction. \n \n ",
+    "raw": {
+      "width": 612.0,
+      "height": 792.0,
+      "blocks": [
+        {
+          "type": 0,
+          "number": 0,
+          "flags": 0,
+          "bbox": [
+            16.559999465942383,
+            10.733786582946777,
+            191.11392211914062,
+            31.78801155090332
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": " ",
+                  "origin": [
+                    36.0,
+                    28.20001220703125
+                  ],
+                  "bbox": [
+                    36.0,
+                    17.093772888183594,
+                    39.06911849975586,
+                    31.78801155090332
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                36.0,
+                17.093772888183594,
+                39.06911849975586,
+                31.78801155090332
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 16777215,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "25 ",
+                  "origin": [
+                    16.559999465942383,
+                    21.84002685546875
+                  ],
+                  "bbox": [
+                    16.559999465942383,
+                    10.733786582946777,
+                    31.86144256591797,
+                    25.42802619934082
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                16.559999465942383,
+                10.733786582946777,
+                31.86144256591797,
+                25.42802619934082
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "4K UHD Display User Manual ",
+                  "origin": [
+                    43.20000076293945,
+                    21.84002685546875
+                  ],
+                  "bbox": [
+                    43.20000076293945,
+                    10.733786582946777,
+                    191.11392211914062,
+                    25.42802619934082
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                43.20000076293945,
+                10.733786582946777,
+                191.11392211914062,
+                25.42802619934082
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 1,
+          "flags": 0,
+          "bbox": [
+            53.99998474121094,
+            35.093772888183594,
+            555.6717529296875,
+            169.0421600341797
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "aware of and abide by the following precautions: ",
+                  "origin": [
+                    54.0,
+                    46.20001220703125
+                  ],
+                  "bbox": [
+                    54.0,
+                    35.093772888183594,
+                    292.5081481933594,
+                    49.78801345825195
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                54.0,
+                35.093772888183594,
+                292.5081481933594,
+                49.78801345825195
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "SymbolMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.0049999952316284,
+                  "descender": -0.2199999988079071,
+                  "text": "•",
+                  "origin": [
+                    53.99998474121094,
+                    61.43524169921875
+                  ],
+                  "bbox": [
+                    53.99998474121094,
+                    50.34004211425781,
+                    59.07838439941406,
+                    63.86404037475586
+                  ]
+                },
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": " ",
+                  "origin": [
+                    59.045265197753906,
+                    61.43524169921875
+                  ],
+                  "bbox": [
+                    59.045265197753906,
+                    50.329002380371094,
+                    62.114383697509766,
+                    65.02323913574219
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                53.99998474121094,
+                50.329002380371094,
+                62.114383697509766,
+                65.02323913574219
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "Before actually using this device for healthcare practice, please check and confirm that you do not ",
+                  "origin": [
+                    72.0062255859375,
+                    61.43524169921875
+                  ],
+                  "bbox": [
+                    72.0062255859375,
+                    50.329002380371094,
+                    550.7202758789062,
+                    65.02323913574219
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                72.0062255859375,
+                50.329002380371094,
+                550.7202758789062,
+                65.02323913574219
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "experience any discomfort in the use of this monitor ",
+                  "origin": [
+                    72.00624084472656,
+                    76.07427978515625
+                  ],
+                  "bbox": [
+                    72.00624084472656,
+                    64.9680404663086,
+                    326.4782409667969,
+                    79.66227722167969
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                72.00624084472656,
+                64.9680404663086,
+                326.4782409667969,
+                79.66227722167969
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "SymbolMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.0049999952316284,
+                  "descender": -0.2199999988079071,
+                  "text": "•",
+                  "origin": [
+                    54.01104736328125,
+                    91.30950927734375
+                  ],
+                  "bbox": [
+                    54.01104736328125,
+                    80.21430969238281,
+                    59.089447021484375,
+                    93.73831176757812
+                  ]
+                },
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": " ",
+                  "origin": [
+                    59.05632781982422,
+                    91.30950927734375
+                  ],
+                  "bbox": [
+                    59.05632781982422,
+                    80.2032699584961,
+                    62.12544631958008,
+                    94.89750671386719
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                54.01104736328125,
+                80.2032699584961,
+                62.12544631958008,
+                94.89750671386719
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "If you experience or are likely to experience discomfort, please refrain from using this device. ",
+                  "origin": [
+                    72.01728820800781,
+                    91.30950927734375
+                  ],
+                  "bbox": [
+                    72.01728820800781,
+                    80.2032699584961,
+                    526.41259765625,
+                    94.89750671386719
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                72.01728820800781,
+                80.2032699584961,
+                526.41259765625,
+                94.89750671386719
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "SymbolMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.0049999952316284,
+                  "descender": -0.2199999988079071,
+                  "text": "•",
+                  "origin": [
+                    54.022064208984375,
+                    106.54473876953125
+                  ],
+                  "bbox": [
+                    54.022064208984375,
+                    95.44953918457031,
+                    59.1004638671875,
+                    108.97354125976562
+                  ]
+                },
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": " ",
+                  "origin": [
+                    59.067344665527344,
+                    106.54473876953125
+                  ],
+                  "bbox": [
+                    59.067344665527344,
+                    95.4384994506836,
+                    62.1364631652832,
+                    110.13273620605469
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                54.022064208984375,
+                95.4384994506836,
+                62.1364631652832,
+                110.13273620605469
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "Generally, discomfort (such as eye strain, fatigue, nausea, or motion sickness) can be provoked by ",
+                  "origin": [
+                    72.02830505371094,
+                    106.54473876953125
+                  ],
+                  "bbox": [
+                    72.02830505371094,
+                    95.4384994506836,
+                    555.6717529296875,
+                    110.13273620605469
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                72.02830505371094,
+                95.4384994506836,
+                555.6717529296875,
+                110.13273620605469
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "quick movements of video picture, focal positioning of video images, distances between moving ",
+                  "origin": [
+                    72.02828979492188,
+                    121.18377685546875
+                  ],
+                  "bbox": [
+                    72.02828979492188,
+                    110.0775375366211,
+                    539.235595703125,
+                    124.77177429199219
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                72.02828979492188,
+                110.0775375366211,
+                539.235595703125,
+                124.77177429199219
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "objects and changing image colors. ",
+                  "origin": [
+                    72.01727294921875,
+                    135.70135498046875
+                  ],
+                  "bbox": [
+                    72.01727294921875,
+                    124.5951156616211,
+                    247.5312042236328,
+                    139.2893524169922
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                72.01727294921875,
+                124.5951156616211,
+                247.5312042236328,
+                139.2893524169922
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "SymbolMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.0049999952316284,
+                  "descender": -0.2199999988079071,
+                  "text": "•",
+                  "origin": [
+                    54.02207946777344,
+                    150.93658447265625
+                  ],
+                  "bbox": [
+                    54.02207946777344,
+                    139.8413848876953,
+                    59.10047912597656,
+                    153.36538696289062
+                  ]
+                },
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": " ",
+                  "origin": [
+                    59.067359924316406,
+                    150.93658447265625
+                  ],
+                  "bbox": [
+                    59.067359924316406,
+                    139.83033752441406,
+                    62.136478424072266,
+                    154.5245819091797
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                54.02207946777344,
+                139.83033752441406,
+                62.136478424072266,
+                154.5245819091797
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "Before prolonged use, make sure the image of the connected healthcare device is displayed ",
+                  "origin": [
+                    72.0283203125,
+                    150.93658447265625
+                  ],
+                  "bbox": [
+                    72.0283203125,
+                    139.83033752441406,
+                    523.3997192382812,
+                    154.5245819091797
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                72.0283203125,
+                139.83033752441406,
+                523.3997192382812,
+                154.5245819091797
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "properly. ",
+                  "origin": [
+                    72.02828979492188,
+                    165.45416259765625
+                  ],
+                  "bbox": [
+                    72.02828979492188,
+                    154.34791564941406,
+                    117.9326171875,
+                    169.0421600341797
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                72.02828979492188,
+                154.34791564941406,
+                117.9326171875,
+                169.0421600341797
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 2,
+          "flags": 0,
+          "bbox": [
+            36.02685546875,
+            181.05369567871094,
+            262.8988342285156,
+            196.24473571777344
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 18,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "Arial-BoldItalicMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.0,
+                  "descender": -0.37599998712539673,
+                  "text": "3.5.5 Use with an electrosurgical knife, etc. ",
+                  "origin": [
+                    36.02685546875,
+                    192.09368896484375
+                  ],
+                  "bbox": [
+                    36.02685546875,
+                    181.05369567871094,
+                    262.8988342285156,
+                    196.24473571777344
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                36.02685546875,
+                181.05369567871094,
+                262.8988342285156,
+                196.24473571777344
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 3,
+          "flags": 0,
+          "bbox": [
+            54.033050537109375,
+            205.5845489501953,
+            549.1976318359375,
+            278.4705810546875
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "If this unit is used together with an electrosurgical knife, etc., the picture may be disturbed, warped or ",
+                  "origin": [
+                    54.03306579589844,
+                    216.6907958984375
+                  ],
+                  "bbox": [
+                    54.03306579589844,
+                    205.5845489501953,
+                    547.6200561523438,
+                    220.27879333496094
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                54.03306579589844,
+                205.5845489501953,
+                547.6200561523438,
+                220.27879333496094
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "otherwise abnormal because of strong radio waves or voltages from the device. This is not a ",
+                  "origin": [
+                    54.033050537109375,
+                    231.2083740234375
+                  ],
+                  "bbox": [
+                    54.033050537109375,
+                    220.1021270751953,
+                    505.9837341308594,
+                    234.79637145996094
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                54.033050537109375,
+                220.1021270751953,
+                505.9837341308594,
+                234.79637145996094
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "malfunction. When you use this unit simultaneously with a device from which strong radio waves or ",
+                  "origin": [
+                    54.04408264160156,
+                    245.847412109375
+                  ],
+                  "bbox": [
+                    54.04408264160156,
+                    234.7411651611328,
+                    537.6377563476562,
+                    249.43540954589844
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                54.04408264160156,
+                234.7411651611328,
+                537.6377563476562,
+                249.43540954589844
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "voltages are emitted, confirm the effect of this before using such devices, and install this unit in a way ",
+                  "origin": [
+                    54.04408264160156,
+                    260.364990234375
+                  ],
+                  "bbox": [
+                    54.04408264160156,
+                    249.2587432861328,
+                    549.1976318359375,
+                    263.9530029296875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                54.04408264160156,
+                249.2587432861328,
+                549.1976318359375,
+                263.9530029296875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "that minimizes the effect of radio wave interference. ",
+                  "origin": [
+                    54.04408264160156,
+                    274.882568359375
+                  ],
+                  "bbox": [
+                    54.04408264160156,
+                    263.7763366699219,
+                    308.3946228027344,
+                    278.4705810546875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                54.04408264160156,
+                263.7763366699219,
+                308.3946228027344,
+                278.4705810546875
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 4,
+          "flags": 0,
+          "bbox": [
+            36.048858642578125,
+            290.3606262207031,
+            259.7965393066406,
+            305.5516662597656
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 18,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "Arial-BoldItalicMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.0,
+                  "descender": -0.37599998712539673,
+                  "text": "3.5.6 Precautions for using this unit safely ",
+                  "origin": [
+                    36.048858642578125,
+                    301.400634765625
+                  ],
+                  "bbox": [
+                    36.048858642578125,
+                    290.3606262207031,
+                    259.7965393066406,
+                    305.5516662597656
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                36.048858642578125,
+                290.3606262207031,
+                259.7965393066406,
+                305.5516662597656
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 5,
+          "flags": 0,
+          "bbox": [
+            54.0440673828125,
+            315.7305603027344,
+            556.4785766601562,
+            403.85186767578125
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "SymbolMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.0049999952316284,
+                  "descender": -0.2199999988079071,
+                  "text": "•",
+                  "origin": [
+                    54.0440673828125,
+                    326.8367919921875
+                  ],
+                  "bbox": [
+                    54.0440673828125,
+                    315.7415771484375,
+                    59.122467041015625,
+                    329.2655944824219
+                  ]
+                },
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": " ",
+                  "origin": [
+                    59.08934783935547,
+                    326.8367919921875
+                  ],
+                  "bbox": [
+                    59.08934783935547,
+                    315.7305603027344,
+                    62.15846633911133,
+                    330.4248046875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                54.0440673828125,
+                315.7305603027344,
+                62.15846633911133,
+                330.4248046875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "Some people may experience discomfort (such as eye strain, fatigue, or nausea) while watching ",
+                  "origin": [
+                    72.05030822753906,
+                    326.8367919921875
+                  ],
+                  "bbox": [
+                    72.05030822753906,
+                    315.7305603027344,
+                    542.1795043945312,
+                    330.4248046875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                72.05030822753906,
+                315.7305603027344,
+                542.1795043945312,
+                330.4248046875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "video images. It is recommended that all viewers take regular breaks while watching video images. ",
+                  "origin": [
+                    72.05030822753906,
+                    341.3544006347656
+                  ],
+                  "bbox": [
+                    72.05030822753906,
+                    330.2481689453125,
+                    555.0863037109375,
+                    344.9424133300781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                72.05030822753906,
+                330.2481689453125,
+                555.0863037109375,
+                344.9424133300781
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "The length and frequency of necessary breaks will vary from person to person. You must decide ",
+                  "origin": [
+                    72.05030822753906,
+                    355.87200927734375
+                  ],
+                  "bbox": [
+                    72.05030822753906,
+                    344.7657775878906,
+                    542.341796875,
+                    359.46002197265625
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                72.05030822753906,
+                344.7657775878906,
+                542.341796875,
+                359.46002197265625
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "what works best. ",
+                  "origin": [
+                    72.05030822753906,
+                    370.3896179199219
+                  ],
+                  "bbox": [
+                    72.05030822753906,
+                    359.28338623046875,
+                    157.08038330078125,
+                    373.9776306152344
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                72.05030822753906,
+                359.28338623046875,
+                157.08038330078125,
+                373.9776306152344
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "SymbolMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.0049999952316284,
+                  "descender": -0.2199999988079071,
+                  "text": "•",
+                  "origin": [
+                    54.05509948730469,
+                    385.7462463378906
+                  ],
+                  "bbox": [
+                    54.05509948730469,
+                    374.65106201171875,
+                    59.13349914550781,
+                    388.175048828125
+                  ]
+                },
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": " ",
+                  "origin": [
+                    59.100379943847656,
+                    385.7462463378906
+                  ],
+                  "bbox": [
+                    59.100379943847656,
+                    374.6400146484375,
+                    62.169498443603516,
+                    389.3342590332031
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                54.05509948730469,
+                374.6400146484375,
+                62.169498443603516,
+                389.3342590332031
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "Avoid watching the display in environments where your head may shake, because there is a higher ",
+                  "origin": [
+                    72.06134033203125,
+                    385.7462463378906
+                  ],
+                  "bbox": [
+                    72.06134033203125,
+                    374.6400146484375,
+                    556.4785766601562,
+                    389.3342590332031
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                72.06134033203125,
+                374.6400146484375,
+                556.4785766601562,
+                389.3342590332031
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "possibility that you experience discomfort. ",
+                  "origin": [
+                    72.06134033203125,
+                    400.26385498046875
+                  ],
+                  "bbox": [
+                    72.06134033203125,
+                    389.1576232910156,
+                    278.7742919921875,
+                    403.85186767578125
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                72.06134033203125,
+                389.1576232910156,
+                278.7742919921875,
+                403.85186767578125
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 6,
+          "flags": 0,
+          "bbox": [
+            36.05987548828125,
+            415.7419128417969,
+            296.526611328125,
+            430.9329528808594
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 18,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "Arial-BoldItalicMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.0,
+                  "descender": -0.37599998712539673,
+                  "text": "3.5.7 Recommendation to use more than one unit ",
+                  "origin": [
+                    36.05987548828125,
+                    426.78192138671875
+                  ],
+                  "bbox": [
+                    36.05987548828125,
+                    415.7419128417969,
+                    296.526611328125,
+                    430.9329528808594
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                36.05987548828125,
+                415.7419128417969,
+                296.526611328125,
+                430.9329528808594
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 7,
+          "flags": 0,
+          "bbox": [
+            54.05509948730469,
+            440.3942565917969,
+            543.1381225585938,
+            469.6061096191406
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "As problems, can occasionally occur, when the monitor is used under critical conditions, we strongly ",
+                  "origin": [
+                    54.05509948730469,
+                    451.50048828125
+                  ],
+                  "bbox": [
+                    54.05509948730469,
+                    440.3942565917969,
+                    543.1381225585938,
+                    455.0885009765625
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                54.05509948730469,
+                440.3942565917969,
+                543.1381225585938,
+                455.0885009765625
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "recommend you use more than one unit or prepare a spare unit for replacement. ",
+                  "origin": [
+                    54.066131591796875,
+                    466.0180969238281
+                  ],
+                  "bbox": [
+                    54.066131591796875,
+                    454.911865234375,
+                    448.4590759277344,
+                    469.6061096191406
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                54.066131591796875,
+                454.911865234375,
+                448.4590759277344,
+                469.6061096191406
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 8,
+          "flags": 0,
+          "bbox": [
+            36.0,
+            481.1795959472656,
+            256.1471862792969,
+            500.6390380859375
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 14.039999961853027,
+                  "flags": 16,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "Arial-BoldMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.0099999904632568,
+                  "descender": -0.37599998712539673,
+                  "text": "3.6 About the LCD Display Panel ",
+                  "origin": [
+                    36.0,
+                    495.3599853515625
+                  ],
+                  "bbox": [
+                    36.0,
+                    481.1795959472656,
+                    256.1471862792969,
+                    500.6390380859375
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                36.0,
+                481.1795959472656,
+                256.1471862792969,
+                500.6390380859375
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 9,
+          "flags": 0,
+          "bbox": [
+            54.0,
+            510.2937927246094,
+            539.2111206054688,
+            703.9906005859375
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "SymbolMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.0049999952316284,
+                  "descender": -0.2199999988079071,
+                  "text": "•",
+                  "origin": [
+                    54.0,
+                    521.4000244140625
+                  ],
+                  "bbox": [
+                    54.0,
+                    510.3048095703125,
+                    59.078399658203125,
+                    523.8287963867188
+                  ]
+                },
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": " ",
+                  "origin": [
+                    59.04528045654297,
+                    521.4000244140625
+                  ],
+                  "bbox": [
+                    59.04528045654297,
+                    510.2937927246094,
+                    62.11439895629883,
+                    524.988037109375
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                54.0,
+                510.2937927246094,
+                62.11439895629883,
+                524.988037109375
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "The LCD panel fitted to this unit is manufactured with high precision technology, giving a ",
+                  "origin": [
+                    72.00624084472656,
+                    521.4000244140625
+                  ],
+                  "bbox": [
+                    72.00624084472656,
+                    510.2937927246094,
+                    504.4870910644531,
+                    524.988037109375
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                72.00624084472656,
+                510.2937927246094,
+                504.4870910644531,
+                524.988037109375
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "functioning pixel ratio of at least 99.99%. Thus, a very small proportion of pixels may be “stuck”, ",
+                  "origin": [
+                    72.00624084472656,
+                    536.0390625
+                  ],
+                  "bbox": [
+                    72.00624084472656,
+                    524.9328002929688,
+                    539.2111206054688,
+                    539.6270751953125
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                72.00624084472656,
+                524.9328002929688,
+                539.2111206054688,
+                539.6270751953125
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "either always off (black), always on (red, green, or blue), or flashing. In addition, over a long ",
+                  "origin": [
+                    72.00627136230469,
+                    550.556640625
+                  ],
+                  "bbox": [
+                    72.00627136230469,
+                    539.4503784179688,
+                    520.2000122070312,
+                    554.1446533203125
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                72.00627136230469,
+                539.4503784179688,
+                520.2000122070312,
+                554.1446533203125
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "period of use, because of the physical characteristics of the liquid crystal display, such “stuck” ",
+                  "origin": [
+                    72.00627136230469,
+                    565.07421875
+                  ],
+                  "bbox": [
+                    72.00627136230469,
+                    553.9679565429688,
+                    530.0568237304688,
+                    568.6622314453125
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                72.00627136230469,
+                553.9679565429688,
+                530.0568237304688,
+                568.6622314453125
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "pixels may appear spontaneously. These problems are not a malfunction. ",
+                  "origin": [
+                    72.00627136230469,
+                    579.5918579101562
+                  ],
+                  "bbox": [
+                    72.00627136230469,
+                    568.485595703125,
+                    432.186279296875,
+                    583.1798706054688
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                72.00627136230469,
+                568.485595703125,
+                432.186279296875,
+                583.1798706054688
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "SymbolMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.0049999952316284,
+                  "descender": -0.2199999988079071,
+                  "text": "•",
+                  "origin": [
+                    54.000030517578125,
+                    594.948486328125
+                  ],
+                  "bbox": [
+                    54.000030517578125,
+                    583.853271484375,
+                    59.07843017578125,
+                    597.3772583007812
+                  ]
+                },
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": " ",
+                  "origin": [
+                    59.045310974121094,
+                    594.948486328125
+                  ],
+                  "bbox": [
+                    59.045310974121094,
+                    583.8422241210938,
+                    62.11442947387695,
+                    598.5364990234375
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                54.000030517578125,
+                583.8422241210938,
+                62.11442947387695,
+                598.5364990234375
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "Do not leave the LCD screen facing the sun as it can damage the LCD screen. Take care when ",
+                  "origin": [
+                    72.00627136230469,
+                    594.948486328125
+                  ],
+                  "bbox": [
+                    72.00627136230469,
+                    583.8422241210938,
+                    538.5762939453125,
+                    598.5364990234375
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                72.00627136230469,
+                583.8422241210938,
+                538.5762939453125,
+                598.5364990234375
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "you place the unit by a window. ",
+                  "origin": [
+                    72.00627136230469,
+                    609.466064453125
+                  ],
+                  "bbox": [
+                    72.00627136230469,
+                    598.3598022460938,
+                    227.95730590820312,
+                    613.0540771484375
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                72.00627136230469,
+                598.3598022460938,
+                227.95730590820312,
+                613.0540771484375
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "SymbolMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.0049999952316284,
+                  "descender": -0.2199999988079071,
+                  "text": "•",
+                  "origin": [
+                    54.01106262207031,
+                    624.7012939453125
+                  ],
+                  "bbox": [
+                    54.01106262207031,
+                    613.6060791015625,
+                    59.08946228027344,
+                    627.1300659179688
+                  ]
+                },
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": " ",
+                  "origin": [
+                    59.05634307861328,
+                    624.7012939453125
+                  ],
+                  "bbox": [
+                    59.05634307861328,
+                    613.5950317382812,
+                    62.12546157836914,
+                    628.289306640625
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                54.01106262207031,
+                613.5950317382812,
+                62.12546157836914,
+                628.289306640625
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "Do not store the monitor FACE DOWN. ",
+                  "origin": [
+                    72.01730346679688,
+                    624.7012939453125
+                  ],
+                  "bbox": [
+                    72.01730346679688,
+                    613.5950317382812,
+                    266.4869079589844,
+                    628.289306640625
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                72.01730346679688,
+                613.5950317382812,
+                266.4869079589844,
+                628.289306640625
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "SymbolMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.0049999952316284,
+                  "descender": -0.2199999988079071,
+                  "text": "•",
+                  "origin": [
+                    54.02210998535156,
+                    640.0579223632812
+                  ],
+                  "bbox": [
+                    54.02210998535156,
+                    628.9627075195312,
+                    59.10050964355469,
+                    642.4866943359375
+                  ]
+                },
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": " ",
+                  "origin": [
+                    59.06739044189453,
+                    640.0579223632812
+                  ],
+                  "bbox": [
+                    59.06739044189453,
+                    628.95166015625,
+                    62.13650894165039,
+                    643.6459350585938
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                54.02210998535156,
+                628.95166015625,
+                62.13650894165039,
+                643.6459350585938
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "Do not push or scratch the LCD screen.  ",
+                  "origin": [
+                    72.02835083007812,
+                    640.0579223632812
+                  ],
+                  "bbox": [
+                    72.02835083007812,
+                    628.95166015625,
+                    271.3003234863281,
+                    643.6459350585938
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                72.02835083007812,
+                628.95166015625,
+                271.3003234863281,
+                643.6459350585938
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "SymbolMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.0049999952316284,
+                  "descender": -0.2199999988079071,
+                  "text": "•",
+                  "origin": [
+                    54.033111572265625,
+                    655.2931518554688
+                  ],
+                  "bbox": [
+                    54.033111572265625,
+                    644.1979370117188,
+                    59.11151123046875,
+                    657.721923828125
+                  ]
+                },
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": " ",
+                  "origin": [
+                    59.078392028808594,
+                    655.2931518554688
+                  ],
+                  "bbox": [
+                    59.078392028808594,
+                    644.1868896484375,
+                    62.14751052856445,
+                    658.8811645507812
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                54.033111572265625,
+                644.1868896484375,
+                62.14751052856445,
+                658.8811645507812
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "Do not place a heavy object on the LCD screen. This may cause the screen to lose uniformity. ",
+                  "origin": [
+                    72.03935241699219,
+                    655.2931518554688
+                  ],
+                  "bbox": [
+                    72.03935241699219,
+                    644.1868896484375,
+                    532.4293823242188,
+                    658.8811645507812
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                72.03935241699219,
+                644.1868896484375,
+                532.4293823242188,
+                658.8811645507812
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "SymbolMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.0049999952316284,
+                  "descender": -0.2199999988079071,
+                  "text": "•",
+                  "origin": [
+                    54.04412841796875,
+                    670.5283203125
+                  ],
+                  "bbox": [
+                    54.04412841796875,
+                    659.43310546875,
+                    59.122528076171875,
+                    672.9570922851562
+                  ]
+                },
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": " ",
+                  "origin": [
+                    59.08940887451172,
+                    670.5283203125
+                  ],
+                  "bbox": [
+                    59.08940887451172,
+                    659.4220581054688,
+                    62.15852737426758,
+                    674.1163330078125
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                54.04412841796875,
+                659.4220581054688,
+                62.15852737426758,
+                674.1163330078125
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "If the unit is used in a cold place, a residual image may appear on the screen. This is not a ",
+                  "origin": [
+                    72.05036926269531,
+                    670.5283203125
+                  ],
+                  "bbox": [
+                    72.05036926269531,
+                    659.4220581054688,
+                    514.8821411132812,
+                    674.1163330078125
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                72.05036926269531,
+                659.4220581054688,
+                514.8821411132812,
+                674.1163330078125
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "malfunction. When the monitor becomes warm, the screen returns to normal. ",
+                  "origin": [
+                    72.05036926269531,
+                    685.1673583984375
+                  ],
+                  "bbox": [
+                    72.05036926269531,
+                    674.0610961914062,
+                    448.8014221191406,
+                    688.75537109375
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                72.05036926269531,
+                674.0610961914062,
+                448.8014221191406,
+                688.75537109375
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "SymbolMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.0049999952316284,
+                  "descender": -0.2199999988079071,
+                  "text": "•",
+                  "origin": [
+                    54.05517578125,
+                    700.402587890625
+                  ],
+                  "bbox": [
+                    54.05517578125,
+                    689.307373046875,
+                    59.133575439453125,
+                    702.8313598632812
+                  ]
+                },
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": " ",
+                  "origin": [
+                    59.10045623779297,
+                    700.402587890625
+                  ],
+                  "bbox": [
+                    59.10045623779297,
+                    689.2963256835938,
+                    62.16957473754883,
+                    703.9906005859375
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                54.05517578125,
+                689.2963256835938,
+                62.16957473754883,
+                703.9906005859375
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "The screen and the cabinet become warm during operation. This is not a malfunction. ",
+                  "origin": [
+                    72.06141662597656,
+                    700.402587890625
+                  ],
+                  "bbox": [
+                    72.06141662597656,
+                    689.2963256835938,
+                    490.9300231933594,
+                    703.9906005859375
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                72.06141662597656,
+                689.2963256835938,
+                490.9300231933594,
+                703.9906005859375
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 10,
+          "flags": 0,
+          "bbox": [
+            36.0599365234375,
+            715.8143920898438,
+            183.123779296875,
+            730.5086669921875
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": " ",
+                  "origin": [
+                    36.0599365234375,
+                    726.920654296875
+                  ],
+                  "bbox": [
+                    36.0599365234375,
+                    715.8143920898438,
+                    39.12905502319336,
+                    730.5086669921875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                36.0599365234375,
+                715.8143920898438,
+                39.12905502319336,
+                730.5086669921875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": " ",
+                  "origin": [
+                    180.05465698242188,
+                    726.920654296875
+                  ],
+                  "bbox": [
+                    180.05465698242188,
+                    715.8143920898438,
+                    183.123779296875,
+                    730.5086669921875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                180.05465698242188,
+                715.8143920898438,
+                183.123779296875,
+                730.5086669921875
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "extraction_flags": 195,
+    "sort": false
+  },
+  "images": {
+    "status": "ok",
+    "options": {
+      "hashes": true,
+      "xrefs": true
+    },
+    "digest_algorithm": "md5",
+    "digest_encoding": "hex",
+    "items": [
+      {
+        "number": 1,
+        "bbox": [
+          0.0,
+          11.759986877441406,
+          35.999996185302734,
+          24.3599853515625
+        ],
+        "transform": [
+          35.999996185302734,
+          0.0,
+          -0.0,
+          12.599998474121094,
+          0.0,
+          11.759986877441406
+        ],
+        "width": 150,
+        "height": 53,
+        "colorspace": 1,
+        "cs-name": "Indexed(0,DeviceRGB)",
+        "xres": 96,
+        "yres": 96,
+        "bpc": 8,
+        "size": 1081,
+        "digest": "f06240d1790d875718676b782a1cfd1d",
+        "has-mask": true,
+        "xref": 260
+      },
+      {
+        "number": 3,
+        "bbox": [
+          36.0,
+          11.639991760253906,
+          575.9999389648438,
+          24.239990234375
+        ],
+        "transform": [
+          539.9999389648438,
+          0.0,
+          -0.0,
+          12.599998474121094,
+          36.0,
+          11.639991760253906
+        ],
+        "width": 2250,
+        "height": 53,
+        "colorspace": 1,
+        "cs-name": "Indexed(0,DeviceRGB)",
+        "xres": 96,
+        "yres": 96,
+        "bpc": 8,
+        "size": 1081,
+        "digest": "268e97b71bd914070480d75b481cc474",
+        "has-mask": true,
+        "xref": 262
+      }
+    ]
+  },
+  "render": {
+    "status": "ok",
+    "dpi": 144,
+    "dpi_rule": null,
+    "width": 1224,
+    "height": 1584,
+    "coordinate_system": "rendered_page_image_pixels",
+    "origin": "top_left",
+    "unit": "pixel",
+    "render_color_order": "RGB",
+    "input_color_order": "BGR",
+    "annotation_included": true,
+    "pixmap_origin_pixels": [
+      0,
+      0
+    ],
+    "pixel_to_pdf_matrix": [
+      0.5,
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      0.0
+    ]
+  },
+  "page_image": {
+    "path": "documents/f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a/page_00026.png",
+    "sha256": "f293bd9d90115ea5c4a2930126568f45553a85c070f6e4f6d6792d668be73dfc"
+  },
+  "parsing": {
+    "page_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p26",
+    "source": "pp_structure_v3",
+    "status": "ok",
+    "raw": {
+      "res": {
+        "input_path": null,
+        "page_index": null,
+        "page_count": null,
+        "width": 1224,
+        "height": 1584,
+        "model_settings": {
+          "use_doc_preprocessor": true,
+          "use_seal_recognition": false,
+          "use_table_recognition": true,
+          "use_formula_recognition": true,
+          "use_chart_recognition": true,
+          "use_region_detection": true,
+          "format_block_content": false,
+          "markdown_ignore_labels": []
+        },
+        "parsing_res_list": [
+          {
+            "block_label": "number",
+            "block_content": "25",
+            "block_bbox": [
+              30,
+              25,
+              58,
+              43
+            ],
+            "block_id": 0,
+            "block_order": 1
+          },
+          {
+            "block_label": "paragraph_title",
+            "block_content": "4K UHD Display User Manual ",
+            "block_bbox": [
+              82,
+              23,
+              374,
+              44
+            ],
+            "block_id": 1,
+            "block_order": 2
+          },
+          {
+            "block_label": "text",
+            "block_content": "aware of and abide by the following precautions:",
+            "block_bbox": [
+              102,
+              72,
+              580,
+              93
+            ],
+            "block_id": 2,
+            "block_order": 3
+          },
+          {
+            "block_label": "text",
+            "block_content": "Before actually using this device for healthcare practice, please check and confirm that you do not experience any discomfort in the use of this monitor ",
+            "block_bbox": [
+              102,
+              103,
+              1096,
+              153
+            ],
+            "block_id": 3,
+            "block_order": 4
+          },
+          {
+            "block_label": "text",
+            "block_content": "If you experience or are likely to experience discomfort, please refrain from using this device.",
+            "block_bbox": [
+              102,
+              163,
+              1045,
+              185
+            ],
+            "block_id": 4,
+            "block_order": 5
+          },
+          {
+            "block_label": "text",
+            "block_content": "Generally, discomfort (such as eye strain, fatigue, nausea, or motion sickness) can be provoked by quick movements of video picture, focal positioning of video images, distances between moving objects and changing image colors.\n",
+            "block_bbox": [
+              102,
+              193,
+              1103,
+              272
+            ],
+            "block_id": 5,
+            "block_order": 6
+          },
+          {
+            "block_label": "text",
+            "block_content": "Before prolonged use, make sure the image of the connected healthcare device is displayed properly.\n",
+            "block_bbox": [
+              102,
+              282,
+              1040,
+              333
+            ],
+            "block_id": 6,
+            "block_order": 7
+          },
+          {
+            "block_label": "paragraph_title",
+            "block_content": "3.5.5 Use with an electrosurgical knife, etc.",
+            "block_bbox": [
+              68,
+              364,
+              518,
+              384
+            ],
+            "block_id": 7,
+            "block_order": 8
+          },
+          {
+            "block_label": "text",
+            "block_content": "If this unit is used together with an electrosurgical knife, etc., the picture may be disturbed, warped or otherwise abnormal because of strong radio waves or voltages from the device. This is not a malfunction. When you use this unit simultaneously with a device from which strong radio waves or voltages are emitted, confirm the effect of this before using such devices, and install this unit in a way that minimizes the effect of radio wave interference.\n",
+            "block_bbox": [
+              100,
+              413,
+              1091,
+              551
+            ],
+            "block_id": 8,
+            "block_order": 9
+          },
+          {
+            "block_label": "paragraph_title",
+            "block_content": "3.5.6 Precautions for using this unit safely ",
+            "block_bbox": [
+              68,
+              583,
+              513,
+              604
+            ],
+            "block_id": 9,
+            "block_order": 10
+          },
+          {
+            "block_label": "text",
+            "block_content": "Some people may experience discomfort (such as eye strain, fatigue, or nausea) while watching video images. It is recommended that all viewers take regular breaks while watching video images.The length and frequency of necessary breaks will vary from person to person. You must decide what works best.\n",
+            "block_bbox": [
+              102,
+              633,
+              1101,
+              741
+            ],
+            "block_id": 10,
+            "block_order": 11
+          },
+          {
+            "block_label": "text",
+            "block_content": "Avoid watching the display in environments where your head may shake, because there is a higher possibility that you experience discomfort.\n",
+            "block_bbox": [
+              102,
+              751,
+              1105,
+              803
+            ],
+            "block_id": 11,
+            "block_order": 12
+          },
+          {
+            "block_label": "paragraph_title",
+            "block_content": "3.5.7 Recommendation to use more than one unit ",
+            "block_bbox": [
+              68,
+              834,
+              588,
+              853
+            ],
+            "block_id": 12,
+            "block_order": 13
+          },
+          {
+            "block_label": "text",
+            "block_content": "As problems, can occasionally occur, when the monitor is used under critical conditions, we strongly recommend you use more than one unit or prepare a spare unit for replacement.",
+            "block_bbox": [
+              100,
+              883,
+              1079,
+              933
+            ],
+            "block_id": 13,
+            "block_order": 14
+          },
+          {
+            "block_label": "paragraph_title",
+            "block_content": "3.6 About the LCD Display Panel ",
+            "block_bbox": [
+              67,
+              966,
+              502,
+              991
+            ],
+            "block_id": 14,
+            "block_order": 15
+          },
+          {
+            "block_label": "text",
+            "block_content": "The LCD panel fitted to this unit is manufactured with high precision technology, giving a functioning pixel ratio of at least 99.99%. Thus, a very small proportion of pixels may be “stuck”,either always off (black), always on (red, green, or blue), or flashing. In addition, over a long period of use, because of the physical characteristics of the liquid crystal display, such “stuck\"pixels may appear spontaneously. These problems are not a malfunction.",
+            "block_bbox": [
+              101,
+              1023,
+              1071,
+              1161
+            ],
+            "block_id": 15,
+            "block_order": 16
+          },
+          {
+            "block_label": "text",
+            "block_content": "Do not leave the LCD screen facing the sun as it can damage the LCD screen. Take care when you place the unit by a window.\n",
+            "block_bbox": [
+              101,
+              1170,
+              1070,
+              1221
+            ],
+            "block_id": 16,
+            "block_order": 17
+          },
+          {
+            "block_label": "text",
+            "block_content": "Do not store the monitor FACE DOWN.",
+            "block_bbox": [
+              102,
+              1229,
+              527,
+              1249
+            ],
+            "block_id": 17,
+            "block_order": 18
+          },
+          {
+            "block_label": "text",
+            "block_content": "Do not push or scratch the LCD screen.",
+            "block_bbox": [
+              103,
+              1261,
+              531,
+              1280
+            ],
+            "block_id": 18,
+            "block_order": 19
+          },
+          {
+            "block_label": "text",
+            "block_content": "Do not place a heavy object on the LCD screen. This may cause the screen to lose uniformity.If the unit is used in a cold place, a residual image may appear on the screen. This is not a malfunction. When the monitor becomes warm, the screen returns to normal.",
+            "block_bbox": [
+              101,
+              1291,
+              1056,
+              1371
+            ],
+            "block_id": 19,
+            "block_order": 20
+          },
+          {
+            "block_label": "text",
+            "block_content": "The screen and the cabinet become warm during operation. This is not a malfunction.",
+            "block_bbox": [
+              102,
+              1381,
+              974,
+              1402
+            ],
+            "block_id": 20,
+            "block_order": 21
+          }
+        ],
+        "doc_preprocessor_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_orientation_classify": false,
+            "use_doc_unwarping": false
+          },
+          "angle": -1
+        },
+        "layout_det_res": {
+          "input_path": null,
+          "page_index": null,
+          "boxes": [
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9845655560493469,
+              "coordinate": [
+                101.9295654296875,
+                1023.1928100585938,
+                1071.1080322265625,
+                1161.1435546875
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9828127026557922,
+              "coordinate": [
+                102.480224609375,
+                633.7835083007812,
+                1101.0726318359375,
+                741.3997192382812
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9731874465942383,
+              "coordinate": [
+                102.79849243164062,
+                193.39700317382812,
+                1103.867919921875,
+                272.6642761230469
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9694347381591797,
+              "coordinate": [
+                100.2459716796875,
+                883.34228515625,
+                1079.4725341796875,
+                933.9796142578125
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9670543074607849,
+              "coordinate": [
+                101.68789672851562,
+                1170.490478515625,
+                1070.6011962890625,
+                1221.007568359375
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9668818712234497,
+              "coordinate": [
+                102.28076171875,
+                282.158935546875,
+                1040.6572265625,
+                333.0753173828125
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9665720462799072,
+              "coordinate": [
+                102.34640502929688,
+                751.1031494140625,
+                1105.550537109375,
+                803.4132080078125
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9650851488113403,
+              "coordinate": [
+                102.03585815429688,
+                103.53138732910156,
+                1096.622802734375,
+                153.34642028808594
+              ]
+            },
+            {
+              "cls_id": 0,
+              "label": "paragraph_title",
+              "score": 0.9484137892723083,
+              "coordinate": [
+                67.22381591796875,
+                966.4886474609375,
+                502.68182373046875,
+                991.8355712890625
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9436827301979065,
+              "coordinate": [
+                100.4373779296875,
+                413.50128173828125,
+                1091.6788330078125,
+                551.0486450195312
+              ]
+            },
+            {
+              "cls_id": 0,
+              "label": "paragraph_title",
+              "score": 0.9424601793289185,
+              "coordinate": [
+                68.387939453125,
+                364.4257507324219,
+                518.3199462890625,
+                384.8266296386719
+              ]
+            },
+            {
+              "cls_id": 0,
+              "label": "paragraph_title",
+              "score": 0.942135751247406,
+              "coordinate": [
+                68.09780883789062,
+                583.1563720703125,
+                513.7459716796875,
+                604.1917724609375
+              ]
+            },
+            {
+              "cls_id": 0,
+              "label": "paragraph_title",
+              "score": 0.9381924867630005,
+              "coordinate": [
+                68.26837158203125,
+                834.3653564453125,
+                588.0497436523438,
+                853.6920166015625
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9269498586654663,
+              "coordinate": [
+                102.27484130859375,
+                72.35891723632812,
+                580.2211303710938,
+                93.59902954101562
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9215108156204224,
+              "coordinate": [
+                103.275634765625,
+                1261.100830078125,
+                531.6341552734375,
+                1280.5126953125
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9210264682769775,
+              "coordinate": [
+                102.21127319335938,
+                163.24234008789062,
+                1045.9632568359375,
+                185.21340942382812
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9209389090538025,
+              "coordinate": [
+                102.82061767578125,
+                1229.637451171875,
+                527.6758422851562,
+                1249.489990234375
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9200530648231506,
+              "coordinate": [
+                102.29403686523438,
+                1381.5345458984375,
+                974.49951171875,
+                1402.5872802734375
+              ]
+            },
+            {
+              "cls_id": 3,
+              "label": "number",
+              "score": 0.788457453250885,
+              "coordinate": [
+                30.304000854492188,
+                25.335662841796875,
+                58.159019470214844,
+                43.89575958251953
+              ]
+            },
+            {
+              "cls_id": 0,
+              "label": "paragraph_title",
+              "score": 0.7513317465782166,
+              "coordinate": [
+                82.83474731445312,
+                23.48810577392578,
+                374.5345764160156,
+                44.60240936279297
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.7365179061889648,
+              "coordinate": [
+                101.3626708984375,
+                1291.451171875,
+                1056.8839111328125,
+                1371.1826171875
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.6397193670272827,
+              "coordinate": [
+                101.76400756835938,
+                1291.43994140625,
+                1058.263916015625,
+                1313.236328125
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.46867963671684265,
+              "coordinate": [
+                101.6768798828125,
+                413.444091796875,
+                1090.2823486328125,
+                463.206787109375
+              ]
+            }
+          ]
+        },
+        "overall_ocr_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_preprocessor": false,
+            "use_textline_orientation": true
+          },
+          "dt_polys": [
+            [
+              [
+                28,
+                23
+              ],
+              [
+                61,
+                23
+              ],
+              [
+                61,
+                49
+              ],
+              [
+                28,
+                49
+              ]
+            ],
+            [
+              [
+                84,
+                25
+              ],
+              [
+                377,
+                25
+              ],
+              [
+                377,
+                48
+              ],
+              [
+                84,
+                48
+              ]
+            ],
+            [
+              [
+                106,
+                72
+              ],
+              [
+                579,
+                72
+              ],
+              [
+                579,
+                95
+              ],
+              [
+                106,
+                95
+              ]
+            ],
+            [
+              [
+                141,
+                104
+              ],
+              [
+                1097,
+                104
+              ],
+              [
+                1097,
+                127
+              ],
+              [
+                141,
+                127
+              ]
+            ],
+            [
+              [
+                141,
+                134
+              ],
+              [
+                648,
+                132
+              ],
+              [
+                648,
+                154
+              ],
+              [
+                141,
+                156
+              ]
+            ],
+            [
+              [
+                142,
+                164
+              ],
+              [
+                1046,
+                164
+              ],
+              [
+                1046,
+                187
+              ],
+              [
+                142,
+                187
+              ]
+            ],
+            [
+              [
+                143,
+                194
+              ],
+              [
+                1104,
+                194
+              ],
+              [
+                1104,
+                217
+              ],
+              [
+                143,
+                217
+              ]
+            ],
+            [
+              [
+                143,
+                224
+              ],
+              [
+                1072,
+                224
+              ],
+              [
+                1072,
+                247
+              ],
+              [
+                143,
+                247
+              ]
+            ],
+            [
+              [
+                143,
+                252
+              ],
+              [
+                489,
+                252
+              ],
+              [
+                489,
+                275
+              ],
+              [
+                143,
+                275
+              ]
+            ],
+            [
+              [
+                142,
+                283
+              ],
+              [
+                1042,
+                283
+              ],
+              [
+                1042,
+                306
+              ],
+              [
+                142,
+                306
+              ]
+            ],
+            [
+              [
+                140,
+                311
+              ],
+              [
+                231,
+                311
+              ],
+              [
+                231,
+                339
+              ],
+              [
+                140,
+                339
+              ]
+            ],
+            [
+              [
+                69,
+                363
+              ],
+              [
+                519,
+                364
+              ],
+              [
+                519,
+                388
+              ],
+              [
+                69,
+                387
+              ]
+            ],
+            [
+              [
+                106,
+                414
+              ],
+              [
+                1090,
+                414
+              ],
+              [
+                1090,
+                437
+              ],
+              [
+                106,
+                437
+              ]
+            ],
+            [
+              [
+                106,
+                443
+              ],
+              [
+                1007,
+                443
+              ],
+              [
+                1007,
+                465
+              ],
+              [
+                106,
+                465
+              ]
+            ],
+            [
+              [
+                106,
+                473
+              ],
+              [
+                1070,
+                473
+              ],
+              [
+                1070,
+                496
+              ],
+              [
+                106,
+                496
+              ]
+            ],
+            [
+              [
+                106,
+                502
+              ],
+              [
+                1092,
+                502
+              ],
+              [
+                1092,
+                525
+              ],
+              [
+                106,
+                525
+              ]
+            ],
+            [
+              [
+                104,
+                530
+              ],
+              [
+                611,
+                531
+              ],
+              [
+                611,
+                553
+              ],
+              [
+                104,
+                552
+              ]
+            ],
+            [
+              [
+                69,
+                582
+              ],
+              [
+                515,
+                583
+              ],
+              [
+                515,
+                607
+              ],
+              [
+                69,
+                606
+              ]
+            ],
+            [
+              [
+                142,
+                636
+              ],
+              [
+                1078,
+                636
+              ],
+              [
+                1078,
+                658
+              ],
+              [
+                142,
+                658
+              ]
+            ],
+            [
+              [
+                142,
+                663
+              ],
+              [
+                1102,
+                663
+              ],
+              [
+                1102,
+                686
+              ],
+              [
+                142,
+                686
+              ]
+            ],
+            [
+              [
+                142,
+                693
+              ],
+              [
+                1079,
+                693
+              ],
+              [
+                1079,
+                716
+              ],
+              [
+                142,
+                716
+              ]
+            ],
+            [
+              [
+                142,
+                723
+              ],
+              [
+                307,
+                723
+              ],
+              [
+                307,
+                743
+              ],
+              [
+                142,
+                743
+              ]
+            ],
+            [
+              [
+                141,
+                752
+              ],
+              [
+                1107,
+                752
+              ],
+              [
+                1107,
+                775
+              ],
+              [
+                141,
+                775
+              ]
+            ],
+            [
+              [
+                142,
+                782
+              ],
+              [
+                551,
+                782
+              ],
+              [
+                551,
+                805
+              ],
+              [
+                142,
+                805
+              ]
+            ],
+            [
+              [
+                71,
+                836
+              ],
+              [
+                589,
+                836
+              ],
+              [
+                589,
+                855
+              ],
+              [
+                71,
+                855
+              ]
+            ],
+            [
+              [
+                106,
+                884
+              ],
+              [
+                1079,
+                884
+              ],
+              [
+                1079,
+                907
+              ],
+              [
+                106,
+                907
+              ]
+            ],
+            [
+              [
+                107,
+                915
+              ],
+              [
+                889,
+                915
+              ],
+              [
+                889,
+                935
+              ],
+              [
+                107,
+                935
+              ]
+            ],
+            [
+              [
+                69,
+                966
+              ],
+              [
+                505,
+                968
+              ],
+              [
+                505,
+                995
+              ],
+              [
+                68,
+                993
+              ]
+            ],
+            [
+              [
+                141,
+                1023
+              ],
+              [
+                1004,
+                1024
+              ],
+              [
+                1004,
+                1047
+              ],
+              [
+                141,
+                1046
+              ]
+            ],
+            [
+              [
+                142,
+                1053
+              ],
+              [
+                1071,
+                1053
+              ],
+              [
+                1071,
+                1076
+              ],
+              [
+                142,
+                1076
+              ]
+            ],
+            [
+              [
+                142,
+                1082
+              ],
+              [
+                1035,
+                1082
+              ],
+              [
+                1035,
+                1105
+              ],
+              [
+                142,
+                1105
+              ]
+            ],
+            [
+              [
+                142,
+                1111
+              ],
+              [
+                1052,
+                1111
+              ],
+              [
+                1052,
+                1134
+              ],
+              [
+                142,
+                1134
+              ]
+            ],
+            [
+              [
+                142,
+                1140
+              ],
+              [
+                858,
+                1140
+              ],
+              [
+                858,
+                1163
+              ],
+              [
+                142,
+                1163
+              ]
+            ],
+            [
+              [
+                143,
+                1171
+              ],
+              [
+                1070,
+                1171
+              ],
+              [
+                1070,
+                1191
+              ],
+              [
+                143,
+                1191
+              ]
+            ],
+            [
+              [
+                141,
+                1201
+              ],
+              [
+                449,
+                1201
+              ],
+              [
+                449,
+                1224
+              ],
+              [
+                141,
+                1224
+              ]
+            ],
+            [
+              [
+                142,
+                1230
+              ],
+              [
+                526,
+                1230
+              ],
+              [
+                526,
+                1252
+              ],
+              [
+                142,
+                1252
+              ]
+            ],
+            [
+              [
+                143,
+                1262
+              ],
+              [
+                529,
+                1262
+              ],
+              [
+                529,
+                1282
+              ],
+              [
+                143,
+                1282
+              ]
+            ],
+            [
+              [
+                142,
+                1292
+              ],
+              [
+                1058,
+                1292
+              ],
+              [
+                1058,
+                1315
+              ],
+              [
+                142,
+                1315
+              ]
+            ],
+            [
+              [
+                141,
+                1321
+              ],
+              [
+                1025,
+                1322
+              ],
+              [
+                1025,
+                1345
+              ],
+              [
+                141,
+                1344
+              ]
+            ],
+            [
+              [
+                142,
+                1352
+              ],
+              [
+                890,
+                1352
+              ],
+              [
+                890,
+                1372
+              ],
+              [
+                142,
+                1372
+              ]
+            ],
+            [
+              [
+                142,
+                1382
+              ],
+              [
+                975,
+                1382
+              ],
+              [
+                975,
+                1405
+              ],
+              [
+                142,
+                1405
+              ]
+            ]
+          ],
+          "text_det_params": {
+            "limit_side_len": 736,
+            "limit_type": "min",
+            "thresh": 0.3,
+            "max_side_limit": 4000,
+            "box_thresh": 0.6,
+            "unclip_ratio": 1.5
+          },
+          "text_type": "general",
+          "textline_orientation_angles": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "text_rec_score_thresh": 0.0,
+          "return_word_box": false,
+          "rec_texts": [
+            "25",
+            "4K UHD Display User Manual",
+            "aware of and abide by the following precautions:",
+            "Before actually using this device for healthcare practice, please check and confirm that you do not",
+            "experience any discomfort in the use of this monitor",
+            "If you experience or are likely to experience discomfort, please refrain from using this device.",
+            "Generally, discomfort (such as eye strain, fatigue, nausea, or motion sickness) can be provoked by",
+            "quick movements of video picture, focal positioning of video images, distances between moving",
+            "objects and changing image colors.",
+            "Before prolonged use, make sure the image of the connected healthcare device is displayed",
+            "properly.",
+            "3.5.5 Use with an electrosurgical knife, etc.",
+            "If this unit is used together with an electrosurgical knife, etc., the picture may be disturbed, warped or",
+            "otherwise abnormal because of strong radio waves or voltages from the device. This is not a",
+            "malfunction. When you use this unit simultaneously with a device from which strong radio waves or",
+            "voltages are emitted, confirm the effect of this before using such devices, and install this unit in a way",
+            "that minimizes the effect of radio wave interference.",
+            "3.5.6 Precautions for using this unit safely",
+            "Some people may experience discomfort (such as eye strain, fatigue, or nausea) while watching",
+            "video images. It is recommended that all viewers take regular breaks while watching video images.",
+            "The length and frequency of necessary breaks will vary from person to person. You must decide",
+            "what works best.",
+            "Avoid watching the display in environments where your head may shake, because there is a higher",
+            "possibility that you experience discomfort.",
+            "3.5.7 Recommendation to use more than one unit",
+            "As problems, can occasionally occur, when the monitor is used under critical conditions, we strongly",
+            "recommend you use more than one unit or prepare a spare unit for replacement.",
+            "3.6 About the LCD Display Panel",
+            "The LCD panel fitted to this unit is manufactured with high precision technology, giving a",
+            "functioning pixel ratio of at least 99.99%. Thus, a very small proportion of pixels may be “stuck”,",
+            "either always off (black), always on (red, green, or blue), or flashing. In addition, over a long",
+            "period of use, because of the physical characteristics of the liquid crystal display, such “stuck\"",
+            "pixels may appear spontaneously. These problems are not a malfunction.",
+            "Do not leave the LCD screen facing the sun as it can damage the LCD screen. Take care when",
+            "you place the unit by a window.",
+            "Do not store the monitor FACE DOWN.",
+            "Do not push or scratch the LCD screen.",
+            "Do not place a heavy object on the LCD screen. This may cause the screen to lose uniformity.",
+            "If the unit is used in a cold place, a residual image may appear on the screen. This is not a",
+            "malfunction. When the monitor becomes warm, the screen returns to normal.",
+            "The screen and the cabinet become warm during operation. This is not a malfunction."
+          ],
+          "rec_scores": [
+            0.9999846816062927,
+            0.9999386072158813,
+            0.9910712838172913,
+            0.9960817098617554,
+            0.9999710917472839,
+            0.9984957575798035,
+            0.9999464154243469,
+            0.9936697483062744,
+            0.9999699592590332,
+            0.9934647083282471,
+            0.9999963045120239,
+            0.9904044270515442,
+            0.9962688088417053,
+            0.9999555945396423,
+            0.9996078610420227,
+            0.9933923482894897,
+            0.9973414540290833,
+            0.9999166131019592,
+            0.985867977142334,
+            0.9993559122085571,
+            0.9989643096923828,
+            0.9998525977134705,
+            0.9996892809867859,
+            0.9999567270278931,
+            0.9979646801948547,
+            0.9909888505935669,
+            0.9976454973220825,
+            0.9998846650123596,
+            0.997316300868988,
+            0.9913730025291443,
+            0.9974498152732849,
+            0.9949242472648621,
+            0.9959032535552979,
+            0.9894816875457764,
+            0.9792481660842896,
+            0.9999728798866272,
+            0.9998162984848022,
+            0.9998977780342102,
+            0.9972968697547913,
+            0.9968717098236084,
+            0.9926266670227051
+          ],
+          "rec_polys": [
+            [
+              [
+                28,
+                23
+              ],
+              [
+                61,
+                23
+              ],
+              [
+                61,
+                49
+              ],
+              [
+                28,
+                49
+              ]
+            ],
+            [
+              [
+                84,
+                25
+              ],
+              [
+                377,
+                25
+              ],
+              [
+                377,
+                48
+              ],
+              [
+                84,
+                48
+              ]
+            ],
+            [
+              [
+                106,
+                72
+              ],
+              [
+                579,
+                72
+              ],
+              [
+                579,
+                95
+              ],
+              [
+                106,
+                95
+              ]
+            ],
+            [
+              [
+                141,
+                104
+              ],
+              [
+                1097,
+                104
+              ],
+              [
+                1097,
+                127
+              ],
+              [
+                141,
+                127
+              ]
+            ],
+            [
+              [
+                141,
+                134
+              ],
+              [
+                648,
+                132
+              ],
+              [
+                648,
+                154
+              ],
+              [
+                141,
+                156
+              ]
+            ],
+            [
+              [
+                142,
+                164
+              ],
+              [
+                1046,
+                164
+              ],
+              [
+                1046,
+                187
+              ],
+              [
+                142,
+                187
+              ]
+            ],
+            [
+              [
+                143,
+                194
+              ],
+              [
+                1104,
+                194
+              ],
+              [
+                1104,
+                217
+              ],
+              [
+                143,
+                217
+              ]
+            ],
+            [
+              [
+                143,
+                224
+              ],
+              [
+                1072,
+                224
+              ],
+              [
+                1072,
+                247
+              ],
+              [
+                143,
+                247
+              ]
+            ],
+            [
+              [
+                143,
+                252
+              ],
+              [
+                489,
+                252
+              ],
+              [
+                489,
+                275
+              ],
+              [
+                143,
+                275
+              ]
+            ],
+            [
+              [
+                142,
+                283
+              ],
+              [
+                1042,
+                283
+              ],
+              [
+                1042,
+                306
+              ],
+              [
+                142,
+                306
+              ]
+            ],
+            [
+              [
+                140,
+                311
+              ],
+              [
+                231,
+                311
+              ],
+              [
+                231,
+                339
+              ],
+              [
+                140,
+                339
+              ]
+            ],
+            [
+              [
+                69,
+                363
+              ],
+              [
+                519,
+                364
+              ],
+              [
+                519,
+                388
+              ],
+              [
+                69,
+                387
+              ]
+            ],
+            [
+              [
+                106,
+                414
+              ],
+              [
+                1090,
+                414
+              ],
+              [
+                1090,
+                437
+              ],
+              [
+                106,
+                437
+              ]
+            ],
+            [
+              [
+                106,
+                443
+              ],
+              [
+                1007,
+                443
+              ],
+              [
+                1007,
+                465
+              ],
+              [
+                106,
+                465
+              ]
+            ],
+            [
+              [
+                106,
+                473
+              ],
+              [
+                1070,
+                473
+              ],
+              [
+                1070,
+                496
+              ],
+              [
+                106,
+                496
+              ]
+            ],
+            [
+              [
+                106,
+                502
+              ],
+              [
+                1092,
+                502
+              ],
+              [
+                1092,
+                525
+              ],
+              [
+                106,
+                525
+              ]
+            ],
+            [
+              [
+                104,
+                530
+              ],
+              [
+                611,
+                531
+              ],
+              [
+                611,
+                553
+              ],
+              [
+                104,
+                552
+              ]
+            ],
+            [
+              [
+                69,
+                582
+              ],
+              [
+                515,
+                583
+              ],
+              [
+                515,
+                607
+              ],
+              [
+                69,
+                606
+              ]
+            ],
+            [
+              [
+                142,
+                636
+              ],
+              [
+                1078,
+                636
+              ],
+              [
+                1078,
+                658
+              ],
+              [
+                142,
+                658
+              ]
+            ],
+            [
+              [
+                142,
+                663
+              ],
+              [
+                1102,
+                663
+              ],
+              [
+                1102,
+                686
+              ],
+              [
+                142,
+                686
+              ]
+            ],
+            [
+              [
+                142,
+                693
+              ],
+              [
+                1079,
+                693
+              ],
+              [
+                1079,
+                716
+              ],
+              [
+                142,
+                716
+              ]
+            ],
+            [
+              [
+                142,
+                723
+              ],
+              [
+                307,
+                723
+              ],
+              [
+                307,
+                743
+              ],
+              [
+                142,
+                743
+              ]
+            ],
+            [
+              [
+                141,
+                752
+              ],
+              [
+                1107,
+                752
+              ],
+              [
+                1107,
+                775
+              ],
+              [
+                141,
+                775
+              ]
+            ],
+            [
+              [
+                142,
+                782
+              ],
+              [
+                551,
+                782
+              ],
+              [
+                551,
+                805
+              ],
+              [
+                142,
+                805
+              ]
+            ],
+            [
+              [
+                71,
+                836
+              ],
+              [
+                589,
+                836
+              ],
+              [
+                589,
+                855
+              ],
+              [
+                71,
+                855
+              ]
+            ],
+            [
+              [
+                106,
+                884
+              ],
+              [
+                1079,
+                884
+              ],
+              [
+                1079,
+                907
+              ],
+              [
+                106,
+                907
+              ]
+            ],
+            [
+              [
+                107,
+                915
+              ],
+              [
+                889,
+                915
+              ],
+              [
+                889,
+                935
+              ],
+              [
+                107,
+                935
+              ]
+            ],
+            [
+              [
+                69,
+                966
+              ],
+              [
+                505,
+                968
+              ],
+              [
+                505,
+                995
+              ],
+              [
+                68,
+                993
+              ]
+            ],
+            [
+              [
+                141,
+                1023
+              ],
+              [
+                1004,
+                1024
+              ],
+              [
+                1004,
+                1047
+              ],
+              [
+                141,
+                1046
+              ]
+            ],
+            [
+              [
+                142,
+                1053
+              ],
+              [
+                1071,
+                1053
+              ],
+              [
+                1071,
+                1076
+              ],
+              [
+                142,
+                1076
+              ]
+            ],
+            [
+              [
+                142,
+                1082
+              ],
+              [
+                1035,
+                1082
+              ],
+              [
+                1035,
+                1105
+              ],
+              [
+                142,
+                1105
+              ]
+            ],
+            [
+              [
+                142,
+                1111
+              ],
+              [
+                1052,
+                1111
+              ],
+              [
+                1052,
+                1134
+              ],
+              [
+                142,
+                1134
+              ]
+            ],
+            [
+              [
+                142,
+                1140
+              ],
+              [
+                858,
+                1140
+              ],
+              [
+                858,
+                1163
+              ],
+              [
+                142,
+                1163
+              ]
+            ],
+            [
+              [
+                143,
+                1171
+              ],
+              [
+                1070,
+                1171
+              ],
+              [
+                1070,
+                1191
+              ],
+              [
+                143,
+                1191
+              ]
+            ],
+            [
+              [
+                141,
+                1201
+              ],
+              [
+                449,
+                1201
+              ],
+              [
+                449,
+                1224
+              ],
+              [
+                141,
+                1224
+              ]
+            ],
+            [
+              [
+                142,
+                1230
+              ],
+              [
+                526,
+                1230
+              ],
+              [
+                526,
+                1252
+              ],
+              [
+                142,
+                1252
+              ]
+            ],
+            [
+              [
+                143,
+                1262
+              ],
+              [
+                529,
+                1262
+              ],
+              [
+                529,
+                1282
+              ],
+              [
+                143,
+                1282
+              ]
+            ],
+            [
+              [
+                142,
+                1292
+              ],
+              [
+                1058,
+                1292
+              ],
+              [
+                1058,
+                1315
+              ],
+              [
+                142,
+                1315
+              ]
+            ],
+            [
+              [
+                141,
+                1321
+              ],
+              [
+                1025,
+                1322
+              ],
+              [
+                1025,
+                1345
+              ],
+              [
+                141,
+                1344
+              ]
+            ],
+            [
+              [
+                142,
+                1352
+              ],
+              [
+                890,
+                1352
+              ],
+              [
+                890,
+                1372
+              ],
+              [
+                142,
+                1372
+              ]
+            ],
+            [
+              [
+                142,
+                1382
+              ],
+              [
+                975,
+                1382
+              ],
+              [
+                975,
+                1405
+              ],
+              [
+                142,
+                1405
+              ]
+            ]
+          ],
+          "rec_boxes": [
+            [
+              28,
+              23,
+              61,
+              49
+            ],
+            [
+              84,
+              25,
+              377,
+              48
+            ],
+            [
+              106,
+              72,
+              579,
+              95
+            ],
+            [
+              141,
+              104,
+              1097,
+              127
+            ],
+            [
+              141,
+              132,
+              648,
+              156
+            ],
+            [
+              142,
+              164,
+              1046,
+              187
+            ],
+            [
+              143,
+              194,
+              1104,
+              217
+            ],
+            [
+              143,
+              224,
+              1072,
+              247
+            ],
+            [
+              143,
+              252,
+              489,
+              275
+            ],
+            [
+              142,
+              283,
+              1042,
+              306
+            ],
+            [
+              140,
+              311,
+              231,
+              339
+            ],
+            [
+              69,
+              363,
+              519,
+              388
+            ],
+            [
+              106,
+              414,
+              1090,
+              437
+            ],
+            [
+              106,
+              443,
+              1007,
+              465
+            ],
+            [
+              106,
+              473,
+              1070,
+              496
+            ],
+            [
+              106,
+              502,
+              1092,
+              525
+            ],
+            [
+              104,
+              530,
+              611,
+              553
+            ],
+            [
+              69,
+              582,
+              515,
+              607
+            ],
+            [
+              142,
+              636,
+              1078,
+              658
+            ],
+            [
+              142,
+              663,
+              1102,
+              686
+            ],
+            [
+              142,
+              693,
+              1079,
+              716
+            ],
+            [
+              142,
+              723,
+              307,
+              743
+            ],
+            [
+              141,
+              752,
+              1107,
+              775
+            ],
+            [
+              142,
+              782,
+              551,
+              805
+            ],
+            [
+              71,
+              836,
+              589,
+              855
+            ],
+            [
+              106,
+              884,
+              1079,
+              907
+            ],
+            [
+              107,
+              915,
+              889,
+              935
+            ],
+            [
+              68,
+              966,
+              505,
+              995
+            ],
+            [
+              141,
+              1023,
+              1004,
+              1047
+            ],
+            [
+              142,
+              1053,
+              1071,
+              1076
+            ],
+            [
+              142,
+              1082,
+              1035,
+              1105
+            ],
+            [
+              142,
+              1111,
+              1052,
+              1134
+            ],
+            [
+              142,
+              1140,
+              858,
+              1163
+            ],
+            [
+              143,
+              1171,
+              1070,
+              1191
+            ],
+            [
+              141,
+              1201,
+              449,
+              1224
+            ],
+            [
+              142,
+              1230,
+              526,
+              1252
+            ],
+            [
+              143,
+              1262,
+              529,
+              1282
+            ],
+            [
+              142,
+              1292,
+              1058,
+              1315
+            ],
+            [
+              141,
+              1321,
+              1025,
+              1345
+            ],
+            [
+              142,
+              1352,
+              890,
+              1372
+            ],
+            [
+              142,
+              1382,
+              975,
+              1405
+            ]
+          ]
+        }
+      }
+    },
+    "blocks": [
+      {
+        "element_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p26:structure:0",
+        "id_origin": "project_generated",
+        "page_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p26",
+        "source": "pp_structure_v3",
+        "source_list_index": 0,
+        "model_block_id": 0,
+        "model_block_order": 1,
+        "model_group_id": null,
+        "label": "number",
+        "content": "25",
+        "bbox_image_pixels": [
+          30.0,
+          25.0,
+          58.0,
+          43.0
+        ],
+        "polygon_pdf_points": [
+          [
+            15.0,
+            12.5
+          ],
+          [
+            29.0,
+            12.5
+          ],
+          [
+            29.0,
+            21.5
+          ],
+          [
+            15.0,
+            21.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          15.0,
+          12.5,
+          29.0,
+          21.5
+        ]
+      },
+      {
+        "element_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p26:structure:1",
+        "id_origin": "project_generated",
+        "page_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p26",
+        "source": "pp_structure_v3",
+        "source_list_index": 1,
+        "model_block_id": 1,
+        "model_block_order": 2,
+        "model_group_id": null,
+        "label": "paragraph_title",
+        "content": "4K UHD Display User Manual ",
+        "bbox_image_pixels": [
+          82.0,
+          23.0,
+          374.0,
+          44.0
+        ],
+        "polygon_pdf_points": [
+          [
+            41.0,
+            11.5
+          ],
+          [
+            187.0,
+            11.5
+          ],
+          [
+            187.0,
+            22.0
+          ],
+          [
+            41.0,
+            22.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          41.0,
+          11.5,
+          187.0,
+          22.0
+        ]
+      },
+      {
+        "element_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p26:structure:2",
+        "id_origin": "project_generated",
+        "page_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p26",
+        "source": "pp_structure_v3",
+        "source_list_index": 2,
+        "model_block_id": 2,
+        "model_block_order": 3,
+        "model_group_id": null,
+        "label": "text",
+        "content": "aware of and abide by the following precautions:",
+        "bbox_image_pixels": [
+          102.0,
+          72.0,
+          580.0,
+          93.0
+        ],
+        "polygon_pdf_points": [
+          [
+            51.0,
+            36.0
+          ],
+          [
+            290.0,
+            36.0
+          ],
+          [
+            290.0,
+            46.5
+          ],
+          [
+            51.0,
+            46.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          51.0,
+          36.0,
+          290.0,
+          46.5
+        ]
+      },
+      {
+        "element_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p26:structure:3",
+        "id_origin": "project_generated",
+        "page_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p26",
+        "source": "pp_structure_v3",
+        "source_list_index": 3,
+        "model_block_id": 3,
+        "model_block_order": 4,
+        "model_group_id": null,
+        "label": "text",
+        "content": "Before actually using this device for healthcare practice, please check and confirm that you do not experience any discomfort in the use of this monitor ",
+        "bbox_image_pixels": [
+          102.0,
+          103.0,
+          1096.0,
+          153.0
+        ],
+        "polygon_pdf_points": [
+          [
+            51.0,
+            51.5
+          ],
+          [
+            548.0,
+            51.5
+          ],
+          [
+            548.0,
+            76.5
+          ],
+          [
+            51.0,
+            76.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          51.0,
+          51.5,
+          548.0,
+          76.5
+        ]
+      },
+      {
+        "element_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p26:structure:4",
+        "id_origin": "project_generated",
+        "page_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p26",
+        "source": "pp_structure_v3",
+        "source_list_index": 4,
+        "model_block_id": 4,
+        "model_block_order": 5,
+        "model_group_id": null,
+        "label": "text",
+        "content": "If you experience or are likely to experience discomfort, please refrain from using this device.",
+        "bbox_image_pixels": [
+          102.0,
+          163.0,
+          1045.0,
+          185.0
+        ],
+        "polygon_pdf_points": [
+          [
+            51.0,
+            81.5
+          ],
+          [
+            522.5,
+            81.5
+          ],
+          [
+            522.5,
+            92.5
+          ],
+          [
+            51.0,
+            92.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          51.0,
+          81.5,
+          522.5,
+          92.5
+        ]
+      },
+      {
+        "element_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p26:structure:5",
+        "id_origin": "project_generated",
+        "page_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p26",
+        "source": "pp_structure_v3",
+        "source_list_index": 5,
+        "model_block_id": 5,
+        "model_block_order": 6,
+        "model_group_id": null,
+        "label": "text",
+        "content": "Generally, discomfort (such as eye strain, fatigue, nausea, or motion sickness) can be provoked by quick movements of video picture, focal positioning of video images, distances between moving objects and changing image colors.\n",
+        "bbox_image_pixels": [
+          102.0,
+          193.0,
+          1103.0,
+          272.0
+        ],
+        "polygon_pdf_points": [
+          [
+            51.0,
+            96.5
+          ],
+          [
+            551.5,
+            96.5
+          ],
+          [
+            551.5,
+            136.0
+          ],
+          [
+            51.0,
+            136.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          51.0,
+          96.5,
+          551.5,
+          136.0
+        ]
+      },
+      {
+        "element_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p26:structure:6",
+        "id_origin": "project_generated",
+        "page_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p26",
+        "source": "pp_structure_v3",
+        "source_list_index": 6,
+        "model_block_id": 6,
+        "model_block_order": 7,
+        "model_group_id": null,
+        "label": "text",
+        "content": "Before prolonged use, make sure the image of the connected healthcare device is displayed properly.\n",
+        "bbox_image_pixels": [
+          102.0,
+          282.0,
+          1040.0,
+          333.0
+        ],
+        "polygon_pdf_points": [
+          [
+            51.0,
+            141.0
+          ],
+          [
+            520.0,
+            141.0
+          ],
+          [
+            520.0,
+            166.5
+          ],
+          [
+            51.0,
+            166.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          51.0,
+          141.0,
+          520.0,
+          166.5
+        ]
+      },
+      {
+        "element_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p26:structure:7",
+        "id_origin": "project_generated",
+        "page_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p26",
+        "source": "pp_structure_v3",
+        "source_list_index": 7,
+        "model_block_id": 7,
+        "model_block_order": 8,
+        "model_group_id": null,
+        "label": "paragraph_title",
+        "content": "3.5.5 Use with an electrosurgical knife, etc.",
+        "bbox_image_pixels": [
+          68.0,
+          364.0,
+          518.0,
+          384.0
+        ],
+        "polygon_pdf_points": [
+          [
+            34.0,
+            182.0
+          ],
+          [
+            259.0,
+            182.0
+          ],
+          [
+            259.0,
+            192.0
+          ],
+          [
+            34.0,
+            192.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          34.0,
+          182.0,
+          259.0,
+          192.0
+        ]
+      },
+      {
+        "element_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p26:structure:8",
+        "id_origin": "project_generated",
+        "page_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p26",
+        "source": "pp_structure_v3",
+        "source_list_index": 8,
+        "model_block_id": 8,
+        "model_block_order": 9,
+        "model_group_id": null,
+        "label": "text",
+        "content": "If this unit is used together with an electrosurgical knife, etc., the picture may be disturbed, warped or otherwise abnormal because of strong radio waves or voltages from the device. This is not a malfunction. When you use this unit simultaneously with a device from which strong radio waves or voltages are emitted, confirm the effect of this before using such devices, and install this unit in a way that minimizes the effect of radio wave interference.\n",
+        "bbox_image_pixels": [
+          100.0,
+          413.0,
+          1091.0,
+          551.0
+        ],
+        "polygon_pdf_points": [
+          [
+            50.0,
+            206.5
+          ],
+          [
+            545.5,
+            206.5
+          ],
+          [
+            545.5,
+            275.5
+          ],
+          [
+            50.0,
+            275.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          50.0,
+          206.5,
+          545.5,
+          275.5
+        ]
+      },
+      {
+        "element_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p26:structure:9",
+        "id_origin": "project_generated",
+        "page_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p26",
+        "source": "pp_structure_v3",
+        "source_list_index": 9,
+        "model_block_id": 9,
+        "model_block_order": 10,
+        "model_group_id": null,
+        "label": "paragraph_title",
+        "content": "3.5.6 Precautions for using this unit safely ",
+        "bbox_image_pixels": [
+          68.0,
+          583.0,
+          513.0,
+          604.0
+        ],
+        "polygon_pdf_points": [
+          [
+            34.0,
+            291.5
+          ],
+          [
+            256.5,
+            291.5
+          ],
+          [
+            256.5,
+            302.0
+          ],
+          [
+            34.0,
+            302.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          34.0,
+          291.5,
+          256.5,
+          302.0
+        ]
+      },
+      {
+        "element_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p26:structure:10",
+        "id_origin": "project_generated",
+        "page_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p26",
+        "source": "pp_structure_v3",
+        "source_list_index": 10,
+        "model_block_id": 10,
+        "model_block_order": 11,
+        "model_group_id": null,
+        "label": "text",
+        "content": "Some people may experience discomfort (such as eye strain, fatigue, or nausea) while watching video images. It is recommended that all viewers take regular breaks while watching video images.The length and frequency of necessary breaks will vary from person to person. You must decide what works best.\n",
+        "bbox_image_pixels": [
+          102.0,
+          633.0,
+          1101.0,
+          741.0
+        ],
+        "polygon_pdf_points": [
+          [
+            51.0,
+            316.5
+          ],
+          [
+            550.5,
+            316.5
+          ],
+          [
+            550.5,
+            370.5
+          ],
+          [
+            51.0,
+            370.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          51.0,
+          316.5,
+          550.5,
+          370.5
+        ]
+      },
+      {
+        "element_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p26:structure:11",
+        "id_origin": "project_generated",
+        "page_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p26",
+        "source": "pp_structure_v3",
+        "source_list_index": 11,
+        "model_block_id": 11,
+        "model_block_order": 12,
+        "model_group_id": null,
+        "label": "text",
+        "content": "Avoid watching the display in environments where your head may shake, because there is a higher possibility that you experience discomfort.\n",
+        "bbox_image_pixels": [
+          102.0,
+          751.0,
+          1105.0,
+          803.0
+        ],
+        "polygon_pdf_points": [
+          [
+            51.0,
+            375.5
+          ],
+          [
+            552.5,
+            375.5
+          ],
+          [
+            552.5,
+            401.5
+          ],
+          [
+            51.0,
+            401.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          51.0,
+          375.5,
+          552.5,
+          401.5
+        ]
+      },
+      {
+        "element_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p26:structure:12",
+        "id_origin": "project_generated",
+        "page_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p26",
+        "source": "pp_structure_v3",
+        "source_list_index": 12,
+        "model_block_id": 12,
+        "model_block_order": 13,
+        "model_group_id": null,
+        "label": "paragraph_title",
+        "content": "3.5.7 Recommendation to use more than one unit ",
+        "bbox_image_pixels": [
+          68.0,
+          834.0,
+          588.0,
+          853.0
+        ],
+        "polygon_pdf_points": [
+          [
+            34.0,
+            417.0
+          ],
+          [
+            294.0,
+            417.0
+          ],
+          [
+            294.0,
+            426.5
+          ],
+          [
+            34.0,
+            426.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          34.0,
+          417.0,
+          294.0,
+          426.5
+        ]
+      },
+      {
+        "element_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p26:structure:13",
+        "id_origin": "project_generated",
+        "page_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p26",
+        "source": "pp_structure_v3",
+        "source_list_index": 13,
+        "model_block_id": 13,
+        "model_block_order": 14,
+        "model_group_id": null,
+        "label": "text",
+        "content": "As problems, can occasionally occur, when the monitor is used under critical conditions, we strongly recommend you use more than one unit or prepare a spare unit for replacement.",
+        "bbox_image_pixels": [
+          100.0,
+          883.0,
+          1079.0,
+          933.0
+        ],
+        "polygon_pdf_points": [
+          [
+            50.0,
+            441.5
+          ],
+          [
+            539.5,
+            441.5
+          ],
+          [
+            539.5,
+            466.5
+          ],
+          [
+            50.0,
+            466.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          50.0,
+          441.5,
+          539.5,
+          466.5
+        ]
+      },
+      {
+        "element_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p26:structure:14",
+        "id_origin": "project_generated",
+        "page_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p26",
+        "source": "pp_structure_v3",
+        "source_list_index": 14,
+        "model_block_id": 14,
+        "model_block_order": 15,
+        "model_group_id": null,
+        "label": "paragraph_title",
+        "content": "3.6 About the LCD Display Panel ",
+        "bbox_image_pixels": [
+          67.0,
+          966.0,
+          502.0,
+          991.0
+        ],
+        "polygon_pdf_points": [
+          [
+            33.5,
+            483.0
+          ],
+          [
+            251.0,
+            483.0
+          ],
+          [
+            251.0,
+            495.5
+          ],
+          [
+            33.5,
+            495.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          33.5,
+          483.0,
+          251.0,
+          495.5
+        ]
+      },
+      {
+        "element_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p26:structure:15",
+        "id_origin": "project_generated",
+        "page_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p26",
+        "source": "pp_structure_v3",
+        "source_list_index": 15,
+        "model_block_id": 15,
+        "model_block_order": 16,
+        "model_group_id": null,
+        "label": "text",
+        "content": "The LCD panel fitted to this unit is manufactured with high precision technology, giving a functioning pixel ratio of at least 99.99%. Thus, a very small proportion of pixels may be “stuck”,either always off (black), always on (red, green, or blue), or flashing. In addition, over a long period of use, because of the physical characteristics of the liquid crystal display, such “stuck\"pixels may appear spontaneously. These problems are not a malfunction.",
+        "bbox_image_pixels": [
+          101.0,
+          1023.0,
+          1071.0,
+          1161.0
+        ],
+        "polygon_pdf_points": [
+          [
+            50.5,
+            511.5
+          ],
+          [
+            535.5,
+            511.5
+          ],
+          [
+            535.5,
+            580.5
+          ],
+          [
+            50.5,
+            580.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          50.5,
+          511.5,
+          535.5,
+          580.5
+        ]
+      },
+      {
+        "element_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p26:structure:16",
+        "id_origin": "project_generated",
+        "page_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p26",
+        "source": "pp_structure_v3",
+        "source_list_index": 16,
+        "model_block_id": 16,
+        "model_block_order": 17,
+        "model_group_id": null,
+        "label": "text",
+        "content": "Do not leave the LCD screen facing the sun as it can damage the LCD screen. Take care when you place the unit by a window.\n",
+        "bbox_image_pixels": [
+          101.0,
+          1170.0,
+          1070.0,
+          1221.0
+        ],
+        "polygon_pdf_points": [
+          [
+            50.5,
+            585.0
+          ],
+          [
+            535.0,
+            585.0
+          ],
+          [
+            535.0,
+            610.5
+          ],
+          [
+            50.5,
+            610.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          50.5,
+          585.0,
+          535.0,
+          610.5
+        ]
+      },
+      {
+        "element_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p26:structure:17",
+        "id_origin": "project_generated",
+        "page_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p26",
+        "source": "pp_structure_v3",
+        "source_list_index": 17,
+        "model_block_id": 17,
+        "model_block_order": 18,
+        "model_group_id": null,
+        "label": "text",
+        "content": "Do not store the monitor FACE DOWN.",
+        "bbox_image_pixels": [
+          102.0,
+          1229.0,
+          527.0,
+          1249.0
+        ],
+        "polygon_pdf_points": [
+          [
+            51.0,
+            614.5
+          ],
+          [
+            263.5,
+            614.5
+          ],
+          [
+            263.5,
+            624.5
+          ],
+          [
+            51.0,
+            624.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          51.0,
+          614.5,
+          263.5,
+          624.5
+        ]
+      },
+      {
+        "element_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p26:structure:18",
+        "id_origin": "project_generated",
+        "page_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p26",
+        "source": "pp_structure_v3",
+        "source_list_index": 18,
+        "model_block_id": 18,
+        "model_block_order": 19,
+        "model_group_id": null,
+        "label": "text",
+        "content": "Do not push or scratch the LCD screen.",
+        "bbox_image_pixels": [
+          103.0,
+          1261.0,
+          531.0,
+          1280.0
+        ],
+        "polygon_pdf_points": [
+          [
+            51.5,
+            630.5
+          ],
+          [
+            265.5,
+            630.5
+          ],
+          [
+            265.5,
+            640.0
+          ],
+          [
+            51.5,
+            640.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          51.5,
+          630.5,
+          265.5,
+          640.0
+        ]
+      },
+      {
+        "element_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p26:structure:19",
+        "id_origin": "project_generated",
+        "page_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p26",
+        "source": "pp_structure_v3",
+        "source_list_index": 19,
+        "model_block_id": 19,
+        "model_block_order": 20,
+        "model_group_id": null,
+        "label": "text",
+        "content": "Do not place a heavy object on the LCD screen. This may cause the screen to lose uniformity.If the unit is used in a cold place, a residual image may appear on the screen. This is not a malfunction. When the monitor becomes warm, the screen returns to normal.",
+        "bbox_image_pixels": [
+          101.0,
+          1291.0,
+          1056.0,
+          1371.0
+        ],
+        "polygon_pdf_points": [
+          [
+            50.5,
+            645.5
+          ],
+          [
+            528.0,
+            645.5
+          ],
+          [
+            528.0,
+            685.5
+          ],
+          [
+            50.5,
+            685.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          50.5,
+          645.5,
+          528.0,
+          685.5
+        ]
+      },
+      {
+        "element_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p26:structure:20",
+        "id_origin": "project_generated",
+        "page_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p26",
+        "source": "pp_structure_v3",
+        "source_list_index": 20,
+        "model_block_id": 20,
+        "model_block_order": 21,
+        "model_group_id": null,
+        "label": "text",
+        "content": "The screen and the cabinet become warm during operation. This is not a malfunction.",
+        "bbox_image_pixels": [
+          102.0,
+          1381.0,
+          974.0,
+          1402.0
+        ],
+        "polygon_pdf_points": [
+          [
+            51.0,
+            690.5
+          ],
+          [
+            487.0,
+            690.5
+          ],
+          [
+            487.0,
+            701.0
+          ],
+          [
+            51.0,
+            701.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          51.0,
+          690.5,
+          487.0,
+          701.0
+        ]
+      }
+    ],
+    "block_count": 21,
+    "character_count": 2884,
+    "input_image": {
+      "width": 1224,
+      "height": 1584,
+      "color_order": "BGR",
+      "coordinate_system": "rendered_page_image_pixels"
+    },
+    "result_images": {
+      "status": "ok",
+      "items": []
+    },
+    "elapsed_seconds": 59.9905422590673,
+    "coordinate_status": "ok"
+  },
+  "review": {
+    "review_page_number": 26,
+    "status": "ok",
+    "drawn_count": 21,
+    "warnings": [],
+    "boundary_rounding": [],
+    "boundary_tolerance_points": 0.5,
+    "json_path": "documents/f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a/page_00026.json",
+    "path": "documents/f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a/review_structure.pdf"
+  },
+  "elapsed_seconds": 61.64428681600839,
+  "experiment": {
+    "run_id": "12963a77-bf50-4f4a-a1e6-2fb731d0c919",
+    "stage_run_id": "abe2140c-99ec-4850-90c9-d036d7fe6957"
+  }
+}

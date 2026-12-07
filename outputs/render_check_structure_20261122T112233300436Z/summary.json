@@ -1,0 +1,74 @@
+{
+  "by_condition": {
+    "0": {
+      "base": {
+        "f1": 0.9231508165225746,
+        "matched": 11532,
+        "ocr_words": 12231,
+        "pages": 20,
+        "precision": 0.9428501349031151,
+        "recall": 0.9042578216890144,
+        "truth_words": 12753
+      },
+      "rule": {
+        "f1": 0.923206345391179,
+        "matched": 11523,
+        "ocr_words": 12210,
+        "pages": 20,
+        "precision": 0.9437346437346438,
+        "recall": 0.9035521053869677,
+        "truth_words": 12753
+      }
+    },
+    "1": {
+      "base": {
+        "f1": 0.9254447331601039,
+        "matched": 11575,
+        "ocr_words": 12262,
+        "pages": 20,
+        "precision": 0.9439732506931985,
+        "recall": 0.907629577354348,
+        "truth_words": 12753
+      },
+      "rule": {
+        "f1": 0.9191793471714779,
+        "matched": 11447,
+        "ocr_words": 12154,
+        "pages": 20,
+        "precision": 0.94182985025506,
+        "recall": 0.8975927232807966,
+        "truth_words": 12753
+      }
+    }
+  },
+  "conditions": 2,
+  "elapsed_seconds": 8476.964096507989,
+  "failed_parses": 0,
+  "finished_at_utc": "2026-11-22T13:42:35.157475+00:00",
+  "output_dir": "/home/yeeun-hwang/abs-sandbox/MMDocIR_Multimodal_RAG/outputs/render_check_structure_20261122T112233300436Z",
+  "overall": {
+    "base": {
+      "f1": 0.9242984859697194,
+      "matched": 23107,
+      "ocr_words": 24493,
+      "pages": 40,
+      "precision": 0.9434124035438697,
+      "recall": 0.9059436995216812,
+      "truth_words": 25506
+    },
+    "rule": {
+      "f1": 0.9211951072789253,
+      "matched": 22970,
+      "ocr_words": 24364,
+      "pages": 40,
+      "precision": 0.9427844360531933,
+      "recall": 0.9005724143338822,
+      "truth_words": 25506
+    }
+  },
+  "results_jsonl_sha256": "d16041277a03badad4a665e268c72ac8d5201f01c4810474b86529730cdf91bc",
+  "rule_better": false,
+  "schema_version": "project.render_check.v1",
+  "status": "completed",
+  "targets": 20
+}

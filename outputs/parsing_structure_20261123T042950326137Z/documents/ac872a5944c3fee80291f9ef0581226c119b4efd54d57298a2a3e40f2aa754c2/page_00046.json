@@ -1,0 +1,783 @@
+{
+  "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p46",
+  "id_origin": "project_generated",
+  "document_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2",
+  "document_name": "competitiveoutcomes-091006065143-phpapp01_95",
+  "page_number": 46,
+  "page_numbering": "pdf_viewer_1_based",
+  "page_index": 45,
+  "source_sha256": "964fc4748a7698dd5af398a714f97cf430ff93f8646b75021c43bfb392fae870",
+  "status": "ok",
+  "geometry": {
+    "coordinate_system": "pymupdf_unrotated_page_points",
+    "origin": "top_left_of_unrotated_page",
+    "unit": "point_1/72_inch",
+    "rotation_degrees": 0,
+    "mediabox": [
+      0.0,
+      0.0,
+      768.0,
+      576.0
+    ],
+    "cropbox": [
+      0.0,
+      0.0,
+      768.0,
+      576.0
+    ],
+    "rotated_page_rect": [
+      0.0,
+      0.0,
+      768.0,
+      576.0
+    ]
+  },
+  "native": {
+    "status": "empty",
+    "text": "",
+    "raw": {
+      "width": 768.0,
+      "height": 576.0,
+      "blocks": []
+    },
+    "extraction_flags": 195,
+    "sort": false
+  },
+  "images": {
+    "status": "ok",
+    "options": {
+      "hashes": true,
+      "xrefs": true
+    },
+    "digest_algorithm": "md5",
+    "digest_encoding": "hex",
+    "items": [
+      {
+        "number": 0,
+        "bbox": [
+          0.0,
+          0.0,
+          768.0,
+          576.0
+        ],
+        "transform": [
+          768.0,
+          0.0,
+          -0.0,
+          576.0,
+          0.0,
+          0.0
+        ],
+        "width": 1024,
+        "height": 768,
+        "colorspace": 3,
+        "cs-name": "DeviceRGB",
+        "xres": 96,
+        "yres": 96,
+        "bpc": 8,
+        "size": 56573,
+        "digest": "9445cf9839f832cd35224040a7001284",
+        "has-mask": false,
+        "xref": 139
+      }
+    ]
+  },
+  "render": {
+    "status": "ok",
+    "dpi": 144,
+    "dpi_rule": null,
+    "width": 1536,
+    "height": 1152,
+    "coordinate_system": "rendered_page_image_pixels",
+    "origin": "top_left",
+    "unit": "pixel",
+    "render_color_order": "RGB",
+    "input_color_order": "BGR",
+    "annotation_included": true,
+    "pixmap_origin_pixels": [
+      0,
+      0
+    ],
+    "pixel_to_pdf_matrix": [
+      0.5,
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      0.0
+    ]
+  },
+  "page_image": {
+    "path": "documents/ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2/page_00046.png",
+    "sha256": "9a870583d07476d3a2f5e647707e239364f4293fbdf1a7e3e2c7727f9d48496d"
+  },
+  "parsing": {
+    "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p46",
+    "source": "pp_structure_v3",
+    "status": "ok",
+    "raw": {
+      "res": {
+        "input_path": null,
+        "page_index": null,
+        "page_count": null,
+        "width": 1536,
+        "height": 1152,
+        "model_settings": {
+          "use_doc_preprocessor": true,
+          "use_seal_recognition": false,
+          "use_table_recognition": true,
+          "use_formula_recognition": true,
+          "use_chart_recognition": true,
+          "use_region_detection": true,
+          "format_block_content": false,
+          "markdown_ignore_labels": []
+        },
+        "parsing_res_list": [
+          {
+            "block_label": "paragraph_title",
+            "block_content": "Magic?",
+            "block_bbox": [
+              87,
+              103,
+              363,
+              189
+            ],
+            "block_id": 0,
+            "block_order": 1
+          },
+          {
+            "block_label": "text",
+            "block_content": "Even in mythic tales of seemingly overwhelming,undeniable talent,the 10-year or 10,000hour guidelines still seems to apply.",
+            "block_bbox": [
+              82,
+              286,
+              696,
+              845
+            ],
+            "block_id": 1,
+            "block_order": 2
+          },
+          {
+            "block_label": "image",
+            "block_content": "",
+            "block_bbox": [
+              720,
+              12,
+              1403,
+              1148
+            ],
+            "block_id": 2,
+            "block_order": null
+          }
+        ],
+        "doc_preprocessor_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_orientation_classify": false,
+            "use_doc_unwarping": false
+          },
+          "angle": -1
+        },
+        "layout_det_res": {
+          "input_path": null,
+          "page_index": null,
+          "boxes": [
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9468209147453308,
+              "coordinate": [
+                82.55703735351562,
+                286.4427490234375,
+                696.58349609375,
+                845.3623046875
+              ]
+            },
+            {
+              "cls_id": 0,
+              "label": "paragraph_title",
+              "score": 0.776726245880127,
+              "coordinate": [
+                87.88926696777344,
+                103.36990356445312,
+                363.93341064453125,
+                189.220703125
+              ]
+            },
+            {
+              "cls_id": 1,
+              "label": "image",
+              "score": 0.7723857164382935,
+              "coordinate": [
+                720.2240600585938,
+                12.387451171875,
+                1403.12353515625,
+                1148.544189453125
+              ]
+            }
+          ]
+        },
+        "overall_ocr_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_preprocessor": false,
+            "use_textline_orientation": true
+          },
+          "dt_polys": [
+            [
+              [
+                83,
+                98
+              ],
+              [
+                372,
+                95
+              ],
+              [
+                373,
+                196
+              ],
+              [
+                84,
+                199
+              ]
+            ],
+            [
+              [
+                87,
+                283
+              ],
+              [
+                643,
+                283
+              ],
+              [
+                643,
+                354
+              ],
+              [
+                87,
+                354
+              ]
+            ],
+            [
+              [
+                85,
+                364
+              ],
+              [
+                448,
+                367
+              ],
+              [
+                448,
+                440
+              ],
+              [
+                85,
+                437
+              ]
+            ],
+            [
+              [
+                85,
+                446
+              ],
+              [
+                507,
+                449
+              ],
+              [
+                507,
+                521
+              ],
+              [
+                85,
+                518
+              ]
+            ],
+            [
+              [
+                87,
+                529
+              ],
+              [
+                600,
+                532
+              ],
+              [
+                600,
+                600
+              ],
+              [
+                87,
+                597
+              ]
+            ],
+            [
+              [
+                83,
+                613
+              ],
+              [
+                695,
+                610
+              ],
+              [
+                695,
+                682
+              ],
+              [
+                83,
+                685
+              ]
+            ],
+            [
+              [
+                86,
+                695
+              ],
+              [
+                637,
+                692
+              ],
+              [
+                637,
+                764
+              ],
+              [
+                86,
+                767
+              ]
+            ],
+            [
+              [
+                84,
+                778
+              ],
+              [
+                520,
+                778
+              ],
+              [
+                520,
+                850
+              ],
+              [
+                84,
+                850
+              ]
+            ]
+          ],
+          "text_det_params": {
+            "limit_side_len": 736,
+            "limit_type": "min",
+            "thresh": 0.3,
+            "max_side_limit": 4000,
+            "box_thresh": 0.6,
+            "unclip_ratio": 1.5
+          },
+          "text_type": "general",
+          "textline_orientation_angles": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "text_rec_score_thresh": 0.0,
+          "return_word_box": false,
+          "rec_texts": [
+            "Magic?",
+            "Even in mythic tales",
+            "of seemingly",
+            "overwhelming,",
+            "undeniable talent,",
+            "the 10-year or 10,000",
+            "hour guidelines still",
+            "seems to apply."
+          ],
+          "rec_scores": [
+            0.9999615550041199,
+            0.9997886419296265,
+            0.9999898076057434,
+            0.9999946355819702,
+            0.9999964833259583,
+            0.9865831732749939,
+            0.9999967217445374,
+            0.9999974966049194
+          ],
+          "rec_polys": [
+            [
+              [
+                83,
+                98
+              ],
+              [
+                372,
+                95
+              ],
+              [
+                373,
+                196
+              ],
+              [
+                84,
+                199
+              ]
+            ],
+            [
+              [
+                87,
+                283
+              ],
+              [
+                643,
+                283
+              ],
+              [
+                643,
+                354
+              ],
+              [
+                87,
+                354
+              ]
+            ],
+            [
+              [
+                85,
+                364
+              ],
+              [
+                448,
+                367
+              ],
+              [
+                448,
+                440
+              ],
+              [
+                85,
+                437
+              ]
+            ],
+            [
+              [
+                85,
+                446
+              ],
+              [
+                507,
+                449
+              ],
+              [
+                507,
+                521
+              ],
+              [
+                85,
+                518
+              ]
+            ],
+            [
+              [
+                87,
+                529
+              ],
+              [
+                600,
+                532
+              ],
+              [
+                600,
+                600
+              ],
+              [
+                87,
+                597
+              ]
+            ],
+            [
+              [
+                83,
+                613
+              ],
+              [
+                695,
+                610
+              ],
+              [
+                695,
+                682
+              ],
+              [
+                83,
+                685
+              ]
+            ],
+            [
+              [
+                86,
+                695
+              ],
+              [
+                637,
+                692
+              ],
+              [
+                637,
+                764
+              ],
+              [
+                86,
+                767
+              ]
+            ],
+            [
+              [
+                84,
+                778
+              ],
+              [
+                520,
+                778
+              ],
+              [
+                520,
+                850
+              ],
+              [
+                84,
+                850
+              ]
+            ]
+          ],
+          "rec_boxes": [
+            [
+              83,
+              95,
+              373,
+              199
+            ],
+            [
+              87,
+              283,
+              643,
+              354
+            ],
+            [
+              85,
+              364,
+              448,
+              440
+            ],
+            [
+              85,
+              446,
+              507,
+              521
+            ],
+            [
+              87,
+              529,
+              600,
+              600
+            ],
+            [
+              83,
+              610,
+              695,
+              685
+            ],
+            [
+              86,
+              692,
+              637,
+              767
+            ],
+            [
+              84,
+              778,
+              520,
+              850
+            ]
+          ]
+        }
+      }
+    },
+    "blocks": [
+      {
+        "element_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p46:structure:0",
+        "id_origin": "project_generated",
+        "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p46",
+        "source": "pp_structure_v3",
+        "source_list_index": 0,
+        "model_block_id": 0,
+        "model_block_order": 1,
+        "model_group_id": null,
+        "label": "paragraph_title",
+        "content": "Magic?",
+        "bbox_image_pixels": [
+          87.0,
+          103.0,
+          363.0,
+          189.0
+        ],
+        "polygon_pdf_points": [
+          [
+            43.5,
+            51.5
+          ],
+          [
+            181.5,
+            51.5
+          ],
+          [
+            181.5,
+            94.5
+          ],
+          [
+            43.5,
+            94.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          43.5,
+          51.5,
+          181.5,
+          94.5
+        ]
+      },
+      {
+        "element_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p46:structure:1",
+        "id_origin": "project_generated",
+        "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p46",
+        "source": "pp_structure_v3",
+        "source_list_index": 1,
+        "model_block_id": 1,
+        "model_block_order": 2,
+        "model_group_id": null,
+        "label": "text",
+        "content": "Even in mythic tales of seemingly overwhelming,undeniable talent,the 10-year or 10,000hour guidelines still seems to apply.",
+        "bbox_image_pixels": [
+          82.0,
+          286.0,
+          696.0,
+          845.0
+        ],
+        "polygon_pdf_points": [
+          [
+            41.0,
+            143.0
+          ],
+          [
+            348.0,
+            143.0
+          ],
+          [
+            348.0,
+            422.5
+          ],
+          [
+            41.0,
+            422.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          41.0,
+          143.0,
+          348.0,
+          422.5
+        ]
+      },
+      {
+        "element_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p46:structure:2",
+        "id_origin": "project_generated",
+        "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p46",
+        "source": "pp_structure_v3",
+        "source_list_index": 2,
+        "model_block_id": 2,
+        "model_block_order": null,
+        "model_group_id": null,
+        "label": "image",
+        "content": "",
+        "bbox_image_pixels": [
+          720.0,
+          12.0,
+          1403.0,
+          1148.0
+        ],
+        "polygon_pdf_points": [
+          [
+            360.0,
+            6.0
+          ],
+          [
+            701.5,
+            6.0
+          ],
+          [
+            701.5,
+            574.0
+          ],
+          [
+            360.0,
+            574.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          360.0,
+          6.0,
+          701.5,
+          574.0
+        ]
+      }
+    ],
+    "block_count": 3,
+    "character_count": 129,
+    "input_image": {
+      "width": 1536,
+      "height": 1152,
+      "color_order": "BGR",
+      "coordinate_system": "rendered_page_image_pixels"
+    },
+    "result_images": {
+      "status": "ok",
+      "items": [
+        {
+          "reference": "imgs/img_in_image_box_720_12_1403_1148.jpg",
+          "path": "documents/ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2/page_00046/imgs/img_in_image_box_720_12_1403_1148.jpg",
+          "sha256": "e4a0d5d724dfe4c1ad037ab3acf202dfdf038e8c127b1ac88706d8447bb482e0"
+        }
+      ]
+    },
+    "elapsed_seconds": 18.123590567847714,
+    "project_textline_orientation": {
+      "classified_180": 0,
+      "kept_upright": 0,
+      "lines": []
+    },
+    "coordinate_status": "ok"
+  },
+  "review": {
+    "review_page_number": 46,
+    "status": "ok",
+    "drawn_count": 3,
+    "warnings": [],
+    "boundary_rounding": [],
+    "boundary_tolerance_points": 0.5,
+    "json_path": "documents/ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2/page_00046.json",
+    "path": "documents/ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2/review_structure.pdf"
+  },
+  "elapsed_seconds": 19.918377391062677,
+  "experiment": {
+    "run_id": "f7ec070b-d496-4b96-996a-84a707705dc7",
+    "stage_run_id": "cb53e22a-f4c5-4f9b-b29d-599536f42f54"
+  }
+}

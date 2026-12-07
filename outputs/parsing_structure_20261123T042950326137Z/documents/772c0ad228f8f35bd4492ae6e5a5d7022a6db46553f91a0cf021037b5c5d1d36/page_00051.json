@@ -1,0 +1,4840 @@
+{
+  "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p51",
+  "id_origin": "project_generated",
+  "document_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36",
+  "document_name": "3M_2018_10K",
+  "page_number": 51,
+  "page_numbering": "pdf_viewer_1_based",
+  "page_index": 50,
+  "source_sha256": "faf10c53fc6f1a8aa346ec3db79145e3ae6fbb3753c8064924e174d0a973934d",
+  "status": "ok",
+  "geometry": {
+    "coordinate_system": "pymupdf_unrotated_page_points",
+    "origin": "top_left_of_unrotated_page",
+    "unit": "point_1/72_inch",
+    "rotation_degrees": 0,
+    "mediabox": [
+      0.0,
+      0.0,
+      612.0,
+      792.0
+    ],
+    "cropbox": [
+      0.0,
+      0.0,
+      612.0,
+      792.0
+    ],
+    "rotated_page_rect": [
+      0.0,
+      0.0,
+      612.0,
+      792.0
+    ]
+  },
+  "native": {
+    "status": "ok",
+    "text": "Table of Contents \nRefer to Item 7A, “Quantitative and Qualitative Disclosures About Market Risk”, for further discussion of foreign exchange rates risk, interest rates risk,\ncommodity prices risk and value at risk analysis.\n \nItem 7A. Quantitative  and Qualitative Disclosures About Market Risk.\n \nIn the context of Item 7A, 3M is exposed to market risk due to the risk of loss arising from adverse changes in foreign currency exchange rates, interest\nrates and commodity prices. Changes in those factors could cause fluctuations in earnings and cash flows. Senior management provides oversight for risk\nmanagement and derivative activities, determines certain of the Company’s financial risk policies and objectives, and provides guidelines for derivative\ninstrument utilization. Senior management also establishes certain associated procedures relative to control and valuation, risk analysis, counterparty credit\napproval, and ongoing monitoring and reporting.\n \nThe Company is exposed to credit loss in the event of nonperformance by counterparties in interest rate swaps, currency swaps, commodity price swaps, and\nforward and option contracts. However, the Company’s risk is limited to the fair value of the instruments. The Company actively monitors its exposure to\ncredit risk through the use of credit approvals and credit limits, and by selecting major international banks and financial institutions as counterparties. The\nCompany does not anticipate nonperformance by any of these counterparties.\n \nForeign Exchange Rates Risk:\n \nForeign currency exchange rates and fluctuations in those rates may affect the Company’s net investment in foreign subsidiaries and may cause fluctuations\nin cash flows related to foreign denominated transactions. 3M is also exposed to the translation of foreign currency earnings to the U.S. dollar. The\nCompany enters into foreign exchange forward and option contracts to hedge against the effect of exchange rate fluctuations on cash flows denominated in\nforeign currencies. These transactions are designated as cash flow hedges. 3M may dedesignate these cash flow hedge relationships in advance of the\noccurrence of the forecasted transaction. The maximum length of time over which 3M hedges its exposure to the variability in future cash flows of the\nforecasted transactions is 36 months. In addition, 3M enters into foreign currency forward contracts that are not designated in hedging relationships to\noffset, in part, the impacts of certain intercompany activities (primarily associated with intercompany licensing arrangements and intercompany financing\ntransactions). As circumstances warrant, the Company also uses foreign currency forward contracts and foreign currency denominated debt as hedging\ninstruments to hedge portions of the Company’s net investments in foreign operations. The dollar equivalent gross notional amount of the Company’s\nforeign exchange forward and option contracts designated as either cash flow hedges or net investment hedges was $3.4 billion at December 31, 2018. The\ndollar equivalent gross notional amount of the Company’s foreign exchange forward and option contracts not designated as hedging instruments was $2.5\nbillion at December 31, 2018. In addition, as of December 31, 2018, the Company had 4.1 billion Euros in principal amount of foreign currency\ndenominated debt designated as non-derivative hedging instruments in certain net investment hedges as discussed in Note 14 in the “Net Investment\nHedges” section.\n \nInterest Rates Risk:\n \nThe Company may be impacted by interest rate volatility with respect to existing debt and future debt issuances. 3M manages interest rate risk and expense\nusing a mix of fixed and floating rate debt. In addition, the Company may enter into interest rate swaps that are designated and qualify as fair value hedges.\nUnder these arrangements, the Company agrees to exchange, at specified intervals, the difference between fixed and floating interest amounts calculated by\nreference to an agreed-upon notional principal amount. The dollar equivalent (based on inception date foreign currency exchange rates) gross notional\namount of the Company’s interest rate swaps at December 31, 2018 was $2.4 billion. Additional details about 3M’s long-term debt can be found in Note\n12, including references to information regarding derivatives and/or hedging instruments, further discussed in Note 14, associated with the Company’s\nlong-term debt.\n \nCommodity Prices Risk:\n \nThe Company manages commodity price risks through negotiated supply contracts, price protection agreements and commodity price swaps. The related\nmark-to-market gain or loss on qualifying hedges was included in other comprehensive income to the extent effective, and reclassified into cost of sales in\nthe period during which the hedged transaction affected earnings. The Company may enter into other commodity price swaps to offset, in part, fluctuation\nand costs associated with the use of certain commodities and\n51\n ",
+    "raw": {
+      "width": 612.0,
+      "height": 792.0,
+      "blocks": [
+        {
+          "type": 0,
+          "number": 0,
+          "flags": 0,
+          "bbox": [
+            56.70000076293945,
+            19.75244140625,
+            114.43440246582031,
+            28.390331268310547
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 353217,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Table of Contents ",
+                  "origin": [
+                    56.70000076293945,
+                    26.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    19.75244140625,
+                    114.43440246582031,
+                    28.390331268310547
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                19.75244140625,
+                114.43440246582031,
+                28.390331268310547
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 1,
+          "flags": 0,
+          "bbox": [
+            56.70000076293945,
+            52.75244140625,
+            545.9500732421875,
+            493.39031982421875
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Refer to Item 7A, “Quantitative and Qualitative Disclosures About Market Risk”, for further discussion of foreign exchange rates risk, interest rates risk,",
+                  "origin": [
+                    56.70000076293945,
+                    59.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    52.75244140625,
+                    533.581298828125,
+                    61.39033126831055
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                52.75244140625,
+                533.581298828125,
+                61.39033126831055
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "commodity prices risk and value at risk analysis.",
+                  "origin": [
+                    56.70000076293945,
+                    68.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    61.75244140625,
+                    208.67190551757812,
+                    70.39033508300781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                61.75244140625,
+                208.67190551757812,
+                70.39033508300781
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    77.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    70.75244140625,
+                    58.6343994140625,
+                    79.39033508300781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                70.75244140625,
+                58.6343994140625,
+                79.39033508300781
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 20,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Item 7A. Quantitative  and Qualitative Disclosures About Market Risk.",
+                  "origin": [
+                    56.70000076293945,
+                    86.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    79.75244140625,
+                    293.2344055175781,
+                    88.39033508300781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                79.75244140625,
+                293.2344055175781,
+                88.39033508300781
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    95.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    88.75244140625,
+                    58.6343994140625,
+                    97.39033508300781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                88.75244140625,
+                58.6343994140625,
+                97.39033508300781
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "In the context of Item 7A, 3M is exposed to market risk due to the risk of loss arising from adverse changes in foreign currency exchange rates, interest",
+                  "origin": [
+                    56.70000076293945,
+                    104.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    97.75244140625,
+                    528.8777465820312,
+                    106.39033508300781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                97.75244140625,
+                528.8777465820312,
+                106.39033508300781
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "rates and commodity prices. Changes in those factors could cause fluctuations in earnings and cash flows. Senior management provides oversight for risk",
+                  "origin": [
+                    56.70000076293945,
+                    113.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    106.75244140625,
+                    535.3563232421875,
+                    115.39033508300781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                106.75244140625,
+                535.3563232421875,
+                115.39033508300781
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "management and derivative activities, determines certain of the Company’s financial risk policies and objectives, and provides guidelines for derivative",
+                  "origin": [
+                    56.70000076293945,
+                    122.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    115.75244140625,
+                    529.9320068359375,
+                    124.39033508300781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                115.75244140625,
+                529.9320068359375,
+                124.39033508300781
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "instrument utilization. Senior management also establishes certain associated procedures relative to control and valuation, risk analysis, counterparty credit",
+                  "origin": [
+                    56.70000076293945,
+                    131.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    124.75244140625,
+                    540.3246459960938,
+                    133.3903350830078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                124.75244140625,
+                540.3246459960938,
+                133.3903350830078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "approval, and ongoing monitoring and reporting.",
+                  "origin": [
+                    56.70000076293945,
+                    140.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    133.75244140625,
+                    208.94378662109375,
+                    142.3903350830078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                133.75244140625,
+                208.94378662109375,
+                142.3903350830078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    149.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    142.75244140625,
+                    58.6343994140625,
+                    151.3903350830078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                142.75244140625,
+                58.6343994140625,
+                151.3903350830078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "The Company is exposed to credit loss in the event of nonperformance by counterparties in interest rate swaps, currency swaps, commodity price swaps, and",
+                  "origin": [
+                    56.70000076293945,
+                    158.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    151.75244140625,
+                    545.9500732421875,
+                    160.3903350830078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                151.75244140625,
+                545.9500732421875,
+                160.3903350830078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "forward and option contracts. However, the Company’s risk is limited to the fair value of the instruments. The Company actively monitors its exposure to",
+                  "origin": [
+                    56.70000076293945,
+                    167.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    160.75244140625,
+                    536.471923828125,
+                    169.3903350830078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                160.75244140625,
+                536.471923828125,
+                169.3903350830078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "credit risk through the use of credit approvals and credit limits, and by selecting major international banks and financial institutions as counterparties. The",
+                  "origin": [
+                    56.70000076293945,
+                    176.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    169.75244140625,
+                    536.8883056640625,
+                    178.3903350830078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                169.75244140625,
+                536.8883056640625,
+                178.3903350830078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Company does not anticipate nonperformance by any of these counterparties.",
+                  "origin": [
+                    56.70000076293945,
+                    185.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    178.75244140625,
+                    297.8750305175781,
+                    187.3903350830078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                178.75244140625,
+                297.8750305175781,
+                187.3903350830078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    194.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    187.75244140625,
+                    58.6343994140625,
+                    196.3903350830078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                187.75244140625,
+                58.6343994140625,
+                196.3903350830078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Foreign Exchange Rates Risk:",
+                  "origin": [
+                    56.70000076293945,
+                    203.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    196.75244140625,
+                    151.29031372070312,
+                    205.3903350830078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                196.75244140625,
+                151.29031372070312,
+                205.3903350830078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    212.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    205.75244140625,
+                    58.6343994140625,
+                    214.3903350830078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                205.75244140625,
+                58.6343994140625,
+                214.3903350830078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Foreign currency exchange rates and fluctuations in those rates may affect the Company’s net investment in foreign subsidiaries and may cause fluctuations",
+                  "origin": [
+                    56.70000076293945,
+                    221.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    214.75244140625,
+                    543.14208984375,
+                    223.3903350830078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                214.75244140625,
+                543.14208984375,
+                223.3903350830078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "in cash flows related to foreign denominated transactions. 3M is also exposed to the translation of foreign currency earnings to the U.S. dollar. The",
+                  "origin": [
+                    56.70000076293945,
+                    230.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    223.75244140625,
+                    515.016357421875,
+                    232.3903350830078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                223.75244140625,
+                515.016357421875,
+                232.3903350830078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Company enters into foreign exchange forward and option contracts to hedge against the effect of exchange rate fluctuations on cash flows denominated in",
+                  "origin": [
+                    56.70000076293945,
+                    239.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    232.75244140625,
+                    540.3344116210938,
+                    241.3903350830078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                232.75244140625,
+                540.3344116210938,
+                241.3903350830078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "foreign currencies. These transactions are designated as cash flow hedges. 3M may dedesignate these cash flow hedge relationships in advance of the",
+                  "origin": [
+                    56.70000076293945,
+                    248.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    241.75244140625,
+                    522.30078125,
+                    250.3903350830078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                241.75244140625,
+                522.30078125,
+                250.3903350830078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "occurrence of the forecasted transaction. The maximum length of time over which 3M hedges its exposure to the variability in future cash flows of the",
+                  "origin": [
+                    56.70000076293945,
+                    257.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    250.75244140625,
+                    525.8351440429688,
+                    259.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                250.75244140625,
+                525.8351440429688,
+                259.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "forecasted transactions is 36 months. In addition, 3M enters into foreign currency forward contracts that are not designated in hedging relationships to",
+                  "origin": [
+                    56.70000076293945,
+                    266.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    259.75244140625,
+                    524.546875,
+                    268.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                259.75244140625,
+                524.546875,
+                268.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "offset, in part, the impacts of certain intercompany activities (primarily associated with intercompany licensing arrangements and intercompany financing",
+                  "origin": [
+                    56.70000076293945,
+                    275.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    268.75244140625,
+                    536.2094116210938,
+                    277.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                268.75244140625,
+                536.2094116210938,
+                277.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "transactions). As circumstances warrant, the Company also uses foreign currency forward contracts and foreign currency denominated debt as hedging",
+                  "origin": [
+                    56.70000076293945,
+                    284.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    277.75244140625,
+                    526.8719482421875,
+                    286.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                277.75244140625,
+                526.8719482421875,
+                286.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "instruments to hedge portions of the Company’s net investments in foreign operations. The dollar equivalent gross notional amount of the Company’s",
+                  "origin": [
+                    56.70000076293945,
+                    293.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    286.75244140625,
+                    524.1858520507812,
+                    295.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                286.75244140625,
+                524.1858520507812,
+                295.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "foreign exchange forward and option contracts designated as either cash flow hedges or net investment hedges was $3.4 billion at December 31, 2018. The",
+                  "origin": [
+                    56.70000076293945,
+                    302.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    295.75244140625,
+                    539.9070434570312,
+                    304.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                295.75244140625,
+                539.9070434570312,
+                304.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "dollar equivalent gross notional amount of the Company’s foreign exchange forward and option contracts not designated as hedging instruments was $2.5",
+                  "origin": [
+                    56.70000076293945,
+                    311.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    304.75244140625,
+                    536.706298828125,
+                    313.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                304.75244140625,
+                536.706298828125,
+                313.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "billion at December 31, 2018. In addition, as of December 31, 2018, the Company had 4.1 billion Euros in principal amount of foreign currency",
+                  "origin": [
+                    56.70000076293945,
+                    320.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    313.75244140625,
+                    506.0032043457031,
+                    322.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                313.75244140625,
+                506.0032043457031,
+                322.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "denominated debt designated as non-derivative hedging instruments in certain net investment hedges as discussed in Note 14 in the “Net Investment",
+                  "origin": [
+                    56.70000076293945,
+                    329.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    322.75244140625,
+                    519.1465454101562,
+                    331.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                322.75244140625,
+                519.1465454101562,
+                331.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Hedges” section.",
+                  "origin": [
+                    56.70000076293945,
+                    338.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    331.75244140625,
+                    109.49378204345703,
+                    340.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                331.75244140625,
+                109.49378204345703,
+                340.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    347.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    340.75244140625,
+                    58.6343994140625,
+                    349.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                340.75244140625,
+                58.6343994140625,
+                349.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Interest Rates Risk:",
+                  "origin": [
+                    56.70000076293945,
+                    356.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    349.75244140625,
+                    117.71842956542969,
+                    358.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                349.75244140625,
+                117.71842956542969,
+                358.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    365.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    358.75244140625,
+                    58.6343994140625,
+                    367.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                358.75244140625,
+                58.6343994140625,
+                367.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "The Company may be impacted by interest rate volatility with respect to existing debt and future debt issuances. 3M manages interest rate risk and expense",
+                  "origin": [
+                    56.70000076293945,
+                    374.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    367.75244140625,
+                    541.4070434570312,
+                    376.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                367.75244140625,
+                541.4070434570312,
+                376.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "using a mix of fixed and floating rate debt. In addition, the Company may enter into interest rate swaps that are designated and qualify as fair value hedges.",
+                  "origin": [
+                    56.70000076293945,
+                    383.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    376.75244140625,
+                    541.2312622070312,
+                    385.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                376.75244140625,
+                541.2312622070312,
+                385.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Under these arrangements, the Company agrees to exchange, at specified intervals, the difference between fixed and floating interest amounts calculated by",
+                  "origin": [
+                    56.70000076293945,
+                    392.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    385.75244140625,
+                    542.2281494140625,
+                    394.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                385.75244140625,
+                542.2281494140625,
+                394.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "reference to an agreed-upon notional principal amount. The dollar equivalent (based on inception date foreign currency exchange rates) gross notional",
+                  "origin": [
+                    56.70000076293945,
+                    401.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    394.75244140625,
+                    525.2028198242188,
+                    403.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                394.75244140625,
+                525.2028198242188,
+                403.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "amount of the Company’s interest rate swaps at December 31, 2018 was $2.4 billion. Additional details about 3M’s long-term debt can be found in Note",
+                  "origin": [
+                    56.70000076293945,
+                    410.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    403.75244140625,
+                    532.80078125,
+                    412.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                403.75244140625,
+                532.80078125,
+                412.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "12, including references to information regarding derivatives and/or hedging instruments, further discussed in Note 14, associated with the Company’s",
+                  "origin": [
+                    56.70000076293945,
+                    419.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    412.75244140625,
+                    526.7357788085938,
+                    421.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                412.75244140625,
+                526.7357788085938,
+                421.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "long-term debt.",
+                  "origin": [
+                    56.70000076293945,
+                    428.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    421.75244140625,
+                    104.75940704345703,
+                    430.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                421.75244140625,
+                104.75940704345703,
+                430.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    437.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    430.75244140625,
+                    58.6343994140625,
+                    439.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                430.75244140625,
+                58.6343994140625,
+                439.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Commodity Prices Risk:",
+                  "origin": [
+                    56.70000076293945,
+                    446.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    439.75244140625,
+                    133.33718872070312,
+                    448.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                439.75244140625,
+                133.33718872070312,
+                448.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    455.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    448.75244140625,
+                    58.6343994140625,
+                    457.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                448.75244140625,
+                58.6343994140625,
+                457.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "The Company manages commodity price risks through negotiated supply contracts, price protection agreements and commodity price swaps. The related",
+                  "origin": [
+                    56.70000076293945,
+                    464.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    457.75244140625,
+                    534.2875366210938,
+                    466.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                457.75244140625,
+                534.2875366210938,
+                466.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "mark-to-market gain or loss on qualifying hedges was included in other comprehensive income to the extent effective, and reclassified into cost of sales in",
+                  "origin": [
+                    56.70000076293945,
+                    473.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    466.75244140625,
+                    538.1688232421875,
+                    475.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                466.75244140625,
+                538.1688232421875,
+                475.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "the period during which the hedged transaction affected earnings. The Company may enter into other commodity price swaps to offset, in part, fluctuation",
+                  "origin": [
+                    56.70000076293945,
+                    482.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    475.75244140625,
+                    537.550048828125,
+                    484.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                475.75244140625,
+                537.550048828125,
+                484.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "and costs associated with the use of certain commodities and",
+                  "origin": [
+                    56.70000076293945,
+                    491.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    484.75244140625,
+                    246.09068298339844,
+                    493.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                484.75244140625,
+                246.09068298339844,
+                493.39031982421875
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 2,
+          "flags": 0,
+          "bbox": [
+            293.70001220703125,
+            512.95166015625,
+            301.46881103515625,
+            521.5895385742188
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "51",
+                  "origin": [
+                    293.70001220703125,
+                    519.90234375
+                  ],
+                  "bbox": [
+                    293.70001220703125,
+                    512.95166015625,
+                    301.46881103515625,
+                    521.5895385742188
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                293.70001220703125,
+                512.95166015625,
+                301.46881103515625,
+                521.5895385742188
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 3,
+          "flags": 0,
+          "bbox": [
+            56.70000076293945,
+            537.74609375,
+            59.08080291748047,
+            548.3773193359375
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 9.600000381469727,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    546.30078125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    537.74609375,
+                    59.08080291748047,
+                    548.3773193359375
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                537.74609375,
+                59.08080291748047,
+                548.3773193359375
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "extraction_flags": 195,
+    "sort": false
+  },
+  "images": {
+    "status": "ok",
+    "options": {
+      "hashes": true,
+      "xrefs": true
+    },
+    "digest_algorithm": "md5",
+    "digest_encoding": "hex",
+    "items": []
+  },
+  "render": {
+    "status": "ok",
+    "dpi": 144,
+    "dpi_rule": null,
+    "width": 1224,
+    "height": 1584,
+    "coordinate_system": "rendered_page_image_pixels",
+    "origin": "top_left",
+    "unit": "pixel",
+    "render_color_order": "RGB",
+    "input_color_order": "BGR",
+    "annotation_included": true,
+    "pixmap_origin_pixels": [
+      0,
+      0
+    ],
+    "pixel_to_pdf_matrix": [
+      0.5,
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      0.0
+    ]
+  },
+  "page_image": {
+    "path": "documents/772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36/page_00051.png",
+    "sha256": "5386b076a6034a3442d6dc48695382d4f9774f73f1946c1f67227f809470a703"
+  },
+  "parsing": {
+    "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p51",
+    "source": "pp_structure_v3",
+    "status": "ok",
+    "raw": {
+      "res": {
+        "input_path": null,
+        "page_index": null,
+        "page_count": null,
+        "width": 1224,
+        "height": 1584,
+        "model_settings": {
+          "use_doc_preprocessor": true,
+          "use_seal_recognition": false,
+          "use_table_recognition": true,
+          "use_formula_recognition": true,
+          "use_chart_recognition": true,
+          "use_region_detection": true,
+          "format_block_content": false,
+          "markdown_ignore_labels": []
+        },
+        "parsing_res_list": [
+          {
+            "block_label": "header",
+            "block_content": "Table of Contents ",
+            "block_bbox": [
+              110,
+              39,
+              223,
+              53
+            ],
+            "block_id": 0,
+            "block_order": 1
+          },
+          {
+            "block_label": "text",
+            "block_content": "Refer to Item 7A, \"Quantitative and Qualitative Disclosures About Market Risk\", for further discussion of foreign exchange rates risk, interest rates risk,commodity prices risk and value at risk analysis.\n",
+            "block_bbox": [
+              107,
+              104,
+              1066,
+              138
+            ],
+            "block_id": 1,
+            "block_order": 2
+          },
+          {
+            "block_label": "paragraph_title",
+            "block_content": "Item 7A. Quantitative and Qualitative Disclosures About Market Risk.",
+            "block_bbox": [
+              109,
+              159,
+              585,
+              173
+            ],
+            "block_id": 2,
+            "block_order": 3
+          },
+          {
+            "block_label": "text",
+            "block_content": "In the context of Item 7A, 3M is exposed to market risk due to the risk of loss arising from adverse changes in foreign currency exchange rates, interest rates and commodity prices. Changes in those factors could cause fluctuations in earnings and cash flows. Senior management provides oversight for risk management and derivative activities, determines certain of the Company's financial risk policies and objectives, and provides guidelines for derivative instrument utilization. Senior management also establishes certain associated procedures relative to control and valuation, risk analysis, counterparty credit approval, and ongoing monitoring and reporting.\n",
+            "block_bbox": [
+              107,
+              195,
+              1080,
+              283
+            ],
+            "block_id": 3,
+            "block_order": 4
+          },
+          {
+            "block_label": "text",
+            "block_content": "The Company is exposed to credit loss in the event of nonperformance by counterparties in interest rate swaps, currency swaps, commodity price swaps, and forward and option contracts. However, the Company's risk is limited to the fair value of the instruments. The Company actively monitors its exposure to credit risk through the use of credit approvals and credit limits, and by selecting major international banks and financial institutions as counterparties. The Company does not anticipate nonperformance by any of these counterparties.\n",
+            "block_bbox": [
+              107,
+              303,
+              1090,
+              373
+            ],
+            "block_id": 4,
+            "block_order": 5
+          },
+          {
+            "block_label": "paragraph_title",
+            "block_content": "Foreign Exchange Rates Risk:",
+            "block_bbox": [
+              109,
+              393,
+              301,
+              408
+            ],
+            "block_id": 5,
+            "block_order": 6
+          },
+          {
+            "block_label": "text",
+            "block_content": "Foreign currency exchange rates and fluctuations in those rates may affect the Company's net investment in foreign subsidiaries and may cause fluctuations in cash flows related to foreign denominated transactions. 3M is also exposed to the translation of foreign currency earnings to the U.S. dollar. The Company enters into foreign exchange forward and option contracts to hedge against the effect of exchange rate fluctuations on cash flows denominated in foreign currencies. These transactions are designated as cash flow hedges. 3M may dedesignate these cash flow hedge relationships in advance of the occurrence of the forecasted transaction. The maximum length of time over which 3M hedges its exposure to the variability in future cash flows of the forecasted transactions is 36 months. In addition, 3M enters into foreign currency forward contracts that are not designated in hedging relationships to offset, in part, the impacts of certain intercompany activities (primarily associated with intercompany licensing arrangements and intercompany financing transactions). As circumstances warrant, the Company also uses foreign currency forward contracts and foreign currency denominated debt as hedging instruments to hedge portions of the Company's net investments in foreign operations. The dollar equivalent gross notional amount of the Company's foreign exchange forward and option contracts designated as either cash flow hedges or net investment hedges was $3.4 billion at December 31, 2018. The dollar equivalent gross notional amount of the Company's foreign exchange forward and option contracts not designated as hedging instruments was $2.5billion at December 31, 2018. In addition, as of December 31, 2018, the Company had 4.1 billion Euros in principal amount of foreign currency denominated debt designated as non-derivative hedging instruments in certain net investment hedges as discussed in Note 14 in the \"Net Investment Hedges\"section.\n",
+            "block_bbox": [
+              107,
+              429,
+              1082,
+              679
+            ],
+            "block_id": 6,
+            "block_order": 7
+          },
+          {
+            "block_label": "paragraph_title",
+            "block_content": "Interest Rates Risk:",
+            "block_bbox": [
+              110,
+              699,
+              233,
+              712
+            ],
+            "block_id": 7,
+            "block_order": 8
+          },
+          {
+            "block_label": "text",
+            "block_content": "The Company may be impacted by interest rate volatility with respect to existing debt and future debt issuances. 3M manages interest rate risk and expense using a mix of fixed and floating rate debt. In addition, the Company may enter into interest rate swaps that are designated and qualify as fair value hedges Under these arrangements, the Company agrees to exchange, at specified intervals, the difference between fixed and floating interest amounts calculated by reference to an agreed-upon notional principal amount. The dollar equivalent (based on inception date foreign currency exchange rates) gross notional amount of the Company's interest rate swaps at December 31, 2018 was $2.4 billion. Additional details about 3M's long-term debt can be found in Note 12, including references to information regarding derivatives and/or hedging instruments, further discussed in Note 14, associated with the Company's long-term debt.\n",
+            "block_bbox": [
+              107,
+              735,
+              1083,
+              858
+            ],
+            "block_id": 8,
+            "block_order": 9
+          },
+          {
+            "block_label": "paragraph_title",
+            "block_content": "Commodity Prices Risk:",
+            "block_bbox": [
+              109,
+              878,
+              265,
+              893
+            ],
+            "block_id": 9,
+            "block_order": 10
+          },
+          {
+            "block_label": "text",
+            "block_content": "The Company manages commodity price risks through negotiated supply contracts, price protection agreements and commodity price swaps. The related mark-to-market gain or loss on qualifying hedges was included in other comprehensive income to the extent effective, and reclassified into cost of sales in the period during which the hedged transaction affected earnings. The Company may enter into other commodity price swaps to offset, in part, fluctuation and costs associated with the use of certain commodities and \n",
+            "block_bbox": [
+              107,
+              915,
+              1074,
+              984
+            ],
+            "block_id": 10,
+            "block_order": 11
+          },
+          {
+            "block_label": "number",
+            "block_content": "51",
+            "block_bbox": [
+              586,
+              1027,
+              600,
+              1038
+            ],
+            "block_id": 11,
+            "block_order": 12
+          }
+        ],
+        "doc_preprocessor_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_orientation_classify": false,
+            "use_doc_unwarping": false
+          },
+          "angle": -1
+        },
+        "layout_det_res": {
+          "input_path": null,
+          "page_index": null,
+          "boxes": [
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9875900745391846,
+              "coordinate": [
+                107.71774291992188,
+                429.27880859375,
+                1082.4384765625,
+                679.125732421875
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9846293926239014,
+              "coordinate": [
+                107.94732666015625,
+                735.3262939453125,
+                1083.343017578125,
+                858.0037841796875
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9804787039756775,
+              "coordinate": [
+                107.90634155273438,
+                195.34130859375,
+                1080.901123046875,
+                283.5150146484375
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9776468873023987,
+              "coordinate": [
+                107.758056640625,
+                915.25390625,
+                1074.3873291015625,
+                984.65673828125
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9771938323974609,
+              "coordinate": [
+                107.87646484375,
+                303.287353515625,
+                1090.5164794921875,
+                373.361083984375
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9546405673027039,
+              "coordinate": [
+                107.657958984375,
+                104.94839477539062,
+                1066.1185302734375,
+                138.60035705566406
+              ]
+            },
+            {
+              "cls_id": 0,
+              "label": "paragraph_title",
+              "score": 0.9127787947654724,
+              "coordinate": [
+                109.79013061523438,
+                878.9739990234375,
+                265.3034973144531,
+                893.5406494140625
+              ]
+            },
+            {
+              "cls_id": 0,
+              "label": "paragraph_title",
+              "score": 0.9085113406181335,
+              "coordinate": [
+                109.80496215820312,
+                393.29217529296875,
+                301.29632568359375,
+                408.255126953125
+              ]
+            },
+            {
+              "cls_id": 0,
+              "label": "paragraph_title",
+              "score": 0.9045580625534058,
+              "coordinate": [
+                110.09281921386719,
+                699.3162841796875,
+                233.7499237060547,
+                712.5860595703125
+              ]
+            },
+            {
+              "cls_id": 0,
+              "label": "paragraph_title",
+              "score": 0.902540922164917,
+              "coordinate": [
+                109.18525695800781,
+                159.2506103515625,
+                585.5978393554688,
+                173.8804931640625
+              ]
+            },
+            {
+              "cls_id": 12,
+              "label": "header",
+              "score": 0.8900464773178101,
+              "coordinate": [
+                110.4085922241211,
+                39.337982177734375,
+                223.13241577148438,
+                53.27582550048828
+              ]
+            },
+            {
+              "cls_id": 3,
+              "label": "number",
+              "score": 0.8355923891067505,
+              "coordinate": [
+                586.3060302734375,
+                1027.874755859375,
+                600.2806396484375,
+                1038.733154296875
+              ]
+            }
+          ]
+        },
+        "overall_ocr_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_preprocessor": false,
+            "use_textline_orientation": true
+          },
+          "dt_polys": [
+            [
+              [
+                111,
+                40
+              ],
+              [
+                226,
+                40
+              ],
+              [
+                226,
+                56
+              ],
+              [
+                111,
+                56
+              ]
+            ],
+            [
+              [
+                113,
+                107
+              ],
+              [
+                1066,
+                107
+              ],
+              [
+                1066,
+                121
+              ],
+              [
+                113,
+                121
+              ]
+            ],
+            [
+              [
+                113,
+                126
+              ],
+              [
+                416,
+                126
+              ],
+              [
+                416,
+                139
+              ],
+              [
+                113,
+                139
+              ]
+            ],
+            [
+              [
+                113,
+                160
+              ],
+              [
+                585,
+                160
+              ],
+              [
+                585,
+                174
+              ],
+              [
+                113,
+                174
+              ]
+            ],
+            [
+              [
+                113,
+                197
+              ],
+              [
+                1058,
+                197
+              ],
+              [
+                1058,
+                211
+              ],
+              [
+                113,
+                211
+              ]
+            ],
+            [
+              [
+                113,
+                216
+              ],
+              [
+                1070,
+                216
+              ],
+              [
+                1070,
+                229
+              ],
+              [
+                113,
+                229
+              ]
+            ],
+            [
+              [
+                113,
+                234
+              ],
+              [
+                1060,
+                234
+              ],
+              [
+                1060,
+                248
+              ],
+              [
+                113,
+                248
+              ]
+            ],
+            [
+              [
+                113,
+                250
+              ],
+              [
+                1079,
+                250
+              ],
+              [
+                1079,
+                264
+              ],
+              [
+                113,
+                264
+              ]
+            ],
+            [
+              [
+                113,
+                270
+              ],
+              [
+                417,
+                270
+              ],
+              [
+                417,
+                284
+              ],
+              [
+                113,
+                284
+              ]
+            ],
+            [
+              [
+                112,
+                303
+              ],
+              [
+                1092,
+                304
+              ],
+              [
+                1092,
+                321
+              ],
+              [
+                112,
+                320
+              ]
+            ],
+            [
+              [
+                111,
+                321
+              ],
+              [
+                1074,
+                322
+              ],
+              [
+                1074,
+                339
+              ],
+              [
+                111,
+                338
+              ]
+            ],
+            [
+              [
+                113,
+                342
+              ],
+              [
+                1073,
+                342
+              ],
+              [
+                1073,
+                355
+              ],
+              [
+                113,
+                355
+              ]
+            ],
+            [
+              [
+                114,
+                359
+              ],
+              [
+                595,
+                359
+              ],
+              [
+                595,
+                373
+              ],
+              [
+                114,
+                373
+              ]
+            ],
+            [
+              [
+                113,
+                395
+              ],
+              [
+                302,
+                395
+              ],
+              [
+                302,
+                409
+              ],
+              [
+                113,
+                409
+              ]
+            ],
+            [
+              [
+                113,
+                432
+              ],
+              [
+                1086,
+                432
+              ],
+              [
+                1086,
+                446
+              ],
+              [
+                113,
+                446
+              ]
+            ],
+            [
+              [
+                113,
+                449
+              ],
+              [
+                1030,
+                449
+              ],
+              [
+                1030,
+                463
+              ],
+              [
+                113,
+                463
+              ]
+            ],
+            [
+              [
+                113,
+                467
+              ],
+              [
+                1080,
+                467
+              ],
+              [
+                1080,
+                481
+              ],
+              [
+                113,
+                481
+              ]
+            ],
+            [
+              [
+                113,
+                485
+              ],
+              [
+                1044,
+                485
+              ],
+              [
+                1044,
+                499
+              ],
+              [
+                113,
+                499
+              ]
+            ],
+            [
+              [
+                113,
+                503
+              ],
+              [
+                1051,
+                503
+              ],
+              [
+                1051,
+                517
+              ],
+              [
+                113,
+                517
+              ]
+            ],
+            [
+              [
+                113,
+                522
+              ],
+              [
+                1049,
+                522
+              ],
+              [
+                1049,
+                536
+              ],
+              [
+                113,
+                536
+              ]
+            ],
+            [
+              [
+                113,
+                540
+              ],
+              [
+                1072,
+                540
+              ],
+              [
+                1072,
+                553
+              ],
+              [
+                113,
+                553
+              ]
+            ],
+            [
+              [
+                113,
+                557
+              ],
+              [
+                1054,
+                557
+              ],
+              [
+                1054,
+                571
+              ],
+              [
+                113,
+                571
+              ]
+            ],
+            [
+              [
+                113,
+                574
+              ],
+              [
+                1048,
+                574
+              ],
+              [
+                1048,
+                588
+              ],
+              [
+                113,
+                588
+              ]
+            ],
+            [
+              [
+                113,
+                592
+              ],
+              [
+                1078,
+                592
+              ],
+              [
+                1078,
+                606
+              ],
+              [
+                113,
+                606
+              ]
+            ],
+            [
+              [
+                113,
+                611
+              ],
+              [
+                1073,
+                611
+              ],
+              [
+                1073,
+                625
+              ],
+              [
+                113,
+                625
+              ]
+            ],
+            [
+              [
+                113,
+                630
+              ],
+              [
+                1012,
+                630
+              ],
+              [
+                1012,
+                644
+              ],
+              [
+                113,
+                644
+              ]
+            ],
+            [
+              [
+                113,
+                647
+              ],
+              [
+                1039,
+                647
+              ],
+              [
+                1039,
+                661
+              ],
+              [
+                113,
+                661
+              ]
+            ],
+            [
+              [
+                113,
+                665
+              ],
+              [
+                218,
+                665
+              ],
+              [
+                218,
+                679
+              ],
+              [
+                113,
+                679
+              ]
+            ],
+            [
+              [
+                113,
+                701
+              ],
+              [
+                235,
+                701
+              ],
+              [
+                235,
+                715
+              ],
+              [
+                113,
+                715
+              ]
+            ],
+            [
+              [
+                114,
+                738
+              ],
+              [
+                1082,
+                738
+              ],
+              [
+                1082,
+                751
+              ],
+              [
+                114,
+                751
+              ]
+            ],
+            [
+              [
+                113,
+                754
+              ],
+              [
+                1080,
+                754
+              ],
+              [
+                1080,
+                768
+              ],
+              [
+                113,
+                768
+              ]
+            ],
+            [
+              [
+                113,
+                773
+              ],
+              [
+                1082,
+                773
+              ],
+              [
+                1082,
+                787
+              ],
+              [
+                113,
+                787
+              ]
+            ],
+            [
+              [
+                113,
+                791
+              ],
+              [
+                1050,
+                791
+              ],
+              [
+                1050,
+                805
+              ],
+              [
+                113,
+                805
+              ]
+            ],
+            [
+              [
+                113,
+                810
+              ],
+              [
+                1065,
+                810
+              ],
+              [
+                1065,
+                823
+              ],
+              [
+                113,
+                823
+              ]
+            ],
+            [
+              [
+                113,
+                828
+              ],
+              [
+                1054,
+                828
+              ],
+              [
+                1054,
+                842
+              ],
+              [
+                113,
+                842
+              ]
+            ],
+            [
+              [
+                113,
+                845
+              ],
+              [
+                208,
+                845
+              ],
+              [
+                208,
+                859
+              ],
+              [
+                113,
+                859
+              ]
+            ],
+            [
+              [
+                113,
+                881
+              ],
+              [
+                266,
+                881
+              ],
+              [
+                266,
+                895
+              ],
+              [
+                113,
+                895
+              ]
+            ],
+            [
+              [
+                114,
+                918
+              ],
+              [
+                1069,
+                918
+              ],
+              [
+                1069,
+                932
+              ],
+              [
+                114,
+                932
+              ]
+            ],
+            [
+              [
+                113,
+                936
+              ],
+              [
+                1076,
+                936
+              ],
+              [
+                1076,
+                949
+              ],
+              [
+                113,
+                949
+              ]
+            ],
+            [
+              [
+                113,
+                953
+              ],
+              [
+                1075,
+                953
+              ],
+              [
+                1075,
+                967
+              ],
+              [
+                113,
+                967
+              ]
+            ],
+            [
+              [
+                113,
+                971
+              ],
+              [
+                492,
+                971
+              ],
+              [
+                492,
+                985
+              ],
+              [
+                113,
+                985
+              ]
+            ],
+            [
+              [
+                584,
+                1026
+              ],
+              [
+                605,
+                1026
+              ],
+              [
+                605,
+                1043
+              ],
+              [
+                584,
+                1043
+              ]
+            ]
+          ],
+          "text_det_params": {
+            "limit_side_len": 736,
+            "limit_type": "min",
+            "thresh": 0.3,
+            "max_side_limit": 4000,
+            "box_thresh": 0.6,
+            "unclip_ratio": 1.5
+          },
+          "text_type": "general",
+          "textline_orientation_angles": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "text_rec_score_thresh": 0.0,
+          "return_word_box": false,
+          "rec_texts": [
+            "Table of Contents",
+            "Refer to Item 7A, \"Quantitative and Qualitative Disclosures About Market Risk\", for further discussion of foreign exchange rates risk, interest rates risk,",
+            "commodity prices risk and value at risk analysis.",
+            "Item 7A. Quantitative and Qualitative Disclosures About Market Risk.",
+            "In the context of Item 7A, 3M is exposed to market risk due to the risk of loss arising from adverse changes in foreign currency exchange rates, interest",
+            "rates and commodity prices. Changes in those factors could cause fluctuations in earnings and cash flows. Senior management provides oversight for risk",
+            "management and derivative activities, determines certain of the Company's financial risk policies and objectives, and provides guidelines for derivative",
+            "instrument utilization. Senior management also establishes certain associated procedures relative to control and valuation, risk analysis, counterparty credit",
+            "approval, and ongoing monitoring and reporting.",
+            "The Company is exposed to credit loss in the event of nonperformance by counterparties in interest rate swaps, currency swaps, commodity price swaps, and",
+            "forward and option contracts. However, the Company's risk is limited to the fair value of the instruments. The Company actively monitors its exposure to",
+            "credit risk through the use of credit approvals and credit limits, and by selecting major international banks and financial institutions as counterparties. The",
+            "Company does not anticipate nonperformance by any of these counterparties.",
+            "Foreign Exchange Rates Risk:",
+            "Foreign currency exchange rates and fluctuations in those rates may affect the Company's net investment in foreign subsidiaries and may cause fluctuations",
+            "in cash flows related to foreign denominated transactions. 3M is also exposed to the translation of foreign currency earnings to the U.S. dollar. The",
+            "Company enters into foreign exchange forward and option contracts to hedge against the effect of exchange rate fluctuations on cash flows denominated in",
+            "foreign currencies. These transactions are designated as cash flow hedges. 3M may dedesignate these cash flow hedge relationships in advance of the",
+            "occurrence of the forecasted transaction. The maximum length of time over which 3M hedges its exposure to the variability in future cash flows of the",
+            "forecasted transactions is 36 months. In addition, 3M enters into foreign currency forward contracts that are not designated in hedging relationships to",
+            "offset, in part, the impacts of certain intercompany activities (primarily associated with intercompany licensing arrangements and intercompany financing",
+            "transactions). As circumstances warrant, the Company also uses foreign currency forward contracts and foreign currency denominated debt as hedging",
+            "instruments to hedge portions of the Company's net investments in foreign operations. The dollar equivalent gross notional amount of the Company's",
+            "foreign exchange forward and option contracts designated as either cash flow hedges or net investment hedges was $3.4 billion at December 31, 2018. The",
+            "dollar equivalent gross notional amount of the Company's foreign exchange forward and option contracts not designated as hedging instruments was $2.5",
+            "billion at December 31, 2018. In addition, as of December 31, 2018, the Company had 4.1 billion Euros in principal amount of foreign currency",
+            "denominated debt designated as non-derivative hedging instruments in certain net investment hedges as discussed in Note 14 in the \"Net Investment",
+            "Hedges\"section.",
+            "Interest Rates Risk:",
+            "The Company may be impacted by interest rate volatility with respect to existing debt and future debt issuances. 3M manages interest rate risk and expense",
+            "using a mix of fixed and floating rate debt. In addition, the Company may enter into interest rate swaps that are designated and qualify as fair value hedges",
+            "Under these arrangements, the Company agrees to exchange, at specified intervals, the difference between fixed and floating interest amounts calculated by",
+            "reference to an agreed-upon notional principal amount. The dollar equivalent (based on inception date foreign currency exchange rates) gross notional",
+            "amount of the Company's interest rate swaps at December 31, 2018 was $2.4 billion. Additional details about 3M's long-term debt can be found in Note",
+            "12, including references to information regarding derivatives and/or hedging instruments, further discussed in Note 14, associated with the Company's",
+            "long-term debt.",
+            "Commodity Prices Risk:",
+            "The Company manages commodity price risks through negotiated supply contracts, price protection agreements and commodity price swaps. The related",
+            "mark-to-market gain or loss on qualifying hedges was included in other comprehensive income to the extent effective, and reclassified into cost of sales in",
+            "the period during which the hedged transaction affected earnings. The Company may enter into other commodity price swaps to offset, in part, fluctuation",
+            "and costs associated with the use of certain commodities and",
+            "51"
+          ],
+          "rec_scores": [
+            0.999822735786438,
+            0.99571692943573,
+            0.9997578859329224,
+            0.9922462701797485,
+            0.9998492002487183,
+            0.9957298636436462,
+            0.9965404868125916,
+            0.995158314704895,
+            0.999985933303833,
+            0.9966027736663818,
+            0.9911127686500549,
+            0.9967246651649475,
+            0.9999827742576599,
+            0.9999551177024841,
+            0.9969126582145691,
+            0.9996688365936279,
+            0.9973171353340149,
+            0.998140275478363,
+            0.9987431764602661,
+            0.9992109537124634,
+            0.9999797344207764,
+            0.9994591474533081,
+            0.996849775314331,
+            0.9960206151008606,
+            0.9992501735687256,
+            0.995151162147522,
+            0.9960742592811584,
+            0.99952232837677,
+            0.9999686479568481,
+            0.9996379613876343,
+            0.9985145330429077,
+            0.9967899322509766,
+            0.9969339966773987,
+            0.9993543028831482,
+            0.9984227418899536,
+            0.9983281493186951,
+            0.9999273419380188,
+            0.9933369755744934,
+            0.9999622702598572,
+            0.9966385364532471,
+            0.9990662336349487,
+            0.9999925494194031
+          ],
+          "rec_polys": [
+            [
+              [
+                111,
+                40
+              ],
+              [
+                226,
+                40
+              ],
+              [
+                226,
+                56
+              ],
+              [
+                111,
+                56
+              ]
+            ],
+            [
+              [
+                113,
+                107
+              ],
+              [
+                1066,
+                107
+              ],
+              [
+                1066,
+                121
+              ],
+              [
+                113,
+                121
+              ]
+            ],
+            [
+              [
+                113,
+                126
+              ],
+              [
+                416,
+                126
+              ],
+              [
+                416,
+                139
+              ],
+              [
+                113,
+                139
+              ]
+            ],
+            [
+              [
+                113,
+                160
+              ],
+              [
+                585,
+                160
+              ],
+              [
+                585,
+                174
+              ],
+              [
+                113,
+                174
+              ]
+            ],
+            [
+              [
+                113,
+                197
+              ],
+              [
+                1058,
+                197
+              ],
+              [
+                1058,
+                211
+              ],
+              [
+                113,
+                211
+              ]
+            ],
+            [
+              [
+                113,
+                216
+              ],
+              [
+                1070,
+                216
+              ],
+              [
+                1070,
+                229
+              ],
+              [
+                113,
+                229
+              ]
+            ],
+            [
+              [
+                113,
+                234
+              ],
+              [
+                1060,
+                234
+              ],
+              [
+                1060,
+                248
+              ],
+              [
+                113,
+                248
+              ]
+            ],
+            [
+              [
+                113,
+                250
+              ],
+              [
+                1079,
+                250
+              ],
+              [
+                1079,
+                264
+              ],
+              [
+                113,
+                264
+              ]
+            ],
+            [
+              [
+                113,
+                270
+              ],
+              [
+                417,
+                270
+              ],
+              [
+                417,
+                284
+              ],
+              [
+                113,
+                284
+              ]
+            ],
+            [
+              [
+                112,
+                303
+              ],
+              [
+                1092,
+                304
+              ],
+              [
+                1092,
+                321
+              ],
+              [
+                112,
+                320
+              ]
+            ],
+            [
+              [
+                111,
+                321
+              ],
+              [
+                1074,
+                322
+              ],
+              [
+                1074,
+                339
+              ],
+              [
+                111,
+                338
+              ]
+            ],
+            [
+              [
+                113,
+                342
+              ],
+              [
+                1073,
+                342
+              ],
+              [
+                1073,
+                355
+              ],
+              [
+                113,
+                355
+              ]
+            ],
+            [
+              [
+                114,
+                359
+              ],
+              [
+                595,
+                359
+              ],
+              [
+                595,
+                373
+              ],
+              [
+                114,
+                373
+              ]
+            ],
+            [
+              [
+                113,
+                395
+              ],
+              [
+                302,
+                395
+              ],
+              [
+                302,
+                409
+              ],
+              [
+                113,
+                409
+              ]
+            ],
+            [
+              [
+                113,
+                432
+              ],
+              [
+                1086,
+                432
+              ],
+              [
+                1086,
+                446
+              ],
+              [
+                113,
+                446
+              ]
+            ],
+            [
+              [
+                113,
+                449
+              ],
+              [
+                1030,
+                449
+              ],
+              [
+                1030,
+                463
+              ],
+              [
+                113,
+                463
+              ]
+            ],
+            [
+              [
+                113,
+                467
+              ],
+              [
+                1080,
+                467
+              ],
+              [
+                1080,
+                481
+              ],
+              [
+                113,
+                481
+              ]
+            ],
+            [
+              [
+                113,
+                485
+              ],
+              [
+                1044,
+                485
+              ],
+              [
+                1044,
+                499
+              ],
+              [
+                113,
+                499
+              ]
+            ],
+            [
+              [
+                113,
+                503
+              ],
+              [
+                1051,
+                503
+              ],
+              [
+                1051,
+                517
+              ],
+              [
+                113,
+                517
+              ]
+            ],
+            [
+              [
+                113,
+                522
+              ],
+              [
+                1049,
+                522
+              ],
+              [
+                1049,
+                536
+              ],
+              [
+                113,
+                536
+              ]
+            ],
+            [
+              [
+                113,
+                540
+              ],
+              [
+                1072,
+                540
+              ],
+              [
+                1072,
+                553
+              ],
+              [
+                113,
+                553
+              ]
+            ],
+            [
+              [
+                113,
+                557
+              ],
+              [
+                1054,
+                557
+              ],
+              [
+                1054,
+                571
+              ],
+              [
+                113,
+                571
+              ]
+            ],
+            [
+              [
+                113,
+                574
+              ],
+              [
+                1048,
+                574
+              ],
+              [
+                1048,
+                588
+              ],
+              [
+                113,
+                588
+              ]
+            ],
+            [
+              [
+                113,
+                592
+              ],
+              [
+                1078,
+                592
+              ],
+              [
+                1078,
+                606
+              ],
+              [
+                113,
+                606
+              ]
+            ],
+            [
+              [
+                113,
+                611
+              ],
+              [
+                1073,
+                611
+              ],
+              [
+                1073,
+                625
+              ],
+              [
+                113,
+                625
+              ]
+            ],
+            [
+              [
+                113,
+                630
+              ],
+              [
+                1012,
+                630
+              ],
+              [
+                1012,
+                644
+              ],
+              [
+                113,
+                644
+              ]
+            ],
+            [
+              [
+                113,
+                647
+              ],
+              [
+                1039,
+                647
+              ],
+              [
+                1039,
+                661
+              ],
+              [
+                113,
+                661
+              ]
+            ],
+            [
+              [
+                113,
+                665
+              ],
+              [
+                218,
+                665
+              ],
+              [
+                218,
+                679
+              ],
+              [
+                113,
+                679
+              ]
+            ],
+            [
+              [
+                113,
+                701
+              ],
+              [
+                235,
+                701
+              ],
+              [
+                235,
+                715
+              ],
+              [
+                113,
+                715
+              ]
+            ],
+            [
+              [
+                114,
+                738
+              ],
+              [
+                1082,
+                738
+              ],
+              [
+                1082,
+                751
+              ],
+              [
+                114,
+                751
+              ]
+            ],
+            [
+              [
+                113,
+                754
+              ],
+              [
+                1080,
+                754
+              ],
+              [
+                1080,
+                768
+              ],
+              [
+                113,
+                768
+              ]
+            ],
+            [
+              [
+                113,
+                773
+              ],
+              [
+                1082,
+                773
+              ],
+              [
+                1082,
+                787
+              ],
+              [
+                113,
+                787
+              ]
+            ],
+            [
+              [
+                113,
+                791
+              ],
+              [
+                1050,
+                791
+              ],
+              [
+                1050,
+                805
+              ],
+              [
+                113,
+                805
+              ]
+            ],
+            [
+              [
+                113,
+                810
+              ],
+              [
+                1065,
+                810
+              ],
+              [
+                1065,
+                823
+              ],
+              [
+                113,
+                823
+              ]
+            ],
+            [
+              [
+                113,
+                828
+              ],
+              [
+                1054,
+                828
+              ],
+              [
+                1054,
+                842
+              ],
+              [
+                113,
+                842
+              ]
+            ],
+            [
+              [
+                113,
+                845
+              ],
+              [
+                208,
+                845
+              ],
+              [
+                208,
+                859
+              ],
+              [
+                113,
+                859
+              ]
+            ],
+            [
+              [
+                113,
+                881
+              ],
+              [
+                266,
+                881
+              ],
+              [
+                266,
+                895
+              ],
+              [
+                113,
+                895
+              ]
+            ],
+            [
+              [
+                114,
+                918
+              ],
+              [
+                1069,
+                918
+              ],
+              [
+                1069,
+                932
+              ],
+              [
+                114,
+                932
+              ]
+            ],
+            [
+              [
+                113,
+                936
+              ],
+              [
+                1076,
+                936
+              ],
+              [
+                1076,
+                949
+              ],
+              [
+                113,
+                949
+              ]
+            ],
+            [
+              [
+                113,
+                953
+              ],
+              [
+                1075,
+                953
+              ],
+              [
+                1075,
+                967
+              ],
+              [
+                113,
+                967
+              ]
+            ],
+            [
+              [
+                113,
+                971
+              ],
+              [
+                492,
+                971
+              ],
+              [
+                492,
+                985
+              ],
+              [
+                113,
+                985
+              ]
+            ],
+            [
+              [
+                584,
+                1026
+              ],
+              [
+                605,
+                1026
+              ],
+              [
+                605,
+                1043
+              ],
+              [
+                584,
+                1043
+              ]
+            ]
+          ],
+          "rec_boxes": [
+            [
+              111,
+              40,
+              226,
+              56
+            ],
+            [
+              113,
+              107,
+              1066,
+              121
+            ],
+            [
+              113,
+              126,
+              416,
+              139
+            ],
+            [
+              113,
+              160,
+              585,
+              174
+            ],
+            [
+              113,
+              197,
+              1058,
+              211
+            ],
+            [
+              113,
+              216,
+              1070,
+              229
+            ],
+            [
+              113,
+              234,
+              1060,
+              248
+            ],
+            [
+              113,
+              250,
+              1079,
+              264
+            ],
+            [
+              113,
+              270,
+              417,
+              284
+            ],
+            [
+              112,
+              303,
+              1092,
+              321
+            ],
+            [
+              111,
+              321,
+              1074,
+              339
+            ],
+            [
+              113,
+              342,
+              1073,
+              355
+            ],
+            [
+              114,
+              359,
+              595,
+              373
+            ],
+            [
+              113,
+              395,
+              302,
+              409
+            ],
+            [
+              113,
+              432,
+              1086,
+              446
+            ],
+            [
+              113,
+              449,
+              1030,
+              463
+            ],
+            [
+              113,
+              467,
+              1080,
+              481
+            ],
+            [
+              113,
+              485,
+              1044,
+              499
+            ],
+            [
+              113,
+              503,
+              1051,
+              517
+            ],
+            [
+              113,
+              522,
+              1049,
+              536
+            ],
+            [
+              113,
+              540,
+              1072,
+              553
+            ],
+            [
+              113,
+              557,
+              1054,
+              571
+            ],
+            [
+              113,
+              574,
+              1048,
+              588
+            ],
+            [
+              113,
+              592,
+              1078,
+              606
+            ],
+            [
+              113,
+              611,
+              1073,
+              625
+            ],
+            [
+              113,
+              630,
+              1012,
+              644
+            ],
+            [
+              113,
+              647,
+              1039,
+              661
+            ],
+            [
+              113,
+              665,
+              218,
+              679
+            ],
+            [
+              113,
+              701,
+              235,
+              715
+            ],
+            [
+              114,
+              738,
+              1082,
+              751
+            ],
+            [
+              113,
+              754,
+              1080,
+              768
+            ],
+            [
+              113,
+              773,
+              1082,
+              787
+            ],
+            [
+              113,
+              791,
+              1050,
+              805
+            ],
+            [
+              113,
+              810,
+              1065,
+              823
+            ],
+            [
+              113,
+              828,
+              1054,
+              842
+            ],
+            [
+              113,
+              845,
+              208,
+              859
+            ],
+            [
+              113,
+              881,
+              266,
+              895
+            ],
+            [
+              114,
+              918,
+              1069,
+              932
+            ],
+            [
+              113,
+              936,
+              1076,
+              949
+            ],
+            [
+              113,
+              953,
+              1075,
+              967
+            ],
+            [
+              113,
+              971,
+              492,
+              985
+            ],
+            [
+              584,
+              1026,
+              605,
+              1043
+            ]
+          ]
+        }
+      }
+    },
+    "blocks": [
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p51:structure:0",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p51",
+        "source": "pp_structure_v3",
+        "source_list_index": 0,
+        "model_block_id": 0,
+        "model_block_order": 1,
+        "model_group_id": null,
+        "label": "header",
+        "content": "Table of Contents ",
+        "bbox_image_pixels": [
+          110.0,
+          39.0,
+          223.0,
+          53.0
+        ],
+        "polygon_pdf_points": [
+          [
+            55.0,
+            19.5
+          ],
+          [
+            111.5,
+            19.5
+          ],
+          [
+            111.5,
+            26.5
+          ],
+          [
+            55.0,
+            26.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          55.0,
+          19.5,
+          111.5,
+          26.5
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p51:structure:1",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p51",
+        "source": "pp_structure_v3",
+        "source_list_index": 1,
+        "model_block_id": 1,
+        "model_block_order": 2,
+        "model_group_id": null,
+        "label": "text",
+        "content": "Refer to Item 7A, \"Quantitative and Qualitative Disclosures About Market Risk\", for further discussion of foreign exchange rates risk, interest rates risk,commodity prices risk and value at risk analysis.\n",
+        "bbox_image_pixels": [
+          107.0,
+          104.0,
+          1066.0,
+          138.0
+        ],
+        "polygon_pdf_points": [
+          [
+            53.5,
+            52.0
+          ],
+          [
+            533.0,
+            52.0
+          ],
+          [
+            533.0,
+            69.0
+          ],
+          [
+            53.5,
+            69.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          53.5,
+          52.0,
+          533.0,
+          69.0
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p51:structure:2",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p51",
+        "source": "pp_structure_v3",
+        "source_list_index": 2,
+        "model_block_id": 2,
+        "model_block_order": 3,
+        "model_group_id": null,
+        "label": "paragraph_title",
+        "content": "Item 7A. Quantitative and Qualitative Disclosures About Market Risk.",
+        "bbox_image_pixels": [
+          109.0,
+          159.0,
+          585.0,
+          173.0
+        ],
+        "polygon_pdf_points": [
+          [
+            54.5,
+            79.5
+          ],
+          [
+            292.5,
+            79.5
+          ],
+          [
+            292.5,
+            86.5
+          ],
+          [
+            54.5,
+            86.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          54.5,
+          79.5,
+          292.5,
+          86.5
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p51:structure:3",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p51",
+        "source": "pp_structure_v3",
+        "source_list_index": 3,
+        "model_block_id": 3,
+        "model_block_order": 4,
+        "model_group_id": null,
+        "label": "text",
+        "content": "In the context of Item 7A, 3M is exposed to market risk due to the risk of loss arising from adverse changes in foreign currency exchange rates, interest rates and commodity prices. Changes in those factors could cause fluctuations in earnings and cash flows. Senior management provides oversight for risk management and derivative activities, determines certain of the Company's financial risk policies and objectives, and provides guidelines for derivative instrument utilization. Senior management also establishes certain associated procedures relative to control and valuation, risk analysis, counterparty credit approval, and ongoing monitoring and reporting.\n",
+        "bbox_image_pixels": [
+          107.0,
+          195.0,
+          1080.0,
+          283.0
+        ],
+        "polygon_pdf_points": [
+          [
+            53.5,
+            97.5
+          ],
+          [
+            540.0,
+            97.5
+          ],
+          [
+            540.0,
+            141.5
+          ],
+          [
+            53.5,
+            141.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          53.5,
+          97.5,
+          540.0,
+          141.5
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p51:structure:4",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p51",
+        "source": "pp_structure_v3",
+        "source_list_index": 4,
+        "model_block_id": 4,
+        "model_block_order": 5,
+        "model_group_id": null,
+        "label": "text",
+        "content": "The Company is exposed to credit loss in the event of nonperformance by counterparties in interest rate swaps, currency swaps, commodity price swaps, and forward and option contracts. However, the Company's risk is limited to the fair value of the instruments. The Company actively monitors its exposure to credit risk through the use of credit approvals and credit limits, and by selecting major international banks and financial institutions as counterparties. The Company does not anticipate nonperformance by any of these counterparties.\n",
+        "bbox_image_pixels": [
+          107.0,
+          303.0,
+          1090.0,
+          373.0
+        ],
+        "polygon_pdf_points": [
+          [
+            53.5,
+            151.5
+          ],
+          [
+            545.0,
+            151.5
+          ],
+          [
+            545.0,
+            186.5
+          ],
+          [
+            53.5,
+            186.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          53.5,
+          151.5,
+          545.0,
+          186.5
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p51:structure:5",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p51",
+        "source": "pp_structure_v3",
+        "source_list_index": 5,
+        "model_block_id": 5,
+        "model_block_order": 6,
+        "model_group_id": null,
+        "label": "paragraph_title",
+        "content": "Foreign Exchange Rates Risk:",
+        "bbox_image_pixels": [
+          109.0,
+          393.0,
+          301.0,
+          408.0
+        ],
+        "polygon_pdf_points": [
+          [
+            54.5,
+            196.5
+          ],
+          [
+            150.5,
+            196.5
+          ],
+          [
+            150.5,
+            204.0
+          ],
+          [
+            54.5,
+            204.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          54.5,
+          196.5,
+          150.5,
+          204.0
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p51:structure:6",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p51",
+        "source": "pp_structure_v3",
+        "source_list_index": 6,
+        "model_block_id": 6,
+        "model_block_order": 7,
+        "model_group_id": null,
+        "label": "text",
+        "content": "Foreign currency exchange rates and fluctuations in those rates may affect the Company's net investment in foreign subsidiaries and may cause fluctuations in cash flows related to foreign denominated transactions. 3M is also exposed to the translation of foreign currency earnings to the U.S. dollar. The Company enters into foreign exchange forward and option contracts to hedge against the effect of exchange rate fluctuations on cash flows denominated in foreign currencies. These transactions are designated as cash flow hedges. 3M may dedesignate these cash flow hedge relationships in advance of the occurrence of the forecasted transaction. The maximum length of time over which 3M hedges its exposure to the variability in future cash flows of the forecasted transactions is 36 months. In addition, 3M enters into foreign currency forward contracts that are not designated in hedging relationships to offset, in part, the impacts of certain intercompany activities (primarily associated with intercompany licensing arrangements and intercompany financing transactions). As circumstances warrant, the Company also uses foreign currency forward contracts and foreign currency denominated debt as hedging instruments to hedge portions of the Company's net investments in foreign operations. The dollar equivalent gross notional amount of the Company's foreign exchange forward and option contracts designated as either cash flow hedges or net investment hedges was $3.4 billion at December 31, 2018. The dollar equivalent gross notional amount of the Company's foreign exchange forward and option contracts not designated as hedging instruments was $2.5billion at December 31, 2018. In addition, as of December 31, 2018, the Company had 4.1 billion Euros in principal amount of foreign currency denominated debt designated as non-derivative hedging instruments in certain net investment hedges as discussed in Note 14 in the \"Net Investment Hedges\"section.\n",
+        "bbox_image_pixels": [
+          107.0,
+          429.0,
+          1082.0,
+          679.0
+        ],
+        "polygon_pdf_points": [
+          [
+            53.5,
+            214.5
+          ],
+          [
+            541.0,
+            214.5
+          ],
+          [
+            541.0,
+            339.5
+          ],
+          [
+            53.5,
+            339.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          53.5,
+          214.5,
+          541.0,
+          339.5
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p51:structure:7",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p51",
+        "source": "pp_structure_v3",
+        "source_list_index": 7,
+        "model_block_id": 7,
+        "model_block_order": 8,
+        "model_group_id": null,
+        "label": "paragraph_title",
+        "content": "Interest Rates Risk:",
+        "bbox_image_pixels": [
+          110.0,
+          699.0,
+          233.0,
+          712.0
+        ],
+        "polygon_pdf_points": [
+          [
+            55.0,
+            349.5
+          ],
+          [
+            116.5,
+            349.5
+          ],
+          [
+            116.5,
+            356.0
+          ],
+          [
+            55.0,
+            356.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          55.0,
+          349.5,
+          116.5,
+          356.0
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p51:structure:8",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p51",
+        "source": "pp_structure_v3",
+        "source_list_index": 8,
+        "model_block_id": 8,
+        "model_block_order": 9,
+        "model_group_id": null,
+        "label": "text",
+        "content": "The Company may be impacted by interest rate volatility with respect to existing debt and future debt issuances. 3M manages interest rate risk and expense using a mix of fixed and floating rate debt. In addition, the Company may enter into interest rate swaps that are designated and qualify as fair value hedges Under these arrangements, the Company agrees to exchange, at specified intervals, the difference between fixed and floating interest amounts calculated by reference to an agreed-upon notional principal amount. The dollar equivalent (based on inception date foreign currency exchange rates) gross notional amount of the Company's interest rate swaps at December 31, 2018 was $2.4 billion. Additional details about 3M's long-term debt can be found in Note 12, including references to information regarding derivatives and/or hedging instruments, further discussed in Note 14, associated with the Company's long-term debt.\n",
+        "bbox_image_pixels": [
+          107.0,
+          735.0,
+          1083.0,
+          858.0
+        ],
+        "polygon_pdf_points": [
+          [
+            53.5,
+            367.5
+          ],
+          [
+            541.5,
+            367.5
+          ],
+          [
+            541.5,
+            429.0
+          ],
+          [
+            53.5,
+            429.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          53.5,
+          367.5,
+          541.5,
+          429.0
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p51:structure:9",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p51",
+        "source": "pp_structure_v3",
+        "source_list_index": 9,
+        "model_block_id": 9,
+        "model_block_order": 10,
+        "model_group_id": null,
+        "label": "paragraph_title",
+        "content": "Commodity Prices Risk:",
+        "bbox_image_pixels": [
+          109.0,
+          878.0,
+          265.0,
+          893.0
+        ],
+        "polygon_pdf_points": [
+          [
+            54.5,
+            439.0
+          ],
+          [
+            132.5,
+            439.0
+          ],
+          [
+            132.5,
+            446.5
+          ],
+          [
+            54.5,
+            446.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          54.5,
+          439.0,
+          132.5,
+          446.5
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p51:structure:10",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p51",
+        "source": "pp_structure_v3",
+        "source_list_index": 10,
+        "model_block_id": 10,
+        "model_block_order": 11,
+        "model_group_id": null,
+        "label": "text",
+        "content": "The Company manages commodity price risks through negotiated supply contracts, price protection agreements and commodity price swaps. The related mark-to-market gain or loss on qualifying hedges was included in other comprehensive income to the extent effective, and reclassified into cost of sales in the period during which the hedged transaction affected earnings. The Company may enter into other commodity price swaps to offset, in part, fluctuation and costs associated with the use of certain commodities and \n",
+        "bbox_image_pixels": [
+          107.0,
+          915.0,
+          1074.0,
+          984.0
+        ],
+        "polygon_pdf_points": [
+          [
+            53.5,
+            457.5
+          ],
+          [
+            537.0,
+            457.5
+          ],
+          [
+            537.0,
+            492.0
+          ],
+          [
+            53.5,
+            492.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          53.5,
+          457.5,
+          537.0,
+          492.0
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p51:structure:11",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p51",
+        "source": "pp_structure_v3",
+        "source_list_index": 11,
+        "model_block_id": 11,
+        "model_block_order": 12,
+        "model_group_id": null,
+        "label": "number",
+        "content": "51",
+        "bbox_image_pixels": [
+          586.0,
+          1027.0,
+          600.0,
+          1038.0
+        ],
+        "polygon_pdf_points": [
+          [
+            293.0,
+            513.5
+          ],
+          [
+            300.0,
+            513.5
+          ],
+          [
+            300.0,
+            519.0
+          ],
+          [
+            293.0,
+            519.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          293.0,
+          513.5,
+          300.0,
+          519.0
+        ]
+      }
+    ],
+    "block_count": 12,
+    "character_count": 4975,
+    "input_image": {
+      "width": 1224,
+      "height": 1584,
+      "color_order": "BGR",
+      "coordinate_system": "rendered_page_image_pixels"
+    },
+    "result_images": {
+      "status": "ok",
+      "items": []
+    },
+    "elapsed_seconds": 96.01232408103533,
+    "project_textline_orientation": {
+      "classified_180": 0,
+      "kept_upright": 0,
+      "lines": []
+    },
+    "coordinate_status": "ok"
+  },
+  "review": {
+    "review_page_number": 51,
+    "status": "ok",
+    "drawn_count": 12,
+    "warnings": [],
+    "boundary_rounding": [],
+    "boundary_tolerance_points": 0.5,
+    "json_path": "documents/772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36/page_00051.json",
+    "path": "documents/772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36/review_structure.pdf"
+  },
+  "elapsed_seconds": 97.49312576209195,
+  "experiment": {
+    "run_id": "f7ec070b-d496-4b96-996a-84a707705dc7",
+    "stage_run_id": "cb53e22a-f4c5-4f9b-b29d-599536f42f54"
+  }
+}

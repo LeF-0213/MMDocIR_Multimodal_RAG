@@ -1,0 +1,3720 @@
+{
+  "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p141",
+  "id_origin": "project_generated",
+  "document_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36",
+  "document_name": "3M_2018_10K",
+  "page_number": 141,
+  "page_numbering": "pdf_viewer_1_based",
+  "page_index": 140,
+  "source_sha256": "faf10c53fc6f1a8aa346ec3db79145e3ae6fbb3753c8064924e174d0a973934d",
+  "status": "ok",
+  "geometry": {
+    "coordinate_system": "pymupdf_unrotated_page_points",
+    "origin": "top_left_of_unrotated_page",
+    "unit": "point_1/72_inch",
+    "rotation_degrees": 0,
+    "mediabox": [
+      0.0,
+      0.0,
+      612.0,
+      792.0
+    ],
+    "cropbox": [
+      0.0,
+      0.0,
+      612.0,
+      792.0
+    ],
+    "rotated_page_rect": [
+      0.0,
+      0.0,
+      612.0,
+      792.0
+    ]
+  },
+  "native": {
+    "status": "ok",
+    "text": " \nEXHIBIT 10.7\n \n3M COMPANY\n2016 LONG-TERM INCENTIVE PLAN\nSTOCK ISSUANCE AWARD AGREEMENT\n Pursuant to the 3M Company 2016 Long-Term Incentive Plan (as amended from time to time, the “Plan”), 3M Company (the\n“Company”) granted to the nonemployee member of the Company’s Board of Directors (the “Board”) listed below (“Participant”) the\naward described below (the “Award”).  The shares of common stock of the Company issued pursuant to this Award (the “Shares”) are\nsubject to the terms and conditions set forth in this Stock Issuance Award Agreement (this “ Agreement”) and the Plan.  The Plan is\nincorporated into this Stock Issuance Award Agreement by reference.\nParticipant:\n \nIssuance Date:\n \nNumber of Shares:\n \nFee Type:\n☒ Annual Stock Retainer\n☐ Annual Cash Retainer\nVesting Schedule:\nThe Shares shall be fully vested upon grant.\n \n \n ELECTRONIC ACCEPTANCE OF AWARD:\nBy clicking on the “ACCEPT” box on the “Grant Terms and Agreement” page, you agree to be bound by\nthe terms and conditions of this Agreement and the Plan.  You acknowledge that you have reviewed and\nfully understand all of the provisions of this Agreement and the Plan, and have had the opportunity to obtain\nadvice of counsel prior to accepting the grant of the Shares pursuant to this Agreement.  You hereby agree to\naccept as binding, conclusive and final all decisions or interpretations of the Administrator upon any\nquestions arising under the Plan or relating to the Shares.\n \n ",
+    "raw": {
+      "width": 612.0,
+      "height": 792.0,
+      "blocks": [
+        {
+          "type": 0,
+          "number": 0,
+          "flags": 0,
+          "bbox": [
+            299.70001220703125,
+            19.279979705810547,
+            518.3969116210938,
+            44.58720779418945
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 9.0,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    511.5000305175781,
+                    27.299999237060547
+                  ],
+                  "bbox": [
+                    511.5000305175781,
+                    19.279979705810547,
+                    513.7320556640625,
+                    29.246776580810547
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                511.5000305175781,
+                19.279979705810547,
+                513.7320556640625,
+                29.246776580810547
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 20,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "EXHIBIT 10.7",
+                  "origin": [
+                    469.5000305175781,
+                    35.099998474121094
+                  ],
+                  "bbox": [
+                    469.5000305175781,
+                    28.149314880371094,
+                    518.3969116210938,
+                    36.78720474243164
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                469.5000305175781,
+                28.149314880371094,
+                518.3969116210938,
+                36.78720474243164
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    299.70001220703125,
+                    42.900001525878906
+                  ],
+                  "bbox": [
+                    299.70001220703125,
+                    35.949317932128906,
+                    301.6343994140625,
+                    44.58720779418945
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                299.70001220703125,
+                35.949317932128906,
+                301.6343994140625,
+                44.58720779418945
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 1,
+          "flags": 0,
+          "bbox": [
+            232.8000030517578,
+            53.34931945800781,
+            368.4723205566406,
+            69.78721618652344
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 20,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "3M COMPANY",
+                  "origin": [
+                    273.6000061035156,
+                    60.30000305175781
+                  ],
+                  "bbox": [
+                    273.6000061035156,
+                    53.34931945800781,
+                    327.4566955566406,
+                    61.98720932006836
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                273.6000061035156,
+                53.34931945800781,
+                327.4566955566406,
+                61.98720932006836
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 20,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "2016 LONG-TERM INCENTIVE PLAN",
+                  "origin": [
+                    232.8000030517578,
+                    68.10000610351562
+                  ],
+                  "bbox": [
+                    232.8000030517578,
+                    61.149322509765625,
+                    368.4723205566406,
+                    69.78721618652344
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                232.8000030517578,
+                61.149322509765625,
+                368.4723205566406,
+                69.78721618652344
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 2,
+          "flags": 0,
+          "bbox": [
+            223.8000030517578,
+            78.54931640625,
+            377.6604919433594,
+            87.18721008300781
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 20,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "STOCK ISSUANCE AWARD AGREEMENT",
+                  "origin": [
+                    223.8000030517578,
+                    85.5
+                  ],
+                  "bbox": [
+                    223.8000030517578,
+                    78.54931640625,
+                    377.6604919433594,
+                    87.18721008300781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                223.8000030517578,
+                78.54931640625,
+                377.6604919433594,
+                87.18721008300781
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 3,
+          "flags": 0,
+          "bbox": [
+            82.5,
+            95.9493179321289,
+            518.8038940429688,
+            135.78721618652344
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " Pursuant to the 3M Company 2016 Long-Term Incentive Plan (as amended from time to time, the “",
+                  "origin": [
+                    111.30000305175781,
+                    102.9000015258789
+                  ],
+                  "bbox": [
+                    111.30000305175781,
+                    95.9493179321289,
+                    436.39764404296875,
+                    104.58721160888672
+                  ]
+                },
+                {
+                  "size": 7.800000190734863,
+                  "flags": 22,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "TimesNewRomanPS-BoldItalicMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Plan",
+                  "origin": [
+                    434.1000061035156,
+                    102.9000015258789
+                  ],
+                  "bbox": [
+                    434.1000061035156,
+                    95.9493179321289,
+                    449.2337341308594,
+                    104.58721160888672
+                  ]
+                },
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "”), 3M Company (the",
+                  "origin": [
+                    449.1000061035156,
+                    102.9000015258789
+                  ],
+                  "bbox": [
+                    449.1000061035156,
+                    95.9493179321289,
+                    518.59765625,
+                    104.58721160888672
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                111.30000305175781,
+                95.9493179321289,
+                518.59765625,
+                104.58721160888672
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "“",
+                  "origin": [
+                    82.5,
+                    110.70000457763672
+                  ],
+                  "bbox": [
+                    82.5,
+                    103.74932098388672,
+                    85.93199920654297,
+                    112.38721466064453
+                  ]
+                },
+                {
+                  "size": 7.800000190734863,
+                  "flags": 22,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "TimesNewRomanPS-BoldItalicMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Company",
+                  "origin": [
+                    86.10000610351562,
+                    110.70000457763672
+                  ],
+                  "bbox": [
+                    86.10000610351562,
+                    103.74932098388672,
+                    116.82262420654297,
+                    112.38721466064453
+                  ]
+                },
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "”) granted to the nonemployee member of the Company’s Board of Directors (the “",
+                  "origin": [
+                    116.70000457763672,
+                    110.70000457763672
+                  ],
+                  "bbox": [
+                    116.70000457763672,
+                    103.74932098388672,
+                    388.6976318359375,
+                    112.38721466064453
+                  ]
+                },
+                {
+                  "size": 7.800000190734863,
+                  "flags": 22,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "TimesNewRomanPS-BoldItalicMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Board",
+                  "origin": [
+                    387.9000244140625,
+                    110.70000457763672
+                  ],
+                  "bbox": [
+                    387.9000244140625,
+                    103.74932098388672,
+                    407.79071044921875,
+                    112.38721466064453
+                  ]
+                },
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "”) listed below (“",
+                  "origin": [
+                    407.70001220703125,
+                    110.70000457763672
+                  ],
+                  "bbox": [
+                    407.70001220703125,
+                    103.74932098388672,
+                    464.56951904296875,
+                    112.38721466064453
+                  ]
+                },
+                {
+                  "size": 7.800000190734863,
+                  "flags": 22,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "TimesNewRomanPS-BoldItalicMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Participant",
+                  "origin": [
+                    464.1000061035156,
+                    110.70000457763672
+                  ],
+                  "bbox": [
+                    464.1000061035156,
+                    103.74932098388672,
+                    500.03094482421875,
+                    112.38721466064453
+                  ]
+                },
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "”) the",
+                  "origin": [
+                    500.1000061035156,
+                    110.70000457763672
+                  ],
+                  "bbox": [
+                    500.1000061035156,
+                    103.74932098388672,
+                    518.8038940429688,
+                    112.38721466064453
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                82.5,
+                103.74932098388672,
+                518.8038940429688,
+                112.38721466064453
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "award described below (the “",
+                  "origin": [
+                    82.5,
+                    118.50000762939453
+                  ],
+                  "bbox": [
+                    82.5,
+                    111.54932403564453,
+                    177.41326904296875,
+                    120.18721771240234
+                  ]
+                },
+                {
+                  "size": 7.800000190734863,
+                  "flags": 22,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "TimesNewRomanPS-BoldItalicMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Award",
+                  "origin": [
+                    177.3000030517578,
+                    118.50000762939453
+                  ],
+                  "bbox": [
+                    177.3000030517578,
+                    111.54932403564453,
+                    198.48443603515625,
+                    120.18721771240234
+                  ]
+                },
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "”).  The shares of common stock of the Company issued pursuant to this Award (the “",
+                  "origin": [
+                    198.3000030517578,
+                    118.50000762939453
+                  ],
+                  "bbox": [
+                    198.3000030517578,
+                    111.54932403564453,
+                    479.2976379394531,
+                    120.18721771240234
+                  ]
+                },
+                {
+                  "size": 7.800000190734863,
+                  "flags": 22,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "TimesNewRomanPS-BoldItalicMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Shares",
+                  "origin": [
+                    477.9000244140625,
+                    118.50000762939453
+                  ],
+                  "bbox": [
+                    477.9000244140625,
+                    111.54932403564453,
+                    499.9608154296875,
+                    120.18721771240234
+                  ]
+                },
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "”) are",
+                  "origin": [
+                    500.1000061035156,
+                    118.50000762939453
+                  ],
+                  "bbox": [
+                    500.1000061035156,
+                    111.54932403564453,
+                    518.7945556640625,
+                    120.18721771240234
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                82.5,
+                111.54932403564453,
+                518.7945556640625,
+                120.18721771240234
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "subject to the terms and conditions set forth in this Stock Issuance Award Agreement (this “",
+                  "origin": [
+                    82.5,
+                    126.30000305175781
+                  ],
+                  "bbox": [
+                    82.5,
+                    119.34931945800781,
+                    385.5289001464844,
+                    127.98721313476562
+                  ]
+                },
+                {
+                  "size": 7.800000190734863,
+                  "flags": 22,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "TimesNewRomanPS-BoldItalicMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " Agreement",
+                  "origin": [
+                    385.5289001464844,
+                    126.30000305175781
+                  ],
+                  "bbox": [
+                    385.5289001464844,
+                    119.34931945800781,
+                    422.3497009277344,
+                    127.98721313476562
+                  ]
+                },
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "”) and the Plan.  The Plan is",
+                  "origin": [
+                    422.1000061035156,
+                    126.30000305175781
+                  ],
+                  "bbox": [
+                    422.1000061035156,
+                    119.34931945800781,
+                    518.5514526367188,
+                    127.98721313476562
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                82.5,
+                119.34931945800781,
+                518.5514526367188,
+                127.98721313476562
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "incorporated into this Stock Issuance Award Agreement by reference.",
+                  "origin": [
+                    82.5,
+                    134.10000610351562
+                  ],
+                  "bbox": [
+                    82.5,
+                    127.14932250976562,
+                    300.0406494140625,
+                    135.78721618652344
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                82.5,
+                127.14932250976562,
+                300.0406494140625,
+                135.78721618652344
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 4,
+          "flags": 0,
+          "bbox": [
+            108.30000305175781,
+            149.94932556152344,
+            213.4344024658203,
+            159.1872100830078
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 20,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Participant:",
+                  "origin": [
+                    108.30000305175781,
+                    157.5
+                  ],
+                  "bbox": [
+                    108.30000305175781,
+                    150.54931640625,
+                    148.54275512695312,
+                    159.1872100830078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                108.30000305175781,
+                150.54931640625,
+                148.54275512695312,
+                159.1872100830078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    211.5,
+                    156.90000915527344
+                  ],
+                  "bbox": [
+                    211.5,
+                    149.94932556152344,
+                    213.4344024658203,
+                    158.58721923828125
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                211.5,
+                149.94932556152344,
+                213.4344024658203,
+                158.58721923828125
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 5,
+          "flags": 0,
+          "bbox": [
+            108.30000305175781,
+            163.14932250976562,
+            213.4344024658203,
+            172.38722229003906
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 20,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Issuance Date:",
+                  "origin": [
+                    108.30000305175781,
+                    170.70001220703125
+                  ],
+                  "bbox": [
+                    108.30000305175781,
+                    163.74932861328125,
+                    156.97088623046875,
+                    172.38722229003906
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                108.30000305175781,
+                163.74932861328125,
+                156.97088623046875,
+                172.38722229003906
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    211.5,
+                    170.10000610351562
+                  ],
+                  "bbox": [
+                    211.5,
+                    163.14932250976562,
+                    213.4344024658203,
+                    171.78721618652344
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                211.5,
+                163.14932250976562,
+                213.4344024658203,
+                171.78721618652344
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 6,
+          "flags": 0,
+          "bbox": [
+            108.30000305175781,
+            176.3493194580078,
+            213.4344024658203,
+            185.58721923828125
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 20,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Number of Shares:",
+                  "origin": [
+                    108.30000305175781,
+                    183.90000915527344
+                  ],
+                  "bbox": [
+                    108.30000305175781,
+                    176.94932556152344,
+                    171.48338317871094,
+                    185.58721923828125
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                108.30000305175781,
+                176.94932556152344,
+                171.48338317871094,
+                185.58721923828125
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    211.5,
+                    183.3000030517578
+                  ],
+                  "bbox": [
+                    211.5,
+                    176.3493194580078,
+                    213.4344024658203,
+                    184.98721313476562
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                211.5,
+                176.3493194580078,
+                213.4344024658203,
+                184.98721313476562
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 7,
+          "flags": 0,
+          "bbox": [
+            108.30000305175781,
+            189.25985717773438,
+            291.6333923339844,
+            206.13955688476562
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 20,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Fee Type:",
+                  "origin": [
+                    108.30000305175781,
+                    196.5
+                  ],
+                  "bbox": [
+                    108.30000305175781,
+                    189.54931640625,
+                    141.38963317871094,
+                    198.1872100830078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                108.30000305175781,
+                189.54931640625,
+                141.38963317871094,
+                198.1872100830078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 20,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "DejaVuSans-Bold",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.92822265625,
+                  "descender": -0.23583984375,
+                  "text": "☒",
+                  "origin": [
+                    211.5,
+                    196.5
+                  ],
+                  "bbox": [
+                    211.5,
+                    189.25985717773438,
+                    218.4342041015625,
+                    198.3395538330078
+                  ]
+                },
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " Annual Stock Retainer",
+                  "origin": [
+                    218.70001220703125,
+                    196.5
+                  ],
+                  "bbox": [
+                    218.70001220703125,
+                    189.54931640625,
+                    291.6333923339844,
+                    198.1872100830078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                211.5,
+                189.25985717773438,
+                291.6333923339844,
+                198.3395538330078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 20,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "DejaVuSans-Bold",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.92822265625,
+                  "descender": -0.23583984375,
+                  "text": "☐",
+                  "origin": [
+                    211.5,
+                    204.3000030517578
+                  ],
+                  "bbox": [
+                    211.5,
+                    197.0598602294922,
+                    218.4342041015625,
+                    206.13955688476562
+                  ]
+                },
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " Annual Cash Retainer",
+                  "origin": [
+                    218.70001220703125,
+                    204.3000030517578
+                  ],
+                  "bbox": [
+                    218.70001220703125,
+                    197.3493194580078,
+                    289.4584045410156,
+                    205.98721313476562
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                211.5,
+                197.0598602294922,
+                289.4584045410156,
+                206.13955688476562
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 8,
+          "flags": 0,
+          "bbox": [
+            108.30000305175781,
+            209.94932556152344,
+            348.3218994140625,
+            218.58721923828125
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 20,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Vesting Schedule:",
+                  "origin": [
+                    108.30000305175781,
+                    216.90000915527344
+                  ],
+                  "bbox": [
+                    108.30000305175781,
+                    209.94932556152344,
+                    167.79901123046875,
+                    218.58721923828125
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                108.30000305175781,
+                209.94932556152344,
+                167.79901123046875,
+                218.58721923828125
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "The Shares shall be fully vested upon grant.",
+                  "origin": [
+                    211.5,
+                    216.90000915527344
+                  ],
+                  "bbox": [
+                    211.5,
+                    209.94932556152344,
+                    348.3218994140625,
+                    218.58721923828125
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                211.5,
+                209.94932556152344,
+                348.3218994140625,
+                218.58721923828125
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 9,
+          "flags": 0,
+          "bbox": [
+            82.5,
+            222.67999267578125,
+            84.73200225830078,
+            240.18722534179688
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 9.0,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    82.5,
+                    230.70001220703125
+                  ],
+                  "bbox": [
+                    82.5,
+                    222.67999267578125,
+                    84.73200225830078,
+                    232.64678955078125
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                82.5,
+                222.67999267578125,
+                84.73200225830078,
+                232.64678955078125
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    82.5,
+                    238.50001525878906
+                  ],
+                  "bbox": [
+                    82.5,
+                    231.54933166503906,
+                    84.43440246582031,
+                    240.18722534179688
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                82.5,
+                231.54933166503906,
+                84.43440246582031,
+                240.18722534179688
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 10,
+          "flags": 0,
+          "bbox": [
+            202.8000030517578,
+            251.9493408203125,
+            360.17401123046875,
+            260.58721923828125
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    202.8000030517578,
+                    258.9000244140625
+                  ],
+                  "bbox": [
+                    202.8000030517578,
+                    251.9493408203125,
+                    204.73440551757812,
+                    260.58721923828125
+                  ]
+                },
+                {
+                  "size": 7.800000190734863,
+                  "flags": 20,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "ELECTRONIC ACCEPTANCE OF AWARD:",
+                  "origin": [
+                    204.60000610351562,
+                    258.9000244140625
+                  ],
+                  "bbox": [
+                    204.60000610351562,
+                    251.9493408203125,
+                    360.17401123046875,
+                    260.58721923828125
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                202.8000030517578,
+                251.9493408203125,
+                360.17401123046875,
+                260.58721923828125
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 11,
+          "flags": 0,
+          "bbox": [
+            111.9000015258789,
+            269.9493408203125,
+            451.3469543457031,
+            317.58721923828125
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "By clicking on the “",
+                  "origin": [
+                    111.9000015258789,
+                    276.9000244140625
+                  ],
+                  "bbox": [
+                    111.9000015258789,
+                    269.9493408203125,
+                    174.6663818359375,
+                    278.58721923828125
+                  ]
+                },
+                {
+                  "size": 7.800000190734863,
+                  "flags": 20,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "ACCEPT",
+                  "origin": [
+                    174.3000030517578,
+                    276.9000244140625
+                  ],
+                  "bbox": [
+                    174.3000030517578,
+                    269.9493408203125,
+                    206.29486083984375,
+                    278.58721923828125
+                  ]
+                },
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "” box on the “",
+                  "origin": [
+                    206.10000610351562,
+                    276.9000244140625
+                  ],
+                  "bbox": [
+                    206.10000610351562,
+                    269.9493408203125,
+                    249.81639099121094,
+                    278.58721923828125
+                  ]
+                },
+                {
+                  "size": 7.800000190734863,
+                  "flags": 20,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Grant Terms and Agreement",
+                  "origin": [
+                    249.90000915527344,
+                    276.9000244140625
+                  ],
+                  "bbox": [
+                    249.90000915527344,
+                    269.9493408203125,
+                    347.0677795410156,
+                    278.58721923828125
+                  ]
+                },
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "” page, you agree to be bound by",
+                  "origin": [
+                    346.5,
+                    276.9000244140625
+                  ],
+                  "bbox": [
+                    346.5,
+                    269.9493408203125,
+                    450.7469482421875,
+                    278.58721923828125
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                111.9000015258789,
+                269.9493408203125,
+                450.7469482421875,
+                278.58721923828125
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "the terms and conditions of this Agreement and the Plan.  You acknowledge that you have reviewed and",
+                  "origin": [
+                    111.9000015258789,
+                    284.70001220703125
+                  ],
+                  "bbox": [
+                    111.9000015258789,
+                    277.74932861328125,
+                    449.6688232421875,
+                    286.38720703125
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                111.9000015258789,
+                277.74932861328125,
+                449.6688232421875,
+                286.38720703125
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "fully understand all of the provisions of this Agreement and the Plan, and have had the opportunity to obtain",
+                  "origin": [
+                    111.9000015258789,
+                    292.5
+                  ],
+                  "bbox": [
+                    111.9000015258789,
+                    285.54931640625,
+                    450.49383544921875,
+                    294.18719482421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                111.9000015258789,
+                285.54931640625,
+                450.49383544921875,
+                294.18719482421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "advice of counsel prior to accepting the grant of the Shares pursuant to this Agreement.  You hereby agree to",
+                  "origin": [
+                    111.9000015258789,
+                    300.3000183105469
+                  ],
+                  "bbox": [
+                    111.9000015258789,
+                    293.3493347167969,
+                    451.3469543457031,
+                    301.9872131347656
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                111.9000015258789,
+                293.3493347167969,
+                451.3469543457031,
+                301.9872131347656
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "accept as binding, conclusive and final all decisions or interpretations of the Administrator upon any",
+                  "origin": [
+                    111.9000015258789,
+                    308.1000061035156
+                  ],
+                  "bbox": [
+                    111.9000015258789,
+                    301.1493225097656,
+                    450.3625793457031,
+                    309.7872009277344
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                111.9000015258789,
+                301.1493225097656,
+                450.3625793457031,
+                309.7872009277344
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "questions arising under the Plan or relating to the Shares.",
+                  "origin": [
+                    111.9000015258789,
+                    315.9000244140625
+                  ],
+                  "bbox": [
+                    111.9000015258789,
+                    308.9493408203125,
+                    289.8594055175781,
+                    317.58721923828125
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                111.9000015258789,
+                308.9493408203125,
+                289.8594055175781,
+                317.58721923828125
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 12,
+          "flags": 0,
+          "bbox": [
+            82.5,
+            322.8800048828125,
+            84.73200225830078,
+            332.8468017578125
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 9.0,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    82.5,
+                    330.9000244140625
+                  ],
+                  "bbox": [
+                    82.5,
+                    322.8800048828125,
+                    84.73200225830078,
+                    332.8468017578125
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                82.5,
+                322.8800048828125,
+                84.73200225830078,
+                332.8468017578125
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 13,
+          "flags": 0,
+          "bbox": [
+            82.5,
+            352.9453125,
+            84.88079833984375,
+            363.5765686035156
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 9.600000381469727,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    82.5,
+                    361.5
+                  ],
+                  "bbox": [
+                    82.5,
+                    352.9453125,
+                    84.88079833984375,
+                    363.5765686035156
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                82.5,
+                352.9453125,
+                84.88079833984375,
+                363.5765686035156
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "extraction_flags": 195,
+    "sort": false
+  },
+  "images": {
+    "status": "ok",
+    "options": {
+      "hashes": true,
+      "xrefs": true
+    },
+    "digest_algorithm": "md5",
+    "digest_encoding": "hex",
+    "items": []
+  },
+  "render": {
+    "status": "ok",
+    "dpi": 144,
+    "dpi_rule": null,
+    "width": 1224,
+    "height": 1584,
+    "coordinate_system": "rendered_page_image_pixels",
+    "origin": "top_left",
+    "unit": "pixel",
+    "render_color_order": "RGB",
+    "input_color_order": "BGR",
+    "annotation_included": true,
+    "pixmap_origin_pixels": [
+      0,
+      0
+    ],
+    "pixel_to_pdf_matrix": [
+      0.5,
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      0.0
+    ]
+  },
+  "page_image": {
+    "path": "documents/772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36/page_00141.png",
+    "sha256": "533eaaa2ecede788f93ea000265674880167c0f7601abf885349aa0451993add"
+  },
+  "parsing": {
+    "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p141",
+    "source": "pp_structure_v3",
+    "status": "ok",
+    "raw": {
+      "res": {
+        "input_path": null,
+        "page_index": null,
+        "page_count": null,
+        "width": 1224,
+        "height": 1584,
+        "model_settings": {
+          "use_doc_preprocessor": true,
+          "use_seal_recognition": false,
+          "use_table_recognition": true,
+          "use_formula_recognition": true,
+          "use_chart_recognition": true,
+          "use_region_detection": true,
+          "format_block_content": false,
+          "markdown_ignore_labels": []
+        },
+        "parsing_res_list": [
+          {
+            "block_label": "header",
+            "block_content": "EXHIBIT 10.7",
+            "block_bbox": [
+              937,
+              56,
+              1035,
+              69
+            ],
+            "block_id": 0,
+            "block_order": 1
+          },
+          {
+            "block_label": "paragraph_title",
+            "block_content": "3M COMPANY 2016 LONG-TERM INCENTIVE PLAN STOCK ISSUANCE AWARD AGREEMENT ",
+            "block_bbox": [
+              444,
+              106,
+              754,
+              172
+            ],
+            "block_id": 1,
+            "block_order": 2
+          },
+          {
+            "block_label": "text",
+            "block_content": "Pursuant to the 3M Company 2016 Long-Term Incentive Plan (as amended from time to time, the 'Plan\"), 3M Company (the \"Company\") granted to the nonemployee member of the Company's Board of Directors (the \"Board') listed below (\"Participant\") the award described below (the \"Award'). The shares of common stock of the Company issued pursuant to this Award (the 'Shares\") are subject to the terms and conditions set forth in this Stock Issuance Award Agreement (this \"Agreement') and the Plan. The Plan is incorporated into this Stock Issuance Award Agreement by reference.\n",
+            "block_bbox": [
+              159,
+              192,
+              1036,
+              269
+            ],
+            "block_id": 2,
+            "block_order": 3
+          },
+          {
+            "block_label": "text",
+            "block_content": "Participant:Issuance Date:Number of Shares:Fee Type:",
+            "block_bbox": [
+              212,
+              302,
+              342,
+              397
+            ],
+            "block_id": 3,
+            "block_order": 4
+          },
+          {
+            "block_label": "text",
+            "block_content": " Annual Stock Retainer Annual Cash Retainer ",
+            "block_bbox": [
+              421,
+              379,
+              583,
+              410
+            ],
+            "block_id": 4,
+            "block_order": 5
+          },
+          {
+            "block_label": "text",
+            "block_content": "Vesting Schedule:The Shares shall be fully vested upon grant.",
+            "block_bbox": [
+              212,
+              420,
+              695,
+              436
+            ],
+            "block_id": 5,
+            "block_order": 6
+          },
+          {
+            "block_label": "paragraph_title",
+            "block_content": "ELECTRONIC ACCEPTANCE OF AWARD:",
+            "block_bbox": [
+              406,
+              503,
+              720,
+              519
+            ],
+            "block_id": 6,
+            "block_order": 7
+          },
+          {
+            "block_label": "text",
+            "block_content": "By clicking on the \"ACCEPT\" box on the \"Grant Terms and Agreement' page, you agree to be bound by the terms and conditions of this Agreement and the Plan. You acknowledge that you have reviewed and fully understand all of the provisions of this Agreement and the Plan, and have had the opportunity to obtain advice of counsel prior to accepting the grant of the Shares pursuant to this Agreement. You hereby agree to accept as binding, conclusive and final all decisions or interpretations of the Administrator upon any questions arising under the Plan or relating to the Shares.\n",
+            "block_bbox": [
+              219,
+              540,
+              901,
+              633
+            ],
+            "block_id": 7,
+            "block_order": 8
+          }
+        ],
+        "doc_preprocessor_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_orientation_classify": false,
+            "use_doc_unwarping": false
+          },
+          "angle": -1
+        },
+        "layout_det_res": {
+          "input_path": null,
+          "page_index": null,
+          "boxes": [
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9658423066139221,
+              "coordinate": [
+                159.36550903320312,
+                192.57070922851562,
+                1036.1590576171875,
+                269.9287414550781
+              ]
+            },
+            {
+              "cls_id": 12,
+              "label": "header",
+              "score": 0.8958197832107544,
+              "coordinate": [
+                937.3389892578125,
+                56.08131408691406,
+                1035.0321044921875,
+                69.09358215332031
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.8862484097480774,
+              "coordinate": [
+                219.15798950195312,
+                540.0928955078125,
+                901.90380859375,
+                633.7904052734375
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.5842994451522827,
+              "coordinate": [
+                421.7064208984375,
+                379.371337890625,
+                583.1353759765625,
+                410.3203125
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.5651585459709167,
+              "coordinate": [
+                421.63043212890625,
+                420.59637451171875,
+                695.2295532226562,
+                436.532958984375
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.5647090077400208,
+              "coordinate": [
+                213.554443359375,
+                420.49835205078125,
+                335.32098388671875,
+                436.3543701171875
+              ]
+            },
+            {
+              "cls_id": 0,
+              "label": "paragraph_title",
+              "score": 0.5383325815200806,
+              "coordinate": [
+                406.49066162109375,
+                503.92388916015625,
+                720.4022827148438,
+                519.1249389648438
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.4577239453792572,
+              "coordinate": [
+                213.79966735839844,
+                327.6717529296875,
+                314.353759765625,
+                341.7786865234375
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.43028104305267334,
+              "coordinate": [
+                213.56170654296875,
+                301.4686279296875,
+                297.5182800292969,
+                317.349609375
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.42894911766052246,
+              "coordinate": [
+                213.67633056640625,
+                354.44110107421875,
+                342.30194091796875,
+                369.66497802734375
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.4223574697971344,
+              "coordinate": [
+                212.37371826171875,
+                302.01605224609375,
+                342.85791015625,
+                397.16021728515625
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.40350982546806335,
+              "coordinate": [
+                214.435302734375,
+                379.948974609375,
+                283.1009826660156,
+                395.9940185546875
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.40154457092285156,
+              "coordinate": [
+                212.81198120117188,
+                420.14483642578125,
+                695.941162109375,
+                436.63604736328125
+              ]
+            },
+            {
+              "cls_id": 0,
+              "label": "paragraph_title",
+              "score": 0.33174240589141846,
+              "coordinate": [
+                444.8243103027344,
+                106.41180419921875,
+                754.9903564453125,
+                172.34844970703125
+              ]
+            }
+          ]
+        },
+        "overall_ocr_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_preprocessor": false,
+            "use_textline_orientation": true
+          },
+          "dt_polys": [
+            [
+              [
+                937,
+                55
+              ],
+              [
+                1038,
+                55
+              ],
+              [
+                1038,
+                72
+              ],
+              [
+                937,
+                72
+              ]
+            ],
+            [
+              [
+                546,
+                108
+              ],
+              [
+                655,
+                108
+              ],
+              [
+                655,
+                122
+              ],
+              [
+                546,
+                122
+              ]
+            ],
+            [
+              [
+                465,
+                123
+              ],
+              [
+                737,
+                123
+              ],
+              [
+                737,
+                137
+              ],
+              [
+                465,
+                137
+              ]
+            ],
+            [
+              [
+                447,
+                157
+              ],
+              [
+                755,
+                157
+              ],
+              [
+                755,
+                171
+              ],
+              [
+                447,
+                171
+              ]
+            ],
+            [
+              [
+                225,
+                194
+              ],
+              [
+                1037,
+                194
+              ],
+              [
+                1037,
+                208
+              ],
+              [
+                225,
+                208
+              ]
+            ],
+            [
+              [
+                161,
+                205
+              ],
+              [
+                1040,
+                206
+              ],
+              [
+                1040,
+                226
+              ],
+              [
+                161,
+                225
+              ]
+            ],
+            [
+              [
+                164,
+                225
+              ],
+              [
+                1038,
+                225
+              ],
+              [
+                1038,
+                239
+              ],
+              [
+                164,
+                239
+              ]
+            ],
+            [
+              [
+                164,
+                241
+              ],
+              [
+                1038,
+                241
+              ],
+              [
+                1038,
+                254
+              ],
+              [
+                164,
+                254
+              ]
+            ],
+            [
+              [
+                164,
+                256
+              ],
+              [
+                600,
+                256
+              ],
+              [
+                600,
+                270
+              ],
+              [
+                164,
+                270
+              ]
+            ],
+            [
+              [
+                214,
+                301
+              ],
+              [
+                298,
+                301
+              ],
+              [
+                298,
+                319
+              ],
+              [
+                214,
+                319
+              ]
+            ],
+            [
+              [
+                214,
+                329
+              ],
+              [
+                314,
+                329
+              ],
+              [
+                314,
+                343
+              ],
+              [
+                214,
+                343
+              ]
+            ],
+            [
+              [
+                215,
+                355
+              ],
+              [
+                342,
+                355
+              ],
+              [
+                342,
+                369
+              ],
+              [
+                215,
+                369
+              ]
+            ],
+            [
+              [
+                213,
+                379
+              ],
+              [
+                284,
+                379
+              ],
+              [
+                284,
+                397
+              ],
+              [
+                213,
+                397
+              ]
+            ],
+            [
+              [
+                423,
+                380
+              ],
+              [
+                584,
+                380
+              ],
+              [
+                584,
+                394
+              ],
+              [
+                423,
+                394
+              ]
+            ],
+            [
+              [
+                421,
+                395
+              ],
+              [
+                580,
+                396
+              ],
+              [
+                580,
+                411
+              ],
+              [
+                421,
+                410
+              ]
+            ],
+            [
+              [
+                215,
+                422
+              ],
+              [
+                335,
+                422
+              ],
+              [
+                335,
+                436
+              ],
+              [
+                215,
+                436
+              ]
+            ],
+            [
+              [
+                421,
+                420
+              ],
+              [
+                697,
+                421
+              ],
+              [
+                697,
+                438
+              ],
+              [
+                421,
+                437
+              ]
+            ],
+            [
+              [
+                409,
+                505
+              ],
+              [
+                721,
+                505
+              ],
+              [
+                721,
+                519
+              ],
+              [
+                409,
+                519
+              ]
+            ],
+            [
+              [
+                221,
+                541
+              ],
+              [
+                902,
+                541
+              ],
+              [
+                902,
+                557
+              ],
+              [
+                221,
+                557
+              ]
+            ],
+            [
+              [
+                222,
+                557
+              ],
+              [
+                900,
+                557
+              ],
+              [
+                900,
+                571
+              ],
+              [
+                222,
+                571
+              ]
+            ],
+            [
+              [
+                221,
+                570
+              ],
+              [
+                901,
+                570
+              ],
+              [
+                901,
+                587
+              ],
+              [
+                221,
+                587
+              ]
+            ],
+            [
+              [
+                220,
+                587
+              ],
+              [
+                904,
+                588
+              ],
+              [
+                904,
+                605
+              ],
+              [
+                220,
+                604
+              ]
+            ],
+            [
+              [
+                220,
+                603
+              ],
+              [
+                902,
+                603
+              ],
+              [
+                902,
+                620
+              ],
+              [
+                220,
+                620
+              ]
+            ],
+            [
+              [
+                219,
+                619
+              ],
+              [
+                580,
+                618
+              ],
+              [
+                580,
+                635
+              ],
+              [
+                219,
+                636
+              ]
+            ]
+          ],
+          "text_det_params": {
+            "limit_side_len": 736,
+            "limit_type": "min",
+            "thresh": 0.3,
+            "max_side_limit": 4000,
+            "box_thresh": 0.6,
+            "unclip_ratio": 1.5
+          },
+          "text_type": "general",
+          "textline_orientation_angles": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "text_rec_score_thresh": 0.0,
+          "return_word_box": false,
+          "rec_texts": [
+            "EXHIBIT 10.7",
+            "3M COMPANY",
+            "2016 LONG-TERM INCENTIVE PLAN",
+            "STOCK ISSUANCE AWARD AGREEMENT",
+            "Pursuant to the 3M Company 2016 Long-Term Incentive Plan (as amended from time to time, the 'Plan\"), 3M Company (the",
+            "\"Company\") granted to the nonemployee member of the Company's Board of Directors (the \"Board') listed below (\"Participant\") the",
+            "award described below (the \"Award'). The shares of common stock of the Company issued pursuant to this Award (the 'Shares\") are",
+            "subject to the terms and conditions set forth in this Stock Issuance Award Agreement (this \"Agreement') and the Plan. The Plan is",
+            "incorporated into this Stock Issuance Award Agreement by reference.",
+            "Participant:",
+            "Issuance Date:",
+            "Number of Shares:",
+            "Fee Type:",
+            " Annual Stock Retainer",
+            "Annual Cash Retainer",
+            "Vesting Schedule:",
+            "The Shares shall be fully vested upon grant.",
+            "ELECTRONIC ACCEPTANCE OF AWARD:",
+            "By clicking on the \"ACCEPT\" box on the \"Grant Terms and Agreement' page, you agree to be bound by",
+            "the terms and conditions of this Agreement and the Plan. You acknowledge that you have reviewed and",
+            "fully understand all of the provisions of this Agreement and the Plan, and have had the opportunity to obtain",
+            "advice of counsel prior to accepting the grant of the Shares pursuant to this Agreement. You hereby agree to",
+            "accept as binding, conclusive and final all decisions or interpretations of the Administrator upon any",
+            "questions arising under the Plan or relating to the Shares."
+          ],
+          "rec_scores": [
+            0.99980229139328,
+            0.9989039301872253,
+            0.9992867708206177,
+            0.9870986938476562,
+            0.9974871873855591,
+            0.9877027869224548,
+            0.9981837272644043,
+            0.9926828742027283,
+            0.9999920129776001,
+            0.9999403953552246,
+            0.9999333024024963,
+            0.9994485378265381,
+            0.9999332427978516,
+            0.9943216443061829,
+            0.9999772310256958,
+            0.9995478391647339,
+            0.9962558746337891,
+            0.9847386479377747,
+            0.9845702052116394,
+            0.9970932602882385,
+            0.9907392859458923,
+            0.9941422939300537,
+            0.9973942041397095,
+            0.9903115034103394
+          ],
+          "rec_polys": [
+            [
+              [
+                937,
+                55
+              ],
+              [
+                1038,
+                55
+              ],
+              [
+                1038,
+                72
+              ],
+              [
+                937,
+                72
+              ]
+            ],
+            [
+              [
+                546,
+                108
+              ],
+              [
+                655,
+                108
+              ],
+              [
+                655,
+                122
+              ],
+              [
+                546,
+                122
+              ]
+            ],
+            [
+              [
+                465,
+                123
+              ],
+              [
+                737,
+                123
+              ],
+              [
+                737,
+                137
+              ],
+              [
+                465,
+                137
+              ]
+            ],
+            [
+              [
+                447,
+                157
+              ],
+              [
+                755,
+                157
+              ],
+              [
+                755,
+                171
+              ],
+              [
+                447,
+                171
+              ]
+            ],
+            [
+              [
+                225,
+                194
+              ],
+              [
+                1037,
+                194
+              ],
+              [
+                1037,
+                208
+              ],
+              [
+                225,
+                208
+              ]
+            ],
+            [
+              [
+                161,
+                205
+              ],
+              [
+                1040,
+                206
+              ],
+              [
+                1040,
+                226
+              ],
+              [
+                161,
+                225
+              ]
+            ],
+            [
+              [
+                164,
+                225
+              ],
+              [
+                1038,
+                225
+              ],
+              [
+                1038,
+                239
+              ],
+              [
+                164,
+                239
+              ]
+            ],
+            [
+              [
+                164,
+                241
+              ],
+              [
+                1038,
+                241
+              ],
+              [
+                1038,
+                254
+              ],
+              [
+                164,
+                254
+              ]
+            ],
+            [
+              [
+                164,
+                256
+              ],
+              [
+                600,
+                256
+              ],
+              [
+                600,
+                270
+              ],
+              [
+                164,
+                270
+              ]
+            ],
+            [
+              [
+                214,
+                301
+              ],
+              [
+                298,
+                301
+              ],
+              [
+                298,
+                319
+              ],
+              [
+                214,
+                319
+              ]
+            ],
+            [
+              [
+                214,
+                329
+              ],
+              [
+                314,
+                329
+              ],
+              [
+                314,
+                343
+              ],
+              [
+                214,
+                343
+              ]
+            ],
+            [
+              [
+                215,
+                355
+              ],
+              [
+                342,
+                355
+              ],
+              [
+                342,
+                369
+              ],
+              [
+                215,
+                369
+              ]
+            ],
+            [
+              [
+                213,
+                379
+              ],
+              [
+                284,
+                379
+              ],
+              [
+                284,
+                397
+              ],
+              [
+                213,
+                397
+              ]
+            ],
+            [
+              [
+                423,
+                380
+              ],
+              [
+                584,
+                380
+              ],
+              [
+                584,
+                394
+              ],
+              [
+                423,
+                394
+              ]
+            ],
+            [
+              [
+                421,
+                395
+              ],
+              [
+                580,
+                396
+              ],
+              [
+                580,
+                411
+              ],
+              [
+                421,
+                410
+              ]
+            ],
+            [
+              [
+                215,
+                422
+              ],
+              [
+                335,
+                422
+              ],
+              [
+                335,
+                436
+              ],
+              [
+                215,
+                436
+              ]
+            ],
+            [
+              [
+                421,
+                420
+              ],
+              [
+                697,
+                421
+              ],
+              [
+                697,
+                438
+              ],
+              [
+                421,
+                437
+              ]
+            ],
+            [
+              [
+                409,
+                505
+              ],
+              [
+                721,
+                505
+              ],
+              [
+                721,
+                519
+              ],
+              [
+                409,
+                519
+              ]
+            ],
+            [
+              [
+                221,
+                541
+              ],
+              [
+                902,
+                541
+              ],
+              [
+                902,
+                557
+              ],
+              [
+                221,
+                557
+              ]
+            ],
+            [
+              [
+                222,
+                557
+              ],
+              [
+                900,
+                557
+              ],
+              [
+                900,
+                571
+              ],
+              [
+                222,
+                571
+              ]
+            ],
+            [
+              [
+                221,
+                570
+              ],
+              [
+                901,
+                570
+              ],
+              [
+                901,
+                587
+              ],
+              [
+                221,
+                587
+              ]
+            ],
+            [
+              [
+                220,
+                587
+              ],
+              [
+                904,
+                588
+              ],
+              [
+                904,
+                605
+              ],
+              [
+                220,
+                604
+              ]
+            ],
+            [
+              [
+                220,
+                603
+              ],
+              [
+                902,
+                603
+              ],
+              [
+                902,
+                620
+              ],
+              [
+                220,
+                620
+              ]
+            ],
+            [
+              [
+                219,
+                619
+              ],
+              [
+                580,
+                618
+              ],
+              [
+                580,
+                635
+              ],
+              [
+                219,
+                636
+              ]
+            ]
+          ],
+          "rec_boxes": [
+            [
+              937,
+              55,
+              1038,
+              72
+            ],
+            [
+              546,
+              108,
+              655,
+              122
+            ],
+            [
+              465,
+              123,
+              737,
+              137
+            ],
+            [
+              447,
+              157,
+              755,
+              171
+            ],
+            [
+              225,
+              194,
+              1037,
+              208
+            ],
+            [
+              161,
+              205,
+              1040,
+              226
+            ],
+            [
+              164,
+              225,
+              1038,
+              239
+            ],
+            [
+              164,
+              241,
+              1038,
+              254
+            ],
+            [
+              164,
+              256,
+              600,
+              270
+            ],
+            [
+              214,
+              301,
+              298,
+              319
+            ],
+            [
+              214,
+              329,
+              314,
+              343
+            ],
+            [
+              215,
+              355,
+              342,
+              369
+            ],
+            [
+              213,
+              379,
+              284,
+              397
+            ],
+            [
+              423,
+              380,
+              584,
+              394
+            ],
+            [
+              421,
+              395,
+              580,
+              411
+            ],
+            [
+              215,
+              422,
+              335,
+              436
+            ],
+            [
+              421,
+              420,
+              697,
+              438
+            ],
+            [
+              409,
+              505,
+              721,
+              519
+            ],
+            [
+              221,
+              541,
+              902,
+              557
+            ],
+            [
+              222,
+              557,
+              900,
+              571
+            ],
+            [
+              221,
+              570,
+              901,
+              587
+            ],
+            [
+              220,
+              587,
+              904,
+              605
+            ],
+            [
+              220,
+              603,
+              902,
+              620
+            ],
+            [
+              219,
+              618,
+              580,
+              636
+            ]
+          ]
+        }
+      }
+    },
+    "blocks": [
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p141:structure:0",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p141",
+        "source": "pp_structure_v3",
+        "source_list_index": 0,
+        "model_block_id": 0,
+        "model_block_order": 1,
+        "model_group_id": null,
+        "label": "header",
+        "content": "EXHIBIT 10.7",
+        "bbox_image_pixels": [
+          937.0,
+          56.0,
+          1035.0,
+          69.0
+        ],
+        "polygon_pdf_points": [
+          [
+            468.5,
+            28.0
+          ],
+          [
+            517.5,
+            28.0
+          ],
+          [
+            517.5,
+            34.5
+          ],
+          [
+            468.5,
+            34.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          468.5,
+          28.0,
+          517.5,
+          34.5
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p141:structure:1",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p141",
+        "source": "pp_structure_v3",
+        "source_list_index": 1,
+        "model_block_id": 1,
+        "model_block_order": 2,
+        "model_group_id": null,
+        "label": "paragraph_title",
+        "content": "3M COMPANY 2016 LONG-TERM INCENTIVE PLAN STOCK ISSUANCE AWARD AGREEMENT ",
+        "bbox_image_pixels": [
+          444.0,
+          106.0,
+          754.0,
+          172.0
+        ],
+        "polygon_pdf_points": [
+          [
+            222.0,
+            53.0
+          ],
+          [
+            377.0,
+            53.0
+          ],
+          [
+            377.0,
+            86.0
+          ],
+          [
+            222.0,
+            86.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          222.0,
+          53.0,
+          377.0,
+          86.0
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p141:structure:2",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p141",
+        "source": "pp_structure_v3",
+        "source_list_index": 2,
+        "model_block_id": 2,
+        "model_block_order": 3,
+        "model_group_id": null,
+        "label": "text",
+        "content": "Pursuant to the 3M Company 2016 Long-Term Incentive Plan (as amended from time to time, the 'Plan\"), 3M Company (the \"Company\") granted to the nonemployee member of the Company's Board of Directors (the \"Board') listed below (\"Participant\") the award described below (the \"Award'). The shares of common stock of the Company issued pursuant to this Award (the 'Shares\") are subject to the terms and conditions set forth in this Stock Issuance Award Agreement (this \"Agreement') and the Plan. The Plan is incorporated into this Stock Issuance Award Agreement by reference.\n",
+        "bbox_image_pixels": [
+          159.0,
+          192.0,
+          1036.0,
+          269.0
+        ],
+        "polygon_pdf_points": [
+          [
+            79.5,
+            96.0
+          ],
+          [
+            518.0,
+            96.0
+          ],
+          [
+            518.0,
+            134.5
+          ],
+          [
+            79.5,
+            134.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          79.5,
+          96.0,
+          518.0,
+          134.5
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p141:structure:3",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p141",
+        "source": "pp_structure_v3",
+        "source_list_index": 3,
+        "model_block_id": 3,
+        "model_block_order": 4,
+        "model_group_id": null,
+        "label": "text",
+        "content": "Participant:Issuance Date:Number of Shares:Fee Type:",
+        "bbox_image_pixels": [
+          212.0,
+          302.0,
+          342.0,
+          397.0
+        ],
+        "polygon_pdf_points": [
+          [
+            106.0,
+            151.0
+          ],
+          [
+            171.0,
+            151.0
+          ],
+          [
+            171.0,
+            198.5
+          ],
+          [
+            106.0,
+            198.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          106.0,
+          151.0,
+          171.0,
+          198.5
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p141:structure:4",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p141",
+        "source": "pp_structure_v3",
+        "source_list_index": 4,
+        "model_block_id": 4,
+        "model_block_order": 5,
+        "model_group_id": null,
+        "label": "text",
+        "content": " Annual Stock Retainer Annual Cash Retainer ",
+        "bbox_image_pixels": [
+          421.0,
+          379.0,
+          583.0,
+          410.0
+        ],
+        "polygon_pdf_points": [
+          [
+            210.5,
+            189.5
+          ],
+          [
+            291.5,
+            189.5
+          ],
+          [
+            291.5,
+            205.0
+          ],
+          [
+            210.5,
+            205.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          210.5,
+          189.5,
+          291.5,
+          205.0
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p141:structure:5",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p141",
+        "source": "pp_structure_v3",
+        "source_list_index": 5,
+        "model_block_id": 5,
+        "model_block_order": 6,
+        "model_group_id": null,
+        "label": "text",
+        "content": "Vesting Schedule:The Shares shall be fully vested upon grant.",
+        "bbox_image_pixels": [
+          212.0,
+          420.0,
+          695.0,
+          436.0
+        ],
+        "polygon_pdf_points": [
+          [
+            106.0,
+            210.0
+          ],
+          [
+            347.5,
+            210.0
+          ],
+          [
+            347.5,
+            218.0
+          ],
+          [
+            106.0,
+            218.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          106.0,
+          210.0,
+          347.5,
+          218.0
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p141:structure:6",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p141",
+        "source": "pp_structure_v3",
+        "source_list_index": 6,
+        "model_block_id": 6,
+        "model_block_order": 7,
+        "model_group_id": null,
+        "label": "paragraph_title",
+        "content": "ELECTRONIC ACCEPTANCE OF AWARD:",
+        "bbox_image_pixels": [
+          406.0,
+          503.0,
+          720.0,
+          519.0
+        ],
+        "polygon_pdf_points": [
+          [
+            203.0,
+            251.5
+          ],
+          [
+            360.0,
+            251.5
+          ],
+          [
+            360.0,
+            259.5
+          ],
+          [
+            203.0,
+            259.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          203.0,
+          251.5,
+          360.0,
+          259.5
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p141:structure:7",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p141",
+        "source": "pp_structure_v3",
+        "source_list_index": 7,
+        "model_block_id": 7,
+        "model_block_order": 8,
+        "model_group_id": null,
+        "label": "text",
+        "content": "By clicking on the \"ACCEPT\" box on the \"Grant Terms and Agreement' page, you agree to be bound by the terms and conditions of this Agreement and the Plan. You acknowledge that you have reviewed and fully understand all of the provisions of this Agreement and the Plan, and have had the opportunity to obtain advice of counsel prior to accepting the grant of the Shares pursuant to this Agreement. You hereby agree to accept as binding, conclusive and final all decisions or interpretations of the Administrator upon any questions arising under the Plan or relating to the Shares.\n",
+        "bbox_image_pixels": [
+          219.0,
+          540.0,
+          901.0,
+          633.0
+        ],
+        "polygon_pdf_points": [
+          [
+            109.5,
+            270.0
+          ],
+          [
+            450.5,
+            270.0
+          ],
+          [
+            450.5,
+            316.5
+          ],
+          [
+            109.5,
+            316.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          109.5,
+          270.0,
+          450.5,
+          316.5
+        ]
+      }
+    ],
+    "block_count": 8,
+    "character_count": 1418,
+    "input_image": {
+      "width": 1224,
+      "height": 1584,
+      "color_order": "BGR",
+      "coordinate_system": "rendered_page_image_pixels"
+    },
+    "result_images": {
+      "status": "ok",
+      "items": []
+    },
+    "elapsed_seconds": 48.466805433970876,
+    "coordinate_status": "ok"
+  },
+  "review": {
+    "review_page_number": 141,
+    "status": "ok",
+    "drawn_count": 8,
+    "warnings": [],
+    "boundary_rounding": [],
+    "boundary_tolerance_points": 0.5,
+    "json_path": "documents/772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36/page_00141.json",
+    "path": "documents/772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36/review_structure.pdf"
+  },
+  "elapsed_seconds": 49.7570133539848,
+  "experiment": {
+    "run_id": "12963a77-bf50-4f4a-a1e6-2fb731d0c919",
+    "stage_run_id": "abe2140c-99ec-4850-90c9-d036d7fe6957"
+  }
+}

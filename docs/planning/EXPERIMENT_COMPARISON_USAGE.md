@@ -107,6 +107,7 @@ GPU 수집은 이미 로딩된 Paddle의 allocator API만 사용하며 GPU 전�
 | `parser`·`formula_model` | VL이면 formula_model=null, Structure이면 실제 수식 모델 ID 명시 |
 | `device`·`cpu_threads` | 기본 CPU·4스레드는 기존 시작 설정을 유지. 현재 하드웨어의 최적값으로 측정하지 않음 |
 | `dpi` | 기존 144 DPI 유지. 작은 문자 품질과 비용은 별도 실험 필요 |
+| `scan_max_render_dpi` | 2026-11-22 추가. null이면 모든 페이지를 `dpi`로 렌더링(이전과 같음). 정수면 텍스트층 없는 페이지를 붙은 그림의 원본 해상도로 렌더링하되 이 값을 넘지 않음. 기본 설정은 null, 실험 E2 설정만 300([계획 5절](PARSING_PARTIAL_ISSUES_PLAN.md#5-스캔-페이지-ocr-오인식structure)) |
 | `http_timeout_seconds` | 기존 30초 유지. HTTP 연결·읽기에만 적용하며 로컬 읽기 제한 시간이 아님 |
 | `all_pages` | false이면 선정 페이지만, true이면 선정 문서의 전체 페이지 |
 | `recording.enabled`·`recording.config` | 공통 기록 활성화와 기록 설정 JSON 위치 |
@@ -339,7 +340,7 @@ Markdown은 같은 JSON에서 요약과 소스 diff·품질 집계를 생성한�
 원본·PNG 해시 오류와 등록 뒤 바뀐 페이지 JSON은 품질 채점에서 미해결로 처리하고, 소스 복사본 변조 시 diff를 만들지 않는다.
 원본 PDF가 아예 없으면 `.gitignore` 규칙상 흔한 상태이므로 채점을 막지 않는다. 대신 입력 문제 목록과
 `source_file_unverified_pages`에 남기며, 이때 원본 동일성은 기록된 해시로만 판단한 것이다.
-`requested_setting_changes`는 파서·옵션·DPI·전체 페이지 여부만 비교하고, 시각·경로 같은 값은 `operational_changes`로 분리한다.
+`requested_setting_changes`는 파서·옵션·DPI·스캔 페이지 렌더링 DPI 상한·전체 페이지 여부만 비교하고, 시각·경로 같은 값은 `operational_changes`로 분리한다.
 요약의 `model_comparison`이 `verified`가 아니면 `model_changes`가 비어 있어도 모델이 같다고 읽지 않는다.
 보고서 출력이 입력 폴더 안이거나 기존 폴더이면 비교 CLI가 종료 코드 2로 거부한다.
 파싱은 기존과 같이 부분 실패·실패가 있으면 종료 코드 1을 반환한다.

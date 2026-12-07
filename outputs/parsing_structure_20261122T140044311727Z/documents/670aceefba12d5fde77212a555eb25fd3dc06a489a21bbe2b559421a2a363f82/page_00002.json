@@ -1,0 +1,1612 @@
+{
+  "page_id": "670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82:p2",
+  "id_origin": "project_generated",
+  "document_id": "670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82",
+  "document_name": "0e94b4197b10096b1f4c699701570fbf",
+  "page_number": 2,
+  "page_numbering": "pdf_viewer_1_based",
+  "page_index": 1,
+  "source_sha256": "13ff22623b747d1facbb405369001c6d3793322b24a56365bb8cef89db2f903e",
+  "status": "ok",
+  "geometry": {
+    "coordinate_system": "pymupdf_unrotated_page_points",
+    "origin": "top_left_of_unrotated_page",
+    "unit": "point_1/72_inch",
+    "rotation_degrees": 0,
+    "mediabox": [
+      0.0,
+      0.0,
+      720.0,
+      405.0
+    ],
+    "cropbox": [
+      0.0,
+      0.0,
+      720.0,
+      405.0
+    ],
+    "rotated_page_rect": [
+      0.0,
+      0.0,
+      720.0,
+      405.0
+    ]
+  },
+  "native": {
+    "status": "ok",
+    "text": "Gestalt Principles of Visual Perception\nGestalt psychology was conceived in the Berlin School of Experimental Psychology, \nand tries to understand the laws of our ability to acquire and maintain meaningful \nperceptions. \n●\n(German: Gestalt [ɡəˈʃtalt] \"shape, form\")\nKey principle: when the human mind perceives a form, the whole has a reality of \nits own, independent of the parts. \nThis allowed the development of 8 Gestalt Laws of Grouping. Here we are \nhighlighting only the most relevant 5 for data presentation. You can read more \ndetails about them on Wikipedia: https://en.wikipedia.org/wiki/Gestalt_psychology ",
+    "raw": {
+      "width": 720.0,
+      "height": 405.0,
+      "blocks": [
+        {
+          "type": 0,
+          "number": 0,
+          "flags": 0,
+          "bbox": [
+            31.29330825805664,
+            33.66095733642578,
+            598.3975219726562,
+            76.28495788574219
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 32.0,
+                  "flags": 20,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "PlayfairDisplay-Bold",
+                  "color": 16080481,
+                  "alpha": 255,
+                  "ascender": 1.0820000171661377,
+                  "descender": -0.25,
+                  "text": "Gestalt Principles of Visual Perception",
+                  "origin": [
+                    31.29330825805664,
+                    68.28495788574219
+                  ],
+                  "bbox": [
+                    31.29330825805664,
+                    33.66095733642578,
+                    598.3975219726562,
+                    76.28495788574219
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                31.29330825805664,
+                33.66095733642578,
+                598.3975219726562,
+                76.28495788574219
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 1,
+          "flags": 0,
+          "bbox": [
+            31.29330825805664,
+            100.28606414794922,
+            681.5433349609375,
+            167.7860565185547
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 18.0,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "Lato-Regular",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.8050000071525574,
+                  "descender": -0.19499999284744263,
+                  "text": "Gestalt psychology was conceived in the Berlin School of Experimental Psychology, ",
+                  "origin": [
+                    31.29330825805664,
+                    114.77606201171875
+                  ],
+                  "bbox": [
+                    31.29330825805664,
+                    100.28606414794922,
+                    681.5433349609375,
+                    118.28606414794922
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                31.29330825805664,
+                100.28606414794922,
+                681.5433349609375,
+                118.28606414794922
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 18.0,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "Lato-Regular",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.8050000071525574,
+                  "descender": -0.19499999284744263,
+                  "text": "and tries to understand the laws of our ability to acquire and maintain meaningful ",
+                  "origin": [
+                    31.29330825805664,
+                    139.52606201171875
+                  ],
+                  "bbox": [
+                    31.29330825805664,
+                    125.03606414794922,
+                    667.557373046875,
+                    143.0360565185547
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                31.29330825805664,
+                125.03606414794922,
+                667.557373046875,
+                143.0360565185547
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 18.0,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "Lato-Regular",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.8050000071525574,
+                  "descender": -0.19499999284744263,
+                  "text": "perceptions. ",
+                  "origin": [
+                    31.29330825805664,
+                    164.27606201171875
+                  ],
+                  "bbox": [
+                    31.29330825805664,
+                    149.7860565185547,
+                    132.1293182373047,
+                    167.7860565185547
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                31.29330825805664,
+                149.7860565185547,
+                132.1293182373047,
+                167.7860565185547
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 2,
+          "flags": 0,
+          "bbox": [
+            38.42123794555664,
+            175.01109313964844,
+            393.0736083984375,
+            193.055908203125
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 18.0,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.7279999852180481,
+                  "descender": -0.20999999344348907,
+                  "text": "●",
+                  "origin": [
+                    38.42123794555664,
+                    189.02606201171875
+                  ],
+                  "bbox": [
+                    38.42123794555664,
+                    175.055908203125,
+                    49.29323959350586,
+                    193.055908203125
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                38.42123794555664,
+                175.055908203125,
+                49.29323959350586,
+                193.055908203125
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 18.0,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 2434341,
+                  "alpha": 255,
+                  "ascender": 0.7279999852180481,
+                  "descender": -0.20999999344348907,
+                  "text": "(",
+                  "origin": [
+                    67.29330444335938,
+                    189.02606201171875
+                  ],
+                  "bbox": [
+                    67.29330444335938,
+                    175.055908203125,
+                    73.28730773925781,
+                    193.055908203125
+                  ]
+                },
+                {
+                  "size": 18.0,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 721024,
+                  "alpha": 255,
+                  "ascender": 0.7279999852180481,
+                  "descender": -0.20999999344348907,
+                  "text": "German",
+                  "origin": [
+                    73.28744506835938,
+                    189.02606201171875
+                  ],
+                  "bbox": [
+                    73.28744506835938,
+                    175.055908203125,
+                    138.2854461669922,
+                    193.055908203125
+                  ]
+                },
+                {
+                  "size": 18.0,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 2434341,
+                  "alpha": 255,
+                  "ascender": 0.7279999852180481,
+                  "descender": -0.20999999344348907,
+                  "text": ": ",
+                  "origin": [
+                    138.30892944335938,
+                    189.02606201171875
+                  ],
+                  "bbox": [
+                    138.30892944335938,
+                    175.055908203125,
+                    148.28091430664062,
+                    193.055908203125
+                  ]
+                },
+                {
+                  "size": 18.0,
+                  "flags": 6,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "Arial-ItalicMT",
+                  "color": 2434341,
+                  "alpha": 255,
+                  "ascender": 0.7279999852180481,
+                  "descender": -0.2070000022649765,
+                  "text": "Gestalt",
+                  "origin": [
+                    148.31088256835938,
+                    189.02606201171875
+                  ],
+                  "bbox": [
+                    148.31088256835938,
+                    175.01109313964844,
+                    205.2808837890625,
+                    193.01109313964844
+                  ]
+                },
+                {
+                  "size": 18.0,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 2434341,
+                  "alpha": 255,
+                  "ascender": 0.7279999852180481,
+                  "descender": -0.20999999344348907,
+                  "text": " ",
+                  "origin": [
+                    205.33432006835938,
+                    189.02606201171875
+                  ],
+                  "bbox": [
+                    205.33432006835938,
+                    175.055908203125,
+                    210.3203125,
+                    193.055908203125
+                  ]
+                },
+                {
+                  "size": 18.0,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 721024,
+                  "alpha": 255,
+                  "ascender": 0.7279999852180481,
+                  "descender": -0.20999999344348907,
+                  "text": "[ɡəˈʃtalt]",
+                  "origin": [
+                    210.33529663085938,
+                    189.02606201171875
+                  ],
+                  "bbox": [
+                    210.33529663085938,
+                    175.055908203125,
+                    274.289306640625,
+                    193.055908203125
+                  ]
+                },
+                {
+                  "size": 18.0,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 2434341,
+                  "alpha": 255,
+                  "ascender": 0.7279999852180481,
+                  "descender": -0.20999999344348907,
+                  "text": " \"shape, form\")",
+                  "origin": [
+                    274.3636169433594,
+                    189.02606201171875
+                  ],
+                  "bbox": [
+                    274.3636169433594,
+                    175.055908203125,
+                    393.0736083984375,
+                    193.055908203125
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                67.29330444335938,
+                175.01109313964844,
+                393.0736083984375,
+                193.055908203125
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 3,
+          "flags": 0,
+          "bbox": [
+            31.29330825805664,
+            214.055908203125,
+            673.6094360351562,
+            256.805908203125
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 18.0,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 2434341,
+                  "alpha": 255,
+                  "ascender": 0.7279999852180481,
+                  "descender": -0.20999999344348907,
+                  "text": "Key principle: when the human mind perceives a form, the whole has a reality of ",
+                  "origin": [
+                    31.29330825805664,
+                    228.02606201171875
+                  ],
+                  "bbox": [
+                    31.29330825805664,
+                    214.055908203125,
+                    673.6094360351562,
+                    232.055908203125
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                31.29330825805664,
+                214.055908203125,
+                673.6094360351562,
+                232.055908203125
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 18.0,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 2434341,
+                  "alpha": 255,
+                  "ascender": 0.7279999852180481,
+                  "descender": -0.20999999344348907,
+                  "text": "its own, independent of the parts. ",
+                  "origin": [
+                    31.29330825805664,
+                    252.77606201171875
+                  ],
+                  "bbox": [
+                    31.29330825805664,
+                    238.805908203125,
+                    301.4541015625,
+                    256.805908203125
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                31.29330825805664,
+                238.805908203125,
+                301.4541015625,
+                256.805908203125
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 4,
+          "flags": 0,
+          "bbox": [
+            31.29330825805664,
+            288.305908203125,
+            682.6182250976562,
+            355.805908203125
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 18.0,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 2434341,
+                  "alpha": 255,
+                  "ascender": 0.7279999852180481,
+                  "descender": -0.20999999344348907,
+                  "text": "This allowed the development of 8 Gestalt Laws of Grouping. Here we are ",
+                  "origin": [
+                    31.29330825805664,
+                    302.27606201171875
+                  ],
+                  "bbox": [
+                    31.29330825805664,
+                    288.305908203125,
+                    625.5947875976562,
+                    306.305908203125
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                31.29330825805664,
+                288.305908203125,
+                625.5947875976562,
+                306.305908203125
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 18.0,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 2434341,
+                  "alpha": 255,
+                  "ascender": 0.7279999852180481,
+                  "descender": -0.20999999344348907,
+                  "text": "highlighting only the most relevant 5 for data presentation. You can read more ",
+                  "origin": [
+                    31.29330825805664,
+                    327.02606201171875
+                  ],
+                  "bbox": [
+                    31.29330825805664,
+                    313.055908203125,
+                    656.6553344726562,
+                    331.055908203125
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                31.29330825805664,
+                313.055908203125,
+                656.6553344726562,
+                331.055908203125
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 18.0,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 2434341,
+                  "alpha": 255,
+                  "ascender": 0.7279999852180481,
+                  "descender": -0.20999999344348907,
+                  "text": "details about them on Wikipedia: ",
+                  "origin": [
+                    31.29330825805664,
+                    351.77606201171875
+                  ],
+                  "bbox": [
+                    31.29330825805664,
+                    337.805908203125,
+                    296.23529052734375,
+                    355.805908203125
+                  ]
+                },
+                {
+                  "size": 18.0,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 11486021,
+                  "alpha": 255,
+                  "ascender": 0.7279999852180481,
+                  "descender": -0.20999999344348907,
+                  "text": "https://en.wikipedia.org/wiki/Gestalt_psychology",
+                  "origin": [
+                    296.4417419433594,
+                    351.77606201171875
+                  ],
+                  "bbox": [
+                    296.4417419433594,
+                    337.805908203125,
+                    677.3757934570312,
+                    355.805908203125
+                  ]
+                },
+                {
+                  "size": 18.0,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 2434341,
+                  "alpha": 255,
+                  "ascender": 0.7279999852180481,
+                  "descender": -0.20999999344348907,
+                  "text": " ",
+                  "origin": [
+                    677.6322021484375,
+                    351.77606201171875
+                  ],
+                  "bbox": [
+                    677.6322021484375,
+                    337.805908203125,
+                    682.6182250976562,
+                    355.805908203125
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                31.29330825805664,
+                337.805908203125,
+                682.6182250976562,
+                355.805908203125
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "extraction_flags": 195,
+    "sort": false
+  },
+  "images": {
+    "status": "ok",
+    "options": {
+      "hashes": true,
+      "xrefs": true
+    },
+    "digest_algorithm": "md5",
+    "digest_encoding": "hex",
+    "items": []
+  },
+  "render": {
+    "status": "ok",
+    "dpi": 144,
+    "dpi_rule": null,
+    "width": 1440,
+    "height": 810,
+    "coordinate_system": "rendered_page_image_pixels",
+    "origin": "top_left",
+    "unit": "pixel",
+    "render_color_order": "RGB",
+    "input_color_order": "BGR",
+    "annotation_included": true,
+    "pixmap_origin_pixels": [
+      0,
+      0
+    ],
+    "pixel_to_pdf_matrix": [
+      0.5,
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      0.0
+    ]
+  },
+  "page_image": {
+    "path": "documents/670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82/page_00002.png",
+    "sha256": "19c1e1c16a69c30d0d531ecd0cb018fd8478c8c0a905af5f7e3c20cab532ac25"
+  },
+  "parsing": {
+    "page_id": "670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82:p2",
+    "source": "pp_structure_v3",
+    "status": "ok",
+    "raw": {
+      "res": {
+        "input_path": null,
+        "page_index": null,
+        "page_count": null,
+        "width": 1440,
+        "height": 810,
+        "model_settings": {
+          "use_doc_preprocessor": true,
+          "use_seal_recognition": false,
+          "use_table_recognition": true,
+          "use_formula_recognition": true,
+          "use_chart_recognition": true,
+          "use_region_detection": true,
+          "format_block_content": false,
+          "markdown_ignore_labels": []
+        },
+        "parsing_res_list": [
+          {
+            "block_label": "doc_title",
+            "block_content": "Gestalt Principles of Visual Perception ",
+            "block_bbox": [
+              57,
+              81,
+              1195,
+              145
+            ],
+            "block_id": 0,
+            "block_order": 1
+          },
+          {
+            "block_label": "text",
+            "block_content": "Gestalt psychology was conceived in the Berlin School of Experimental Psychology,and tries to understand the laws of our ability to acquire and maintain meaningful perceptions.\n",
+            "block_bbox": [
+              52,
+              197,
+              1354,
+              331
+            ],
+            "block_id": 1,
+            "block_order": 2
+          },
+          {
+            "block_label": "text",
+            "block_content": "(German: Gestalt [gə'Stalt] \"shape, form\")",
+            "block_bbox": [
+              70,
+              347,
+              789,
+              382
+            ],
+            "block_id": 2,
+            "block_order": 3
+          },
+          {
+            "block_label": "text",
+            "block_content": "Key principle: when the human mind perceives a form, the whole has a reality of its own, independent of the parts.\n",
+            "block_bbox": [
+              53,
+              424,
+              1337,
+              509
+            ],
+            "block_id": 3,
+            "block_order": 4
+          },
+          {
+            "block_label": "text",
+            "block_content": "This allowed the development of 8 Gestalt Laws of Grouping. Here we are highlighting only the most relevant 5 for data presentation. You can read more details about them on Wikipedia: https://en.wikipedia.org/wiki/Gestalt_psychology ",
+            "block_bbox": [
+              53,
+              573,
+              1355,
+              709
+            ],
+            "block_id": 4,
+            "block_order": 5
+          }
+        ],
+        "doc_preprocessor_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_orientation_classify": false,
+            "use_doc_unwarping": false
+          },
+          "angle": -1
+        },
+        "layout_det_res": {
+          "input_path": null,
+          "page_index": null,
+          "boxes": [
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9746175408363342,
+              "coordinate": [
+                52.48980712890625,
+                197.87765502929688,
+                1354.9453125,
+                331.3578186035156
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9692665934562683,
+              "coordinate": [
+                53.74322509765625,
+                573.5631103515625,
+                1355.9208984375,
+                709.362060546875
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9690849781036377,
+              "coordinate": [
+                53.6826171875,
+                424.7591552734375,
+                1337.113037109375,
+                509.185546875
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.922764241695404,
+              "coordinate": [
+                70.9105224609375,
+                347.01898193359375,
+                789.2610473632812,
+                382.90753173828125
+              ]
+            },
+            {
+              "cls_id": 0,
+              "label": "paragraph_title",
+              "score": 0.7492089867591858,
+              "coordinate": [
+                57.3677978515625,
+                81.75112915039062,
+                1195.2606201171875,
+                145.6320343017578
+              ]
+            }
+          ]
+        },
+        "overall_ocr_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_preprocessor": false,
+            "use_textline_orientation": true
+          },
+          "dt_polys": [
+            [
+              [
+                58,
+                80
+              ],
+              [
+                1201,
+                82
+              ],
+              [
+                1201,
+                150
+              ],
+              [
+                58,
+                148
+              ]
+            ],
+            [
+              [
+                60,
+                196
+              ],
+              [
+                1357,
+                197
+              ],
+              [
+                1357,
+                238
+              ],
+              [
+                60,
+                237
+              ]
+            ],
+            [
+              [
+                59,
+                247
+              ],
+              [
+                1329,
+                248
+              ],
+              [
+                1329,
+                286
+              ],
+              [
+                59,
+                285
+              ]
+            ],
+            [
+              [
+                61,
+                300
+              ],
+              [
+                258,
+                300
+              ],
+              [
+                258,
+                335
+              ],
+              [
+                61,
+                335
+              ]
+            ],
+            [
+              [
+                131,
+                345
+              ],
+              [
+                788,
+                345
+              ],
+              [
+                788,
+                386
+              ],
+              [
+                131,
+                386
+              ]
+            ],
+            [
+              [
+                61,
+                424
+              ],
+              [
+                1340,
+                423
+              ],
+              [
+                1340,
+                462
+              ],
+              [
+                61,
+                463
+              ]
+            ],
+            [
+              [
+                61,
+                477
+              ],
+              [
+                590,
+                477
+              ],
+              [
+                590,
+                511
+              ],
+              [
+                61,
+                511
+              ]
+            ],
+            [
+              [
+                60,
+                572
+              ],
+              [
+                1241,
+                573
+              ],
+              [
+                1241,
+                612
+              ],
+              [
+                60,
+                611
+              ]
+            ],
+            [
+              [
+                61,
+                624
+              ],
+              [
+                1303,
+                624
+              ],
+              [
+                1303,
+                661
+              ],
+              [
+                61,
+                661
+              ]
+            ],
+            [
+              [
+                59,
+                672
+              ],
+              [
+                1357,
+                674
+              ],
+              [
+                1357,
+                712
+              ],
+              [
+                59,
+                710
+              ]
+            ]
+          ],
+          "text_det_params": {
+            "limit_side_len": 736,
+            "limit_type": "min",
+            "thresh": 0.3,
+            "max_side_limit": 4000,
+            "box_thresh": 0.6,
+            "unclip_ratio": 1.5
+          },
+          "text_type": "general",
+          "textline_orientation_angles": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "text_rec_score_thresh": 0.0,
+          "return_word_box": false,
+          "rec_texts": [
+            "Gestalt Principles of Visual Perception",
+            "Gestalt psychology was conceived in the Berlin School of Experimental Psychology,",
+            "and tries to understand the laws of our ability to acquire and maintain meaningful",
+            "perceptions.",
+            "(German: Gestalt [gə'Stalt] \"shape, form\")",
+            "Key principle: when the human mind perceives a form, the whole has a reality of",
+            "its own, independent of the parts.",
+            "This allowed the development of 8 Gestalt Laws of Grouping. Here we are",
+            "highlighting only the most relevant 5 for data presentation. You can read more",
+            "details about them on Wikipedia: https://en.wikipedia.org/wiki/Gestalt_psychology"
+          ],
+          "rec_scores": [
+            0.9973084926605225,
+            0.9944705963134766,
+            0.997223436832428,
+            0.9999949932098389,
+            0.9532850384712219,
+            0.9975132942199707,
+            0.9900766015052795,
+            0.9882073402404785,
+            0.9937018156051636,
+            0.9956432580947876
+          ],
+          "rec_polys": [
+            [
+              [
+                58,
+                80
+              ],
+              [
+                1201,
+                82
+              ],
+              [
+                1201,
+                150
+              ],
+              [
+                58,
+                148
+              ]
+            ],
+            [
+              [
+                60,
+                196
+              ],
+              [
+                1357,
+                197
+              ],
+              [
+                1357,
+                238
+              ],
+              [
+                60,
+                237
+              ]
+            ],
+            [
+              [
+                59,
+                247
+              ],
+              [
+                1329,
+                248
+              ],
+              [
+                1329,
+                286
+              ],
+              [
+                59,
+                285
+              ]
+            ],
+            [
+              [
+                61,
+                300
+              ],
+              [
+                258,
+                300
+              ],
+              [
+                258,
+                335
+              ],
+              [
+                61,
+                335
+              ]
+            ],
+            [
+              [
+                131,
+                345
+              ],
+              [
+                788,
+                345
+              ],
+              [
+                788,
+                386
+              ],
+              [
+                131,
+                386
+              ]
+            ],
+            [
+              [
+                61,
+                424
+              ],
+              [
+                1340,
+                423
+              ],
+              [
+                1340,
+                462
+              ],
+              [
+                61,
+                463
+              ]
+            ],
+            [
+              [
+                61,
+                477
+              ],
+              [
+                590,
+                477
+              ],
+              [
+                590,
+                511
+              ],
+              [
+                61,
+                511
+              ]
+            ],
+            [
+              [
+                60,
+                572
+              ],
+              [
+                1241,
+                573
+              ],
+              [
+                1241,
+                612
+              ],
+              [
+                60,
+                611
+              ]
+            ],
+            [
+              [
+                61,
+                624
+              ],
+              [
+                1303,
+                624
+              ],
+              [
+                1303,
+                661
+              ],
+              [
+                61,
+                661
+              ]
+            ],
+            [
+              [
+                59,
+                672
+              ],
+              [
+                1357,
+                674
+              ],
+              [
+                1357,
+                712
+              ],
+              [
+                59,
+                710
+              ]
+            ]
+          ],
+          "rec_boxes": [
+            [
+              58,
+              80,
+              1201,
+              150
+            ],
+            [
+              60,
+              196,
+              1357,
+              238
+            ],
+            [
+              59,
+              247,
+              1329,
+              286
+            ],
+            [
+              61,
+              300,
+              258,
+              335
+            ],
+            [
+              131,
+              345,
+              788,
+              386
+            ],
+            [
+              61,
+              423,
+              1340,
+              463
+            ],
+            [
+              61,
+              477,
+              590,
+              511
+            ],
+            [
+              60,
+              572,
+              1241,
+              612
+            ],
+            [
+              61,
+              624,
+              1303,
+              661
+            ],
+            [
+              59,
+              672,
+              1357,
+              712
+            ]
+          ]
+        }
+      }
+    },
+    "blocks": [
+      {
+        "element_id": "670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82:p2:structure:0",
+        "id_origin": "project_generated",
+        "page_id": "670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82:p2",
+        "source": "pp_structure_v3",
+        "source_list_index": 0,
+        "model_block_id": 0,
+        "model_block_order": 1,
+        "model_group_id": null,
+        "label": "doc_title",
+        "content": "Gestalt Principles of Visual Perception ",
+        "bbox_image_pixels": [
+          57.0,
+          81.0,
+          1195.0,
+          145.0
+        ],
+        "polygon_pdf_points": [
+          [
+            28.5,
+            40.5
+          ],
+          [
+            597.5,
+            40.5
+          ],
+          [
+            597.5,
+            72.5
+          ],
+          [
+            28.5,
+            72.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          28.5,
+          40.5,
+          597.5,
+          72.5
+        ]
+      },
+      {
+        "element_id": "670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82:p2:structure:1",
+        "id_origin": "project_generated",
+        "page_id": "670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82:p2",
+        "source": "pp_structure_v3",
+        "source_list_index": 1,
+        "model_block_id": 1,
+        "model_block_order": 2,
+        "model_group_id": null,
+        "label": "text",
+        "content": "Gestalt psychology was conceived in the Berlin School of Experimental Psychology,and tries to understand the laws of our ability to acquire and maintain meaningful perceptions.\n",
+        "bbox_image_pixels": [
+          52.0,
+          197.0,
+          1354.0,
+          331.0
+        ],
+        "polygon_pdf_points": [
+          [
+            26.0,
+            98.5
+          ],
+          [
+            677.0,
+            98.5
+          ],
+          [
+            677.0,
+            165.5
+          ],
+          [
+            26.0,
+            165.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          26.0,
+          98.5,
+          677.0,
+          165.5
+        ]
+      },
+      {
+        "element_id": "670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82:p2:structure:2",
+        "id_origin": "project_generated",
+        "page_id": "670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82:p2",
+        "source": "pp_structure_v3",
+        "source_list_index": 2,
+        "model_block_id": 2,
+        "model_block_order": 3,
+        "model_group_id": null,
+        "label": "text",
+        "content": "(German: Gestalt [gə'Stalt] \"shape, form\")",
+        "bbox_image_pixels": [
+          70.0,
+          347.0,
+          789.0,
+          382.0
+        ],
+        "polygon_pdf_points": [
+          [
+            35.0,
+            173.5
+          ],
+          [
+            394.5,
+            173.5
+          ],
+          [
+            394.5,
+            191.0
+          ],
+          [
+            35.0,
+            191.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          35.0,
+          173.5,
+          394.5,
+          191.0
+        ]
+      },
+      {
+        "element_id": "670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82:p2:structure:3",
+        "id_origin": "project_generated",
+        "page_id": "670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82:p2",
+        "source": "pp_structure_v3",
+        "source_list_index": 3,
+        "model_block_id": 3,
+        "model_block_order": 4,
+        "model_group_id": null,
+        "label": "text",
+        "content": "Key principle: when the human mind perceives a form, the whole has a reality of its own, independent of the parts.\n",
+        "bbox_image_pixels": [
+          53.0,
+          424.0,
+          1337.0,
+          509.0
+        ],
+        "polygon_pdf_points": [
+          [
+            26.5,
+            212.0
+          ],
+          [
+            668.5,
+            212.0
+          ],
+          [
+            668.5,
+            254.5
+          ],
+          [
+            26.5,
+            254.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          26.5,
+          212.0,
+          668.5,
+          254.5
+        ]
+      },
+      {
+        "element_id": "670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82:p2:structure:4",
+        "id_origin": "project_generated",
+        "page_id": "670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82:p2",
+        "source": "pp_structure_v3",
+        "source_list_index": 4,
+        "model_block_id": 4,
+        "model_block_order": 5,
+        "model_group_id": null,
+        "label": "text",
+        "content": "This allowed the development of 8 Gestalt Laws of Grouping. Here we are highlighting only the most relevant 5 for data presentation. You can read more details about them on Wikipedia: https://en.wikipedia.org/wiki/Gestalt_psychology ",
+        "bbox_image_pixels": [
+          53.0,
+          573.0,
+          1355.0,
+          709.0
+        ],
+        "polygon_pdf_points": [
+          [
+            26.5,
+            286.5
+          ],
+          [
+            677.5,
+            286.5
+          ],
+          [
+            677.5,
+            354.5
+          ],
+          [
+            26.5,
+            354.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          26.5,
+          286.5,
+          677.5,
+          354.5
+        ]
+      }
+    ],
+    "block_count": 5,
+    "character_count": 603,
+    "input_image": {
+      "width": 1440,
+      "height": 810,
+      "color_order": "BGR",
+      "coordinate_system": "rendered_page_image_pixels"
+    },
+    "result_images": {
+      "status": "ok",
+      "items": []
+    },
+    "elapsed_seconds": 22.08517919201404,
+    "coordinate_status": "ok"
+  },
+  "review": {
+    "review_page_number": 2,
+    "status": "ok",
+    "drawn_count": 5,
+    "warnings": [],
+    "boundary_rounding": [],
+    "boundary_tolerance_points": 0.5,
+    "json_path": "documents/670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82/page_00002.json",
+    "path": "documents/670aceefba12d5fde77212a555eb25fd3dc06a489a21bbe2b559421a2a363f82/review_structure.pdf"
+  },
+  "elapsed_seconds": 23.479997507994995,
+  "experiment": {
+    "run_id": "12963a77-bf50-4f4a-a1e6-2fb731d0c919",
+    "stage_run_id": "abe2140c-99ec-4850-90c9-d036d7fe6957"
+  }
+}

@@ -1,0 +1,223 @@
+{
+  "accepted": 1,
+  "added_tables": 0,
+  "blocks_jsonl_sha256": "14bec98a2c01cabad8968d4ccb6196a826bfd621d653d320f07d83af1a11e400",
+  "elapsed_seconds": 594.1012592660263,
+  "finished_at_utc": "2026-11-22T11:37:07.856441+00:00",
+  "input_run": "/home/yeeun-hwang/abs-sandbox/MMDocIR_Multimodal_RAG/outputs/parsing_structure_20261115T230635858744Z",
+  "output_dir": "/home/yeeun-hwang/abs-sandbox/MMDocIR_Multimodal_RAG/outputs/table_resplit_structure_20261122T112713755209Z",
+  "schema_version": "project.table_resplit.v3",
+  "status": "completed",
+  "tables": [
+    {
+      "chosen_pieces": 3,
+      "element_id": "de7c2798d40a0c5c32b38e3ba65c0e70f93ab1ddad234a554ed74afa49ccf9b1:p6:structure:3",
+      "mode": "rows",
+      "original_grid": {
+        "columns": 6,
+        "rows": 63,
+        "unfilled_slots": 2
+      },
+      "text_layer_rows": 74,
+      "tried": [
+        {
+          "candidate": true,
+          "cuts": [
+            702
+          ],
+          "grid": {
+            "columns": 6,
+            "rows": 71,
+            "unfilled_slots": 0
+          },
+          "pieces": 2,
+          "seconds": 127.13725621206686,
+          "structure_tokens": [
+            280,
+            288
+          ]
+        },
+        {
+          "candidate": true,
+          "cuts": [
+            473,
+            951
+          ],
+          "grid": {
+            "columns": 6,
+            "rows": 72,
+            "unfilled_slots": 0
+          },
+          "pieces": 3,
+          "seconds": 132.421937023988,
+          "structure_tokens": [
+            184,
+            200,
+            192
+          ]
+        },
+        {
+          "candidate": true,
+          "cuts": [
+            358,
+            702,
+            1066
+          ],
+          "grid": {
+            "columns": 6,
+            "rows": 72,
+            "unfilled_slots": 0
+          },
+          "pieces": 4,
+          "seconds": 154.50207052205224,
+          "structure_tokens": [
+            136,
+            144,
+            152,
+            144
+          ]
+        }
+      ]
+    },
+    {
+      "accepted": false,
+      "element_id": "2eaa8902b6ea6415e13186080fa7b9f310e6c49a358438097677c2f91deb4298:p32:structure:24",
+      "methods": [
+        {
+          "accepted": false,
+          "clusters": [
+            [
+              350.2,
+              306.4,
+              815.2,
+              457.3
+            ],
+            [
+              350.0,
+              463.4,
+              543.8,
+              576.2
+            ],
+            [
+              575.2,
+              463.4,
+              822.9,
+              575.9
+            ]
+          ],
+          "evidence": "vector_graphics",
+          "method": "vector_graphics",
+          "original": {
+            "unfilled_slots": 11
+          },
+          "paths": 321,
+          "pieces": [
+            [
+              0,
+              0,
+              936,
+              301
+            ],
+            [
+              0,
+              301,
+              423,
+              531
+            ],
+            [
+              423,
+              301,
+              936,
+              531
+            ]
+          ],
+          "regions_pdf_points": [
+            [
+              348.0,
+              310.0,
+              816.0,
+              460.4
+            ],
+            [
+              348.0,
+              460.4,
+              559.5,
+              575.5
+            ],
+            [
+              559.5,
+              460.4,
+              816.0,
+              575.5
+            ]
+          ],
+          "seconds": 88.6067657941021,
+          "split": {
+            "columns": [
+              4,
+              2,
+              3
+            ],
+            "missing_numbers": [
+              "0",
+              "11",
+              "16",
+              "2013",
+              "2014",
+              "2016",
+              "2016",
+              "2017",
+              "2018",
+              "6",
+              "9"
+            ],
+            "unfilled_slots": [
+              0,
+              0,
+              4
+            ]
+          }
+        },
+        {
+          "accepted": false,
+          "method": "white_bands",
+          "original": {
+            "unfilled_slots": 11,
+            "word_recall": 0.8438177874186551
+          },
+          "pieces": [
+            [
+              0,
+              0,
+              936,
+              300
+            ],
+            [
+              0,
+              300,
+              423,
+              531
+            ],
+            [
+              423,
+              300,
+              936,
+              531
+            ]
+          ],
+          "seconds": 90.46916344296187,
+          "split": {
+            "unfilled_slots": [
+              14,
+              0,
+              4
+            ],
+            "word_recall": 0.8937093275488069
+          }
+        }
+      ],
+      "mode": "structures"
+    }
+  ],
+  "targets": 2
+}

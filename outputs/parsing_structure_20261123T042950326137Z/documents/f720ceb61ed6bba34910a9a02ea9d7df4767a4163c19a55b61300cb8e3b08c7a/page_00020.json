@@ -1,0 +1,7036 @@
+{
+  "page_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p20",
+  "id_origin": "project_generated",
+  "document_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a",
+  "document_name": "91521110100M_4K_UHD_Display_User_Manual_V1.1",
+  "page_number": 20,
+  "page_numbering": "pdf_viewer_1_based",
+  "page_index": 19,
+  "source_sha256": "a3dfbac95e5c99ea9aa9fb830bd5f338d3278c7df28a775bc314acedc22b20d5",
+  "status": "ok",
+  "geometry": {
+    "coordinate_system": "pymupdf_unrotated_page_points",
+    "origin": "top_left_of_unrotated_page",
+    "unit": "point_1/72_inch",
+    "rotation_degrees": 0,
+    "mediabox": [
+      0.0,
+      0.0,
+      612.0,
+      792.0
+    ],
+    "cropbox": [
+      0.0,
+      0.0,
+      612.0,
+      792.0
+    ],
+    "rotated_page_rect": [
+      0.0,
+      0.0,
+      612.0,
+      792.0
+    ]
+  },
+  "native": {
+    "status": "ok",
+    "text": " \n19 \n4K UHD Display User Manual \n2. Furthermore, all configurations shall comply with the system standard IEC60601-1-1.  Everybody who \nconnects additional equipment to the signal input part or signal output part configures a healthcare \nsystem, and is therefore, responsible that the system complies with the requirements of the system \nstandard IEC60601-1-1. \n3. If in doubt, consult the qualified service personnel. \n4. The leakage current could increase when connected to other equipment. \n5. For this equipment, all accessory equipment connected as noted above, must be connected to mains \nvia an additional isolation transformer conforming to the construction requirements of IEC60601-1 \nand providing at least basic insulation. \n6. This equipment generates, uses, and can radiate radio frequency energy. If it is not installed and \nused in accordance with the instruction manual, it may cause interference to other equipment. If this \nunit causes interference (which can be determined by unplugging the power cord from the unit), try \nthese measures: Relocate the unit with respect to the susceptible equipment. Plug this unit and the \nsusceptible equipment into different branch circuit. \n3.4.2 Important EMC notices for use in healthcare applications \nThe M270TF-XXX / M320TF-XXX needs special precautions regarding EMC and needs to be installed and \nput into service per the EMC information provided in the instructions for use. \nThe portable and mobile RF communications equipment such as cellular phones can affect the M270TF-\nXXX / M320TF-XXX. \n \nWARNING ! \nThe use of accessories and cables other than those specified, with the exception of \nreplacement parts sold by Winmate Inc., may result in increased emissions or \ndecreased immunity of the M270TF-XXX / M320TF-XXX. \n \nGuidance and manufacturer’s declaration-electromagnetic emissions \nThe M270TF-XXX / M320TF-XXX is intended for use in the electromagnetic environment specified below. \nThe customer or the user of the M270TF-XXX / M320TF-XXX should assure that it is used in such an \nenvironment. \nEmission test \nCompliance \nElectromagnetic environment-guidance \nRF emissions CISPR 11 \nGroup 1 \nThe M270TF-XXX / M320TF-XXX uses RF energy \nonly for its internal function. Therefore, its RF \nemissions are very low and are not likely to cause \nany interference in nearby electronic equipment. \nRF emissions \nCISPR 11 \nClass B \nThe M270TF-XXX / M320TF-XXX is suitable for \nuse in all establishments, including domestic \nestablishments and those directly connected to the \npublic low-voltage power supply network that \nsupplies buildings used for domestic purposes. \nHarmonic emissions  \nIEC 61000-3-2 \nD \nVoltage fluctuations/flicker \nemissions IEC 61000-3-3 \nComplies \n \nGuidance and manufacturer’s declaration - electromagnetic immunity ",
+    "raw": {
+      "width": 612.0,
+      "height": 792.0,
+      "blocks": [
+        {
+          "type": 0,
+          "number": 0,
+          "flags": 0,
+          "bbox": [
+            16.559999465942383,
+            10.733786582946777,
+            191.11392211914062,
+            31.78801155090332
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": " ",
+                  "origin": [
+                    36.0,
+                    28.20001220703125
+                  ],
+                  "bbox": [
+                    36.0,
+                    17.093772888183594,
+                    39.06911849975586,
+                    31.78801155090332
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                36.0,
+                17.093772888183594,
+                39.06911849975586,
+                31.78801155090332
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 16777215,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "19 ",
+                  "origin": [
+                    16.559999465942383,
+                    21.84002685546875
+                  ],
+                  "bbox": [
+                    16.559999465942383,
+                    10.733786582946777,
+                    31.86144256591797,
+                    25.42802619934082
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                16.559999465942383,
+                10.733786582946777,
+                31.86144256591797,
+                25.42802619934082
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "4K UHD Display User Manual ",
+                  "origin": [
+                    43.20000076293945,
+                    21.84002685546875
+                  ],
+                  "bbox": [
+                    43.20000076293945,
+                    10.733786582946777,
+                    191.11392211914062,
+                    25.42802619934082
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                43.20000076293945,
+                10.733786582946777,
+                191.11392211914062,
+                25.42802619934082
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 1,
+          "flags": 0,
+          "bbox": [
+            54.00816345214844,
+            35.099082946777344,
+            568.494140625,
+            49.7933235168457
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "2. Furthermore, all configurations shall comply with the system standard IEC60601-1-1.  Everybody who ",
+                  "origin": [
+                    54.00816345214844,
+                    46.205322265625
+                  ],
+                  "bbox": [
+                    54.00816345214844,
+                    35.099082946777344,
+                    568.494140625,
+                    49.7933235168457
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                54.00816345214844,
+                35.099082946777344,
+                568.494140625,
+                49.7933235168457
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 2,
+          "flags": 0,
+          "bbox": [
+            72.00335693359375,
+            54.054771423339844,
+            552.7099609375,
+            68.74900817871094
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "connects additional equipment to the signal input part or signal output part configures a healthcare ",
+                  "origin": [
+                    72.00335693359375,
+                    65.1610107421875
+                  ],
+                  "bbox": [
+                    72.00335693359375,
+                    54.054771423339844,
+                    552.7099609375,
+                    68.74900817871094
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                72.00335693359375,
+                54.054771423339844,
+                552.7099609375,
+                68.74900817871094
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 3,
+          "flags": 0,
+          "bbox": [
+            72.00335693359375,
+            73.01045989990234,
+            555.7396240234375,
+            87.70469665527344
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "system, and is therefore, responsible that the system complies with the requirements of the system ",
+                  "origin": [
+                    72.00335693359375,
+                    84.11669921875
+                  ],
+                  "bbox": [
+                    72.00335693359375,
+                    73.01045989990234,
+                    555.7396240234375,
+                    87.70469665527344
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                72.00335693359375,
+                73.01045989990234,
+                555.7396240234375,
+                87.70469665527344
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 4,
+          "flags": 0,
+          "bbox": [
+            72.00335693359375,
+            91.96614837646484,
+            192.42767333984375,
+            106.66038513183594
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "standard IEC60601-1-1. ",
+                  "origin": [
+                    72.00335693359375,
+                    103.0723876953125
+                  ],
+                  "bbox": [
+                    72.00335693359375,
+                    91.96614837646484,
+                    192.42767333984375,
+                    106.66038513183594
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                72.00335693359375,
+                91.96614837646484,
+                192.42767333984375,
+                106.66038513183594
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 5,
+          "flags": 0,
+          "bbox": [
+            53.99711608886719,
+            110.92183685302734,
+            319.0233459472656,
+            125.61607360839844
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "3. If in doubt, consult the qualified service personnel. ",
+                  "origin": [
+                    53.99711608886719,
+                    122.028076171875
+                  ],
+                  "bbox": [
+                    53.99711608886719,
+                    110.92183685302734,
+                    319.0233459472656,
+                    125.61607360839844
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                53.99711608886719,
+                110.92183685302734,
+                319.0233459472656,
+                125.61607360839844
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 6,
+          "flags": 0,
+          "bbox": [
+            53.997100830078125,
+            129.9989776611328,
+            427.8667297363281,
+            144.69322204589844
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "4. The leakage current could increase when connected to other equipment. ",
+                  "origin": [
+                    53.997100830078125,
+                    141.105224609375
+                  ],
+                  "bbox": [
+                    53.997100830078125,
+                    129.9989776611328,
+                    427.8667297363281,
+                    144.69322204589844
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                53.997100830078125,
+                129.9989776611328,
+                427.8667297363281,
+                144.69322204589844
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 7,
+          "flags": 0,
+          "bbox": [
+            53.997100830078125,
+            148.9546661376953,
+            566.02880859375,
+            163.64891052246094
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "5. For this equipment, all accessory equipment connected as noted above, must be connected to mains ",
+                  "origin": [
+                    53.997100830078125,
+                    160.0609130859375
+                  ],
+                  "bbox": [
+                    53.997100830078125,
+                    148.9546661376953,
+                    566.02880859375,
+                    163.64891052246094
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                53.997100830078125,
+                148.9546661376953,
+                566.02880859375,
+                163.64891052246094
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 8,
+          "flags": 0,
+          "bbox": [
+            71.99230194091797,
+            167.9103546142578,
+            548.9423828125,
+            182.60459899902344
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "via an additional isolation transformer conforming to the construction requirements of IEC60601-1 ",
+                  "origin": [
+                    71.99230194091797,
+                    179.0166015625
+                  ],
+                  "bbox": [
+                    71.99230194091797,
+                    167.9103546142578,
+                    548.9423828125,
+                    182.60459899902344
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                71.99230194091797,
+                167.9103546142578,
+                548.9423828125,
+                182.60459899902344
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 9,
+          "flags": 0,
+          "bbox": [
+            72.00332641601562,
+            186.8660430908203,
+            260.9529113769531,
+            201.56028747558594
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "and providing at least basic insulation. ",
+                  "origin": [
+                    72.00332641601562,
+                    197.9722900390625
+                  ],
+                  "bbox": [
+                    72.00332641601562,
+                    186.8660430908203,
+                    260.9529113769531,
+                    201.56028747558594
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                72.00332641601562,
+                186.8660430908203,
+                260.9529113769531,
+                201.56028747558594
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 10,
+          "flags": 0,
+          "bbox": [
+            54.00811767578125,
+            205.8217315673828,
+            544.0755004882812,
+            220.51597595214844
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "6. This equipment generates, uses, and can radiate radio frequency energy. If it is not installed and ",
+                  "origin": [
+                    54.00811767578125,
+                    216.927978515625
+                  ],
+                  "bbox": [
+                    54.00811767578125,
+                    205.8217315673828,
+                    544.0755004882812,
+                    220.51597595214844
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                54.00811767578125,
+                205.8217315673828,
+                544.0755004882812,
+                220.51597595214844
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 11,
+          "flags": 0,
+          "bbox": [
+            72.0033187866211,
+            224.7774200439453,
+            559.9180908203125,
+            239.47166442871094
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "used in accordance with the instruction manual, it may cause interference to other equipment. If this ",
+                  "origin": [
+                    72.0033187866211,
+                    235.8836669921875
+                  ],
+                  "bbox": [
+                    72.0033187866211,
+                    224.7774200439453,
+                    559.9180908203125,
+                    239.47166442871094
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                72.0033187866211,
+                224.7774200439453,
+                559.9180908203125,
+                239.47166442871094
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 12,
+          "flags": 0,
+          "bbox": [
+            72.0033187866211,
+            243.7331085205078,
+            554.534912109375,
+            258.4273681640625
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "unit causes interference (which can be determined by unplugging the power cord from the unit), try ",
+                  "origin": [
+                    72.0033187866211,
+                    254.83935546875
+                  ],
+                  "bbox": [
+                    72.0033187866211,
+                    243.7331085205078,
+                    554.534912109375,
+                    258.4273681640625
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                72.0033187866211,
+                243.7331085205078,
+                554.534912109375,
+                258.4273681640625
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 13,
+          "flags": 0,
+          "bbox": [
+            72.00331115722656,
+            262.6888122558594,
+            555.7117919921875,
+            277.383056640625
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "these measures: Relocate the unit with respect to the susceptible equipment. Plug this unit and the ",
+                  "origin": [
+                    72.00331115722656,
+                    273.7950439453125
+                  ],
+                  "bbox": [
+                    72.00331115722656,
+                    262.6888122558594,
+                    555.7117919921875,
+                    277.383056640625
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                72.00331115722656,
+                262.6888122558594,
+                555.7117919921875,
+                277.383056640625
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 14,
+          "flags": 0,
+          "bbox": [
+            72.00331115722656,
+            281.6445007324219,
+            319.6305236816406,
+            296.3387451171875
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "susceptible equipment into different branch circuit. ",
+                  "origin": [
+                    72.00331115722656,
+                    292.750732421875
+                  ],
+                  "bbox": [
+                    72.00331115722656,
+                    281.6445007324219,
+                    319.6305236816406,
+                    296.3387451171875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                72.00331115722656,
+                281.6445007324219,
+                319.6305236816406,
+                296.3387451171875
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 15,
+          "flags": 0,
+          "bbox": [
+            36.00189208984375,
+            312.788330078125,
+            364.2652282714844,
+            327.9793701171875
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 18,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "Arial-BoldItalicMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.0,
+                  "descender": -0.37599998712539673,
+                  "text": "3.4.2 Important EMC notices for use in healthcare applications ",
+                  "origin": [
+                    36.00189208984375,
+                    323.8283386230469
+                  ],
+                  "bbox": [
+                    36.00189208984375,
+                    312.788330078125,
+                    364.2652282714844,
+                    327.9793701171875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                36.00189208984375,
+                312.788330078125,
+                364.2652282714844,
+                327.9793701171875
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 16,
+          "flags": 0,
+          "bbox": [
+            35.990814208984375,
+            337.3192138671875,
+            557.3809204101562,
+            352.0134582519531
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "The M270TF-XXX / M320TF-XXX needs special precautions regarding EMC and needs to be installed and ",
+                  "origin": [
+                    35.990814208984375,
+                    348.4254455566406
+                  ],
+                  "bbox": [
+                    35.990814208984375,
+                    337.3192138671875,
+                    557.3809204101562,
+                    352.0134582519531
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                35.990814208984375,
+                337.3192138671875,
+                557.3809204101562,
+                352.0134582519531
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 17,
+          "flags": 0,
+          "bbox": [
+            36.00184631347656,
+            356.27490234375,
+            409.0324401855469,
+            370.9691467285156
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "put into service per the EMC information provided in the instructions for use. ",
+                  "origin": [
+                    36.00184631347656,
+                    367.3811340332031
+                  ],
+                  "bbox": [
+                    36.00184631347656,
+                    356.27490234375,
+                    409.0324401855469,
+                    370.9691467285156
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                36.00184631347656,
+                356.27490234375,
+                409.0324401855469,
+                370.9691467285156
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 18,
+          "flags": 0,
+          "bbox": [
+            36.001861572265625,
+            387.2310485839844,
+            544.1620483398438,
+            401.92529296875
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "The portable and mobile RF communications equipment such as cellular phones can affect the M270TF-",
+                  "origin": [
+                    36.001861572265625,
+                    398.3372802734375
+                  ],
+                  "bbox": [
+                    36.001861572265625,
+                    387.2310485839844,
+                    544.1620483398438,
+                    401.92529296875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                36.001861572265625,
+                387.2310485839844,
+                544.1620483398438,
+                401.92529296875
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 19,
+          "flags": 0,
+          "bbox": [
+            36.00189208984375,
+            406.1867370605469,
+            139.99868774414062,
+            420.8809814453125
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "XXX / M320TF-XXX. ",
+                  "origin": [
+                    36.00189208984375,
+                    417.29296875
+                  ],
+                  "bbox": [
+                    36.00189208984375,
+                    406.1867370605469,
+                    139.99868774414062,
+                    420.8809814453125
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                36.00189208984375,
+                406.1867370605469,
+                139.99868774414062,
+                420.8809814453125
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 20,
+          "flags": 0,
+          "bbox": [
+            60.720001220703125,
+            456.0,
+            130.05599975585938,
+            489.6719970703125
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 12.0,
+                  "flags": 16,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "Arial-BoldMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.0099999904632568,
+                  "descender": -0.37599998712539673,
+                  "text": " ",
+                  "origin": [
+                    117.72000122070312,
+                    468.1199951171875
+                  ],
+                  "bbox": [
+                    117.72000122070312,
+                    456.0,
+                    121.05599975585938,
+                    472.6319885253906
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                117.72000122070312,
+                456.0,
+                121.05599975585938,
+                472.6319885253906
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 12.0,
+                  "flags": 16,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "Arial-BoldMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.0099999904632568,
+                  "descender": -0.37599998712539673,
+                  "text": "WARNING ! ",
+                  "origin": [
+                    60.720001220703125,
+                    485.1600036621094
+                  ],
+                  "bbox": [
+                    60.720001220703125,
+                    473.0400085449219,
+                    130.05599975585938,
+                    489.6719970703125
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                60.720001220703125,
+                473.0400085449219,
+                130.05599975585938,
+                489.6719970703125
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 21,
+          "flags": 0,
+          "bbox": [
+            145.9199981689453,
+            437.2137756347656,
+            553.8201293945312,
+            451.90802001953125
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "The use of accessories and cables other than those specified, with the exception of ",
+                  "origin": [
+                    145.9199981689453,
+                    448.32000732421875
+                  ],
+                  "bbox": [
+                    145.9199981689453,
+                    437.2137756347656,
+                    553.8201293945312,
+                    451.90802001953125
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                145.9199981689453,
+                437.2137756347656,
+                553.8201293945312,
+                451.90802001953125
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 22,
+          "flags": 0,
+          "bbox": [
+            145.9199981689453,
+            456.2908935546875,
+            526.2411499023438,
+            470.9851379394531
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "replacement parts sold by Winmate Inc., may result in increased emissions or ",
+                  "origin": [
+                    145.9199981689453,
+                    467.3971252441406
+                  ],
+                  "bbox": [
+                    145.9199981689453,
+                    456.2908935546875,
+                    526.2411499023438,
+                    470.9851379394531
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                145.9199981689453,
+                456.2908935546875,
+                526.2411499023438,
+                470.9851379394531
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 23,
+          "flags": 0,
+          "bbox": [
+            145.9199676513672,
+            475.24658203125,
+            426.435302734375,
+            489.9408264160156
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "decreased immunity of the M270TF-XXX / M320TF-XXX. ",
+                  "origin": [
+                    145.9199676513672,
+                    486.3528137207031
+                  ],
+                  "bbox": [
+                    145.9199676513672,
+                    475.24658203125,
+                    426.435302734375,
+                    489.9408264160156
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                145.9199676513672,
+                475.24658203125,
+                426.435302734375,
+                489.9408264160156
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 24,
+          "flags": 0,
+          "bbox": [
+            36.00567626953125,
+            506.2027282714844,
+            39.07479476928711,
+            520.89697265625
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": " ",
+                  "origin": [
+                    36.00567626953125,
+                    517.3089599609375
+                  ],
+                  "bbox": [
+                    36.00567626953125,
+                    506.2027282714844,
+                    39.07479476928711,
+                    520.89697265625
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                36.00567626953125,
+                506.2027282714844,
+                39.07479476928711,
+                520.89697265625
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 25,
+          "flags": 0,
+          "bbox": [
+            85.31999969482422,
+            521.4660034179688,
+            361.5450439453125,
+            533.4450073242188
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 9.0,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 16777215,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "Guidance and manufacturer’s declaration-electromagnetic emissions ",
+                  "origin": [
+                    85.31999969482422,
+                    530.52001953125
+                  ],
+                  "bbox": [
+                    85.31999969482422,
+                    521.4660034179688,
+                    361.5450439453125,
+                    533.4450073242188
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                85.31999969482422,
+                521.4660034179688,
+                361.5450439453125,
+                533.4450073242188
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 26,
+          "flags": 0,
+          "bbox": [
+            93.95999908447266,
+            535.865966796875,
+            515.6190185546875,
+            568.60498046875
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 9.0,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "The M270TF-XXX / M320TF-XXX is intended for use in the electromagnetic environment specified below. ",
+                  "origin": [
+                    93.95999908447266,
+                    544.9199829101562
+                  ],
+                  "bbox": [
+                    93.95999908447266,
+                    535.865966796875,
+                    515.6190185546875,
+                    547.844970703125
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                93.95999908447266,
+                535.865966796875,
+                515.6190185546875,
+                547.844970703125
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 9.0,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "The customer or the user of the M270TF-XXX / M320TF-XXX should assure that it is used in such an ",
+                  "origin": [
+                    93.95999908447266,
+                    555.239990234375
+                  ],
+                  "bbox": [
+                    93.95999908447266,
+                    546.1859741210938,
+                    498.239990234375,
+                    558.1649780273438
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                93.95999908447266,
+                546.1859741210938,
+                498.239990234375,
+                558.1649780273438
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 9.0,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "environment. ",
+                  "origin": [
+                    93.95999908447266,
+                    565.6799926757812
+                  ],
+                  "bbox": [
+                    93.95999908447266,
+                    556.6259765625,
+                    148.5449981689453,
+                    568.60498046875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                93.95999908447266,
+                556.6259765625,
+                148.5449981689453,
+                568.60498046875
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 27,
+          "flags": 0,
+          "bbox": [
+            136.55999755859375,
+            571.0260009765625,
+            504.4620056152344,
+            583.0050048828125
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 9.0,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "Emission test ",
+                  "origin": [
+                    136.55999755859375,
+                    580.0800170898438
+                  ],
+                  "bbox": [
+                    136.55999755859375,
+                    571.0260009765625,
+                    192.58200073242188,
+                    583.0050048828125
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                136.55999755859375,
+                571.0260009765625,
+                192.58200073242188,
+                583.0050048828125
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 9.0,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "Compliance ",
+                  "origin": [
+                    253.1999969482422,
+                    580.0800170898438
+                  ],
+                  "bbox": [
+                    253.1999969482422,
+                    571.0260009765625,
+                    303.2220153808594,
+                    583.0050048828125
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                253.1999969482422,
+                571.0260009765625,
+                303.2220153808594,
+                583.0050048828125
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 9.0,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "Electromagnetic environment-guidance ",
+                  "origin": [
+                    345.9599914550781,
+                    580.0800170898438
+                  ],
+                  "bbox": [
+                    345.9599914550781,
+                    571.0260009765625,
+                    504.4620056152344,
+                    583.0050048828125
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                345.9599914550781,
+                571.0260009765625,
+                504.4620056152344,
+                583.0050048828125
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 28,
+          "flags": 0,
+          "bbox": [
+            93.95999908447266,
+            603.3059692382812,
+            295.78802490234375,
+            615.2849731445312
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 9.0,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "RF emissions CISPR 11 ",
+                  "origin": [
+                    93.95999908447266,
+                    612.3599853515625
+                  ],
+                  "bbox": [
+                    93.95999908447266,
+                    603.3059692382812,
+                    193.5449981689453,
+                    615.2849731445312
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                93.95999908447266,
+                603.3059692382812,
+                193.5449981689453,
+                615.2849731445312
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 9.0,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "Group 1 ",
+                  "origin": [
+                    260.760009765625,
+                    612.3599853515625
+                  ],
+                  "bbox": [
+                    260.760009765625,
+                    603.3059692382812,
+                    295.78802490234375,
+                    615.2849731445312
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                260.760009765625,
+                603.3059692382812,
+                295.78802490234375,
+                615.2849731445312
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 29,
+          "flags": 0,
+          "bbox": [
+            321.239990234375,
+            587.8259887695312,
+            524.3853759765625,
+            630.7649536132812
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 9.0,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "The M270TF-XXX / M320TF-XXX uses RF energy ",
+                  "origin": [
+                    321.239990234375,
+                    596.8800048828125
+                  ],
+                  "bbox": [
+                    321.239990234375,
+                    587.8259887695312,
+                    524.3853759765625,
+                    599.8049926757812
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                321.239990234375,
+                587.8259887695312,
+                524.3853759765625,
+                599.8049926757812
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 9.0,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "only for its internal function. Therefore, its RF ",
+                  "origin": [
+                    321.239990234375,
+                    607.2000122070312
+                  ],
+                  "bbox": [
+                    321.239990234375,
+                    598.14599609375,
+                    503.4989318847656,
+                    610.125
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                321.239990234375,
+                598.14599609375,
+                503.4989318847656,
+                610.125
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 9.0,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "emissions are very low and are not likely to cause ",
+                  "origin": [
+                    321.239990234375,
+                    617.52001953125
+                  ],
+                  "bbox": [
+                    321.239990234375,
+                    608.4660034179688,
+                    521.6285400390625,
+                    620.4450073242188
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                321.239990234375,
+                608.4660034179688,
+                521.6285400390625,
+                620.4450073242188
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 9.0,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "any interference in nearby electronic equipment. ",
+                  "origin": [
+                    321.239990234375,
+                    627.8399658203125
+                  ],
+                  "bbox": [
+                    321.239990234375,
+                    618.7859497070312,
+                    515.9819946289062,
+                    630.7649536132812
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                321.239990234375,
+                618.7859497070312,
+                515.9819946289062,
+                630.7649536132812
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 30,
+          "flags": 0,
+          "bbox": [
+            93.95999908447266,
+            637.2659912109375,
+            294.9420166015625,
+            659.5650024414062
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 9.0,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "RF emissions ",
+                  "origin": [
+                    93.95999908447266,
+                    646.3200073242188
+                  ],
+                  "bbox": [
+                    93.95999908447266,
+                    637.2659912109375,
+                    150.93899536132812,
+                    649.2449951171875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                93.95999908447266,
+                637.2659912109375,
+                150.93899536132812,
+                649.2449951171875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 9.0,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "CISPR 11 ",
+                  "origin": [
+                    93.95999908447266,
+                    656.6400146484375
+                  ],
+                  "bbox": [
+                    93.95999908447266,
+                    647.5859985351562,
+                    136.4219970703125,
+                    659.5650024414062
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                93.95999908447266,
+                647.5859985351562,
+                136.4219970703125,
+                659.5650024414062
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 9.0,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "Class B ",
+                  "origin": [
+                    261.4800109863281,
+                    651.47998046875
+                  ],
+                  "bbox": [
+                    261.4800109863281,
+                    642.4259643554688,
+                    294.9420166015625,
+                    654.4049682617188
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                261.4800109863281,
+                642.4259643554688,
+                294.9420166015625,
+                654.4049682617188
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 31,
+          "flags": 0,
+          "bbox": [
+            321.239990234375,
+            652.385986328125,
+            525.105224609375,
+            705.7649536132812
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 9.0,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "The M270TF-XXX / M320TF-XXX is suitable for ",
+                  "origin": [
+                    321.239990234375,
+                    661.4400024414062
+                  ],
+                  "bbox": [
+                    321.239990234375,
+                    652.385986328125,
+                    513.7050170898438,
+                    664.364990234375
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                321.239990234375,
+                652.385986328125,
+                513.7050170898438,
+                664.364990234375
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 9.0,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "use in all establishments, including domestic ",
+                  "origin": [
+                    321.239990234375,
+                    671.760009765625
+                  ],
+                  "bbox": [
+                    321.239990234375,
+                    662.7059936523438,
+                    499.0710144042969,
+                    674.6849975585938
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                321.239990234375,
+                662.7059936523438,
+                499.0710144042969,
+                674.6849975585938
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 9.0,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "establishments and those directly connected to the ",
+                  "origin": [
+                    321.239990234375,
+                    682.0800170898438
+                  ],
+                  "bbox": [
+                    321.239990234375,
+                    673.0260009765625,
+                    525.105224609375,
+                    685.0050048828125
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                321.239990234375,
+                673.0260009765625,
+                525.105224609375,
+                685.0050048828125
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 9.0,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "public low-voltage power supply network that ",
+                  "origin": [
+                    321.239990234375,
+                    692.4000244140625
+                  ],
+                  "bbox": [
+                    321.239990234375,
+                    683.3460083007812,
+                    502.4217834472656,
+                    695.3250122070312
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                321.239990234375,
+                683.3460083007812,
+                502.4217834472656,
+                695.3250122070312
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 9.0,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "supplies buildings used for domestic purposes. ",
+                  "origin": [
+                    321.239990234375,
+                    702.8399658203125
+                  ],
+                  "bbox": [
+                    321.239990234375,
+                    693.7859497070312,
+                    510.3389892578125,
+                    705.7649536132812
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                321.239990234375,
+                693.7859497070312,
+                510.3389892578125,
+                705.7649536132812
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 32,
+          "flags": 0,
+          "bbox": [
+            93.95999908447266,
+            666.1859741210938,
+            282.7020263671875,
+            688.4849853515625
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 9.0,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "Harmonic emissions  ",
+                  "origin": [
+                    93.95999908447266,
+                    675.239990234375
+                  ],
+                  "bbox": [
+                    93.95999908447266,
+                    666.1859741210938,
+                    179.14500427246094,
+                    678.1649780273438
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                93.95999908447266,
+                666.1859741210938,
+                179.14500427246094,
+                678.1649780273438
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 9.0,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "IEC 61000-3-2 ",
+                  "origin": [
+                    93.95999908447266,
+                    685.5599975585938
+                  ],
+                  "bbox": [
+                    93.95999908447266,
+                    676.5059814453125,
+                    155.02499389648438,
+                    688.4849853515625
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                93.95999908447266,
+                676.5059814453125,
+                155.02499389648438,
+                688.4849853515625
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 9.0,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "D ",
+                  "origin": [
+                    273.7200012207031,
+                    680.4000244140625
+                  ],
+                  "bbox": [
+                    273.7200012207031,
+                    671.3460083007812,
+                    282.7020263671875,
+                    683.3250122070312
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                273.7200012207031,
+                671.3460083007812,
+                282.7020263671875,
+                683.3250122070312
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 33,
+          "flags": 0,
+          "bbox": [
+            93.95999908447266,
+            696.6659545898438,
+            298.29901123046875,
+            719.0850219726562
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 9.0,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "Voltage fluctuations/flicker ",
+                  "origin": [
+                    93.95999908447266,
+                    705.719970703125
+                  ],
+                  "bbox": [
+                    93.95999908447266,
+                    696.6659545898438,
+                    199.680419921875,
+                    708.6449584960938
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                93.95999908447266,
+                696.6659545898438,
+                199.680419921875,
+                708.6449584960938
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 9.0,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "emissions IEC 61000-3-3 ",
+                  "origin": [
+                    93.95999908447266,
+                    716.1600341796875
+                  ],
+                  "bbox": [
+                    93.95999908447266,
+                    707.1060180664062,
+                    197.0279998779297,
+                    719.0850219726562
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                93.95999908447266,
+                707.1060180664062,
+                197.0279998779297,
+                719.0850219726562
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 9.0,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "Complies ",
+                  "origin": [
+                    258.239990234375,
+                    711.0
+                  ],
+                  "bbox": [
+                    258.239990234375,
+                    701.9459838867188,
+                    298.29901123046875,
+                    713.9249877929688
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                258.239990234375,
+                701.9459838867188,
+                298.29901123046875,
+                713.9249877929688
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 34,
+          "flags": 0,
+          "bbox": [
+            36.0,
+            722.9337158203125,
+            39.06911849975586,
+            737.6279907226562
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": " ",
+                  "origin": [
+                    36.0,
+                    734.0399780273438
+                  ],
+                  "bbox": [
+                    36.0,
+                    722.9337158203125,
+                    39.06911849975586,
+                    737.6279907226562
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                36.0,
+                722.9337158203125,
+                39.06911849975586,
+                737.6279907226562
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 35,
+          "flags": 0,
+          "bbox": [
+            47.279998779296875,
+            737.2260131835938,
+            324.3420104980469,
+            749.2050170898438
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 9.0,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 16777215,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "Guidance and manufacturer’s declaration - electromagnetic immunity ",
+                  "origin": [
+                    47.279998779296875,
+                    746.280029296875
+                  ],
+                  "bbox": [
+                    47.279998779296875,
+                    737.2260131835938,
+                    324.3420104980469,
+                    749.2050170898438
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                47.279998779296875,
+                737.2260131835938,
+                324.3420104980469,
+                749.2050170898438
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "extraction_flags": 195,
+    "sort": false
+  },
+  "images": {
+    "status": "ok",
+    "options": {
+      "hashes": true,
+      "xrefs": true
+    },
+    "digest_algorithm": "md5",
+    "digest_encoding": "hex",
+    "items": [
+      {
+        "number": 1,
+        "bbox": [
+          0.0,
+          11.759986877441406,
+          35.999996185302734,
+          24.3599853515625
+        ],
+        "transform": [
+          35.999996185302734,
+          0.0,
+          -0.0,
+          12.599998474121094,
+          0.0,
+          11.759986877441406
+        ],
+        "width": 150,
+        "height": 53,
+        "colorspace": 1,
+        "cs-name": "Indexed(0,DeviceRGB)",
+        "xres": 96,
+        "yres": 96,
+        "bpc": 8,
+        "size": 1081,
+        "digest": "f06240d1790d875718676b782a1cfd1d",
+        "has-mask": true,
+        "xref": 260
+      },
+      {
+        "number": 3,
+        "bbox": [
+          36.0,
+          11.639991760253906,
+          575.9999389648438,
+          24.239990234375
+        ],
+        "transform": [
+          539.9999389648438,
+          0.0,
+          -0.0,
+          12.599998474121094,
+          36.0,
+          11.639991760253906
+        ],
+        "width": 2250,
+        "height": 53,
+        "colorspace": 1,
+        "cs-name": "Indexed(0,DeviceRGB)",
+        "xres": 96,
+        "yres": 96,
+        "bpc": 8,
+        "size": 1081,
+        "digest": "268e97b71bd914070480d75b481cc474",
+        "has-mask": true,
+        "xref": 262
+      },
+      {
+        "number": 40,
+        "bbox": [
+          69.74976348876953,
+          426.1699523925781,
+          116.99976348876953,
+          467.4199523925781
+        ],
+        "transform": [
+          47.25,
+          0.0,
+          -0.0,
+          41.25,
+          69.74976348876953,
+          426.1699523925781
+        ],
+        "width": 145,
+        "height": 126,
+        "colorspace": 1,
+        "cs-name": "Indexed(71,DeviceRGB)",
+        "xres": 96,
+        "yres": 96,
+        "bpc": 8,
+        "size": 3474,
+        "digest": "ce08064f8829789bbe75ddd6b4281bfe",
+        "has-mask": true,
+        "xref": 269
+      }
+    ]
+  },
+  "render": {
+    "status": "ok",
+    "dpi": 144,
+    "dpi_rule": null,
+    "width": 1224,
+    "height": 1584,
+    "coordinate_system": "rendered_page_image_pixels",
+    "origin": "top_left",
+    "unit": "pixel",
+    "render_color_order": "RGB",
+    "input_color_order": "BGR",
+    "annotation_included": true,
+    "pixmap_origin_pixels": [
+      0,
+      0
+    ],
+    "pixel_to_pdf_matrix": [
+      0.5,
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      0.0
+    ]
+  },
+  "page_image": {
+    "path": "documents/f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a/page_00020.png",
+    "sha256": "cea1912544a7b412220ce217711cbd57c04b96119327959bcf59b7eed55abd45"
+  },
+  "parsing": {
+    "page_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p20",
+    "source": "pp_structure_v3",
+    "status": "ok",
+    "raw": {
+      "res": {
+        "input_path": null,
+        "page_index": null,
+        "page_count": null,
+        "width": 1224,
+        "height": 1584,
+        "model_settings": {
+          "use_doc_preprocessor": true,
+          "use_seal_recognition": false,
+          "use_table_recognition": true,
+          "use_formula_recognition": true,
+          "use_chart_recognition": true,
+          "use_region_detection": true,
+          "format_block_content": false,
+          "markdown_ignore_labels": []
+        },
+        "parsing_res_list": [
+          {
+            "block_label": "number",
+            "block_content": "19",
+            "block_bbox": [
+              31,
+              25,
+              57,
+              44
+            ],
+            "block_id": 0,
+            "block_order": 1
+          },
+          {
+            "block_label": "paragraph_title",
+            "block_content": "4K UHD Display User Manual ",
+            "block_bbox": [
+              83,
+              23,
+              376,
+              44
+            ],
+            "block_id": 1,
+            "block_order": 2
+          },
+          {
+            "block_label": "text",
+            "block_content": "2. Furthermore, all configurations shall comply with the system standard IEC60601-1-1. Everybody who connects additional equipment to the signal input part or signal output part configures a healthcare system, and is therefore, responsible that the system complies with the requirements of the system standard IEC60601-1-1.\n",
+            "block_bbox": [
+              101,
+              71,
+              1130,
+              206
+            ],
+            "block_id": 2,
+            "block_order": 3
+          },
+          {
+            "block_label": "text",
+            "block_content": "3. If in doubt, consult the qualified service personnel.",
+            "block_bbox": [
+              102,
+              223,
+              632,
+              245
+            ],
+            "block_id": 3,
+            "block_order": 4
+          },
+          {
+            "block_label": "text",
+            "block_content": "4. The leakage current could increase when connected to other equipment.",
+            "block_bbox": [
+              101,
+              262,
+              849,
+              283
+            ],
+            "block_id": 4,
+            "block_order": 5
+          },
+          {
+            "block_label": "text",
+            "block_content": "5. For this equipment, all accessory equipment connected as noted above, must be connected to mains via an additional isolation transformer conforming to the construction requirements of IEC60601-1and providing at least basic insulation.\n",
+            "block_bbox": [
+              102,
+              299,
+              1125,
+              397
+            ],
+            "block_id": 5,
+            "block_order": 6
+          },
+          {
+            "block_label": "text",
+            "block_content": "6. This equipment generates, uses, and can radiate radio frequency energy. If it is not installed and used in accordance with the instruction manual, it may cause interference to other equipment. If this unit causes interference (which can be determined by unplugging the power cord from the unit), try these measures: Relocate the unit with respect to the susceptible equipment. Plug this unit and the susceptible equipment into different branch circuit.\n",
+            "block_bbox": [
+              102,
+              413,
+              1113,
+              587
+            ],
+            "block_id": 6,
+            "block_order": 7
+          },
+          {
+            "block_label": "paragraph_title",
+            "block_content": "3.4.2 Important EMC notices for use in healthcare applications ",
+            "block_bbox": [
+              68,
+              627,
+              722,
+              649
+            ],
+            "block_id": 7,
+            "block_order": 8
+          },
+          {
+            "block_label": "text",
+            "block_content": "The M270TF-XXX / M320TF-XXX needs special precautions regarding EMC and needs to be installed and put into service per the EMC information provided in the instructions for use.",
+            "block_bbox": [
+              66,
+              676,
+              1107,
+              736
+            ],
+            "block_id": 8,
+            "block_order": 9
+          },
+          {
+            "block_label": "text",
+            "block_content": "The portable and mobile RF communications equipment such as cellular phones can affect the M270TFXXX / M320TF-XXX.\n",
+            "block_bbox": [
+              65,
+              776,
+              1087,
+              834
+            ],
+            "block_id": 9,
+            "block_order": 10
+          },
+          {
+            "block_label": "image",
+            "block_content": "",
+            "block_bbox": [
+              137,
+              854,
+              232,
+              933
+            ],
+            "block_id": 10,
+            "block_order": null
+          },
+          {
+            "block_label": "figure_title",
+            "block_content": "WARNING!",
+            "block_bbox": [
+              118,
+              948,
+              253,
+              969
+            ],
+            "block_id": 11,
+            "block_order": null
+          },
+          {
+            "block_label": "text",
+            "block_content": "The use of accessories and cables other than those specified, with the exception of replacement parts sold by Winmate Inc., may result in increased emissions or decreased immunity of the M270TF-XXX / M320TF-XXX.\n",
+            "block_bbox": [
+              285,
+              876,
+              1100,
+              974
+            ],
+            "block_id": 12,
+            "block_order": 11
+          },
+          {
+            "block_label": "table",
+            "block_content": "<html><body><table><tbody><tr><td colspan=\"3\">Guidance and manufacturer's declaration-electromagnetic emissions</td></tr><tr><td colspan=\"3\">The M270TF-XXX / M320TF-XXX is intended for use in the electromagnetic environment specified below. The customer or the user of the M270TF-XXX / M320TF-XXX should assure that it is used in such an environment.</td></tr><tr><td>Emission test</td><td>Compliance</td><td>Electromagnetic environment-guidance</td></tr><tr><td>RF emissions CISPR 11</td><td>Group 1</td><td>The M270TF-XXX / M320TF-XXX uses RF energy only for its internal function. Therefore, its RF emissions are very low and are not likely to cause any interference in nearby electronic equipment.</td></tr><tr><td>RF emissions CISPR 11</td><td>Class B</td><td rowspan=\"3\">The M270TF-XXX / M320TF-XXX is suitable for use in all establishments, including domestic establishments and those directly connected to the public low-voltage power supply network that supplies buildings used for domestic purposes.</td></tr><tr><td>Harmonic emissions IEC 61000-3-2</td><td>D</td></tr><tr><td>Voltage fluctuations/flicker emissions IEC 61000-3-3</td><td>Complies</td></tr></tbody></table></body></html>",
+            "block_bbox": [
+              166,
+              1038,
+              1052,
+              1445
+            ],
+            "block_id": 13,
+            "block_order": null
+          },
+          {
+            "block_label": "footer",
+            "block_content": "Guidance and manufacturer's declaration - electromagnetic immunity ",
+            "block_bbox": [
+              92,
+              1476,
+              643,
+              1494
+            ],
+            "block_id": 14,
+            "block_order": 12
+          }
+        ],
+        "doc_preprocessor_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_orientation_classify": false,
+            "use_doc_unwarping": false
+          },
+          "angle": -1
+        },
+        "layout_det_res": {
+          "input_path": null,
+          "page_index": null,
+          "boxes": [
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9854965806007385,
+              "coordinate": [
+                102.1541748046875,
+                413.46881103515625,
+                1113.1158447265625,
+                587.8388671875
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.983649492263794,
+              "coordinate": [
+                101.573974609375,
+                71.39966583251953,
+                1130.3837890625,
+                206.07794189453125
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.981238842010498,
+              "coordinate": [
+                102.57229614257812,
+                299.979736328125,
+                1125.8150634765625,
+                397.5184326171875
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9797099828720093,
+              "coordinate": [
+                285.48779296875,
+                876.3177490234375,
+                1100.75927734375,
+                974.3192138671875
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9743040800094604,
+              "coordinate": [
+                65.91464233398438,
+                776.4490966796875,
+                1087.858154296875,
+                834.8355712890625
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9740062355995178,
+              "coordinate": [
+                66.21026611328125,
+                676.5289306640625,
+                1107.505126953125,
+                736.989990234375
+              ]
+            },
+            {
+              "cls_id": 8,
+              "label": "table",
+              "score": 0.9728230237960815,
+              "coordinate": [
+                166.77069091796875,
+                1038.797119140625,
+                1052.705078125,
+                1445.48681640625
+              ]
+            },
+            {
+              "cls_id": 0,
+              "label": "paragraph_title",
+              "score": 0.9407246112823486,
+              "coordinate": [
+                68.22247314453125,
+                627.8892822265625,
+                722.4402465820312,
+                649.147216796875
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.930503785610199,
+              "coordinate": [
+                101.92434692382812,
+                262.005859375,
+                849.483642578125,
+                283.750244140625
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9280304908752441,
+              "coordinate": [
+                102.815185546875,
+                223.55294799804688,
+                632.0657958984375,
+                245.29180908203125
+              ]
+            },
+            {
+              "cls_id": 1,
+              "label": "image",
+              "score": 0.9068078994750977,
+              "coordinate": [
+                137.83984375,
+                854.1214599609375,
+                232.6920166015625,
+                933.2659912109375
+              ]
+            },
+            {
+              "cls_id": 0,
+              "label": "paragraph_title",
+              "score": 0.8288312554359436,
+              "coordinate": [
+                83.13868713378906,
+                23.324447631835938,
+                376.14044189453125,
+                44.95800018310547
+              ]
+            },
+            {
+              "cls_id": 3,
+              "label": "number",
+              "score": 0.7907221913337708,
+              "coordinate": [
+                31.277721405029297,
+                25.075742721557617,
+                57.68050003051758,
+                44.02409362792969
+              ]
+            },
+            {
+              "cls_id": 6,
+              "label": "figure_title",
+              "score": 0.769992470741272,
+              "coordinate": [
+                118.18634796142578,
+                948.0300903320312,
+                253.32977294921875,
+                969.9121704101562
+              ]
+            },
+            {
+              "cls_id": 14,
+              "label": "footer",
+              "score": 0.7388892769813538,
+              "coordinate": [
+                92.35433959960938,
+                1476.2169189453125,
+                643.8516845703125,
+                1494.5950927734375
+              ]
+            }
+          ]
+        },
+        "overall_ocr_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_preprocessor": false,
+            "use_textline_orientation": true
+          },
+          "dt_polys": [
+            [
+              [
+                30,
+                23
+              ],
+              [
+                61,
+                23
+              ],
+              [
+                61,
+                48
+              ],
+              [
+                30,
+                48
+              ]
+            ],
+            [
+              [
+                83,
+                23
+              ],
+              [
+                377,
+                24
+              ],
+              [
+                377,
+                48
+              ],
+              [
+                83,
+                47
+              ]
+            ],
+            [
+              [
+                105,
+                72
+              ],
+              [
+                1131,
+                72
+              ],
+              [
+                1131,
+                95
+              ],
+              [
+                105,
+                95
+              ]
+            ],
+            [
+              [
+                142,
+                111
+              ],
+              [
+                1100,
+                111
+              ],
+              [
+                1100,
+                134
+              ],
+              [
+                142,
+                134
+              ]
+            ],
+            [
+              [
+                142,
+                148
+              ],
+              [
+                1105,
+                148
+              ],
+              [
+                1105,
+                171
+              ],
+              [
+                142,
+                171
+              ]
+            ],
+            [
+              [
+                142,
+                187
+              ],
+              [
+                377,
+                186
+              ],
+              [
+                378,
+                207
+              ],
+              [
+                142,
+                208
+              ]
+            ],
+            [
+              [
+                105,
+                225
+              ],
+              [
+                631,
+                225
+              ],
+              [
+                631,
+                248
+              ],
+              [
+                105,
+                248
+              ]
+            ],
+            [
+              [
+                105,
+                262
+              ],
+              [
+                849,
+                262
+              ],
+              [
+                849,
+                285
+              ],
+              [
+                105,
+                285
+              ]
+            ],
+            [
+              [
+                104,
+                299
+              ],
+              [
+                1126,
+                300
+              ],
+              [
+                1126,
+                324
+              ],
+              [
+                104,
+                323
+              ]
+            ],
+            [
+              [
+                141,
+                338
+              ],
+              [
+                1090,
+                338
+              ],
+              [
+                1090,
+                360
+              ],
+              [
+                141,
+                360
+              ]
+            ],
+            [
+              [
+                142,
+                378
+              ],
+              [
+                513,
+                378
+              ],
+              [
+                513,
+                398
+              ],
+              [
+                142,
+                398
+              ]
+            ],
+            [
+              [
+                105,
+                414
+              ],
+              [
+                1082,
+                414
+              ],
+              [
+                1082,
+                438
+              ],
+              [
+                105,
+                438
+              ]
+            ],
+            [
+              [
+                142,
+                452
+              ],
+              [
+                1113,
+                452
+              ],
+              [
+                1113,
+                475
+              ],
+              [
+                142,
+                475
+              ]
+            ],
+            [
+              [
+                141,
+                489
+              ],
+              [
+                1104,
+                491
+              ],
+              [
+                1104,
+                515
+              ],
+              [
+                141,
+                513
+              ]
+            ],
+            [
+              [
+                141,
+                529
+              ],
+              [
+                1106,
+                529
+              ],
+              [
+                1106,
+                551
+              ],
+              [
+                141,
+                551
+              ]
+            ],
+            [
+              [
+                142,
+                567
+              ],
+              [
+                632,
+                567
+              ],
+              [
+                632,
+                590
+              ],
+              [
+                142,
+                590
+              ]
+            ],
+            [
+              [
+                70,
+                628
+              ],
+              [
+                723,
+                628
+              ],
+              [
+                723,
+                650
+              ],
+              [
+                70,
+                650
+              ]
+            ],
+            [
+              [
+                68,
+                676
+              ],
+              [
+                1109,
+                677
+              ],
+              [
+                1109,
+                700
+              ],
+              [
+                68,
+                699
+              ]
+            ],
+            [
+              [
+                69,
+                716
+              ],
+              [
+                812,
+                716
+              ],
+              [
+                812,
+                739
+              ],
+              [
+                69,
+                739
+              ]
+            ],
+            [
+              [
+                68,
+                777
+              ],
+              [
+                1089,
+                776
+              ],
+              [
+                1089,
+                799
+              ],
+              [
+                68,
+                800
+              ]
+            ],
+            [
+              [
+                69,
+                816
+              ],
+              [
+                272,
+                816
+              ],
+              [
+                272,
+                837
+              ],
+              [
+                69,
+                837
+              ]
+            ],
+            [
+              [
+                290,
+                877
+              ],
+              [
+                1103,
+                877
+              ],
+              [
+                1103,
+                900
+              ],
+              [
+                290,
+                900
+              ]
+            ],
+            [
+              [
+                290,
+                916
+              ],
+              [
+                1048,
+                916
+              ],
+              [
+                1048,
+                939
+              ],
+              [
+                290,
+                939
+              ]
+            ],
+            [
+              [
+                118,
+                948
+              ],
+              [
+                256,
+                948
+              ],
+              [
+                256,
+                972
+              ],
+              [
+                118,
+                972
+              ]
+            ],
+            [
+              [
+                290,
+                953
+              ],
+              [
+                847,
+                953
+              ],
+              [
+                847,
+                976
+              ],
+              [
+                290,
+                976
+              ]
+            ],
+            [
+              [
+                169,
+                1043
+              ],
+              [
+                720,
+                1044
+              ],
+              [
+                720,
+                1064
+              ],
+              [
+                169,
+                1063
+              ]
+            ],
+            [
+              [
+                184,
+                1072
+              ],
+              [
+                1026,
+                1073
+              ],
+              [
+                1026,
+                1093
+              ],
+              [
+                184,
+                1092
+              ]
+            ],
+            [
+              [
+                186,
+                1095
+              ],
+              [
+                991,
+                1095
+              ],
+              [
+                991,
+                1112
+              ],
+              [
+                186,
+                1112
+              ]
+            ],
+            [
+              [
+                184,
+                1115
+              ],
+              [
+                293,
+                1115
+              ],
+              [
+                293,
+                1135
+              ],
+              [
+                184,
+                1135
+              ]
+            ],
+            [
+              [
+                271,
+                1143
+              ],
+              [
+                382,
+                1143
+              ],
+              [
+                382,
+                1163
+              ],
+              [
+                271,
+                1163
+              ]
+            ],
+            [
+              [
+                504,
+                1143
+              ],
+              [
+                603,
+                1143
+              ],
+              [
+                603,
+                1164
+              ],
+              [
+                504,
+                1164
+              ]
+            ],
+            [
+              [
+                690,
+                1142
+              ],
+              [
+                1005,
+                1143
+              ],
+              [
+                1005,
+                1163
+              ],
+              [
+                689,
+                1162
+              ]
+            ],
+            [
+              [
+                639,
+                1176
+              ],
+              [
+                1045,
+                1178
+              ],
+              [
+                1045,
+                1198
+              ],
+              [
+                639,
+                1196
+              ]
+            ],
+            [
+              [
+                517,
+                1206
+              ],
+              [
+                590,
+                1206
+              ],
+              [
+                590,
+                1231
+              ],
+              [
+                517,
+                1231
+              ]
+            ],
+            [
+              [
+                638,
+                1198
+              ],
+              [
+                1003,
+                1197
+              ],
+              [
+                1003,
+                1217
+              ],
+              [
+                638,
+                1218
+              ]
+            ],
+            [
+              [
+                185,
+                1208
+              ],
+              [
+                381,
+                1208
+              ],
+              [
+                381,
+                1228
+              ],
+              [
+                185,
+                1228
+              ]
+            ],
+            [
+              [
+                639,
+                1220
+              ],
+              [
+                1038,
+                1220
+              ],
+              [
+                1038,
+                1237
+              ],
+              [
+                639,
+                1237
+              ]
+            ],
+            [
+              [
+                641,
+                1241
+              ],
+              [
+                1027,
+                1241
+              ],
+              [
+                1027,
+                1258
+              ],
+              [
+                641,
+                1258
+              ]
+            ],
+            [
+              [
+                184,
+                1276
+              ],
+              [
+                299,
+                1276
+              ],
+              [
+                299,
+                1296
+              ],
+              [
+                184,
+                1296
+              ]
+            ],
+            [
+              [
+                519,
+                1285
+              ],
+              [
+                588,
+                1285
+              ],
+              [
+                588,
+                1307
+              ],
+              [
+                519,
+                1307
+              ]
+            ],
+            [
+              [
+                186,
+                1297
+              ],
+              [
+                269,
+                1297
+              ],
+              [
+                269,
+                1315
+              ],
+              [
+                186,
+                1315
+              ]
+            ],
+            [
+              [
+                640,
+                1306
+              ],
+              [
+                1024,
+                1307
+              ],
+              [
+                1024,
+                1325
+              ],
+              [
+                640,
+                1324
+              ]
+            ],
+            [
+              [
+                183,
+                1333
+              ],
+              [
+                348,
+                1333
+              ],
+              [
+                348,
+                1352
+              ],
+              [
+                183,
+                1352
+              ]
+            ],
+            [
+              [
+                640,
+                1329
+              ],
+              [
+                993,
+                1329
+              ],
+              [
+                993,
+                1345
+              ],
+              [
+                640,
+                1345
+              ]
+            ],
+            [
+              [
+                542,
+                1342
+              ],
+              [
+                565,
+                1342
+              ],
+              [
+                565,
+                1365
+              ],
+              [
+                542,
+                1365
+              ]
+            ],
+            [
+              [
+                184,
+                1354
+              ],
+              [
+                307,
+                1354
+              ],
+              [
+                307,
+                1374
+              ],
+              [
+                184,
+                1374
+              ]
+            ],
+            [
+              [
+                640,
+                1349
+              ],
+              [
+                1046,
+                1349
+              ],
+              [
+                1046,
+                1366
+              ],
+              [
+                640,
+                1366
+              ]
+            ],
+            [
+              [
+                638,
+                1369
+              ],
+              [
+                1003,
+                1368
+              ],
+              [
+                1003,
+                1388
+              ],
+              [
+                638,
+                1389
+              ]
+            ],
+            [
+              [
+                186,
+                1396
+              ],
+              [
+                396,
+                1396
+              ],
+              [
+                396,
+                1413
+              ],
+              [
+                186,
+                1413
+              ]
+            ],
+            [
+              [
+                641,
+                1392
+              ],
+              [
+                1016,
+                1392
+              ],
+              [
+                1016,
+                1409
+              ],
+              [
+                641,
+                1409
+              ]
+            ],
+            [
+              [
+                513,
+                1404
+              ],
+              [
+                595,
+                1404
+              ],
+              [
+                595,
+                1428
+              ],
+              [
+                513,
+                1428
+              ]
+            ],
+            [
+              [
+                186,
+                1417
+              ],
+              [
+                390,
+                1417
+              ],
+              [
+                390,
+                1434
+              ],
+              [
+                186,
+                1434
+              ]
+            ],
+            [
+              [
+                93,
+                1475
+              ],
+              [
+                644,
+                1476
+              ],
+              [
+                644,
+                1497
+              ],
+              [
+                93,
+                1496
+              ]
+            ]
+          ],
+          "text_det_params": {
+            "limit_side_len": 736,
+            "limit_type": "min",
+            "thresh": 0.3,
+            "max_side_limit": 4000,
+            "box_thresh": 0.6,
+            "unclip_ratio": 1.5
+          },
+          "text_type": "general",
+          "textline_orientation_angles": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "text_rec_score_thresh": 0.0,
+          "return_word_box": false,
+          "rec_texts": [
+            "19",
+            "4K UHD Display User Manual",
+            "2. Furthermore, all configurations shall comply with the system standard IEC60601-1-1. Everybody who",
+            "connects additional equipment to the signal input part or signal output part configures a healthcare",
+            "system, and is therefore, responsible that the system complies with the requirements of the system",
+            "standard IEC60601-1-1.",
+            "3. If in doubt, consult the qualified service personnel.",
+            "4. The leakage current could increase when connected to other equipment.",
+            "5. For this equipment, all accessory equipment connected as noted above, must be connected to mains",
+            "via an additional isolation transformer conforming to the construction requirements of IEC60601-1",
+            "and providing at least basic insulation.",
+            "6. This equipment generates, uses, and can radiate radio frequency energy. If it is not installed and",
+            "used in accordance with the instruction manual, it may cause interference to other equipment. If this",
+            "unit causes interference (which can be determined by unplugging the power cord from the unit), try",
+            "these measures: Relocate the unit with respect to the susceptible equipment. Plug this unit and the",
+            "susceptible equipment into different branch circuit.",
+            "3.4.2 Important EMC notices for use in healthcare applications",
+            "The M270TF-XXX / M320TF-XXX needs special precautions regarding EMC and needs to be installed and",
+            "put into service per the EMC information provided in the instructions for use.",
+            "The portable and mobile RF communications equipment such as cellular phones can affect the M270TF-",
+            "XXX / M320TF-XXX.",
+            "The use of accessories and cables other than those specified, with the exception of",
+            "replacement parts sold by Winmate Inc., may result in increased emissions or",
+            "WARNING!",
+            "decreased immunity of the M270TF-XXX / M320TF-XXX.",
+            "Guidance and manufacturer's declaration-electromagnetic emissions",
+            "The M270TF-XXX / M320TF-XXX is intended for use in the electromagnetic environment specified below.",
+            "The customer or the user of the M270TF-XXX / M320TF-XXX should assure that it is used in such an",
+            "environment.",
+            "Emission test",
+            "Compliance",
+            "Electromagnetic environment-guidance",
+            "The M270TF-XXX / M320TF-XXX uses RF energy",
+            "Group 1",
+            "only for its internal function. Therefore, its RF",
+            "RF emissions CISPR 11",
+            "emissions are very low and are not likely to cause",
+            "any interference in nearby electronic equipment.",
+            "RF emissions",
+            "Class B",
+            "CISPR 11",
+            "The M270TF-XXX / M320TF-XXX is suitable for",
+            "Harmonic emissions",
+            "use in all establishments, including domestic",
+            "D",
+            "IEC 61000-3-2",
+            "establishments and those directly connected to the",
+            "public low-voltage power supply network that",
+            "Voltage fluctuations/flicker",
+            "supplies buildings used for domestic purposes.",
+            "Complies",
+            "emissions IEC 61000-3-3",
+            "Guidance and manufacturer's declaration - electromagnetic immunity"
+          ],
+          "rec_scores": [
+            0.9999979138374329,
+            0.9888508319854736,
+            0.9975898861885071,
+            0.998765766620636,
+            0.9987704753875732,
+            0.9998220205307007,
+            0.9911302924156189,
+            0.992716372013092,
+            0.9959902763366699,
+            0.9923245906829834,
+            0.9997268915176392,
+            0.9988983273506165,
+            0.9947910904884338,
+            0.9970323443412781,
+            0.9909899234771729,
+            0.9996936321258545,
+            0.9998925924301147,
+            0.9994123578071594,
+            0.9986876249313354,
+            0.9908047318458557,
+            0.9829326868057251,
+            0.9990378022193909,
+            0.9905753135681152,
+            0.9996814131736755,
+            0.9943076372146606,
+            0.9999814629554749,
+            0.9978726506233215,
+            0.9931468963623047,
+            0.9999963641166687,
+            0.9999852776527405,
+            0.9999960064888,
+            0.9999821782112122,
+            0.9877898097038269,
+            0.9498668313026428,
+            0.9898759722709656,
+            0.9997437000274658,
+            0.9938597083091736,
+            0.999442994594574,
+            0.9997453689575195,
+            0.999935507774353,
+            0.9993892908096313,
+            0.9937009811401367,
+            0.9999911189079285,
+            0.9877479672431946,
+            0.9999649524688721,
+            0.999864935874939,
+            0.9955461025238037,
+            0.999977707862854,
+            0.9989891052246094,
+            0.9998997449874878,
+            0.9999950528144836,
+            0.9997833371162415,
+            0.9999347925186157
+          ],
+          "rec_polys": [
+            [
+              [
+                30,
+                23
+              ],
+              [
+                61,
+                23
+              ],
+              [
+                61,
+                48
+              ],
+              [
+                30,
+                48
+              ]
+            ],
+            [
+              [
+                83,
+                23
+              ],
+              [
+                377,
+                24
+              ],
+              [
+                377,
+                48
+              ],
+              [
+                83,
+                47
+              ]
+            ],
+            [
+              [
+                105,
+                72
+              ],
+              [
+                1131,
+                72
+              ],
+              [
+                1131,
+                95
+              ],
+              [
+                105,
+                95
+              ]
+            ],
+            [
+              [
+                142,
+                111
+              ],
+              [
+                1100,
+                111
+              ],
+              [
+                1100,
+                134
+              ],
+              [
+                142,
+                134
+              ]
+            ],
+            [
+              [
+                142,
+                148
+              ],
+              [
+                1105,
+                148
+              ],
+              [
+                1105,
+                171
+              ],
+              [
+                142,
+                171
+              ]
+            ],
+            [
+              [
+                142,
+                187
+              ],
+              [
+                377,
+                186
+              ],
+              [
+                378,
+                207
+              ],
+              [
+                142,
+                208
+              ]
+            ],
+            [
+              [
+                105,
+                225
+              ],
+              [
+                631,
+                225
+              ],
+              [
+                631,
+                248
+              ],
+              [
+                105,
+                248
+              ]
+            ],
+            [
+              [
+                105,
+                262
+              ],
+              [
+                849,
+                262
+              ],
+              [
+                849,
+                285
+              ],
+              [
+                105,
+                285
+              ]
+            ],
+            [
+              [
+                104,
+                299
+              ],
+              [
+                1126,
+                300
+              ],
+              [
+                1126,
+                324
+              ],
+              [
+                104,
+                323
+              ]
+            ],
+            [
+              [
+                141,
+                338
+              ],
+              [
+                1090,
+                338
+              ],
+              [
+                1090,
+                360
+              ],
+              [
+                141,
+                360
+              ]
+            ],
+            [
+              [
+                142,
+                378
+              ],
+              [
+                513,
+                378
+              ],
+              [
+                513,
+                398
+              ],
+              [
+                142,
+                398
+              ]
+            ],
+            [
+              [
+                105,
+                414
+              ],
+              [
+                1082,
+                414
+              ],
+              [
+                1082,
+                438
+              ],
+              [
+                105,
+                438
+              ]
+            ],
+            [
+              [
+                142,
+                452
+              ],
+              [
+                1113,
+                452
+              ],
+              [
+                1113,
+                475
+              ],
+              [
+                142,
+                475
+              ]
+            ],
+            [
+              [
+                141,
+                489
+              ],
+              [
+                1104,
+                491
+              ],
+              [
+                1104,
+                515
+              ],
+              [
+                141,
+                513
+              ]
+            ],
+            [
+              [
+                141,
+                529
+              ],
+              [
+                1106,
+                529
+              ],
+              [
+                1106,
+                551
+              ],
+              [
+                141,
+                551
+              ]
+            ],
+            [
+              [
+                142,
+                567
+              ],
+              [
+                632,
+                567
+              ],
+              [
+                632,
+                590
+              ],
+              [
+                142,
+                590
+              ]
+            ],
+            [
+              [
+                70,
+                628
+              ],
+              [
+                723,
+                628
+              ],
+              [
+                723,
+                650
+              ],
+              [
+                70,
+                650
+              ]
+            ],
+            [
+              [
+                68,
+                676
+              ],
+              [
+                1109,
+                677
+              ],
+              [
+                1109,
+                700
+              ],
+              [
+                68,
+                699
+              ]
+            ],
+            [
+              [
+                69,
+                716
+              ],
+              [
+                812,
+                716
+              ],
+              [
+                812,
+                739
+              ],
+              [
+                69,
+                739
+              ]
+            ],
+            [
+              [
+                68,
+                777
+              ],
+              [
+                1089,
+                776
+              ],
+              [
+                1089,
+                799
+              ],
+              [
+                68,
+                800
+              ]
+            ],
+            [
+              [
+                69,
+                816
+              ],
+              [
+                272,
+                816
+              ],
+              [
+                272,
+                837
+              ],
+              [
+                69,
+                837
+              ]
+            ],
+            [
+              [
+                290,
+                877
+              ],
+              [
+                1103,
+                877
+              ],
+              [
+                1103,
+                900
+              ],
+              [
+                290,
+                900
+              ]
+            ],
+            [
+              [
+                290,
+                916
+              ],
+              [
+                1048,
+                916
+              ],
+              [
+                1048,
+                939
+              ],
+              [
+                290,
+                939
+              ]
+            ],
+            [
+              [
+                118,
+                948
+              ],
+              [
+                256,
+                948
+              ],
+              [
+                256,
+                972
+              ],
+              [
+                118,
+                972
+              ]
+            ],
+            [
+              [
+                290,
+                953
+              ],
+              [
+                847,
+                953
+              ],
+              [
+                847,
+                976
+              ],
+              [
+                290,
+                976
+              ]
+            ],
+            [
+              [
+                169,
+                1043
+              ],
+              [
+                720,
+                1044
+              ],
+              [
+                720,
+                1064
+              ],
+              [
+                169,
+                1063
+              ]
+            ],
+            [
+              [
+                184,
+                1072
+              ],
+              [
+                1026,
+                1073
+              ],
+              [
+                1026,
+                1093
+              ],
+              [
+                184,
+                1092
+              ]
+            ],
+            [
+              [
+                186,
+                1095
+              ],
+              [
+                991,
+                1095
+              ],
+              [
+                991,
+                1112
+              ],
+              [
+                186,
+                1112
+              ]
+            ],
+            [
+              [
+                184,
+                1115
+              ],
+              [
+                293,
+                1115
+              ],
+              [
+                293,
+                1135
+              ],
+              [
+                184,
+                1135
+              ]
+            ],
+            [
+              [
+                271,
+                1143
+              ],
+              [
+                382,
+                1143
+              ],
+              [
+                382,
+                1163
+              ],
+              [
+                271,
+                1163
+              ]
+            ],
+            [
+              [
+                504,
+                1143
+              ],
+              [
+                603,
+                1143
+              ],
+              [
+                603,
+                1164
+              ],
+              [
+                504,
+                1164
+              ]
+            ],
+            [
+              [
+                690,
+                1142
+              ],
+              [
+                1005,
+                1143
+              ],
+              [
+                1005,
+                1163
+              ],
+              [
+                689,
+                1162
+              ]
+            ],
+            [
+              [
+                639,
+                1176
+              ],
+              [
+                1045,
+                1178
+              ],
+              [
+                1045,
+                1198
+              ],
+              [
+                639,
+                1196
+              ]
+            ],
+            [
+              [
+                517,
+                1206
+              ],
+              [
+                590,
+                1206
+              ],
+              [
+                590,
+                1231
+              ],
+              [
+                517,
+                1231
+              ]
+            ],
+            [
+              [
+                638,
+                1198
+              ],
+              [
+                1003,
+                1197
+              ],
+              [
+                1003,
+                1217
+              ],
+              [
+                638,
+                1218
+              ]
+            ],
+            [
+              [
+                185,
+                1208
+              ],
+              [
+                381,
+                1208
+              ],
+              [
+                381,
+                1228
+              ],
+              [
+                185,
+                1228
+              ]
+            ],
+            [
+              [
+                639,
+                1220
+              ],
+              [
+                1038,
+                1220
+              ],
+              [
+                1038,
+                1237
+              ],
+              [
+                639,
+                1237
+              ]
+            ],
+            [
+              [
+                641,
+                1241
+              ],
+              [
+                1027,
+                1241
+              ],
+              [
+                1027,
+                1258
+              ],
+              [
+                641,
+                1258
+              ]
+            ],
+            [
+              [
+                184,
+                1276
+              ],
+              [
+                299,
+                1276
+              ],
+              [
+                299,
+                1296
+              ],
+              [
+                184,
+                1296
+              ]
+            ],
+            [
+              [
+                519,
+                1285
+              ],
+              [
+                588,
+                1285
+              ],
+              [
+                588,
+                1307
+              ],
+              [
+                519,
+                1307
+              ]
+            ],
+            [
+              [
+                186,
+                1297
+              ],
+              [
+                269,
+                1297
+              ],
+              [
+                269,
+                1315
+              ],
+              [
+                186,
+                1315
+              ]
+            ],
+            [
+              [
+                640,
+                1306
+              ],
+              [
+                1024,
+                1307
+              ],
+              [
+                1024,
+                1325
+              ],
+              [
+                640,
+                1324
+              ]
+            ],
+            [
+              [
+                183,
+                1333
+              ],
+              [
+                348,
+                1333
+              ],
+              [
+                348,
+                1352
+              ],
+              [
+                183,
+                1352
+              ]
+            ],
+            [
+              [
+                640,
+                1329
+              ],
+              [
+                993,
+                1329
+              ],
+              [
+                993,
+                1345
+              ],
+              [
+                640,
+                1345
+              ]
+            ],
+            [
+              [
+                542,
+                1342
+              ],
+              [
+                565,
+                1342
+              ],
+              [
+                565,
+                1365
+              ],
+              [
+                542,
+                1365
+              ]
+            ],
+            [
+              [
+                184,
+                1354
+              ],
+              [
+                307,
+                1354
+              ],
+              [
+                307,
+                1374
+              ],
+              [
+                184,
+                1374
+              ]
+            ],
+            [
+              [
+                640,
+                1349
+              ],
+              [
+                1046,
+                1349
+              ],
+              [
+                1046,
+                1366
+              ],
+              [
+                640,
+                1366
+              ]
+            ],
+            [
+              [
+                638,
+                1369
+              ],
+              [
+                1003,
+                1368
+              ],
+              [
+                1003,
+                1388
+              ],
+              [
+                638,
+                1389
+              ]
+            ],
+            [
+              [
+                186,
+                1396
+              ],
+              [
+                396,
+                1396
+              ],
+              [
+                396,
+                1413
+              ],
+              [
+                186,
+                1413
+              ]
+            ],
+            [
+              [
+                641,
+                1392
+              ],
+              [
+                1016,
+                1392
+              ],
+              [
+                1016,
+                1409
+              ],
+              [
+                641,
+                1409
+              ]
+            ],
+            [
+              [
+                513,
+                1404
+              ],
+              [
+                595,
+                1404
+              ],
+              [
+                595,
+                1428
+              ],
+              [
+                513,
+                1428
+              ]
+            ],
+            [
+              [
+                186,
+                1417
+              ],
+              [
+                390,
+                1417
+              ],
+              [
+                390,
+                1434
+              ],
+              [
+                186,
+                1434
+              ]
+            ],
+            [
+              [
+                93,
+                1475
+              ],
+              [
+                644,
+                1476
+              ],
+              [
+                644,
+                1497
+              ],
+              [
+                93,
+                1496
+              ]
+            ]
+          ],
+          "rec_boxes": [
+            [
+              30,
+              23,
+              61,
+              48
+            ],
+            [
+              83,
+              23,
+              377,
+              48
+            ],
+            [
+              105,
+              72,
+              1131,
+              95
+            ],
+            [
+              142,
+              111,
+              1100,
+              134
+            ],
+            [
+              142,
+              148,
+              1105,
+              171
+            ],
+            [
+              142,
+              186,
+              378,
+              208
+            ],
+            [
+              105,
+              225,
+              631,
+              248
+            ],
+            [
+              105,
+              262,
+              849,
+              285
+            ],
+            [
+              104,
+              299,
+              1126,
+              324
+            ],
+            [
+              141,
+              338,
+              1090,
+              360
+            ],
+            [
+              142,
+              378,
+              513,
+              398
+            ],
+            [
+              105,
+              414,
+              1082,
+              438
+            ],
+            [
+              142,
+              452,
+              1113,
+              475
+            ],
+            [
+              141,
+              489,
+              1104,
+              515
+            ],
+            [
+              141,
+              529,
+              1106,
+              551
+            ],
+            [
+              142,
+              567,
+              632,
+              590
+            ],
+            [
+              70,
+              628,
+              723,
+              650
+            ],
+            [
+              68,
+              676,
+              1109,
+              700
+            ],
+            [
+              69,
+              716,
+              812,
+              739
+            ],
+            [
+              68,
+              776,
+              1089,
+              800
+            ],
+            [
+              69,
+              816,
+              272,
+              837
+            ],
+            [
+              290,
+              877,
+              1103,
+              900
+            ],
+            [
+              290,
+              916,
+              1048,
+              939
+            ],
+            [
+              118,
+              948,
+              256,
+              972
+            ],
+            [
+              290,
+              953,
+              847,
+              976
+            ],
+            [
+              169,
+              1043,
+              720,
+              1064
+            ],
+            [
+              184,
+              1072,
+              1026,
+              1093
+            ],
+            [
+              186,
+              1095,
+              991,
+              1112
+            ],
+            [
+              184,
+              1115,
+              293,
+              1135
+            ],
+            [
+              271,
+              1143,
+              382,
+              1163
+            ],
+            [
+              504,
+              1143,
+              603,
+              1164
+            ],
+            [
+              689,
+              1142,
+              1005,
+              1163
+            ],
+            [
+              639,
+              1176,
+              1045,
+              1198
+            ],
+            [
+              517,
+              1206,
+              590,
+              1231
+            ],
+            [
+              638,
+              1197,
+              1003,
+              1218
+            ],
+            [
+              185,
+              1208,
+              381,
+              1228
+            ],
+            [
+              639,
+              1220,
+              1038,
+              1237
+            ],
+            [
+              641,
+              1241,
+              1027,
+              1258
+            ],
+            [
+              184,
+              1276,
+              299,
+              1296
+            ],
+            [
+              519,
+              1285,
+              588,
+              1307
+            ],
+            [
+              186,
+              1297,
+              269,
+              1315
+            ],
+            [
+              640,
+              1306,
+              1024,
+              1325
+            ],
+            [
+              183,
+              1333,
+              348,
+              1352
+            ],
+            [
+              640,
+              1329,
+              993,
+              1345
+            ],
+            [
+              542,
+              1342,
+              565,
+              1365
+            ],
+            [
+              184,
+              1354,
+              307,
+              1374
+            ],
+            [
+              640,
+              1349,
+              1046,
+              1366
+            ],
+            [
+              638,
+              1368,
+              1003,
+              1389
+            ],
+            [
+              186,
+              1396,
+              396,
+              1413
+            ],
+            [
+              641,
+              1392,
+              1016,
+              1409
+            ],
+            [
+              513,
+              1404,
+              595,
+              1428
+            ],
+            [
+              186,
+              1417,
+              390,
+              1434
+            ],
+            [
+              93,
+              1475,
+              644,
+              1497
+            ]
+          ]
+        },
+        "table_res_list": [
+          {
+            "cell_box_list": [
+              [
+                168.64997744560242,
+                1041.246332168579,
+                1047.2689819335938,
+                1067.4939708709717
+              ],
+              [
+                169.2000961303711,
+                1067.2992858886719,
+                1048.9655151367188,
+                1139.0648040771484
+              ],
+              [
+                169.5651433467865,
+                1139.023193359375,
+                465.8069763183594,
+                1167.5947723388672
+              ],
+              [
+                465.7027893066406,
+                1138.9740142822266,
+                624.6049499511719,
+                1167.6858825683594
+              ],
+              [
+                624.1878356933594,
+                1138.7547149658203,
+                1048.7474365234375,
+                1167.6460723876953
+              ],
+              [
+                169.46038222312927,
+                1167.5117492675781,
+                465.7354736328125,
+                1267.7187042236328
+              ],
+              [
+                465.5912170410156,
+                1167.5704803466797,
+                624.50634765625,
+                1267.7081451416016
+              ],
+              [
+                624.3596801757812,
+                1167.4674377441406,
+                1049.2045288085938,
+                1267.4449462890625
+              ],
+              [
+                169.30786776542664,
+                1267.7407989501953,
+                465.6877136230469,
+                1324.1106872558594
+              ],
+              [
+                465.60565185546875,
+                1267.680419921875,
+                624.2327880859375,
+                1324.1591186523438
+              ],
+              [
+                624.3880004882812,
+                1267.124740600586,
+                1048.85302734375,
+                1440.8285217285156
+              ],
+              [
+                169.27204942703247,
+                1324.0640258789062,
+                465.7663879394531,
+                1383.2682800292969
+              ],
+              [
+                465.628173828125,
+                1324.1182861328125,
+                624.12548828125,
+                1383.152099609375
+              ],
+              [
+                168.96877646446228,
+                1383.1176452636719,
+                465.5859069824219,
+                1441.7671508789062
+              ],
+              [
+                465.5317687988281,
+                1383.1383666992188,
+                624.4506225585938,
+                1441.860107421875
+              ]
+            ],
+            "pred_html": "<html><body><table><tbody><tr><td colspan=\"3\">Guidance and manufacturer's declaration-electromagnetic emissions</td></tr><tr><td colspan=\"3\">The M270TF-XXX / M320TF-XXX is intended for use in the electromagnetic environment specified below. The customer or the user of the M270TF-XXX / M320TF-XXX should assure that it is used in such an environment.</td></tr><tr><td>Emission test</td><td>Compliance</td><td>Electromagnetic environment-guidance</td></tr><tr><td>RF emissions CISPR 11</td><td>Group 1</td><td>The M270TF-XXX / M320TF-XXX uses RF energy only for its internal function. Therefore, its RF emissions are very low and are not likely to cause any interference in nearby electronic equipment.</td></tr><tr><td>RF emissions CISPR 11</td><td>Class B</td><td rowspan=\"3\">The M270TF-XXX / M320TF-XXX is suitable for use in all establishments, including domestic establishments and those directly connected to the public low-voltage power supply network that supplies buildings used for domestic purposes.</td></tr><tr><td>Harmonic emissions IEC 61000-3-2</td><td>D</td></tr><tr><td>Voltage fluctuations/flicker emissions IEC 61000-3-3</td><td>Complies</td></tr></tbody></table></body></html>",
+            "table_ocr_pred": {
+              "rec_polys": [
+                [
+                  [
+                    169,
+                    1043
+                  ],
+                  [
+                    720,
+                    1044
+                  ],
+                  [
+                    720,
+                    1064
+                  ],
+                  [
+                    169,
+                    1063
+                  ]
+                ],
+                [
+                  [
+                    184,
+                    1072
+                  ],
+                  [
+                    1026,
+                    1073
+                  ],
+                  [
+                    1026,
+                    1093
+                  ],
+                  [
+                    184,
+                    1092
+                  ]
+                ],
+                [
+                  [
+                    186,
+                    1095
+                  ],
+                  [
+                    991,
+                    1095
+                  ],
+                  [
+                    991,
+                    1112
+                  ],
+                  [
+                    186,
+                    1112
+                  ]
+                ],
+                [
+                  [
+                    184,
+                    1115
+                  ],
+                  [
+                    293,
+                    1115
+                  ],
+                  [
+                    293,
+                    1135
+                  ],
+                  [
+                    184,
+                    1135
+                  ]
+                ],
+                [
+                  [
+                    271,
+                    1143
+                  ],
+                  [
+                    382,
+                    1143
+                  ],
+                  [
+                    382,
+                    1163
+                  ],
+                  [
+                    271,
+                    1163
+                  ]
+                ],
+                [
+                  [
+                    504,
+                    1143
+                  ],
+                  [
+                    603,
+                    1143
+                  ],
+                  [
+                    603,
+                    1164
+                  ],
+                  [
+                    504,
+                    1164
+                  ]
+                ],
+                [
+                  [
+                    690,
+                    1142
+                  ],
+                  [
+                    1005,
+                    1143
+                  ],
+                  [
+                    1005,
+                    1163
+                  ],
+                  [
+                    689,
+                    1162
+                  ]
+                ],
+                [
+                  [
+                    639,
+                    1176
+                  ],
+                  [
+                    1045,
+                    1178
+                  ],
+                  [
+                    1045,
+                    1198
+                  ],
+                  [
+                    639,
+                    1196
+                  ]
+                ],
+                [
+                  [
+                    517,
+                    1206
+                  ],
+                  [
+                    590,
+                    1206
+                  ],
+                  [
+                    590,
+                    1231
+                  ],
+                  [
+                    517,
+                    1231
+                  ]
+                ],
+                [
+                  [
+                    638,
+                    1198
+                  ],
+                  [
+                    1003,
+                    1197
+                  ],
+                  [
+                    1003,
+                    1217
+                  ],
+                  [
+                    638,
+                    1218
+                  ]
+                ],
+                [
+                  [
+                    185,
+                    1208
+                  ],
+                  [
+                    381,
+                    1208
+                  ],
+                  [
+                    381,
+                    1228
+                  ],
+                  [
+                    185,
+                    1228
+                  ]
+                ],
+                [
+                  [
+                    639,
+                    1220
+                  ],
+                  [
+                    1038,
+                    1220
+                  ],
+                  [
+                    1038,
+                    1237
+                  ],
+                  [
+                    639,
+                    1237
+                  ]
+                ],
+                [
+                  [
+                    641,
+                    1241
+                  ],
+                  [
+                    1027,
+                    1241
+                  ],
+                  [
+                    1027,
+                    1258
+                  ],
+                  [
+                    641,
+                    1258
+                  ]
+                ],
+                [
+                  [
+                    184,
+                    1276
+                  ],
+                  [
+                    299,
+                    1276
+                  ],
+                  [
+                    299,
+                    1296
+                  ],
+                  [
+                    184,
+                    1296
+                  ]
+                ],
+                [
+                  [
+                    519,
+                    1285
+                  ],
+                  [
+                    588,
+                    1285
+                  ],
+                  [
+                    588,
+                    1307
+                  ],
+                  [
+                    519,
+                    1307
+                  ]
+                ],
+                [
+                  [
+                    186,
+                    1297
+                  ],
+                  [
+                    269,
+                    1297
+                  ],
+                  [
+                    269,
+                    1315
+                  ],
+                  [
+                    186,
+                    1315
+                  ]
+                ],
+                [
+                  [
+                    640,
+                    1306
+                  ],
+                  [
+                    1024,
+                    1307
+                  ],
+                  [
+                    1024,
+                    1325
+                  ],
+                  [
+                    640,
+                    1324
+                  ]
+                ],
+                [
+                  [
+                    183,
+                    1333
+                  ],
+                  [
+                    348,
+                    1333
+                  ],
+                  [
+                    348,
+                    1352
+                  ],
+                  [
+                    183,
+                    1352
+                  ]
+                ],
+                [
+                  [
+                    640,
+                    1329
+                  ],
+                  [
+                    993,
+                    1329
+                  ],
+                  [
+                    993,
+                    1345
+                  ],
+                  [
+                    640,
+                    1345
+                  ]
+                ],
+                [
+                  [
+                    542,
+                    1342
+                  ],
+                  [
+                    565,
+                    1342
+                  ],
+                  [
+                    565,
+                    1365
+                  ],
+                  [
+                    542,
+                    1365
+                  ]
+                ],
+                [
+                  [
+                    184,
+                    1354
+                  ],
+                  [
+                    307,
+                    1354
+                  ],
+                  [
+                    307,
+                    1374
+                  ],
+                  [
+                    184,
+                    1374
+                  ]
+                ],
+                [
+                  [
+                    640,
+                    1349
+                  ],
+                  [
+                    1046,
+                    1349
+                  ],
+                  [
+                    1046,
+                    1366
+                  ],
+                  [
+                    640,
+                    1366
+                  ]
+                ],
+                [
+                  [
+                    638,
+                    1369
+                  ],
+                  [
+                    1003,
+                    1368
+                  ],
+                  [
+                    1003,
+                    1388
+                  ],
+                  [
+                    638,
+                    1389
+                  ]
+                ],
+                [
+                  [
+                    186,
+                    1396
+                  ],
+                  [
+                    396,
+                    1396
+                  ],
+                  [
+                    396,
+                    1413
+                  ],
+                  [
+                    186,
+                    1413
+                  ]
+                ],
+                [
+                  [
+                    641,
+                    1392
+                  ],
+                  [
+                    1016,
+                    1392
+                  ],
+                  [
+                    1016,
+                    1409
+                  ],
+                  [
+                    641,
+                    1409
+                  ]
+                ],
+                [
+                  [
+                    513,
+                    1404
+                  ],
+                  [
+                    595,
+                    1404
+                  ],
+                  [
+                    595,
+                    1428
+                  ],
+                  [
+                    513,
+                    1428
+                  ]
+                ],
+                [
+                  [
+                    186,
+                    1417
+                  ],
+                  [
+                    390,
+                    1417
+                  ],
+                  [
+                    390,
+                    1434
+                  ],
+                  [
+                    186,
+                    1434
+                  ]
+                ]
+              ],
+              "rec_texts": [
+                "Guidance and manufacturer's declaration-electromagnetic emissions",
+                "The M270TF-XXX / M320TF-XXX is intended for use in the electromagnetic environment specified below.",
+                "The customer or the user of the M270TF-XXX / M320TF-XXX should assure that it is used in such an",
+                "environment.",
+                "Emission test",
+                "Compliance",
+                "Electromagnetic environment-guidance",
+                "The M270TF-XXX / M320TF-XXX uses RF energy",
+                "Group 1",
+                "only for its internal function. Therefore, its RF",
+                "RF emissions CISPR 11",
+                "emissions are very low and are not likely to cause",
+                "any interference in nearby electronic equipment.",
+                "RF emissions",
+                "Class B",
+                "CISPR 11",
+                "The M270TF-XXX / M320TF-XXX is suitable for",
+                "Harmonic emissions",
+                "use in all establishments, including domestic",
+                "D",
+                "IEC 61000-3-2",
+                "establishments and those directly connected to the",
+                "public low-voltage power supply network that",
+                "Voltage fluctuations/flicker",
+                "supplies buildings used for domestic purposes.",
+                "Complies",
+                "emissions IEC 61000-3-3"
+              ],
+              "rec_scores": [
+                0.9999814629554749,
+                0.9978726506233215,
+                0.9931468963623047,
+                0.9999963641166687,
+                0.9999852776527405,
+                0.9999960064888,
+                0.9999821782112122,
+                0.9877898097038269,
+                0.9498668313026428,
+                0.9898759722709656,
+                0.9997437000274658,
+                0.9938597083091736,
+                0.999442994594574,
+                0.9997453689575195,
+                0.999935507774353,
+                0.9993892908096313,
+                0.9937009811401367,
+                0.9999911189079285,
+                0.9877479672431946,
+                0.9999649524688721,
+                0.999864935874939,
+                0.9955461025238037,
+                0.999977707862854,
+                0.9989891052246094,
+                0.9998997449874878,
+                0.9999950528144836,
+                0.9997833371162415
+              ],
+              "rec_boxes": [
+                [
+                  169,
+                  1043,
+                  720,
+                  1064
+                ],
+                [
+                  184,
+                  1072,
+                  1026,
+                  1093
+                ],
+                [
+                  186,
+                  1095,
+                  991,
+                  1112
+                ],
+                [
+                  184,
+                  1115,
+                  293,
+                  1135
+                ],
+                [
+                  271,
+                  1143,
+                  382,
+                  1163
+                ],
+                [
+                  504,
+                  1143,
+                  603,
+                  1164
+                ],
+                [
+                  689,
+                  1142,
+                  1005,
+                  1163
+                ],
+                [
+                  639,
+                  1176,
+                  1045,
+                  1198
+                ],
+                [
+                  517,
+                  1206,
+                  590,
+                  1231
+                ],
+                [
+                  638,
+                  1197,
+                  1003,
+                  1218
+                ],
+                [
+                  185,
+                  1208,
+                  381,
+                  1228
+                ],
+                [
+                  639,
+                  1220,
+                  1038,
+                  1237
+                ],
+                [
+                  641,
+                  1241,
+                  1027,
+                  1258
+                ],
+                [
+                  184,
+                  1276,
+                  299,
+                  1296
+                ],
+                [
+                  519,
+                  1285,
+                  588,
+                  1307
+                ],
+                [
+                  186,
+                  1297,
+                  269,
+                  1315
+                ],
+                [
+                  640,
+                  1306,
+                  1024,
+                  1325
+                ],
+                [
+                  183,
+                  1333,
+                  348,
+                  1352
+                ],
+                [
+                  640,
+                  1329,
+                  993,
+                  1345
+                ],
+                [
+                  542,
+                  1342,
+                  565,
+                  1365
+                ],
+                [
+                  184,
+                  1354,
+                  307,
+                  1374
+                ],
+                [
+                  640,
+                  1349,
+                  1046,
+                  1366
+                ],
+                [
+                  638,
+                  1368,
+                  1003,
+                  1389
+                ],
+                [
+                  186,
+                  1396,
+                  396,
+                  1413
+                ],
+                [
+                  641,
+                  1392,
+                  1016,
+                  1409
+                ],
+                [
+                  513,
+                  1404,
+                  595,
+                  1428
+                ],
+                [
+                  186,
+                  1417,
+                  390,
+                  1434
+                ]
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "blocks": [
+      {
+        "element_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p20:structure:0",
+        "id_origin": "project_generated",
+        "page_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p20",
+        "source": "pp_structure_v3",
+        "source_list_index": 0,
+        "model_block_id": 0,
+        "model_block_order": 1,
+        "model_group_id": null,
+        "label": "number",
+        "content": "19",
+        "bbox_image_pixels": [
+          31.0,
+          25.0,
+          57.0,
+          44.0
+        ],
+        "polygon_pdf_points": [
+          [
+            15.5,
+            12.5
+          ],
+          [
+            28.5,
+            12.5
+          ],
+          [
+            28.5,
+            22.0
+          ],
+          [
+            15.5,
+            22.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          15.5,
+          12.5,
+          28.5,
+          22.0
+        ]
+      },
+      {
+        "element_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p20:structure:1",
+        "id_origin": "project_generated",
+        "page_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p20",
+        "source": "pp_structure_v3",
+        "source_list_index": 1,
+        "model_block_id": 1,
+        "model_block_order": 2,
+        "model_group_id": null,
+        "label": "paragraph_title",
+        "content": "4K UHD Display User Manual ",
+        "bbox_image_pixels": [
+          83.0,
+          23.0,
+          376.0,
+          44.0
+        ],
+        "polygon_pdf_points": [
+          [
+            41.5,
+            11.5
+          ],
+          [
+            188.0,
+            11.5
+          ],
+          [
+            188.0,
+            22.0
+          ],
+          [
+            41.5,
+            22.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          41.5,
+          11.5,
+          188.0,
+          22.0
+        ]
+      },
+      {
+        "element_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p20:structure:2",
+        "id_origin": "project_generated",
+        "page_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p20",
+        "source": "pp_structure_v3",
+        "source_list_index": 2,
+        "model_block_id": 2,
+        "model_block_order": 3,
+        "model_group_id": null,
+        "label": "text",
+        "content": "2. Furthermore, all configurations shall comply with the system standard IEC60601-1-1. Everybody who connects additional equipment to the signal input part or signal output part configures a healthcare system, and is therefore, responsible that the system complies with the requirements of the system standard IEC60601-1-1.\n",
+        "bbox_image_pixels": [
+          101.0,
+          71.0,
+          1130.0,
+          206.0
+        ],
+        "polygon_pdf_points": [
+          [
+            50.5,
+            35.5
+          ],
+          [
+            565.0,
+            35.5
+          ],
+          [
+            565.0,
+            103.0
+          ],
+          [
+            50.5,
+            103.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          50.5,
+          35.5,
+          565.0,
+          103.0
+        ]
+      },
+      {
+        "element_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p20:structure:3",
+        "id_origin": "project_generated",
+        "page_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p20",
+        "source": "pp_structure_v3",
+        "source_list_index": 3,
+        "model_block_id": 3,
+        "model_block_order": 4,
+        "model_group_id": null,
+        "label": "text",
+        "content": "3. If in doubt, consult the qualified service personnel.",
+        "bbox_image_pixels": [
+          102.0,
+          223.0,
+          632.0,
+          245.0
+        ],
+        "polygon_pdf_points": [
+          [
+            51.0,
+            111.5
+          ],
+          [
+            316.0,
+            111.5
+          ],
+          [
+            316.0,
+            122.5
+          ],
+          [
+            51.0,
+            122.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          51.0,
+          111.5,
+          316.0,
+          122.5
+        ]
+      },
+      {
+        "element_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p20:structure:4",
+        "id_origin": "project_generated",
+        "page_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p20",
+        "source": "pp_structure_v3",
+        "source_list_index": 4,
+        "model_block_id": 4,
+        "model_block_order": 5,
+        "model_group_id": null,
+        "label": "text",
+        "content": "4. The leakage current could increase when connected to other equipment.",
+        "bbox_image_pixels": [
+          101.0,
+          262.0,
+          849.0,
+          283.0
+        ],
+        "polygon_pdf_points": [
+          [
+            50.5,
+            131.0
+          ],
+          [
+            424.5,
+            131.0
+          ],
+          [
+            424.5,
+            141.5
+          ],
+          [
+            50.5,
+            141.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          50.5,
+          131.0,
+          424.5,
+          141.5
+        ]
+      },
+      {
+        "element_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p20:structure:5",
+        "id_origin": "project_generated",
+        "page_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p20",
+        "source": "pp_structure_v3",
+        "source_list_index": 5,
+        "model_block_id": 5,
+        "model_block_order": 6,
+        "model_group_id": null,
+        "label": "text",
+        "content": "5. For this equipment, all accessory equipment connected as noted above, must be connected to mains via an additional isolation transformer conforming to the construction requirements of IEC60601-1and providing at least basic insulation.\n",
+        "bbox_image_pixels": [
+          102.0,
+          299.0,
+          1125.0,
+          397.0
+        ],
+        "polygon_pdf_points": [
+          [
+            51.0,
+            149.5
+          ],
+          [
+            562.5,
+            149.5
+          ],
+          [
+            562.5,
+            198.5
+          ],
+          [
+            51.0,
+            198.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          51.0,
+          149.5,
+          562.5,
+          198.5
+        ]
+      },
+      {
+        "element_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p20:structure:6",
+        "id_origin": "project_generated",
+        "page_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p20",
+        "source": "pp_structure_v3",
+        "source_list_index": 6,
+        "model_block_id": 6,
+        "model_block_order": 7,
+        "model_group_id": null,
+        "label": "text",
+        "content": "6. This equipment generates, uses, and can radiate radio frequency energy. If it is not installed and used in accordance with the instruction manual, it may cause interference to other equipment. If this unit causes interference (which can be determined by unplugging the power cord from the unit), try these measures: Relocate the unit with respect to the susceptible equipment. Plug this unit and the susceptible equipment into different branch circuit.\n",
+        "bbox_image_pixels": [
+          102.0,
+          413.0,
+          1113.0,
+          587.0
+        ],
+        "polygon_pdf_points": [
+          [
+            51.0,
+            206.5
+          ],
+          [
+            556.5,
+            206.5
+          ],
+          [
+            556.5,
+            293.5
+          ],
+          [
+            51.0,
+            293.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          51.0,
+          206.5,
+          556.5,
+          293.5
+        ]
+      },
+      {
+        "element_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p20:structure:7",
+        "id_origin": "project_generated",
+        "page_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p20",
+        "source": "pp_structure_v3",
+        "source_list_index": 7,
+        "model_block_id": 7,
+        "model_block_order": 8,
+        "model_group_id": null,
+        "label": "paragraph_title",
+        "content": "3.4.2 Important EMC notices for use in healthcare applications ",
+        "bbox_image_pixels": [
+          68.0,
+          627.0,
+          722.0,
+          649.0
+        ],
+        "polygon_pdf_points": [
+          [
+            34.0,
+            313.5
+          ],
+          [
+            361.0,
+            313.5
+          ],
+          [
+            361.0,
+            324.5
+          ],
+          [
+            34.0,
+            324.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          34.0,
+          313.5,
+          361.0,
+          324.5
+        ]
+      },
+      {
+        "element_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p20:structure:8",
+        "id_origin": "project_generated",
+        "page_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p20",
+        "source": "pp_structure_v3",
+        "source_list_index": 8,
+        "model_block_id": 8,
+        "model_block_order": 9,
+        "model_group_id": null,
+        "label": "text",
+        "content": "The M270TF-XXX / M320TF-XXX needs special precautions regarding EMC and needs to be installed and put into service per the EMC information provided in the instructions for use.",
+        "bbox_image_pixels": [
+          66.0,
+          676.0,
+          1107.0,
+          736.0
+        ],
+        "polygon_pdf_points": [
+          [
+            33.0,
+            338.0
+          ],
+          [
+            553.5,
+            338.0
+          ],
+          [
+            553.5,
+            368.0
+          ],
+          [
+            33.0,
+            368.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          33.0,
+          338.0,
+          553.5,
+          368.0
+        ]
+      },
+      {
+        "element_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p20:structure:9",
+        "id_origin": "project_generated",
+        "page_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p20",
+        "source": "pp_structure_v3",
+        "source_list_index": 9,
+        "model_block_id": 9,
+        "model_block_order": 10,
+        "model_group_id": null,
+        "label": "text",
+        "content": "The portable and mobile RF communications equipment such as cellular phones can affect the M270TFXXX / M320TF-XXX.\n",
+        "bbox_image_pixels": [
+          65.0,
+          776.0,
+          1087.0,
+          834.0
+        ],
+        "polygon_pdf_points": [
+          [
+            32.5,
+            388.0
+          ],
+          [
+            543.5,
+            388.0
+          ],
+          [
+            543.5,
+            417.0
+          ],
+          [
+            32.5,
+            417.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          32.5,
+          388.0,
+          543.5,
+          417.0
+        ]
+      },
+      {
+        "element_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p20:structure:10",
+        "id_origin": "project_generated",
+        "page_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p20",
+        "source": "pp_structure_v3",
+        "source_list_index": 10,
+        "model_block_id": 10,
+        "model_block_order": null,
+        "model_group_id": null,
+        "label": "image",
+        "content": "",
+        "bbox_image_pixels": [
+          137.0,
+          854.0,
+          232.0,
+          933.0
+        ],
+        "polygon_pdf_points": [
+          [
+            68.5,
+            427.0
+          ],
+          [
+            116.0,
+            427.0
+          ],
+          [
+            116.0,
+            466.5
+          ],
+          [
+            68.5,
+            466.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          68.5,
+          427.0,
+          116.0,
+          466.5
+        ]
+      },
+      {
+        "element_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p20:structure:11",
+        "id_origin": "project_generated",
+        "page_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p20",
+        "source": "pp_structure_v3",
+        "source_list_index": 11,
+        "model_block_id": 11,
+        "model_block_order": null,
+        "model_group_id": null,
+        "label": "figure_title",
+        "content": "WARNING!",
+        "bbox_image_pixels": [
+          118.0,
+          948.0,
+          253.0,
+          969.0
+        ],
+        "polygon_pdf_points": [
+          [
+            59.0,
+            474.0
+          ],
+          [
+            126.5,
+            474.0
+          ],
+          [
+            126.5,
+            484.5
+          ],
+          [
+            59.0,
+            484.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          59.0,
+          474.0,
+          126.5,
+          484.5
+        ]
+      },
+      {
+        "element_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p20:structure:12",
+        "id_origin": "project_generated",
+        "page_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p20",
+        "source": "pp_structure_v3",
+        "source_list_index": 12,
+        "model_block_id": 12,
+        "model_block_order": 11,
+        "model_group_id": null,
+        "label": "text",
+        "content": "The use of accessories and cables other than those specified, with the exception of replacement parts sold by Winmate Inc., may result in increased emissions or decreased immunity of the M270TF-XXX / M320TF-XXX.\n",
+        "bbox_image_pixels": [
+          285.0,
+          876.0,
+          1100.0,
+          974.0
+        ],
+        "polygon_pdf_points": [
+          [
+            142.5,
+            438.0
+          ],
+          [
+            550.0,
+            438.0
+          ],
+          [
+            550.0,
+            487.0
+          ],
+          [
+            142.5,
+            487.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          142.5,
+          438.0,
+          550.0,
+          487.0
+        ]
+      },
+      {
+        "element_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p20:structure:13",
+        "id_origin": "project_generated",
+        "page_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p20",
+        "source": "pp_structure_v3",
+        "source_list_index": 13,
+        "model_block_id": 13,
+        "model_block_order": null,
+        "model_group_id": null,
+        "label": "table",
+        "content": "<html><body><table><tbody><tr><td colspan=\"3\">Guidance and manufacturer's declaration-electromagnetic emissions</td></tr><tr><td colspan=\"3\">The M270TF-XXX / M320TF-XXX is intended for use in the electromagnetic environment specified below. The customer or the user of the M270TF-XXX / M320TF-XXX should assure that it is used in such an environment.</td></tr><tr><td>Emission test</td><td>Compliance</td><td>Electromagnetic environment-guidance</td></tr><tr><td>RF emissions CISPR 11</td><td>Group 1</td><td>The M270TF-XXX / M320TF-XXX uses RF energy only for its internal function. Therefore, its RF emissions are very low and are not likely to cause any interference in nearby electronic equipment.</td></tr><tr><td>RF emissions CISPR 11</td><td>Class B</td><td rowspan=\"3\">The M270TF-XXX / M320TF-XXX is suitable for use in all establishments, including domestic establishments and those directly connected to the public low-voltage power supply network that supplies buildings used for domestic purposes.</td></tr><tr><td>Harmonic emissions IEC 61000-3-2</td><td>D</td></tr><tr><td>Voltage fluctuations/flicker emissions IEC 61000-3-3</td><td>Complies</td></tr></tbody></table></body></html>",
+        "bbox_image_pixels": [
+          166.0,
+          1038.0,
+          1052.0,
+          1445.0
+        ],
+        "polygon_pdf_points": [
+          [
+            83.0,
+            519.0
+          ],
+          [
+            526.0,
+            519.0
+          ],
+          [
+            526.0,
+            722.5
+          ],
+          [
+            83.0,
+            722.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          83.0,
+          519.0,
+          526.0,
+          722.5
+        ]
+      },
+      {
+        "element_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p20:structure:14",
+        "id_origin": "project_generated",
+        "page_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p20",
+        "source": "pp_structure_v3",
+        "source_list_index": 14,
+        "model_block_id": 14,
+        "model_block_order": 12,
+        "model_group_id": null,
+        "label": "footer",
+        "content": "Guidance and manufacturer's declaration - electromagnetic immunity ",
+        "bbox_image_pixels": [
+          92.0,
+          1476.0,
+          643.0,
+          1494.0
+        ],
+        "polygon_pdf_points": [
+          [
+            46.0,
+            738.0
+          ],
+          [
+            321.5,
+            738.0
+          ],
+          [
+            321.5,
+            747.0
+          ],
+          [
+            46.0,
+            747.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          46.0,
+          738.0,
+          321.5,
+          747.0
+        ]
+      }
+    ],
+    "block_count": 15,
+    "character_count": 3004,
+    "input_image": {
+      "width": 1224,
+      "height": 1584,
+      "color_order": "BGR",
+      "coordinate_system": "rendered_page_image_pixels"
+    },
+    "result_images": {
+      "status": "ok",
+      "items": [
+        {
+          "reference": "imgs/img_in_image_box_137_854_232_933.jpg",
+          "path": "documents/f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a/page_00020/imgs/img_in_image_box_137_854_232_933.jpg",
+          "sha256": "c3b55a95f8428eb1a095b73a3d89fc1ddfeae2ffb8cb2fbd270325989ba7df3d"
+        },
+        {
+          "reference": "imgs/img_in_table_box_166_1038_1052_1445.jpg",
+          "path": "documents/f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a/page_00020/imgs/img_in_table_box_166_1038_1052_1445.jpg",
+          "sha256": "1396e5aa33861d7baab956566e3f05bb77529092cdaea97fe59476e439cb0bfa"
+        }
+      ]
+    },
+    "elapsed_seconds": 61.588732414878905,
+    "project_textline_orientation": {
+      "classified_180": 0,
+      "kept_upright": 0,
+      "lines": []
+    },
+    "coordinate_status": "ok"
+  },
+  "review": {
+    "review_page_number": 20,
+    "status": "ok",
+    "drawn_count": 15,
+    "warnings": [],
+    "boundary_rounding": [],
+    "boundary_tolerance_points": 0.5,
+    "json_path": "documents/f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a/page_00020.json",
+    "path": "documents/f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a/review_structure.pdf"
+  },
+  "elapsed_seconds": 63.06053292006254,
+  "experiment": {
+    "run_id": "f7ec070b-d496-4b96-996a-84a707705dc7",
+    "stage_run_id": "cb53e22a-f4c5-4f9b-b29d-599536f42f54"
+  }
+}

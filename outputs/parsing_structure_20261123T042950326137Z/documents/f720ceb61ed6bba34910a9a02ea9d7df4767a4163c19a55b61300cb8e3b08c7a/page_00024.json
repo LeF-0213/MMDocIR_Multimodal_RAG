@@ -1,0 +1,4670 @@
+{
+  "page_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p24",
+  "id_origin": "project_generated",
+  "document_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a",
+  "document_name": "91521110100M_4K_UHD_Display_User_Manual_V1.1",
+  "page_number": 24,
+  "page_numbering": "pdf_viewer_1_based",
+  "page_index": 23,
+  "source_sha256": "a3dfbac95e5c99ea9aa9fb830bd5f338d3278c7df28a775bc314acedc22b20d5",
+  "status": "ok",
+  "geometry": {
+    "coordinate_system": "pymupdf_unrotated_page_points",
+    "origin": "top_left_of_unrotated_page",
+    "unit": "point_1/72_inch",
+    "rotation_degrees": 0,
+    "mediabox": [
+      0.0,
+      0.0,
+      612.0,
+      792.0
+    ],
+    "cropbox": [
+      0.0,
+      0.0,
+      612.0,
+      792.0
+    ],
+    "rotated_page_rect": [
+      0.0,
+      0.0,
+      612.0,
+      792.0
+    ]
+  },
+  "native": {
+    "status": "ok",
+    "text": " \n23 \n4K UHD Display User Manual \n3.5 Warning and Cautions \nWARNING ! \nThe apparatus shall not be exposed to dripping or splashing.  No objects filled \nwith liquids, such as vases, shall be placed on the apparatus. \nWARNING ! \nTo prevent injuries, firmly fix the unit to the floor or wall following the installation \nmanual. \nWARNING ! \nIf the M270TF-XXX / M320TF-XXX should be used adjacent to or stacked with \nother equipment, it should be observed to verify normal operation in the \nconfiguration in which it will be used. \n \nCAUTION \nWhen you dispose of the unit or accessories, you must obey the laws in the \nrelative area or country and the regulations in the relative hospital regarding \nenvironmental pollution. \n \nCAUTION \nWhen installing, the installation space must be secured in consideration of the \nventilation and service operation.  Leave a space 4 cm (1 5/8 inches) or more \nbehind, 10 cm (4 inches) or more from the left and right sides of, 6 cm (2 3/8 \ninches) or more from the bottom side of, and 30 cm (11 7/8 inches) or more \nabove the unit. \nWARNING ! \nWarning on power connection: \nUse a proper power cord for your local power supply. Use the approved Power \nCord (3-core mains lead) / Appliance Connector /Plug with earthing-contacts that \nconforms to the safety regulations of each country if applicable.  Use the Power \nCord (3-core mains lead) / Appliance Connector / Plug conforming to the proper \nratings (Voltage, Ampere). If you have questions on the use of the above Power \nCord / Appliance Connector / Plug, please consult a qualified service personnel. \n \n \n ",
+    "raw": {
+      "width": 612.0,
+      "height": 792.0,
+      "blocks": [
+        {
+          "type": 0,
+          "number": 0,
+          "flags": 0,
+          "bbox": [
+            16.559999465942383,
+            10.733786582946777,
+            191.11392211914062,
+            31.78801155090332
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": " ",
+                  "origin": [
+                    36.0,
+                    28.20001220703125
+                  ],
+                  "bbox": [
+                    36.0,
+                    17.093772888183594,
+                    39.06911849975586,
+                    31.78801155090332
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                36.0,
+                17.093772888183594,
+                39.06911849975586,
+                31.78801155090332
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 16777215,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "23 ",
+                  "origin": [
+                    16.559999465942383,
+                    21.84002685546875
+                  ],
+                  "bbox": [
+                    16.559999465942383,
+                    10.733786582946777,
+                    31.86144256591797,
+                    25.42802619934082
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                16.559999465942383,
+                10.733786582946777,
+                31.86144256591797,
+                25.42802619934082
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "4K UHD Display User Manual ",
+                  "origin": [
+                    43.20000076293945,
+                    21.84002685546875
+                  ],
+                  "bbox": [
+                    43.20000076293945,
+                    10.733786582946777,
+                    191.11392211914062,
+                    25.42802619934082
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                43.20000076293945,
+                10.733786582946777,
+                191.11392211914062,
+                25.42802619934082
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 1,
+          "flags": 0,
+          "bbox": [
+            36.0,
+            34.77962112426758,
+            211.8650360107422,
+            54.23906326293945
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 14.039999961853027,
+                  "flags": 16,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "Arial-BoldMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.0099999904632568,
+                  "descender": -0.37599998712539673,
+                  "text": "3.5 Warning and Cautions ",
+                  "origin": [
+                    36.0,
+                    48.96002197265625
+                  ],
+                  "bbox": [
+                    36.0,
+                    34.77962112426758,
+                    211.8650360107422,
+                    54.23906326293945
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                36.0,
+                34.77962112426758,
+                211.8650360107422,
+                54.23906326293945
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 2,
+          "flags": 0,
+          "bbox": [
+            65.16000366210938,
+            99.11998748779297,
+            134.49600219726562,
+            115.75199127197266
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 12.0,
+                  "flags": 16,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "Arial-BoldMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.0099999904632568,
+                  "descender": -0.37599998712539673,
+                  "text": "WARNING ! ",
+                  "origin": [
+                    65.16000366210938,
+                    111.239990234375
+                  ],
+                  "bbox": [
+                    65.16000366210938,
+                    99.11998748779297,
+                    134.49600219726562,
+                    115.75199127197266
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                65.16000366210938,
+                99.11998748779297,
+                134.49600219726562,
+                115.75199127197266
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 3,
+          "flags": 0,
+          "bbox": [
+            154.67999267578125,
+            69.17378997802734,
+            536.1580200195312,
+            83.86802673339844
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "The apparatus shall not be exposed to dripping or splashing.  No objects filled ",
+                  "origin": [
+                    154.67999267578125,
+                    80.280029296875
+                  ],
+                  "bbox": [
+                    154.67999267578125,
+                    69.17378997802734,
+                    536.1580200195312,
+                    83.86802673339844
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                154.67999267578125,
+                69.17378997802734,
+                536.1580200195312,
+                83.86802673339844
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 4,
+          "flags": 0,
+          "bbox": [
+            154.67999267578125,
+            88.12947845458984,
+            455.58624267578125,
+            102.82371520996094
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "with liquids, such as vases, shall be placed on the apparatus. ",
+                  "origin": [
+                    154.67999267578125,
+                    99.2357177734375
+                  ],
+                  "bbox": [
+                    154.67999267578125,
+                    88.12947845458984,
+                    455.58624267578125,
+                    102.82371520996094
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                154.67999267578125,
+                88.12947845458984,
+                455.58624267578125,
+                102.82371520996094
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 5,
+          "flags": 0,
+          "bbox": [
+            65.16000366210938,
+            161.03997802734375,
+            134.49600219726562,
+            177.67196655273438
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 12.0,
+                  "flags": 16,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "Arial-BoldMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.0099999904632568,
+                  "descender": -0.37599998712539673,
+                  "text": "WARNING ! ",
+                  "origin": [
+                    65.16000366210938,
+                    173.15997314453125
+                  ],
+                  "bbox": [
+                    65.16000366210938,
+                    161.03997802734375,
+                    134.49600219726562,
+                    177.67196655273438
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                65.16000366210938,
+                161.03997802734375,
+                134.49600219726562,
+                177.67196655273438
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 6,
+          "flags": 0,
+          "bbox": [
+            154.67999267578125,
+            131.09376525878906,
+            542.7774047851562,
+            145.7880096435547
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "To prevent injuries, firmly fix the unit to the floor or wall following the installation ",
+                  "origin": [
+                    154.67999267578125,
+                    142.20001220703125
+                  ],
+                  "bbox": [
+                    154.67999267578125,
+                    131.09376525878906,
+                    542.7774047851562,
+                    145.7880096435547
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                154.67999267578125,
+                131.09376525878906,
+                542.7774047851562,
+                145.7880096435547
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 7,
+          "flags": 0,
+          "bbox": [
+            154.67999267578125,
+            150.04945373535156,
+            196.86383056640625,
+            164.7436981201172
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "manual. ",
+                  "origin": [
+                    154.67999267578125,
+                    161.15570068359375
+                  ],
+                  "bbox": [
+                    154.67999267578125,
+                    150.04945373535156,
+                    196.86383056640625,
+                    164.7436981201172
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                154.67999267578125,
+                150.04945373535156,
+                196.86383056640625,
+                164.7436981201172
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 8,
+          "flags": 0,
+          "bbox": [
+            65.16000366210938,
+            232.44000244140625,
+            134.49600219726562,
+            249.07199096679688
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 12.0,
+                  "flags": 16,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "Arial-BoldMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.0099999904632568,
+                  "descender": -0.37599998712539673,
+                  "text": "WARNING ! ",
+                  "origin": [
+                    65.16000366210938,
+                    244.55999755859375
+                  ],
+                  "bbox": [
+                    65.16000366210938,
+                    232.44000244140625,
+                    134.49600219726562,
+                    249.07199096679688
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                65.16000366210938,
+                232.44000244140625,
+                134.49600219726562,
+                249.07199096679688
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 9,
+          "flags": 0,
+          "bbox": [
+            154.67999267578125,
+            193.1337432861328,
+            538.4853515625,
+            207.82798767089844
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "If the M270TF-XXX / M320TF-XXX should be used adjacent to or stacked with ",
+                  "origin": [
+                    154.67999267578125,
+                    204.239990234375
+                  ],
+                  "bbox": [
+                    154.67999267578125,
+                    193.1337432861328,
+                    538.4853515625,
+                    207.82798767089844
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                154.67999267578125,
+                193.1337432861328,
+                538.4853515625,
+                207.82798767089844
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 10,
+          "flags": 0,
+          "bbox": [
+            154.69105529785156,
+            212.0894317626953,
+            505.1036682128906,
+            226.78367614746094
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "other equipment, it should be observed to verify normal operation in the ",
+                  "origin": [
+                    154.69105529785156,
+                    223.1956787109375
+                  ],
+                  "bbox": [
+                    154.69105529785156,
+                    212.0894317626953,
+                    505.1036682128906,
+                    226.78367614746094
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                154.69105529785156,
+                212.0894317626953,
+                505.1036682128906,
+                226.78367614746094
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 11,
+          "flags": 0,
+          "bbox": [
+            154.69105529785156,
+            231.0451202392578,
+            335.6035461425781,
+            245.73936462402344
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "configuration in which it will be used. ",
+                  "origin": [
+                    154.69105529785156,
+                    242.1513671875
+                  ],
+                  "bbox": [
+                    154.69105529785156,
+                    231.0451202392578,
+                    335.6035461425781,
+                    245.73936462402344
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                154.69105529785156,
+                231.0451202392578,
+                335.6035461425781,
+                245.73936462402344
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 12,
+          "flags": 0,
+          "bbox": [
+            70.80000305175781,
+            297.0,
+            128.8560028076172,
+            330.7919921875
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 12.0,
+                  "flags": 16,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "Arial-BoldMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.0099999904632568,
+                  "descender": -0.37599998712539673,
+                  "text": " ",
+                  "origin": [
+                    118.44000244140625,
+                    309.1199951171875
+                  ],
+                  "bbox": [
+                    118.44000244140625,
+                    297.0,
+                    121.7760009765625,
+                    313.6319885253906
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                118.44000244140625,
+                297.0,
+                121.7760009765625,
+                313.6319885253906
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 12.0,
+                  "flags": 16,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "Arial-BoldMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.0099999904632568,
+                  "descender": -0.37599998712539673,
+                  "text": "CAUTION ",
+                  "origin": [
+                    70.80000305175781,
+                    326.2799987792969
+                  ],
+                  "bbox": [
+                    70.80000305175781,
+                    314.1600036621094,
+                    128.8560028076172,
+                    330.7919921875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                70.80000305175781,
+                314.1600036621094,
+                128.8560028076172,
+                330.7919921875
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 13,
+          "flags": 0,
+          "bbox": [
+            154.67999267578125,
+            274.0137634277344,
+            524.5794067382812,
+            288.7080078125
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "When you dispose of the unit or accessories, you must obey the laws in the ",
+                  "origin": [
+                    154.67999267578125,
+                    285.1199951171875
+                  ],
+                  "bbox": [
+                    154.67999267578125,
+                    274.0137634277344,
+                    524.5794067382812,
+                    288.7080078125
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                154.67999267578125,
+                274.0137634277344,
+                524.5794067382812,
+                288.7080078125
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 14,
+          "flags": 0,
+          "bbox": [
+            154.6799774169922,
+            292.9694519042969,
+            525.8499755859375,
+            307.6636962890625
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "relative area or country and the regulations in the relative hospital regarding ",
+                  "origin": [
+                    154.6799774169922,
+                    304.07568359375
+                  ],
+                  "bbox": [
+                    154.6799774169922,
+                    292.9694519042969,
+                    525.8499755859375,
+                    307.6636962890625
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                154.6799774169922,
+                292.9694519042969,
+                525.8499755859375,
+                307.6636962890625
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 15,
+          "flags": 0,
+          "bbox": [
+            154.6799774169922,
+            311.9251403808594,
+            273.9119873046875,
+            326.619384765625
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "environmental pollution. ",
+                  "origin": [
+                    154.6799774169922,
+                    323.0313720703125
+                  ],
+                  "bbox": [
+                    154.6799774169922,
+                    311.9251403808594,
+                    273.9119873046875,
+                    326.619384765625
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                154.6799774169922,
+                311.9251403808594,
+                273.9119873046875,
+                326.619384765625
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 16,
+          "flags": 0,
+          "bbox": [
+            70.80000305175781,
+            396.9599914550781,
+            128.8560028076172,
+            430.6319885253906
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 12.0,
+                  "flags": 16,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "Arial-BoldMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.0099999904632568,
+                  "descender": -0.37599998712539673,
+                  "text": " ",
+                  "origin": [
+                    118.44000244140625,
+                    409.0799865722656
+                  ],
+                  "bbox": [
+                    118.44000244140625,
+                    396.9599914550781,
+                    121.7760009765625,
+                    413.59197998046875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                118.44000244140625,
+                396.9599914550781,
+                121.7760009765625,
+                413.59197998046875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 12.0,
+                  "flags": 16,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "Arial-BoldMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.0099999904632568,
+                  "descender": -0.37599998712539673,
+                  "text": "CAUTION ",
+                  "origin": [
+                    70.80000305175781,
+                    426.1199951171875
+                  ],
+                  "bbox": [
+                    70.80000305175781,
+                    414.0,
+                    128.8560028076172,
+                    430.6319885253906
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                70.80000305175781,
+                414.0,
+                128.8560028076172,
+                430.6319885253906
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 17,
+          "flags": 0,
+          "bbox": [
+            154.67999267578125,
+            354.8937683105469,
+            536.147216796875,
+            369.5880126953125
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "When installing, the installation space must be secured in consideration of the ",
+                  "origin": [
+                    154.67999267578125,
+                    366.0
+                  ],
+                  "bbox": [
+                    154.67999267578125,
+                    354.8937683105469,
+                    536.147216796875,
+                    369.5880126953125
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                154.67999267578125,
+                354.8937683105469,
+                536.147216796875,
+                369.5880126953125
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 18,
+          "flags": 0,
+          "bbox": [
+            154.67999267578125,
+            373.8494567871094,
+            533.927978515625,
+            388.543701171875
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "ventilation and service operation.  Leave a space 4 cm (1 5/8 inches) or more ",
+                  "origin": [
+                    154.67999267578125,
+                    384.9556884765625
+                  ],
+                  "bbox": [
+                    154.67999267578125,
+                    373.8494567871094,
+                    533.927978515625,
+                    388.543701171875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                154.67999267578125,
+                373.8494567871094,
+                533.927978515625,
+                388.543701171875
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 19,
+          "flags": 0,
+          "bbox": [
+            154.6799774169922,
+            392.8051452636719,
+            528.2809448242188,
+            407.4993896484375
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "behind, 10 cm (4 inches) or more from the left and right sides of, 6 cm (2 3/8 ",
+                  "origin": [
+                    154.6799774169922,
+                    403.911376953125
+                  ],
+                  "bbox": [
+                    154.6799774169922,
+                    392.8051452636719,
+                    528.2809448242188,
+                    407.4993896484375
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                154.6799774169922,
+                392.8051452636719,
+                528.2809448242188,
+                407.4993896484375
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 20,
+          "flags": 0,
+          "bbox": [
+            154.6799774169922,
+            411.88226318359375,
+            524.0648193359375,
+            426.5765075683594
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "inches) or more from the bottom side of, and 30 cm (11 7/8 inches) or more ",
+                  "origin": [
+                    154.6799774169922,
+                    422.9884948730469
+                  ],
+                  "bbox": [
+                    154.6799774169922,
+                    411.88226318359375,
+                    524.0648193359375,
+                    426.5765075683594
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                154.6799774169922,
+                411.88226318359375,
+                524.0648193359375,
+                426.5765075683594
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 21,
+          "flags": 0,
+          "bbox": [
+            154.6799774169922,
+            430.83795166015625,
+            229.8734130859375,
+            445.5321960449219
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "above the unit. ",
+                  "origin": [
+                    154.6799774169922,
+                    441.9441833496094
+                  ],
+                  "bbox": [
+                    154.6799774169922,
+                    430.83795166015625,
+                    229.8734130859375,
+                    445.5321960449219
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                154.6799774169922,
+                430.83795166015625,
+                229.8734130859375,
+                445.5321960449219
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 22,
+          "flags": 0,
+          "bbox": [
+            65.16000366210938,
+            551.1600341796875,
+            134.49600219726562,
+            567.7920532226562
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 12.0,
+                  "flags": 16,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "Arial-BoldMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.0099999904632568,
+                  "descender": -0.37599998712539673,
+                  "text": "WARNING ! ",
+                  "origin": [
+                    65.16000366210938,
+                    563.280029296875
+                  ],
+                  "bbox": [
+                    65.16000366210938,
+                    551.1600341796875,
+                    134.49600219726562,
+                    567.7920532226562
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                65.16000366210938,
+                551.1600341796875,
+                134.49600219726562,
+                567.7920532226562
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 23,
+          "flags": 0,
+          "bbox": [
+            154.67999267578125,
+            473.81378173828125,
+            306.31439208984375,
+            488.5080261230469
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "Warning on power connection: ",
+                  "origin": [
+                    154.67999267578125,
+                    484.9200134277344
+                  ],
+                  "bbox": [
+                    154.67999267578125,
+                    473.81378173828125,
+                    306.31439208984375,
+                    488.5080261230469
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                154.67999267578125,
+                473.81378173828125,
+                306.31439208984375,
+                488.5080261230469
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 24,
+          "flags": 0,
+          "bbox": [
+            154.67999267578125,
+            492.76947021484375,
+            539.7757568359375,
+            507.4637145996094
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "Use a proper power cord for your local power supply. Use the approved Power ",
+                  "origin": [
+                    154.67999267578125,
+                    503.8757019042969
+                  ],
+                  "bbox": [
+                    154.67999267578125,
+                    492.76947021484375,
+                    539.7757568359375,
+                    507.4637145996094
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                154.67999267578125,
+                492.76947021484375,
+                539.7757568359375,
+                507.4637145996094
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 25,
+          "flags": 0,
+          "bbox": [
+            154.67999267578125,
+            511.7251892089844,
+            550.3767700195312,
+            526.41943359375
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "Cord (3-core mains lead) / Appliance Connector /Plug with earthing-contacts that ",
+                  "origin": [
+                    154.67999267578125,
+                    522.8314208984375
+                  ],
+                  "bbox": [
+                    154.67999267578125,
+                    511.7251892089844,
+                    550.3767700195312,
+                    526.41943359375
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                154.67999267578125,
+                511.7251892089844,
+                550.3767700195312,
+                526.41943359375
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 26,
+          "flags": 0,
+          "bbox": [
+            154.67996215820312,
+            530.6808471679688,
+            543.4994506835938,
+            545.3751220703125
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "conforms to the safety regulations of each country if applicable.  Use the Power ",
+                  "origin": [
+                    154.67996215820312,
+                    541.787109375
+                  ],
+                  "bbox": [
+                    154.67996215820312,
+                    530.6808471679688,
+                    543.4994506835938,
+                    545.3751220703125
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                154.67996215820312,
+                530.6808471679688,
+                543.4994506835938,
+                545.3751220703125
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 27,
+          "flags": 0,
+          "bbox": [
+            154.67996215820312,
+            549.6365356445312,
+            544.8187255859375,
+            564.330810546875
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "Cord (3-core mains lead) / Appliance Connector / Plug conforming to the proper ",
+                  "origin": [
+                    154.67996215820312,
+                    560.7427978515625
+                  ],
+                  "bbox": [
+                    154.67996215820312,
+                    549.6365356445312,
+                    544.8187255859375,
+                    564.330810546875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                154.67996215820312,
+                549.6365356445312,
+                544.8187255859375,
+                564.330810546875
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 28,
+          "flags": 0,
+          "bbox": [
+            154.6909942626953,
+            568.5922241210938,
+            545.2988891601562,
+            583.2864990234375
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "ratings (Voltage, Ampere). If you have questions on the use of the above Power ",
+                  "origin": [
+                    154.6909942626953,
+                    579.698486328125
+                  ],
+                  "bbox": [
+                    154.6909942626953,
+                    568.5922241210938,
+                    545.2988891601562,
+                    583.2864990234375
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                154.6909942626953,
+                568.5922241210938,
+                545.2988891601562,
+                583.2864990234375
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 29,
+          "flags": 0,
+          "bbox": [
+            154.6909942626953,
+            587.5479125976562,
+            546.0810546875,
+            602.2421875
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": "Cord / Appliance Connector / Plug, please consult a qualified service personnel. ",
+                  "origin": [
+                    154.6909942626953,
+                    598.6541748046875
+                  ],
+                  "bbox": [
+                    154.6909942626953,
+                    587.5479125976562,
+                    546.0810546875,
+                    602.2421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                154.6909942626953,
+                587.5479125976562,
+                546.0810546875,
+                602.2421875
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 30,
+          "flags": 0,
+          "bbox": [
+            36.011016845703125,
+            618.62548828125,
+            39.080135345458984,
+            633.3197631835938
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": " ",
+                  "origin": [
+                    36.011016845703125,
+                    629.7317504882812
+                  ],
+                  "bbox": [
+                    36.011016845703125,
+                    618.62548828125,
+                    39.080135345458984,
+                    633.3197631835938
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                36.011016845703125,
+                618.62548828125,
+                39.080135345458984,
+                633.3197631835938
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 31,
+          "flags": 0,
+          "bbox": [
+            36.011016845703125,
+            643.1011352539062,
+            183.07485961914062,
+            657.79541015625
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": " ",
+                  "origin": [
+                    36.011016845703125,
+                    654.2073974609375
+                  ],
+                  "bbox": [
+                    36.011016845703125,
+                    643.1011352539062,
+                    39.080135345458984,
+                    657.79541015625
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                36.011016845703125,
+                643.1011352539062,
+                39.080135345458984,
+                657.79541015625
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 11.039999961853027,
+                  "flags": 0,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "ArialMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 1.00600004196167,
+                  "descender": -0.32499998807907104,
+                  "text": " ",
+                  "origin": [
+                    180.0057373046875,
+                    654.2073974609375
+                  ],
+                  "bbox": [
+                    180.0057373046875,
+                    643.1011352539062,
+                    183.07485961914062,
+                    657.79541015625
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                180.0057373046875,
+                643.1011352539062,
+                183.07485961914062,
+                657.79541015625
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "extraction_flags": 195,
+    "sort": false
+  },
+  "images": {
+    "status": "ok",
+    "options": {
+      "hashes": true,
+      "xrefs": true
+    },
+    "digest_algorithm": "md5",
+    "digest_encoding": "hex",
+    "items": [
+      {
+        "number": 1,
+        "bbox": [
+          0.0,
+          11.759986877441406,
+          35.999996185302734,
+          24.3599853515625
+        ],
+        "transform": [
+          35.999996185302734,
+          0.0,
+          -0.0,
+          12.599998474121094,
+          0.0,
+          11.759986877441406
+        ],
+        "width": 150,
+        "height": 53,
+        "colorspace": 1,
+        "cs-name": "Indexed(0,DeviceRGB)",
+        "xres": 96,
+        "yres": 96,
+        "bpc": 8,
+        "size": 1081,
+        "digest": "f06240d1790d875718676b782a1cfd1d",
+        "has-mask": true,
+        "xref": 260
+      },
+      {
+        "number": 3,
+        "bbox": [
+          36.0,
+          11.639991760253906,
+          575.9999389648438,
+          24.239990234375
+        ],
+        "transform": [
+          539.9999389648438,
+          0.0,
+          -0.0,
+          12.599998474121094,
+          36.0,
+          11.639991760253906
+        ],
+        "width": 2250,
+        "height": 53,
+        "colorspace": 1,
+        "cs-name": "Indexed(0,DeviceRGB)",
+        "xres": 96,
+        "yres": 96,
+        "bpc": 8,
+        "size": 1081,
+        "digest": "268e97b71bd914070480d75b481cc474",
+        "has-mask": true,
+        "xref": 262
+      },
+      {
+        "number": 36,
+        "bbox": [
+          74.14990997314453,
+          58.172607421875,
+          121.39990997314453,
+          99.422607421875
+        ],
+        "transform": [
+          47.25,
+          0.0,
+          -0.0,
+          41.25,
+          74.14990997314453,
+          58.172607421875
+        ],
+        "width": 145,
+        "height": 126,
+        "colorspace": 1,
+        "cs-name": "Indexed(71,DeviceRGB)",
+        "xres": 96,
+        "yres": 96,
+        "bpc": 8,
+        "size": 3474,
+        "digest": "ce08064f8829789bbe75ddd6b4281bfe",
+        "has-mask": true,
+        "xref": 269
+      },
+      {
+        "number": 37,
+        "bbox": [
+          74.14990997314453,
+          120.119384765625,
+          121.39990997314453,
+          161.369384765625
+        ],
+        "transform": [
+          47.25,
+          0.0,
+          -0.0,
+          41.25,
+          74.14990997314453,
+          120.119384765625
+        ],
+        "width": 145,
+        "height": 126,
+        "colorspace": 1,
+        "cs-name": "Indexed(71,DeviceRGB)",
+        "xres": 96,
+        "yres": 96,
+        "bpc": 8,
+        "size": 3474,
+        "digest": "ce08064f8829789bbe75ddd6b4281bfe",
+        "has-mask": true,
+        "xref": 269
+      },
+      {
+        "number": 38,
+        "bbox": [
+          74.14990997314453,
+          191.55279541015625,
+          121.39990997314453,
+          232.80279541015625
+        ],
+        "transform": [
+          47.25,
+          0.0,
+          -0.0,
+          41.25,
+          74.14990997314453,
+          191.55279541015625
+        ],
+        "width": 145,
+        "height": 126,
+        "colorspace": 1,
+        "cs-name": "Indexed(71,DeviceRGB)",
+        "xres": 96,
+        "yres": 96,
+        "bpc": 8,
+        "size": 3474,
+        "digest": "ce08064f8829789bbe75ddd6b4281bfe",
+        "has-mask": true,
+        "xref": 269
+      },
+      {
+        "number": 39,
+        "bbox": [
+          77.8999252319336,
+          271.72283935546875,
+          118.3999252319336,
+          308.47283935546875
+        ],
+        "transform": [
+          40.5,
+          0.0,
+          -0.0,
+          36.75,
+          77.8999252319336,
+          271.72283935546875
+        ],
+        "width": 84,
+        "height": 77,
+        "colorspace": 3,
+        "cs-name": "DeviceRGB",
+        "xres": 96,
+        "yres": 96,
+        "bpc": 8,
+        "size": 2516,
+        "digest": "7a5f5cd1ffa4183d0a81596df916810a",
+        "has-mask": true,
+        "xref": 276
+      },
+      {
+        "number": 40,
+        "bbox": [
+          77.8999252319336,
+          371.6164245605469,
+          118.3999252319336,
+          408.3664245605469
+        ],
+        "transform": [
+          40.5,
+          0.0,
+          -0.0,
+          36.75,
+          77.8999252319336,
+          371.6164245605469
+        ],
+        "width": 84,
+        "height": 77,
+        "colorspace": 3,
+        "cs-name": "DeviceRGB",
+        "xres": 96,
+        "yres": 96,
+        "bpc": 8,
+        "size": 2516,
+        "digest": "7a5f5cd1ffa4183d0a81596df916810a",
+        "has-mask": true,
+        "xref": 276
+      },
+      {
+        "number": 41,
+        "bbox": [
+          74.14990997314453,
+          510.206787109375,
+          121.39990997314453,
+          551.456787109375
+        ],
+        "transform": [
+          47.25,
+          0.0,
+          -0.0,
+          41.25,
+          74.14990997314453,
+          510.206787109375
+        ],
+        "width": 145,
+        "height": 126,
+        "colorspace": 1,
+        "cs-name": "Indexed(71,DeviceRGB)",
+        "xres": 96,
+        "yres": 96,
+        "bpc": 8,
+        "size": 3474,
+        "digest": "ce08064f8829789bbe75ddd6b4281bfe",
+        "has-mask": true,
+        "xref": 269
+      }
+    ]
+  },
+  "render": {
+    "status": "ok",
+    "dpi": 144,
+    "dpi_rule": null,
+    "width": 1224,
+    "height": 1584,
+    "coordinate_system": "rendered_page_image_pixels",
+    "origin": "top_left",
+    "unit": "pixel",
+    "render_color_order": "RGB",
+    "input_color_order": "BGR",
+    "annotation_included": true,
+    "pixmap_origin_pixels": [
+      0,
+      0
+    ],
+    "pixel_to_pdf_matrix": [
+      0.5,
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      0.0
+    ]
+  },
+  "page_image": {
+    "path": "documents/f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a/page_00024.png",
+    "sha256": "b0569cc3d78bccbeebb8377631fd64848f90eff59bee0322aa38dbea1fadceec"
+  },
+  "parsing": {
+    "page_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p24",
+    "source": "pp_structure_v3",
+    "status": "ok",
+    "raw": {
+      "res": {
+        "input_path": null,
+        "page_index": null,
+        "page_count": null,
+        "width": 1224,
+        "height": 1584,
+        "model_settings": {
+          "use_doc_preprocessor": true,
+          "use_seal_recognition": false,
+          "use_table_recognition": true,
+          "use_formula_recognition": true,
+          "use_chart_recognition": true,
+          "use_region_detection": true,
+          "format_block_content": false,
+          "markdown_ignore_labels": []
+        },
+        "parsing_res_list": [
+          {
+            "block_label": "number",
+            "block_content": "23",
+            "block_bbox": [
+              30,
+              25,
+              57,
+              44
+            ],
+            "block_id": 0,
+            "block_order": 1
+          },
+          {
+            "block_label": "header",
+            "block_content": "4K UHD Display User Manual ",
+            "block_bbox": [
+              83,
+              23,
+              375,
+              45
+            ],
+            "block_id": 1,
+            "block_order": 2
+          },
+          {
+            "block_label": "paragraph_title",
+            "block_content": "3.5 Warning and Cautions ",
+            "block_bbox": [
+              68,
+              73,
+              414,
+              100
+            ],
+            "block_id": 2,
+            "block_order": 3
+          },
+          {
+            "block_label": "image",
+            "block_content": "WARNING !",
+            "block_bbox": [
+              126,
+              117,
+              261,
+              222
+            ],
+            "block_id": 3,
+            "block_order": null
+          },
+          {
+            "block_label": "text",
+            "block_content": "The apparatus shall not be exposed to dripping or splashing. No objects filled with liquids, such as vases, shall be placed on the apparatus.",
+            "block_bbox": [
+              303,
+              140,
+              1065,
+              200
+            ],
+            "block_id": 4,
+            "block_order": 4
+          },
+          {
+            "block_label": "image",
+            "block_content": "WARNING !",
+            "block_bbox": [
+              126,
+              241,
+              261,
+              347
+            ],
+            "block_id": 5,
+            "block_order": null
+          },
+          {
+            "block_label": "text",
+            "block_content": "To prevent injuries, firmly fix the unit to the floor or wall following the installation manual.\n",
+            "block_bbox": [
+              303,
+              263,
+              1077,
+              323
+            ],
+            "block_id": 6,
+            "block_order": 5
+          },
+          {
+            "block_label": "image",
+            "block_content": "WARNING !",
+            "block_bbox": [
+              127,
+              384,
+              261,
+              489
+            ],
+            "block_id": 7,
+            "block_order": null
+          },
+          {
+            "block_label": "text",
+            "block_content": "If the M270TF-XXX / M320TF-XXX should be used adjacent to or stacked with other equipment, it should be observed to verify normal operation in the configuration in which it will be used.\n",
+            "block_bbox": [
+              303,
+              387,
+              1069,
+              486
+            ],
+            "block_id": 8,
+            "block_order": 6
+          },
+          {
+            "block_label": "image",
+            "block_content": "CAUTION ",
+            "block_bbox": [
+              137,
+              538,
+              251,
+              654
+            ],
+            "block_id": 9,
+            "block_order": null
+          },
+          {
+            "block_label": "text",
+            "block_content": "When you dispose of the unit or accessories, you must obey the laws in the relative area or country and the regulations in the relative hospital regarding environmental pollution.\n",
+            "block_bbox": [
+              303,
+              550,
+              1044,
+              647
+            ],
+            "block_id": 10,
+            "block_order": 7
+          },
+          {
+            "block_label": "image",
+            "block_content": "CAUTION ",
+            "block_bbox": [
+              138,
+              738,
+              251,
+              852
+            ],
+            "block_id": 11,
+            "block_order": null
+          },
+          {
+            "block_label": "text",
+            "block_content": "When installing, the installation space must be secured in consideration of the ventilation and service operation. Leave a space 4 cm (1 5/8 inches) or more behind, 10 cm (4 inches) or more from the left and right sides of, 6 cm (2 3/8inches) or more from the bottom side of, and 30 cm (11 7/8 inches) or more above the unit.\n",
+            "block_bbox": [
+              302,
+              712,
+              1064,
+              884
+            ],
+            "block_id": 12,
+            "block_order": 8
+          },
+          {
+            "block_label": "paragraph_title",
+            "block_content": "Warning on power connection:",
+            "block_bbox": [
+              304,
+              951,
+              607,
+              971
+            ],
+            "block_id": 13,
+            "block_order": 9
+          },
+          {
+            "block_label": "image",
+            "block_content": "WARNING !",
+            "block_bbox": [
+              127,
+              1021,
+              261,
+              1127
+            ],
+            "block_id": 14,
+            "block_order": null
+          },
+          {
+            "block_label": "text",
+            "block_content": "Use a proper power cord for your local power supply. Use the approved Power Cord (3-core mains lead) / Appliance Connector /Plug with earthing-contacts that conforms to the safety regulations of each country if applicable. Use the Power Cord (3-core mains lead) / Appliance Connector / Plug conforming to the proper ratings (Voltage, Ampere). If you have questions on the use of the above Power Cord / Appliance Connector / Plug, please consult a qualified service personnel.",
+            "block_bbox": [
+              302,
+              988,
+              1092,
+              1200
+            ],
+            "block_id": 15,
+            "block_order": 10
+          }
+        ],
+        "doc_preprocessor_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_orientation_classify": false,
+            "use_doc_unwarping": false
+          },
+          "angle": -1
+        },
+        "layout_det_res": {
+          "input_path": null,
+          "page_index": null,
+          "boxes": [
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9844255447387695,
+              "coordinate": [
+                302.90081787109375,
+                988.286376953125,
+                1092.689208984375,
+                1200.697998046875
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9840393662452698,
+              "coordinate": [
+                302.8479309082031,
+                712.2969970703125,
+                1064.857666015625,
+                884.7738037109375
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9790189266204834,
+              "coordinate": [
+                303.33062744140625,
+                550.572265625,
+                1044.27490234375,
+                647.93896484375
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.977299690246582,
+              "coordinate": [
+                303.6401672363281,
+                387.85107421875,
+                1069.8544921875,
+                486.1148681640625
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.966309130191803,
+              "coordinate": [
+                303.41455078125,
+                140.78155517578125,
+                1065.4273681640625,
+                200.56585693359375
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9649901390075684,
+              "coordinate": [
+                303.612548828125,
+                263.7520446777344,
+                1077.877197265625,
+                323.0312194824219
+              ]
+            },
+            {
+              "cls_id": 0,
+              "label": "paragraph_title",
+              "score": 0.926966667175293,
+              "coordinate": [
+                68.14193725585938,
+                73.58851623535156,
+                414.5382385253906,
+                100.21432495117188
+              ]
+            },
+            {
+              "cls_id": 1,
+              "label": "image",
+              "score": 0.8805052638053894,
+              "coordinate": [
+                127.47821044921875,
+                1021.3145141601562,
+                261.6913757324219,
+                1127.17333984375
+              ]
+            },
+            {
+              "cls_id": 1,
+              "label": "image",
+              "score": 0.8091594576835632,
+              "coordinate": [
+                127.16232299804688,
+                384.2713623046875,
+                261.7088928222656,
+                489.87286376953125
+              ]
+            },
+            {
+              "cls_id": 12,
+              "label": "header",
+              "score": 0.7022785544395447,
+              "coordinate": [
+                83.23147583007812,
+                23.653352737426758,
+                375.0123291015625,
+                45.298492431640625
+              ]
+            },
+            {
+              "cls_id": 1,
+              "label": "image",
+              "score": 0.6979589462280273,
+              "coordinate": [
+                138.15065002441406,
+                738.8436279296875,
+                251.54811096191406,
+                852.7398681640625
+              ]
+            },
+            {
+              "cls_id": 1,
+              "label": "image",
+              "score": 0.6875548362731934,
+              "coordinate": [
+                126.9872055053711,
+                241.14620971679688,
+                261.9075012207031,
+                347.2376403808594
+              ]
+            },
+            {
+              "cls_id": 1,
+              "label": "image",
+              "score": 0.6674250364303589,
+              "coordinate": [
+                137.5994415283203,
+                538.9603881835938,
+                251.5181121826172,
+                654.9718627929688
+              ]
+            },
+            {
+              "cls_id": 3,
+              "label": "number",
+              "score": 0.6624995470046997,
+              "coordinate": [
+                30.706933975219727,
+                25.334964752197266,
+                57.69579315185547,
+                44.191036224365234
+              ]
+            },
+            {
+              "cls_id": 0,
+              "label": "paragraph_title",
+              "score": 0.6180285811424255,
+              "coordinate": [
+                304.38116455078125,
+                951.1911010742188,
+                607.3046875,
+                971.8369750976562
+              ]
+            },
+            {
+              "cls_id": 1,
+              "label": "image",
+              "score": 0.6109421849250793,
+              "coordinate": [
+                126.59098052978516,
+                117.54938507080078,
+                261.7887268066406,
+                222.7449951171875
+              ]
+            }
+          ]
+        },
+        "overall_ocr_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_preprocessor": false,
+            "use_textline_orientation": true
+          },
+          "dt_polys": [
+            [
+              [
+                26,
+                22
+              ],
+              [
+                63,
+                22
+              ],
+              [
+                63,
+                50
+              ],
+              [
+                26,
+                50
+              ]
+            ],
+            [
+              [
+                84,
+                24
+              ],
+              [
+                377,
+                24
+              ],
+              [
+                377,
+                47
+              ],
+              [
+                84,
+                47
+              ]
+            ],
+            [
+              [
+                69,
+                74
+              ],
+              [
+                416,
+                74
+              ],
+              [
+                416,
+                101
+              ],
+              [
+                69,
+                101
+              ]
+            ],
+            [
+              [
+                307,
+                142
+              ],
+              [
+                1067,
+                142
+              ],
+              [
+                1067,
+                164
+              ],
+              [
+                307,
+                164
+              ]
+            ],
+            [
+              [
+                306,
+                178
+              ],
+              [
+                904,
+                178
+              ],
+              [
+                904,
+                201
+              ],
+              [
+                306,
+                201
+              ]
+            ],
+            [
+              [
+                127,
+                200
+              ],
+              [
+                263,
+                200
+              ],
+              [
+                263,
+                224
+              ],
+              [
+                127,
+                224
+              ]
+            ],
+            [
+              [
+                306,
+                263
+              ],
+              [
+                1078,
+                263
+              ],
+              [
+                1078,
+                286
+              ],
+              [
+                306,
+                286
+              ]
+            ],
+            [
+              [
+                305,
+                302
+              ],
+              [
+                390,
+                302
+              ],
+              [
+                390,
+                327
+              ],
+              [
+                305,
+                327
+              ]
+            ],
+            [
+              [
+                127,
+                323
+              ],
+              [
+                266,
+                323
+              ],
+              [
+                266,
+                349
+              ],
+              [
+                127,
+                349
+              ]
+            ],
+            [
+              [
+                306,
+                387
+              ],
+              [
+                1071,
+                388
+              ],
+              [
+                1071,
+                411
+              ],
+              [
+                306,
+                410
+              ]
+            ],
+            [
+              [
+                308,
+                427
+              ],
+              [
+                1006,
+                427
+              ],
+              [
+                1006,
+                449
+              ],
+              [
+                308,
+                449
+              ]
+            ],
+            [
+              [
+                128,
+                467
+              ],
+              [
+                265,
+                467
+              ],
+              [
+                265,
+                491
+              ],
+              [
+                128,
+                491
+              ]
+            ],
+            [
+              [
+                307,
+                464
+              ],
+              [
+                665,
+                464
+              ],
+              [
+                665,
+                487
+              ],
+              [
+                307,
+                487
+              ]
+            ],
+            [
+              [
+                307,
+                550
+              ],
+              [
+                1044,
+                550
+              ],
+              [
+                1044,
+                573
+              ],
+              [
+                307,
+                573
+              ]
+            ],
+            [
+              [
+                307,
+                589
+              ],
+              [
+                1045,
+                589
+              ],
+              [
+                1045,
+                612
+              ],
+              [
+                307,
+                612
+              ]
+            ],
+            [
+              [
+                140,
+                630
+              ],
+              [
+                253,
+                630
+              ],
+              [
+                253,
+                654
+              ],
+              [
+                140,
+                654
+              ]
+            ],
+            [
+              [
+                308,
+                628
+              ],
+              [
+                541,
+                628
+              ],
+              [
+                541,
+                648
+              ],
+              [
+                308,
+                648
+              ]
+            ],
+            [
+              [
+                307,
+                713
+              ],
+              [
+                1067,
+                713
+              ],
+              [
+                1067,
+                736
+              ],
+              [
+                307,
+                736
+              ]
+            ],
+            [
+              [
+                307,
+                750
+              ],
+              [
+                1063,
+                750
+              ],
+              [
+                1063,
+                773
+              ],
+              [
+                307,
+                773
+              ]
+            ],
+            [
+              [
+                306,
+                789
+              ],
+              [
+                1050,
+                789
+              ],
+              [
+                1050,
+                812
+              ],
+              [
+                306,
+                812
+              ]
+            ],
+            [
+              [
+                140,
+                830
+              ],
+              [
+                252,
+                830
+              ],
+              [
+                252,
+                854
+              ],
+              [
+                140,
+                854
+              ]
+            ],
+            [
+              [
+                306,
+                827
+              ],
+              [
+                1043,
+                827
+              ],
+              [
+                1043,
+                849
+              ],
+              [
+                306,
+                849
+              ]
+            ],
+            [
+              [
+                308,
+                865
+              ],
+              [
+                453,
+                865
+              ],
+              [
+                453,
+                886
+              ],
+              [
+                308,
+                886
+              ]
+            ],
+            [
+              [
+                307,
+                950
+              ],
+              [
+                607,
+                950
+              ],
+              [
+                607,
+                973
+              ],
+              [
+                307,
+                973
+              ]
+            ],
+            [
+              [
+                307,
+                989
+              ],
+              [
+                1074,
+                989
+              ],
+              [
+                1074,
+                1012
+              ],
+              [
+                307,
+                1012
+              ]
+            ],
+            [
+              [
+                308,
+                1027
+              ],
+              [
+                1097,
+                1027
+              ],
+              [
+                1097,
+                1049
+              ],
+              [
+                308,
+                1049
+              ]
+            ],
+            [
+              [
+                306,
+                1063
+              ],
+              [
+                1082,
+                1063
+              ],
+              [
+                1082,
+                1086
+              ],
+              [
+                306,
+                1086
+              ]
+            ],
+            [
+              [
+                128,
+                1105
+              ],
+              [
+                265,
+                1105
+              ],
+              [
+                265,
+                1129
+              ],
+              [
+                128,
+                1129
+              ]
+            ],
+            [
+              [
+                306,
+                1101
+              ],
+              [
+                1084,
+                1101
+              ],
+              [
+                1084,
+                1124
+              ],
+              [
+                306,
+                1124
+              ]
+            ],
+            [
+              [
+                307,
+                1139
+              ],
+              [
+                1086,
+                1138
+              ],
+              [
+                1086,
+                1162
+              ],
+              [
+                307,
+                1163
+              ]
+            ],
+            [
+              [
+                308,
+                1178
+              ],
+              [
+                1085,
+                1178
+              ],
+              [
+                1085,
+                1201
+              ],
+              [
+                308,
+                1201
+              ]
+            ]
+          ],
+          "text_det_params": {
+            "limit_side_len": 736,
+            "limit_type": "min",
+            "thresh": 0.3,
+            "max_side_limit": 4000,
+            "box_thresh": 0.6,
+            "unclip_ratio": 1.5
+          },
+          "text_type": "general",
+          "textline_orientation_angles": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "text_rec_score_thresh": 0.0,
+          "return_word_box": false,
+          "rec_texts": [
+            "23",
+            "4K UHD Display User Manual",
+            "3.5 Warning and Cautions",
+            "The apparatus shall not be exposed to dripping or splashing. No objects filled",
+            "with liquids, such as vases, shall be placed on the apparatus.",
+            "WARNING !",
+            "To prevent injuries, firmly fix the unit to the floor or wall following the installation",
+            "manual.",
+            "WARNING !",
+            "If the M270TF-XXX / M320TF-XXX should be used adjacent to or stacked with",
+            "other equipment, it should be observed to verify normal operation in the",
+            "WARNING !",
+            "configuration in which it will be used.",
+            "When you dispose of the unit or accessories, you must obey the laws in the",
+            "relative area or country and the regulations in the relative hospital regarding",
+            "CAUTION",
+            "environmental pollution.",
+            "When installing, the installation space must be secured in consideration of the",
+            "ventilation and service operation. Leave a space 4 cm (1 5/8 inches) or more",
+            "behind, 10 cm (4 inches) or more from the left and right sides of, 6 cm (2 3/8",
+            "CAUTION",
+            "inches) or more from the bottom side of, and 30 cm (11 7/8 inches) or more",
+            "above the unit.",
+            "Warning on power connection:",
+            "Use a proper power cord for your local power supply. Use the approved Power",
+            "Cord (3-core mains lead) / Appliance Connector /Plug with earthing-contacts that",
+            "conforms to the safety regulations of each country if applicable. Use the Power",
+            "WARNING !",
+            "Cord (3-core mains lead) / Appliance Connector / Plug conforming to the proper",
+            "ratings (Voltage, Ampere). If you have questions on the use of the above Power",
+            "Cord / Appliance Connector / Plug, please consult a qualified service personnel."
+          ],
+          "rec_scores": [
+            0.9999987483024597,
+            0.999688982963562,
+            0.9998076558113098,
+            0.9943479895591736,
+            0.9991663694381714,
+            0.9470570087432861,
+            0.9996142983436584,
+            0.999992847442627,
+            0.9585059285163879,
+            0.998934268951416,
+            0.9960181713104248,
+            0.9542597532272339,
+            0.9999751448631287,
+            0.99237459897995,
+            0.9994569420814514,
+            0.9999309182167053,
+            0.9996069073677063,
+            0.9999866485595703,
+            0.9921358823776245,
+            0.9864405989646912,
+            0.999907374382019,
+            0.995273768901825,
+            0.9999692440032959,
+            0.9999231696128845,
+            0.9978727102279663,
+            0.998019814491272,
+            0.9980896711349487,
+            0.9542597532272339,
+            0.9951322674751282,
+            0.9997959733009338,
+            0.999348521232605
+          ],
+          "rec_polys": [
+            [
+              [
+                26,
+                22
+              ],
+              [
+                63,
+                22
+              ],
+              [
+                63,
+                50
+              ],
+              [
+                26,
+                50
+              ]
+            ],
+            [
+              [
+                84,
+                24
+              ],
+              [
+                377,
+                24
+              ],
+              [
+                377,
+                47
+              ],
+              [
+                84,
+                47
+              ]
+            ],
+            [
+              [
+                69,
+                74
+              ],
+              [
+                416,
+                74
+              ],
+              [
+                416,
+                101
+              ],
+              [
+                69,
+                101
+              ]
+            ],
+            [
+              [
+                307,
+                142
+              ],
+              [
+                1067,
+                142
+              ],
+              [
+                1067,
+                164
+              ],
+              [
+                307,
+                164
+              ]
+            ],
+            [
+              [
+                306,
+                178
+              ],
+              [
+                904,
+                178
+              ],
+              [
+                904,
+                201
+              ],
+              [
+                306,
+                201
+              ]
+            ],
+            [
+              [
+                127,
+                200
+              ],
+              [
+                263,
+                200
+              ],
+              [
+                263,
+                224
+              ],
+              [
+                127,
+                224
+              ]
+            ],
+            [
+              [
+                306,
+                263
+              ],
+              [
+                1078,
+                263
+              ],
+              [
+                1078,
+                286
+              ],
+              [
+                306,
+                286
+              ]
+            ],
+            [
+              [
+                305,
+                302
+              ],
+              [
+                390,
+                302
+              ],
+              [
+                390,
+                327
+              ],
+              [
+                305,
+                327
+              ]
+            ],
+            [
+              [
+                127,
+                323
+              ],
+              [
+                266,
+                323
+              ],
+              [
+                266,
+                349
+              ],
+              [
+                127,
+                349
+              ]
+            ],
+            [
+              [
+                306,
+                387
+              ],
+              [
+                1071,
+                388
+              ],
+              [
+                1071,
+                411
+              ],
+              [
+                306,
+                410
+              ]
+            ],
+            [
+              [
+                308,
+                427
+              ],
+              [
+                1006,
+                427
+              ],
+              [
+                1006,
+                449
+              ],
+              [
+                308,
+                449
+              ]
+            ],
+            [
+              [
+                128,
+                467
+              ],
+              [
+                265,
+                467
+              ],
+              [
+                265,
+                491
+              ],
+              [
+                128,
+                491
+              ]
+            ],
+            [
+              [
+                307,
+                464
+              ],
+              [
+                665,
+                464
+              ],
+              [
+                665,
+                487
+              ],
+              [
+                307,
+                487
+              ]
+            ],
+            [
+              [
+                307,
+                550
+              ],
+              [
+                1044,
+                550
+              ],
+              [
+                1044,
+                573
+              ],
+              [
+                307,
+                573
+              ]
+            ],
+            [
+              [
+                307,
+                589
+              ],
+              [
+                1045,
+                589
+              ],
+              [
+                1045,
+                612
+              ],
+              [
+                307,
+                612
+              ]
+            ],
+            [
+              [
+                140,
+                630
+              ],
+              [
+                253,
+                630
+              ],
+              [
+                253,
+                654
+              ],
+              [
+                140,
+                654
+              ]
+            ],
+            [
+              [
+                308,
+                628
+              ],
+              [
+                541,
+                628
+              ],
+              [
+                541,
+                648
+              ],
+              [
+                308,
+                648
+              ]
+            ],
+            [
+              [
+                307,
+                713
+              ],
+              [
+                1067,
+                713
+              ],
+              [
+                1067,
+                736
+              ],
+              [
+                307,
+                736
+              ]
+            ],
+            [
+              [
+                307,
+                750
+              ],
+              [
+                1063,
+                750
+              ],
+              [
+                1063,
+                773
+              ],
+              [
+                307,
+                773
+              ]
+            ],
+            [
+              [
+                306,
+                789
+              ],
+              [
+                1050,
+                789
+              ],
+              [
+                1050,
+                812
+              ],
+              [
+                306,
+                812
+              ]
+            ],
+            [
+              [
+                140,
+                830
+              ],
+              [
+                252,
+                830
+              ],
+              [
+                252,
+                854
+              ],
+              [
+                140,
+                854
+              ]
+            ],
+            [
+              [
+                306,
+                827
+              ],
+              [
+                1043,
+                827
+              ],
+              [
+                1043,
+                849
+              ],
+              [
+                306,
+                849
+              ]
+            ],
+            [
+              [
+                308,
+                865
+              ],
+              [
+                453,
+                865
+              ],
+              [
+                453,
+                886
+              ],
+              [
+                308,
+                886
+              ]
+            ],
+            [
+              [
+                307,
+                950
+              ],
+              [
+                607,
+                950
+              ],
+              [
+                607,
+                973
+              ],
+              [
+                307,
+                973
+              ]
+            ],
+            [
+              [
+                307,
+                989
+              ],
+              [
+                1074,
+                989
+              ],
+              [
+                1074,
+                1012
+              ],
+              [
+                307,
+                1012
+              ]
+            ],
+            [
+              [
+                308,
+                1027
+              ],
+              [
+                1097,
+                1027
+              ],
+              [
+                1097,
+                1049
+              ],
+              [
+                308,
+                1049
+              ]
+            ],
+            [
+              [
+                306,
+                1063
+              ],
+              [
+                1082,
+                1063
+              ],
+              [
+                1082,
+                1086
+              ],
+              [
+                306,
+                1086
+              ]
+            ],
+            [
+              [
+                128,
+                1105
+              ],
+              [
+                265,
+                1105
+              ],
+              [
+                265,
+                1129
+              ],
+              [
+                128,
+                1129
+              ]
+            ],
+            [
+              [
+                306,
+                1101
+              ],
+              [
+                1084,
+                1101
+              ],
+              [
+                1084,
+                1124
+              ],
+              [
+                306,
+                1124
+              ]
+            ],
+            [
+              [
+                307,
+                1139
+              ],
+              [
+                1086,
+                1138
+              ],
+              [
+                1086,
+                1162
+              ],
+              [
+                307,
+                1163
+              ]
+            ],
+            [
+              [
+                308,
+                1178
+              ],
+              [
+                1085,
+                1178
+              ],
+              [
+                1085,
+                1201
+              ],
+              [
+                308,
+                1201
+              ]
+            ]
+          ],
+          "rec_boxes": [
+            [
+              26,
+              22,
+              63,
+              50
+            ],
+            [
+              84,
+              24,
+              377,
+              47
+            ],
+            [
+              69,
+              74,
+              416,
+              101
+            ],
+            [
+              307,
+              142,
+              1067,
+              164
+            ],
+            [
+              306,
+              178,
+              904,
+              201
+            ],
+            [
+              127,
+              200,
+              263,
+              224
+            ],
+            [
+              306,
+              263,
+              1078,
+              286
+            ],
+            [
+              305,
+              302,
+              390,
+              327
+            ],
+            [
+              127,
+              323,
+              266,
+              349
+            ],
+            [
+              306,
+              387,
+              1071,
+              411
+            ],
+            [
+              308,
+              427,
+              1006,
+              449
+            ],
+            [
+              128,
+              467,
+              265,
+              491
+            ],
+            [
+              307,
+              464,
+              665,
+              487
+            ],
+            [
+              307,
+              550,
+              1044,
+              573
+            ],
+            [
+              307,
+              589,
+              1045,
+              612
+            ],
+            [
+              140,
+              630,
+              253,
+              654
+            ],
+            [
+              308,
+              628,
+              541,
+              648
+            ],
+            [
+              307,
+              713,
+              1067,
+              736
+            ],
+            [
+              307,
+              750,
+              1063,
+              773
+            ],
+            [
+              306,
+              789,
+              1050,
+              812
+            ],
+            [
+              140,
+              830,
+              252,
+              854
+            ],
+            [
+              306,
+              827,
+              1043,
+              849
+            ],
+            [
+              308,
+              865,
+              453,
+              886
+            ],
+            [
+              307,
+              950,
+              607,
+              973
+            ],
+            [
+              307,
+              989,
+              1074,
+              1012
+            ],
+            [
+              308,
+              1027,
+              1097,
+              1049
+            ],
+            [
+              306,
+              1063,
+              1082,
+              1086
+            ],
+            [
+              128,
+              1105,
+              265,
+              1129
+            ],
+            [
+              306,
+              1101,
+              1084,
+              1124
+            ],
+            [
+              307,
+              1138,
+              1086,
+              1163
+            ],
+            [
+              308,
+              1178,
+              1085,
+              1201
+            ]
+          ]
+        }
+      }
+    },
+    "blocks": [
+      {
+        "element_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p24:structure:0",
+        "id_origin": "project_generated",
+        "page_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p24",
+        "source": "pp_structure_v3",
+        "source_list_index": 0,
+        "model_block_id": 0,
+        "model_block_order": 1,
+        "model_group_id": null,
+        "label": "number",
+        "content": "23",
+        "bbox_image_pixels": [
+          30.0,
+          25.0,
+          57.0,
+          44.0
+        ],
+        "polygon_pdf_points": [
+          [
+            15.0,
+            12.5
+          ],
+          [
+            28.5,
+            12.5
+          ],
+          [
+            28.5,
+            22.0
+          ],
+          [
+            15.0,
+            22.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          15.0,
+          12.5,
+          28.5,
+          22.0
+        ]
+      },
+      {
+        "element_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p24:structure:1",
+        "id_origin": "project_generated",
+        "page_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p24",
+        "source": "pp_structure_v3",
+        "source_list_index": 1,
+        "model_block_id": 1,
+        "model_block_order": 2,
+        "model_group_id": null,
+        "label": "header",
+        "content": "4K UHD Display User Manual ",
+        "bbox_image_pixels": [
+          83.0,
+          23.0,
+          375.0,
+          45.0
+        ],
+        "polygon_pdf_points": [
+          [
+            41.5,
+            11.5
+          ],
+          [
+            187.5,
+            11.5
+          ],
+          [
+            187.5,
+            22.5
+          ],
+          [
+            41.5,
+            22.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          41.5,
+          11.5,
+          187.5,
+          22.5
+        ]
+      },
+      {
+        "element_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p24:structure:2",
+        "id_origin": "project_generated",
+        "page_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p24",
+        "source": "pp_structure_v3",
+        "source_list_index": 2,
+        "model_block_id": 2,
+        "model_block_order": 3,
+        "model_group_id": null,
+        "label": "paragraph_title",
+        "content": "3.5 Warning and Cautions ",
+        "bbox_image_pixels": [
+          68.0,
+          73.0,
+          414.0,
+          100.0
+        ],
+        "polygon_pdf_points": [
+          [
+            34.0,
+            36.5
+          ],
+          [
+            207.0,
+            36.5
+          ],
+          [
+            207.0,
+            50.0
+          ],
+          [
+            34.0,
+            50.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          34.0,
+          36.5,
+          207.0,
+          50.0
+        ]
+      },
+      {
+        "element_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p24:structure:3",
+        "id_origin": "project_generated",
+        "page_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p24",
+        "source": "pp_structure_v3",
+        "source_list_index": 3,
+        "model_block_id": 3,
+        "model_block_order": null,
+        "model_group_id": null,
+        "label": "image",
+        "content": "WARNING !",
+        "bbox_image_pixels": [
+          126.0,
+          117.0,
+          261.0,
+          222.0
+        ],
+        "polygon_pdf_points": [
+          [
+            63.0,
+            58.5
+          ],
+          [
+            130.5,
+            58.5
+          ],
+          [
+            130.5,
+            111.0
+          ],
+          [
+            63.0,
+            111.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          63.0,
+          58.5,
+          130.5,
+          111.0
+        ]
+      },
+      {
+        "element_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p24:structure:4",
+        "id_origin": "project_generated",
+        "page_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p24",
+        "source": "pp_structure_v3",
+        "source_list_index": 4,
+        "model_block_id": 4,
+        "model_block_order": 4,
+        "model_group_id": null,
+        "label": "text",
+        "content": "The apparatus shall not be exposed to dripping or splashing. No objects filled with liquids, such as vases, shall be placed on the apparatus.",
+        "bbox_image_pixels": [
+          303.0,
+          140.0,
+          1065.0,
+          200.0
+        ],
+        "polygon_pdf_points": [
+          [
+            151.5,
+            70.0
+          ],
+          [
+            532.5,
+            70.0
+          ],
+          [
+            532.5,
+            100.0
+          ],
+          [
+            151.5,
+            100.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          151.5,
+          70.0,
+          532.5,
+          100.0
+        ]
+      },
+      {
+        "element_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p24:structure:5",
+        "id_origin": "project_generated",
+        "page_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p24",
+        "source": "pp_structure_v3",
+        "source_list_index": 5,
+        "model_block_id": 5,
+        "model_block_order": null,
+        "model_group_id": null,
+        "label": "image",
+        "content": "WARNING !",
+        "bbox_image_pixels": [
+          126.0,
+          241.0,
+          261.0,
+          347.0
+        ],
+        "polygon_pdf_points": [
+          [
+            63.0,
+            120.5
+          ],
+          [
+            130.5,
+            120.5
+          ],
+          [
+            130.5,
+            173.5
+          ],
+          [
+            63.0,
+            173.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          63.0,
+          120.5,
+          130.5,
+          173.5
+        ]
+      },
+      {
+        "element_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p24:structure:6",
+        "id_origin": "project_generated",
+        "page_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p24",
+        "source": "pp_structure_v3",
+        "source_list_index": 6,
+        "model_block_id": 6,
+        "model_block_order": 5,
+        "model_group_id": null,
+        "label": "text",
+        "content": "To prevent injuries, firmly fix the unit to the floor or wall following the installation manual.\n",
+        "bbox_image_pixels": [
+          303.0,
+          263.0,
+          1077.0,
+          323.0
+        ],
+        "polygon_pdf_points": [
+          [
+            151.5,
+            131.5
+          ],
+          [
+            538.5,
+            131.5
+          ],
+          [
+            538.5,
+            161.5
+          ],
+          [
+            151.5,
+            161.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          151.5,
+          131.5,
+          538.5,
+          161.5
+        ]
+      },
+      {
+        "element_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p24:structure:7",
+        "id_origin": "project_generated",
+        "page_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p24",
+        "source": "pp_structure_v3",
+        "source_list_index": 7,
+        "model_block_id": 7,
+        "model_block_order": null,
+        "model_group_id": null,
+        "label": "image",
+        "content": "WARNING !",
+        "bbox_image_pixels": [
+          127.0,
+          384.0,
+          261.0,
+          489.0
+        ],
+        "polygon_pdf_points": [
+          [
+            63.5,
+            192.0
+          ],
+          [
+            130.5,
+            192.0
+          ],
+          [
+            130.5,
+            244.5
+          ],
+          [
+            63.5,
+            244.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          63.5,
+          192.0,
+          130.5,
+          244.5
+        ]
+      },
+      {
+        "element_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p24:structure:8",
+        "id_origin": "project_generated",
+        "page_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p24",
+        "source": "pp_structure_v3",
+        "source_list_index": 8,
+        "model_block_id": 8,
+        "model_block_order": 6,
+        "model_group_id": null,
+        "label": "text",
+        "content": "If the M270TF-XXX / M320TF-XXX should be used adjacent to or stacked with other equipment, it should be observed to verify normal operation in the configuration in which it will be used.\n",
+        "bbox_image_pixels": [
+          303.0,
+          387.0,
+          1069.0,
+          486.0
+        ],
+        "polygon_pdf_points": [
+          [
+            151.5,
+            193.5
+          ],
+          [
+            534.5,
+            193.5
+          ],
+          [
+            534.5,
+            243.0
+          ],
+          [
+            151.5,
+            243.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          151.5,
+          193.5,
+          534.5,
+          243.0
+        ]
+      },
+      {
+        "element_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p24:structure:9",
+        "id_origin": "project_generated",
+        "page_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p24",
+        "source": "pp_structure_v3",
+        "source_list_index": 9,
+        "model_block_id": 9,
+        "model_block_order": null,
+        "model_group_id": null,
+        "label": "image",
+        "content": "CAUTION ",
+        "bbox_image_pixels": [
+          137.0,
+          538.0,
+          251.0,
+          654.0
+        ],
+        "polygon_pdf_points": [
+          [
+            68.5,
+            269.0
+          ],
+          [
+            125.5,
+            269.0
+          ],
+          [
+            125.5,
+            327.0
+          ],
+          [
+            68.5,
+            327.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          68.5,
+          269.0,
+          125.5,
+          327.0
+        ]
+      },
+      {
+        "element_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p24:structure:10",
+        "id_origin": "project_generated",
+        "page_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p24",
+        "source": "pp_structure_v3",
+        "source_list_index": 10,
+        "model_block_id": 10,
+        "model_block_order": 7,
+        "model_group_id": null,
+        "label": "text",
+        "content": "When you dispose of the unit or accessories, you must obey the laws in the relative area or country and the regulations in the relative hospital regarding environmental pollution.\n",
+        "bbox_image_pixels": [
+          303.0,
+          550.0,
+          1044.0,
+          647.0
+        ],
+        "polygon_pdf_points": [
+          [
+            151.5,
+            275.0
+          ],
+          [
+            522.0,
+            275.0
+          ],
+          [
+            522.0,
+            323.5
+          ],
+          [
+            151.5,
+            323.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          151.5,
+          275.0,
+          522.0,
+          323.5
+        ]
+      },
+      {
+        "element_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p24:structure:11",
+        "id_origin": "project_generated",
+        "page_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p24",
+        "source": "pp_structure_v3",
+        "source_list_index": 11,
+        "model_block_id": 11,
+        "model_block_order": null,
+        "model_group_id": null,
+        "label": "image",
+        "content": "CAUTION ",
+        "bbox_image_pixels": [
+          138.0,
+          738.0,
+          251.0,
+          852.0
+        ],
+        "polygon_pdf_points": [
+          [
+            69.0,
+            369.0
+          ],
+          [
+            125.5,
+            369.0
+          ],
+          [
+            125.5,
+            426.0
+          ],
+          [
+            69.0,
+            426.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          69.0,
+          369.0,
+          125.5,
+          426.0
+        ]
+      },
+      {
+        "element_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p24:structure:12",
+        "id_origin": "project_generated",
+        "page_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p24",
+        "source": "pp_structure_v3",
+        "source_list_index": 12,
+        "model_block_id": 12,
+        "model_block_order": 8,
+        "model_group_id": null,
+        "label": "text",
+        "content": "When installing, the installation space must be secured in consideration of the ventilation and service operation. Leave a space 4 cm (1 5/8 inches) or more behind, 10 cm (4 inches) or more from the left and right sides of, 6 cm (2 3/8inches) or more from the bottom side of, and 30 cm (11 7/8 inches) or more above the unit.\n",
+        "bbox_image_pixels": [
+          302.0,
+          712.0,
+          1064.0,
+          884.0
+        ],
+        "polygon_pdf_points": [
+          [
+            151.0,
+            356.0
+          ],
+          [
+            532.0,
+            356.0
+          ],
+          [
+            532.0,
+            442.0
+          ],
+          [
+            151.0,
+            442.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          151.0,
+          356.0,
+          532.0,
+          442.0
+        ]
+      },
+      {
+        "element_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p24:structure:13",
+        "id_origin": "project_generated",
+        "page_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p24",
+        "source": "pp_structure_v3",
+        "source_list_index": 13,
+        "model_block_id": 13,
+        "model_block_order": 9,
+        "model_group_id": null,
+        "label": "paragraph_title",
+        "content": "Warning on power connection:",
+        "bbox_image_pixels": [
+          304.0,
+          951.0,
+          607.0,
+          971.0
+        ],
+        "polygon_pdf_points": [
+          [
+            152.0,
+            475.5
+          ],
+          [
+            303.5,
+            475.5
+          ],
+          [
+            303.5,
+            485.5
+          ],
+          [
+            152.0,
+            485.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          152.0,
+          475.5,
+          303.5,
+          485.5
+        ]
+      },
+      {
+        "element_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p24:structure:14",
+        "id_origin": "project_generated",
+        "page_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p24",
+        "source": "pp_structure_v3",
+        "source_list_index": 14,
+        "model_block_id": 14,
+        "model_block_order": null,
+        "model_group_id": null,
+        "label": "image",
+        "content": "WARNING !",
+        "bbox_image_pixels": [
+          127.0,
+          1021.0,
+          261.0,
+          1127.0
+        ],
+        "polygon_pdf_points": [
+          [
+            63.5,
+            510.5
+          ],
+          [
+            130.5,
+            510.5
+          ],
+          [
+            130.5,
+            563.5
+          ],
+          [
+            63.5,
+            563.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          63.5,
+          510.5,
+          130.5,
+          563.5
+        ]
+      },
+      {
+        "element_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p24:structure:15",
+        "id_origin": "project_generated",
+        "page_id": "f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a:p24",
+        "source": "pp_structure_v3",
+        "source_list_index": 15,
+        "model_block_id": 15,
+        "model_block_order": 10,
+        "model_group_id": null,
+        "label": "text",
+        "content": "Use a proper power cord for your local power supply. Use the approved Power Cord (3-core mains lead) / Appliance Connector /Plug with earthing-contacts that conforms to the safety regulations of each country if applicable. Use the Power Cord (3-core mains lead) / Appliance Connector / Plug conforming to the proper ratings (Voltage, Ampere). If you have questions on the use of the above Power Cord / Appliance Connector / Plug, please consult a qualified service personnel.",
+        "bbox_image_pixels": [
+          302.0,
+          988.0,
+          1092.0,
+          1200.0
+        ],
+        "polygon_pdf_points": [
+          [
+            151.0,
+            494.0
+          ],
+          [
+            546.0,
+            494.0
+          ],
+          [
+            546.0,
+            600.0
+          ],
+          [
+            151.0,
+            600.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          151.0,
+          494.0,
+          546.0,
+          600.0
+        ]
+      }
+    ],
+    "block_count": 16,
+    "character_count": 1532,
+    "input_image": {
+      "width": 1224,
+      "height": 1584,
+      "color_order": "BGR",
+      "coordinate_system": "rendered_page_image_pixels"
+    },
+    "result_images": {
+      "status": "ok",
+      "items": [
+        {
+          "reference": "imgs/img_in_image_box_126_117_261_222.jpg",
+          "path": "documents/f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a/page_00024/imgs/img_in_image_box_126_117_261_222.jpg",
+          "sha256": "7bf5f055842d0fb15743000a698735d1f75e1345d259537e1d9fff35b3512a84"
+        },
+        {
+          "reference": "imgs/img_in_image_box_126_241_261_347.jpg",
+          "path": "documents/f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a/page_00024/imgs/img_in_image_box_126_241_261_347.jpg",
+          "sha256": "753c9dc303e052c8f8946e5dcc17620c8afa0c0dc3cec7c1c0013655241993df"
+        },
+        {
+          "reference": "imgs/img_in_image_box_127_1021_261_1127.jpg",
+          "path": "documents/f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a/page_00024/imgs/img_in_image_box_127_1021_261_1127.jpg",
+          "sha256": "488e58d75317f9c7997f2493214afb729066a9b15aad83f297f3548635b38552"
+        },
+        {
+          "reference": "imgs/img_in_image_box_127_384_261_489.jpg",
+          "path": "documents/f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a/page_00024/imgs/img_in_image_box_127_384_261_489.jpg",
+          "sha256": "e67d5c24ba945687dd6d4952b3ef14b43788e2b66596cee28ea83bef6dc92f11"
+        },
+        {
+          "reference": "imgs/img_in_image_box_137_538_251_654.jpg",
+          "path": "documents/f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a/page_00024/imgs/img_in_image_box_137_538_251_654.jpg",
+          "sha256": "f437d1b3680b8ee7e9c8f4327fe0f994b5208c63c79337e798558b7d90e4d56d"
+        },
+        {
+          "reference": "imgs/img_in_image_box_138_738_251_852.jpg",
+          "path": "documents/f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a/page_00024/imgs/img_in_image_box_138_738_251_852.jpg",
+          "sha256": "d3d95f2a4ef5d690fcd9dc1569b43b5a8552cd3f7c593484bc3969e34565391b"
+        }
+      ]
+    },
+    "elapsed_seconds": 42.68009074195288,
+    "project_textline_orientation": {
+      "classified_180": 0,
+      "kept_upright": 0,
+      "lines": []
+    },
+    "coordinate_status": "ok"
+  },
+  "review": {
+    "review_page_number": 24,
+    "status": "ok",
+    "drawn_count": 16,
+    "warnings": [],
+    "boundary_rounding": [],
+    "boundary_tolerance_points": 0.5,
+    "json_path": "documents/f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a/page_00024.json",
+    "path": "documents/f720ceb61ed6bba34910a9a02ea9d7df4767a4163c19a55b61300cb8e3b08c7a/review_structure.pdf"
+  },
+  "elapsed_seconds": 44.343812480103225,
+  "experiment": {
+    "run_id": "f7ec070b-d496-4b96-996a-84a707705dc7",
+    "stage_run_id": "cb53e22a-f4c5-4f9b-b29d-599536f42f54"
+  }
+}

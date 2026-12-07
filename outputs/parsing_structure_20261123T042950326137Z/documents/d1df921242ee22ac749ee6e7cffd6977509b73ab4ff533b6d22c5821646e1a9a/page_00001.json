@@ -1,0 +1,1625 @@
+{
+  "page_id": "d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a:p1",
+  "id_origin": "project_generated",
+  "document_id": "d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a",
+  "document_name": "NUS-Business-School-BBA-Brochure-2024",
+  "page_number": 1,
+  "page_numbering": "pdf_viewer_1_based",
+  "page_index": 0,
+  "source_sha256": "482a559e9e2cae5a831c11565786ac274d67e0f5b1096927e7fdf1c25152358e",
+  "status": "ok",
+  "geometry": {
+    "coordinate_system": "pymupdf_unrotated_page_points",
+    "origin": "top_left_of_unrotated_page",
+    "unit": "point_1/72_inch",
+    "rotation_degrees": 0,
+    "mediabox": [
+      0.0,
+      0.0,
+      496.06298828125,
+      666.1420288085938
+    ],
+    "cropbox": [
+      0.0,
+      0.0,
+      496.06298828125,
+      666.1420288085938
+    ],
+    "rotated_page_rect": [
+      0.0,
+      0.0,
+      496.06298828125,
+      666.1420288085938
+    ]
+  },
+  "native": {
+    "status": "ok",
+    "text": "BACHELOR OF BUSINESS ADMINISTRATION\nEMBARK ON \nYOUR JOURNEY WITH \nNUS BUSINESS SCHOOL\nBe AGILE, Be YOU",
+    "raw": {
+      "width": 496.06298828125,
+      "height": 666.1420288085938,
+      "blocks": [
+        {
+          "type": 0,
+          "number": 0,
+          "flags": 0,
+          "bbox": [
+            35.90959930419922,
+            249.17250061035156,
+            353.8631286621094,
+            297.931884765625
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 14.99998950958252,
+                  "flags": 20,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "FrutigerLTStd-Black",
+                  "color": 16777215,
+                  "alpha": 255,
+                  "ascender": 0.9539999961853027,
+                  "descender": -0.25,
+                  "text": "BACHELOR OF BUSINESS ADMINISTRATION",
+                  "origin": [
+                    35.90959930419922,
+                    294.1645202636719
+                  ],
+                  "bbox": [
+                    35.90959930419922,
+                    249.17250061035156,
+                    353.8631286621094,
+                    297.931884765625
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                0.995396077632904,
+                -0.09584693610668182
+              ],
+              "bbox": [
+                35.90959930419922,
+                249.17250061035156,
+                353.8631286621094,
+                297.931884765625
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 1,
+          "flags": 0,
+          "bbox": [
+            45.83789825439453,
+            131.4594268798828,
+            216.98431396484375,
+            179.3878936767578
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 26.000022888183594,
+                  "flags": 20,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "FrutigerLTStd-Black",
+                  "color": 16777215,
+                  "alpha": 255,
+                  "ascender": 0.9539999961853027,
+                  "descender": -0.25,
+                  "text": "EMBARK ON ",
+                  "origin": [
+                    45.83789825439453,
+                    172.85781860351562
+                  ],
+                  "bbox": [
+                    45.83789825439453,
+                    131.4594268798828,
+                    216.98431396484375,
+                    179.3878936767578
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                0.995396077632904,
+                -0.09584615379571915
+              ],
+              "bbox": [
+                45.83789825439453,
+                131.4594268798828,
+                216.98431396484375,
+                179.3878936767578
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 2,
+          "flags": 0,
+          "bbox": [
+            45.83789825439453,
+            164.37120056152344,
+            334.1703186035156,
+            223.5834503173828
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 26.000022888183594,
+                  "flags": 20,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "FrutigerLTStd-Black",
+                  "color": 16777215,
+                  "alpha": 255,
+                  "ascender": 0.9539999961853027,
+                  "descender": -0.25,
+                  "text": "YOUR JOURNEY WITH ",
+                  "origin": [
+                    45.83789825439453,
+                    217.05337524414062
+                  ],
+                  "bbox": [
+                    45.83789825439453,
+                    164.37120056152344,
+                    334.1703186035156,
+                    223.5834503173828
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                0.995396077632904,
+                -0.09584615379571915
+              ],
+              "bbox": [
+                45.83789825439453,
+                164.37120056152344,
+                334.1703186035156,
+                223.5834503173828
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 3,
+          "flags": 0,
+          "bbox": [
+            45.83789825439453,
+            206.974365234375,
+            350.7078857421875,
+            267.77899169921875
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 26.000022888183594,
+                  "flags": 20,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "FrutigerLTStd-Black",
+                  "color": 16777215,
+                  "alpha": 255,
+                  "ascender": 0.9539999961853027,
+                  "descender": -0.25,
+                  "text": "NUS BUSINESS SCHOOL",
+                  "origin": [
+                    45.83789825439453,
+                    261.2489318847656
+                  ],
+                  "bbox": [
+                    45.83789825439453,
+                    206.974365234375,
+                    350.7078857421875,
+                    267.77899169921875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                0.995396077632904,
+                -0.09584615379571915
+              ],
+              "bbox": [
+                45.83789825439453,
+                206.974365234375,
+                350.7078857421875,
+                267.77899169921875
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 4,
+          "flags": 0,
+          "bbox": [
+            41.6431999206543,
+            602.9329833984375,
+            161.04881286621094,
+            631.449462890625
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 14.295997619628906,
+                  "flags": 20,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "FrutigerLTStd-Bold",
+                  "color": 16777215,
+                  "alpha": 255,
+                  "ascender": 0.9350000023841858,
+                  "descender": -0.25,
+                  "text": "Be AGILE, Be YOU",
+                  "origin": [
+                    41.6431999206543,
+                    627.8589477539062
+                  ],
+                  "bbox": [
+                    41.6431999206543,
+                    602.9329833984375,
+                    161.04881286621094,
+                    631.449462890625
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                0.9953963160514832,
+                -0.09584490209817886
+              ],
+              "bbox": [
+                41.6431999206543,
+                602.9329833984375,
+                161.04881286621094,
+                631.449462890625
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "extraction_flags": 195,
+    "sort": false
+  },
+  "images": {
+    "status": "ok",
+    "options": {
+      "hashes": true,
+      "xrefs": true
+    },
+    "digest_algorithm": "md5",
+    "digest_encoding": "hex",
+    "items": [
+      {
+        "number": 0,
+        "bbox": [
+          -1.0573503971099854,
+          -0.28509521484375,
+          497.12030029296875,
+          667.1785888671875
+        ],
+        "transform": [
+          498.1776428222656,
+          0.0,
+          -0.0,
+          667.4636840820312,
+          -1.0573503971099854,
+          -0.28509521484375
+        ],
+        "width": 997,
+        "height": 1335,
+        "colorspace": 3,
+        "cs-name": "ICCBased(RGB,sRGB IEC61966-2.1)",
+        "xres": 96,
+        "yres": 96,
+        "bpc": 8,
+        "size": 113839,
+        "digest": "9bf817408c5bde19e13de1f896dc0862",
+        "has-mask": false,
+        "xref": 1086
+      },
+      {
+        "number": 2,
+        "bbox": [
+          35.0,
+          126.0,
+          223.0,
+          185.0
+        ],
+        "transform": [
+          188.0,
+          0.0,
+          0.0,
+          59.0,
+          35.0,
+          126.0
+        ],
+        "width": 188,
+        "height": 59,
+        "colorspace": 3,
+        "cs-name": "DeviceRGB",
+        "xres": 96,
+        "yres": 96,
+        "bpc": 8,
+        "size": 33276,
+        "digest": "d7127aaa51f07bf6a679512ad2cbff8c",
+        "has-mask": false,
+        "xref": 0
+      },
+      {
+        "number": 3,
+        "bbox": [
+          35.0,
+          159.0,
+          340.0,
+          229.0
+        ],
+        "transform": [
+          305.0,
+          0.0,
+          0.0,
+          70.0,
+          35.0,
+          159.0
+        ],
+        "width": 305,
+        "height": 70,
+        "colorspace": 3,
+        "cs-name": "DeviceRGB",
+        "xres": 96,
+        "yres": 96,
+        "bpc": 8,
+        "size": 64050,
+        "digest": "c323575cae5d0215b0713a5259645b52",
+        "has-mask": false,
+        "xref": 0
+      },
+      {
+        "number": 4,
+        "bbox": [
+          35.0,
+          201.0,
+          364.0,
+          273.0
+        ],
+        "transform": [
+          329.0,
+          0.0,
+          0.0,
+          72.0,
+          35.0,
+          201.0
+        ],
+        "width": 329,
+        "height": 72,
+        "colorspace": 3,
+        "cs-name": "DeviceRGB",
+        "xres": 96,
+        "yres": 96,
+        "bpc": 8,
+        "size": 71064,
+        "digest": "278305d44218de8e81b1a61bf52e7835",
+        "has-mask": false,
+        "xref": 0
+      },
+      {
+        "number": 8,
+        "bbox": [
+          222.0,
+          126.0,
+          237.0,
+          167.0
+        ],
+        "transform": [
+          15.0,
+          0.0,
+          0.0,
+          41.0,
+          222.0,
+          126.0
+        ],
+        "width": 15,
+        "height": 41,
+        "colorspace": 3,
+        "cs-name": "DeviceRGB",
+        "xres": 96,
+        "yres": 96,
+        "bpc": 8,
+        "size": 1845,
+        "digest": "2821d0dcc73561c5ae0a6c04f9aef6b5",
+        "has-mask": false,
+        "xref": 0
+      },
+      {
+        "number": 9,
+        "bbox": [
+          339.0,
+          159.0,
+          354.0,
+          200.0
+        ],
+        "transform": [
+          15.0,
+          0.0,
+          0.0,
+          41.0,
+          339.0,
+          159.0
+        ],
+        "width": 15,
+        "height": 41,
+        "colorspace": 3,
+        "cs-name": "DeviceRGB",
+        "xres": 96,
+        "yres": 96,
+        "bpc": 8,
+        "size": 1845,
+        "digest": "cd7f530ccd845336cecd98c844248dc8",
+        "has-mask": false,
+        "xref": 0
+      },
+      {
+        "number": 10,
+        "bbox": [
+          363.0,
+          201.0,
+          378.0,
+          241.0
+        ],
+        "transform": [
+          15.0,
+          0.0,
+          0.0,
+          40.0,
+          363.0,
+          201.0
+        ],
+        "width": 15,
+        "height": 40,
+        "colorspace": 3,
+        "cs-name": "DeviceRGB",
+        "xres": 96,
+        "yres": 96,
+        "bpc": 8,
+        "size": 1800,
+        "digest": "db437ecc09e6e0c987229e97b8fcb7c6",
+        "has-mask": false,
+        "xref": 0
+      },
+      {
+        "number": 11,
+        "bbox": [
+          395.4330749511719,
+          36.00032043457031,
+          460.06298828125,
+          100.6302490234375
+        ],
+        "transform": [
+          64.62992858886719,
+          0.0,
+          -0.0,
+          64.62992858886719,
+          395.4330749511719,
+          36.00032043457031
+        ],
+        "width": 130,
+        "height": 130,
+        "colorspace": 3,
+        "cs-name": "ICCBased(RGB,sRGB IEC61966-2.1)",
+        "xres": 96,
+        "yres": 96,
+        "bpc": 8,
+        "size": 4932,
+        "digest": "ecc1ee14c52fa706f1ca64083e5f7c67",
+        "has-mask": false,
+        "xref": 1088
+      }
+    ]
+  },
+  "render": {
+    "status": "ok",
+    "dpi": 144,
+    "dpi_rule": null,
+    "width": 993,
+    "height": 1333,
+    "coordinate_system": "rendered_page_image_pixels",
+    "origin": "top_left",
+    "unit": "pixel",
+    "render_color_order": "RGB",
+    "input_color_order": "BGR",
+    "annotation_included": true,
+    "pixmap_origin_pixels": [
+      0,
+      0
+    ],
+    "pixel_to_pdf_matrix": [
+      0.5,
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      0.0
+    ]
+  },
+  "page_image": {
+    "path": "documents/d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a/page_00001.png",
+    "sha256": "bd99f5cd6ecb178a8a4f1e08fa7a28b839b4fca7243ca1e96b9e7916bdd12c5b"
+  },
+  "parsing": {
+    "page_id": "d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a:p1",
+    "source": "pp_structure_v3",
+    "status": "ok",
+    "raw": {
+      "res": {
+        "input_path": null,
+        "page_index": null,
+        "page_count": null,
+        "width": 993,
+        "height": 1333,
+        "model_settings": {
+          "use_doc_preprocessor": true,
+          "use_seal_recognition": false,
+          "use_table_recognition": true,
+          "use_formula_recognition": true,
+          "use_chart_recognition": true,
+          "use_region_detection": true,
+          "format_block_content": false,
+          "markdown_ignore_labels": []
+        },
+        "parsing_res_list": [
+          {
+            "block_label": "header",
+            "block_content": "目NUS National University of Singapore ",
+            "block_bbox": [
+              69,
+              67,
+              286,
+              168
+            ],
+            "block_id": 0,
+            "block_order": 1
+          },
+          {
+            "block_label": "header",
+            "block_content": "NUS BUSINESS SCHOOL ",
+            "block_bbox": [
+              324,
+              67,
+              510,
+              167
+            ],
+            "block_id": 1,
+            "block_order": 2
+          },
+          {
+            "block_label": "header",
+            "block_content": "THE NUS BBA ",
+            "block_bbox": [
+              789,
+              68,
+              921,
+              199
+            ],
+            "block_id": 2,
+            "block_order": 3
+          },
+          {
+            "block_label": "image",
+            "block_content": "EMBARK ON \n\nYOUR JOURNEY WITH \nNUS BUSINESS SCHOOL \nBACHELOR OF BUSINESS ADMINISTRATION \nBe AGILE, Be YOU \n\n",
+            "block_bbox": [
+              0,
+              237,
+              993,
+              1330
+            ],
+            "block_id": 3,
+            "block_order": null
+          }
+        ],
+        "doc_preprocessor_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_orientation_classify": false,
+            "use_doc_unwarping": false
+          },
+          "angle": -1
+        },
+        "layout_det_res": {
+          "input_path": null,
+          "page_index": null,
+          "boxes": [
+            {
+              "cls_id": 12,
+              "label": "header",
+              "score": 0.8261533379554749,
+              "coordinate": [
+                69.69855499267578,
+                67.97654724121094,
+                286.14971923828125,
+                168.4741668701172
+              ]
+            },
+            {
+              "cls_id": 12,
+              "label": "header",
+              "score": 0.7655412554740906,
+              "coordinate": [
+                324.66705322265625,
+                67.05253601074219,
+                510.92327880859375,
+                167.2056427001953
+              ]
+            },
+            {
+              "cls_id": 1,
+              "label": "image",
+              "score": 0.7227720618247986,
+              "coordinate": [
+                0.223846435546875,
+                237.40692138671875,
+                993,
+                1330.92578125
+              ]
+            },
+            {
+              "cls_id": 12,
+              "label": "header",
+              "score": 0.5695034861564636,
+              "coordinate": [
+                789.0316772460938,
+                68.83049774169922,
+                921.1831665039062,
+                199.72125244140625
+              ]
+            },
+            {
+              "cls_id": 12,
+              "label": "header",
+              "score": 0.5193277597427368,
+              "coordinate": [
+                810.7739868164062,
+                96.40189361572266,
+                896.7007446289062,
+                173.65829467773438
+              ]
+            }
+          ]
+        },
+        "overall_ocr_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_preprocessor": false,
+            "use_textline_orientation": true
+          },
+          "dt_polys": [
+            [
+              [
+                77,
+                75
+              ],
+              [
+                110,
+                75
+              ],
+              [
+                110,
+                97
+              ],
+              [
+                77,
+                97
+              ]
+            ],
+            [
+              [
+                145,
+                67
+              ],
+              [
+                286,
+                67
+              ],
+              [
+                286,
+                124
+              ],
+              [
+                145,
+                124
+              ]
+            ],
+            [
+              [
+                827,
+                99
+              ],
+              [
+                879,
+                99
+              ],
+              [
+                879,
+                113
+              ],
+              [
+                827,
+                113
+              ]
+            ],
+            [
+              [
+                368,
+                116
+              ],
+              [
+                514,
+                116
+              ],
+              [
+                514,
+                143
+              ],
+              [
+                368,
+                143
+              ]
+            ],
+            [
+              [
+                807,
+                109
+              ],
+              [
+                897,
+                107
+              ],
+              [
+                898,
+                143
+              ],
+              [
+                808,
+                145
+              ]
+            ],
+            [
+              [
+                152,
+                122
+              ],
+              [
+                283,
+                124
+              ],
+              [
+                283,
+                142
+              ],
+              [
+                152,
+                140
+              ]
+            ],
+            [
+              [
+                153,
+                141
+              ],
+              [
+                242,
+                141
+              ],
+              [
+                242,
+                159
+              ],
+              [
+                153,
+                159
+              ]
+            ],
+            [
+              [
+                367,
+                141
+              ],
+              [
+                502,
+                141
+              ],
+              [
+                502,
+                168
+              ],
+              [
+                367,
+                168
+              ]
+            ],
+            [
+              [
+                808,
+                138
+              ],
+              [
+                900,
+                138
+              ],
+              [
+                900,
+                175
+              ],
+              [
+                808,
+                175
+              ]
+            ],
+            [
+              [
+                86,
+                302
+              ],
+              [
+                419,
+                269
+              ],
+              [
+                424,
+                317
+              ],
+              [
+                90,
+                349
+              ]
+            ],
+            [
+              [
+                84,
+                390
+              ],
+              [
+                653,
+                336
+              ],
+              [
+                658,
+                383
+              ],
+              [
+                88,
+                438
+              ]
+            ],
+            [
+              [
+                84,
+                478
+              ],
+              [
+                701,
+                420
+              ],
+              [
+                705,
+                467
+              ],
+              [
+                88,
+                525
+              ]
+            ],
+            [
+              [
+                66,
+                561
+              ],
+              [
+                709,
+                499
+              ],
+              [
+                712,
+                529
+              ],
+              [
+                69,
+                591
+              ]
+            ],
+            [
+              [
+                76,
+                1229
+              ],
+              [
+                325,
+                1205
+              ],
+              [
+                328,
+                1236
+              ],
+              [
+                79,
+                1260
+              ]
+            ],
+            [
+              [
+                324,
+                67
+              ],
+              [
+                445,
+                67
+              ],
+              [
+                445,
+                124
+              ],
+              [
+                324,
+                124
+              ]
+            ]
+          ],
+          "text_det_params": {
+            "limit_side_len": 736,
+            "limit_type": "min",
+            "thresh": 0.3,
+            "max_side_limit": 4000,
+            "box_thresh": 0.6,
+            "unclip_ratio": 1.5
+          },
+          "text_type": "general",
+          "textline_orientation_angles": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "text_rec_score_thresh": 0.0,
+          "return_word_box": false,
+          "rec_texts": [
+            "目",
+            "NUS",
+            "THE",
+            "BUSINESS",
+            "NUS",
+            "National University",
+            "of Singapore",
+            "SCHOOL",
+            "BBA",
+            "EMBARK ON",
+            "YOUR JOURNEY WITH",
+            "NUS BUSINESS SCHOOL",
+            "BACHELOR OF BUSINESS ADMINISTRATION",
+            "Be AGILE, Be YOU",
+            "NUS"
+          ],
+          "rec_scores": [
+            0.9516249299049377,
+            0.9998865127563477,
+            0.9999893307685852,
+            0.9992104172706604,
+            0.8903017044067383,
+            0.9999262094497681,
+            0.9999499320983887,
+            0.9998350143432617,
+            0.9973894953727722,
+            0.9919540882110596,
+            0.9764431118965149,
+            0.9853295683860779,
+            0.9992700815200806,
+            0.9873011112213135,
+            0.9998816847801208
+          ],
+          "rec_polys": [
+            [
+              [
+                77,
+                75
+              ],
+              [
+                110,
+                75
+              ],
+              [
+                110,
+                97
+              ],
+              [
+                77,
+                97
+              ]
+            ],
+            [
+              [
+                145,
+                67
+              ],
+              [
+                286,
+                67
+              ],
+              [
+                286,
+                124
+              ],
+              [
+                145,
+                124
+              ]
+            ],
+            [
+              [
+                827,
+                99
+              ],
+              [
+                879,
+                99
+              ],
+              [
+                879,
+                113
+              ],
+              [
+                827,
+                113
+              ]
+            ],
+            [
+              [
+                368,
+                116
+              ],
+              [
+                514,
+                116
+              ],
+              [
+                514,
+                143
+              ],
+              [
+                368,
+                143
+              ]
+            ],
+            [
+              [
+                807,
+                109
+              ],
+              [
+                897,
+                107
+              ],
+              [
+                898,
+                143
+              ],
+              [
+                808,
+                145
+              ]
+            ],
+            [
+              [
+                152,
+                122
+              ],
+              [
+                283,
+                124
+              ],
+              [
+                283,
+                142
+              ],
+              [
+                152,
+                140
+              ]
+            ],
+            [
+              [
+                153,
+                141
+              ],
+              [
+                242,
+                141
+              ],
+              [
+                242,
+                159
+              ],
+              [
+                153,
+                159
+              ]
+            ],
+            [
+              [
+                367,
+                141
+              ],
+              [
+                502,
+                141
+              ],
+              [
+                502,
+                168
+              ],
+              [
+                367,
+                168
+              ]
+            ],
+            [
+              [
+                808,
+                138
+              ],
+              [
+                900,
+                138
+              ],
+              [
+                900,
+                175
+              ],
+              [
+                808,
+                175
+              ]
+            ],
+            [
+              [
+                86,
+                302
+              ],
+              [
+                419,
+                269
+              ],
+              [
+                424,
+                317
+              ],
+              [
+                90,
+                349
+              ]
+            ],
+            [
+              [
+                84,
+                390
+              ],
+              [
+                653,
+                336
+              ],
+              [
+                658,
+                383
+              ],
+              [
+                88,
+                438
+              ]
+            ],
+            [
+              [
+                84,
+                478
+              ],
+              [
+                701,
+                420
+              ],
+              [
+                705,
+                467
+              ],
+              [
+                88,
+                525
+              ]
+            ],
+            [
+              [
+                66,
+                561
+              ],
+              [
+                709,
+                499
+              ],
+              [
+                712,
+                529
+              ],
+              [
+                69,
+                591
+              ]
+            ],
+            [
+              [
+                76,
+                1229
+              ],
+              [
+                325,
+                1205
+              ],
+              [
+                328,
+                1236
+              ],
+              [
+                79,
+                1260
+              ]
+            ],
+            [
+              [
+                324,
+                67
+              ],
+              [
+                445,
+                67
+              ],
+              [
+                445,
+                124
+              ],
+              [
+                324,
+                124
+              ]
+            ]
+          ],
+          "rec_boxes": [
+            [
+              77.0,
+              75.0,
+              110.0,
+              97.0
+            ],
+            [
+              145.0,
+              67.0,
+              286.0,
+              124.0
+            ],
+            [
+              827.0,
+              99.0,
+              879.0,
+              113.0
+            ],
+            [
+              368.0,
+              116.0,
+              514.0,
+              143.0
+            ],
+            [
+              807.0,
+              107.0,
+              898.0,
+              145.0
+            ],
+            [
+              152.0,
+              122.0,
+              283.0,
+              142.0
+            ],
+            [
+              153.0,
+              141.0,
+              242.0,
+              159.0
+            ],
+            [
+              367.0,
+              141.0,
+              502.0,
+              168.0
+            ],
+            [
+              808.0,
+              138.0,
+              900.0,
+              175.0
+            ],
+            [
+              86.0,
+              269.0,
+              424.0,
+              349.0
+            ],
+            [
+              84.0,
+              336.0,
+              658.0,
+              438.0
+            ],
+            [
+              84.0,
+              420.0,
+              705.0,
+              525.0
+            ],
+            [
+              66.0,
+              499.0,
+              712.0,
+              591.0
+            ],
+            [
+              76.0,
+              1205.0,
+              328.0,
+              1260.0
+            ],
+            [
+              324.66705322265625,
+              67.05253601074219,
+              445.0,
+              124.0
+            ]
+          ]
+        }
+      }
+    },
+    "blocks": [
+      {
+        "element_id": "d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a:p1:structure:0",
+        "id_origin": "project_generated",
+        "page_id": "d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a:p1",
+        "source": "pp_structure_v3",
+        "source_list_index": 0,
+        "model_block_id": 0,
+        "model_block_order": 1,
+        "model_group_id": null,
+        "label": "header",
+        "content": "目NUS National University of Singapore ",
+        "bbox_image_pixels": [
+          69.0,
+          67.0,
+          286.0,
+          168.0
+        ],
+        "polygon_pdf_points": [
+          [
+            34.5,
+            33.5
+          ],
+          [
+            143.0,
+            33.5
+          ],
+          [
+            143.0,
+            84.0
+          ],
+          [
+            34.5,
+            84.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          34.5,
+          33.5,
+          143.0,
+          84.0
+        ]
+      },
+      {
+        "element_id": "d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a:p1:structure:1",
+        "id_origin": "project_generated",
+        "page_id": "d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a:p1",
+        "source": "pp_structure_v3",
+        "source_list_index": 1,
+        "model_block_id": 1,
+        "model_block_order": 2,
+        "model_group_id": null,
+        "label": "header",
+        "content": "NUS BUSINESS SCHOOL ",
+        "bbox_image_pixels": [
+          324.0,
+          67.0,
+          510.0,
+          167.0
+        ],
+        "polygon_pdf_points": [
+          [
+            162.0,
+            33.5
+          ],
+          [
+            255.0,
+            33.5
+          ],
+          [
+            255.0,
+            83.5
+          ],
+          [
+            162.0,
+            83.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          162.0,
+          33.5,
+          255.0,
+          83.5
+        ]
+      },
+      {
+        "element_id": "d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a:p1:structure:2",
+        "id_origin": "project_generated",
+        "page_id": "d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a:p1",
+        "source": "pp_structure_v3",
+        "source_list_index": 2,
+        "model_block_id": 2,
+        "model_block_order": 3,
+        "model_group_id": null,
+        "label": "header",
+        "content": "THE NUS BBA ",
+        "bbox_image_pixels": [
+          789.0,
+          68.0,
+          921.0,
+          199.0
+        ],
+        "polygon_pdf_points": [
+          [
+            394.5,
+            34.0
+          ],
+          [
+            460.5,
+            34.0
+          ],
+          [
+            460.5,
+            99.5
+          ],
+          [
+            394.5,
+            99.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          394.5,
+          34.0,
+          460.5,
+          99.5
+        ]
+      },
+      {
+        "element_id": "d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a:p1:structure:3",
+        "id_origin": "project_generated",
+        "page_id": "d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a:p1",
+        "source": "pp_structure_v3",
+        "source_list_index": 3,
+        "model_block_id": 3,
+        "model_block_order": null,
+        "model_group_id": null,
+        "label": "image",
+        "content": "EMBARK ON \n\nYOUR JOURNEY WITH \nNUS BUSINESS SCHOOL \nBACHELOR OF BUSINESS ADMINISTRATION \nBe AGILE, Be YOU \n\n",
+        "bbox_image_pixels": [
+          0.0,
+          237.0,
+          993.0,
+          1330.0
+        ],
+        "polygon_pdf_points": [
+          [
+            0.0,
+            118.5
+          ],
+          [
+            496.5,
+            118.5
+          ],
+          [
+            496.5,
+            665.0
+          ],
+          [
+            0.0,
+            665.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          0.0,
+          118.5,
+          496.5,
+          665.0
+        ]
+      }
+    ],
+    "block_count": 4,
+    "character_count": 172,
+    "input_image": {
+      "width": 993,
+      "height": 1333,
+      "color_order": "BGR",
+      "coordinate_system": "rendered_page_image_pixels"
+    },
+    "result_images": {
+      "status": "ok",
+      "items": [
+        {
+          "reference": "imgs/img_in_image_box_0_237_993_1330.jpg",
+          "path": "documents/d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a/page_00001/imgs/img_in_image_box_0_237_993_1330.jpg",
+          "sha256": "745861046afaa466514e85bfcbc03f104578587ed345c93a13f620d24ea17af0"
+        }
+      ]
+    },
+    "elapsed_seconds": 18.451698154909536,
+    "project_textline_orientation": {
+      "classified_180": 0,
+      "kept_upright": 0,
+      "lines": []
+    },
+    "coordinate_status": "ok"
+  },
+  "review": {
+    "review_page_number": 1,
+    "status": "ok",
+    "drawn_count": 4,
+    "warnings": [],
+    "boundary_rounding": [
+      {
+        "element_id": "d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a:p1:structure:3",
+        "overshoot_points": 0.43701171875
+      }
+    ],
+    "boundary_tolerance_points": 0.5,
+    "json_path": "documents/d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a/page_00001.json",
+    "path": "documents/d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a/review_structure.pdf"
+  },
+  "elapsed_seconds": 20.234936601947993,
+  "experiment": {
+    "run_id": "f7ec070b-d496-4b96-996a-84a707705dc7",
+    "stage_run_id": "cb53e22a-f4c5-4f9b-b29d-599536f42f54"
+  }
+}

@@ -1,0 +1,4561 @@
+{
+  "page_id": "d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a:p12",
+  "id_origin": "project_generated",
+  "document_id": "d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a",
+  "document_name": "NUS-Business-School-BBA-Brochure-2024",
+  "page_number": 12,
+  "page_numbering": "pdf_viewer_1_based",
+  "page_index": 11,
+  "source_sha256": "482a559e9e2cae5a831c11565786ac274d67e0f5b1096927e7fdf1c25152358e",
+  "status": "ok",
+  "geometry": {
+    "coordinate_system": "pymupdf_unrotated_page_points",
+    "origin": "top_left_of_unrotated_page",
+    "unit": "point_1/72_inch",
+    "rotation_degrees": 0,
+    "mediabox": [
+      0.0,
+      0.0,
+      496.06298828125,
+      666.1420288085938
+    ],
+    "cropbox": [
+      0.0,
+      0.0,
+      496.06298828125,
+      666.1420288085938
+    ],
+    "rotated_page_rect": [
+      0.0,
+      0.0,
+      496.06298828125,
+      666.1420288085938
+    ]
+  },
+  "native": {
+    "status": "ok",
+    "text": "STEER PROGRAMME\nThe STEER programme is designed to build and \ncultivate familiarity and interests in burgeoning \neconomies in India, the Middle East, Vietnam, \nChina and Brazil.\nhttps://www.nus.edu.sg/gro/global-programmes/special-\nglobal-programmes/steer\nhttps://bba.nus.edu.sg/academic-programmes/special-\nprogrammes/nus-overseas-colleges/\nA prestigious entrepreneurship development \nprogramme that gives NUS students opportunities \nto work and study in leading entrepreneurial and \nacademic hubs for up to a year.\nNUS OVERSEAS COLLEGE\nStudents spend a semester reading \ncourses at an overseas partner \nuniversity, and in doing so, gain \ninvaluable experiences abroad in a \ndifferent cultural environment that \nbroadens their outlook and approach \nto doing business. Students can also \nchoose from a wide array of summer \nor winter programmes which are \nshorter in duration than SEP.\nSTUDENT EXCHANGE \nPROGRAMME (SEP)\nGLOBAL IMMERSION\nFOR MORE INFORMATION, \nSCAN HERE!\n10\nhttps://bba.nus.edu.sg/student-\nexperience/exchange-programmes/\nabout-us/",
+    "raw": {
+      "width": 496.06298828125,
+      "height": 666.1420288085938,
+      "blocks": [
+        {
+          "type": 0,
+          "number": 0,
+          "flags": 0,
+          "bbox": [
+            40.03070068359375,
+            454.3805236816406,
+            151.26268005371094,
+            467.62451171875
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.0,
+                  "flags": 20,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "FrutigerLTStd-Black",
+                  "color": 16777215,
+                  "alpha": 255,
+                  "ascender": 0.9539999961853027,
+                  "descender": -0.25,
+                  "text": "STEER PROGRAMME",
+                  "origin": [
+                    40.03070068359375,
+                    464.87451171875
+                  ],
+                  "bbox": [
+                    40.03070068359375,
+                    454.3805236816406,
+                    151.26268005371094,
+                    467.62451171875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                40.03070068359375,
+                454.3805236816406,
+                151.26268005371094,
+                467.62451171875
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 1,
+          "flags": 0,
+          "bbox": [
+            33.86149597167969,
+            483.5520324707031,
+            232.5994873046875,
+            528.7230224609375
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 9.0,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "FrutigerLTStd-Roman",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9350000023841858,
+                  "descender": -0.25,
+                  "text": "The STEER programme is designed to build and ",
+                  "origin": [
+                    33.86149978637695,
+                    491.967041015625
+                  ],
+                  "bbox": [
+                    33.86149978637695,
+                    483.5520324707031,
+                    230.5474853515625,
+                    494.217041015625
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                33.86149978637695,
+                483.5520324707031,
+                230.5474853515625,
+                494.217041015625
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 9.0,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "FrutigerLTStd-Roman",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9350000023841858,
+                  "descender": -0.25,
+                  "text": "cultivate familiarity and interests in burgeoning ",
+                  "origin": [
+                    33.86149978637695,
+                    503.4690246582031
+                  ],
+                  "bbox": [
+                    33.86149978637695,
+                    495.05401611328125,
+                    232.5994873046875,
+                    505.7190246582031
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                33.86149978637695,
+                495.05401611328125,
+                232.5994873046875,
+                505.7190246582031
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 9.0,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "FrutigerLTStd-Roman",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9350000023841858,
+                  "descender": -0.25,
+                  "text": "economies in India, the Middle East, Vietnam, ",
+                  "origin": [
+                    33.86149978637695,
+                    514.9710083007812
+                  ],
+                  "bbox": [
+                    33.86149978637695,
+                    506.5559997558594,
+                    224.46348571777344,
+                    517.2210083007812
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                33.86149978637695,
+                506.5559997558594,
+                224.46348571777344,
+                517.2210083007812
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 9.0,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "FrutigerLTStd-Roman",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9350000023841858,
+                  "descender": -0.25,
+                  "text": "China and Brazil.",
+                  "origin": [
+                    33.86149597167969,
+                    526.4730224609375
+                  ],
+                  "bbox": [
+                    33.86149597167969,
+                    518.0580444335938,
+                    103.44049072265625,
+                    528.7230224609375
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                33.86149597167969,
+                518.0580444335938,
+                103.44049072265625,
+                528.7230224609375
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 2,
+          "flags": 0,
+          "bbox": [
+            53.795501708984375,
+            544.3495483398438,
+            242.15846252441406,
+            560.6455078125
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 7.0,
+                  "flags": 20,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "FrutigerLTStd-Bold",
+                  "color": 2176104,
+                  "alpha": 255,
+                  "ascender": 0.9350000023841858,
+                  "descender": -0.25,
+                  "text": "https://www.nus.edu.sg/gro/global-programmes/special-",
+                  "origin": [
+                    53.795501708984375,
+                    550.89453125
+                  ],
+                  "bbox": [
+                    53.795501708984375,
+                    544.3495483398438,
+                    242.15846252441406,
+                    552.64453125
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                53.795501708984375,
+                544.3495483398438,
+                242.15846252441406,
+                552.64453125
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.0,
+                  "flags": 20,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "FrutigerLTStd-Bold",
+                  "color": 2176104,
+                  "alpha": 255,
+                  "ascender": 0.9350000023841858,
+                  "descender": -0.25,
+                  "text": "global-programmes/steer",
+                  "origin": [
+                    53.795501708984375,
+                    558.8955078125
+                  ],
+                  "bbox": [
+                    53.795501708984375,
+                    552.3505249023438,
+                    137.29150390625,
+                    560.6455078125
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                53.795501708984375,
+                552.3505249023438,
+                137.29150390625,
+                560.6455078125
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 3,
+          "flags": 0,
+          "bbox": [
+            273.96551513671875,
+            513.6320190429688,
+            452.34521484375,
+            529.9280395507812
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 7.0,
+                  "flags": 20,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "FrutigerLTStd-Bold",
+                  "color": 2176104,
+                  "alpha": 255,
+                  "ascender": 0.9350000023841858,
+                  "descender": -0.25,
+                  "text": "https://bba.nus.edu.sg/academic-programmes/special-",
+                  "origin": [
+                    273.96551513671875,
+                    520.177001953125
+                  ],
+                  "bbox": [
+                    273.96551513671875,
+                    513.6320190429688,
+                    452.34521484375,
+                    521.927001953125
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                273.96551513671875,
+                513.6320190429688,
+                452.34521484375,
+                521.927001953125
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.0,
+                  "flags": 20,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "FrutigerLTStd-Bold",
+                  "color": 2176104,
+                  "alpha": 255,
+                  "ascender": 0.9350000023841858,
+                  "descender": -0.25,
+                  "text": "programmes/nus-overseas-colleges/",
+                  "origin": [
+                    273.96551513671875,
+                    528.1780395507812
+                  ],
+                  "bbox": [
+                    273.96551513671875,
+                    521.633056640625,
+                    392.45452880859375,
+                    529.9280395507812
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                273.96551513671875,
+                521.633056640625,
+                392.45452880859375,
+                529.9280395507812
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 4,
+          "flags": 0,
+          "bbox": [
+            254.031494140625,
+            452.8345031738281,
+            462.9305114746094,
+            498.0055236816406
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 9.0,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "FrutigerLTStd-Roman",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9350000023841858,
+                  "descender": -0.25,
+                  "text": "A prestigious entrepreneurship development ",
+                  "origin": [
+                    254.031494140625,
+                    461.24951171875
+                  ],
+                  "bbox": [
+                    254.031494140625,
+                    452.8345031738281,
+                    441.3844909667969,
+                    463.49951171875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                254.031494140625,
+                452.8345031738281,
+                441.3844909667969,
+                463.49951171875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 9.0,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "FrutigerLTStd-Roman",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9350000023841858,
+                  "descender": -0.25,
+                  "text": "programme that gives NUS students opportunities ",
+                  "origin": [
+                    254.031494140625,
+                    472.75152587890625
+                  ],
+                  "bbox": [
+                    254.031494140625,
+                    464.3365173339844,
+                    462.9305114746094,
+                    475.00152587890625
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                254.031494140625,
+                464.3365173339844,
+                462.9305114746094,
+                475.00152587890625
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 9.0,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "FrutigerLTStd-Roman",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9350000023841858,
+                  "descender": -0.25,
+                  "text": "to work and study in leading entrepreneurial and ",
+                  "origin": [
+                    254.031494140625,
+                    484.2535400390625
+                  ],
+                  "bbox": [
+                    254.031494140625,
+                    475.8385314941406,
+                    460.35552978515625,
+                    486.5035400390625
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                254.031494140625,
+                475.8385314941406,
+                460.35552978515625,
+                486.5035400390625
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 9.0,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "FrutigerLTStd-Roman",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9350000023841858,
+                  "descender": -0.25,
+                  "text": "academic hubs for up to a year.",
+                  "origin": [
+                    254.031494140625,
+                    495.7555236816406
+                  ],
+                  "bbox": [
+                    254.031494140625,
+                    487.34051513671875,
+                    382.5334777832031,
+                    498.0055236816406
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                254.031494140625,
+                487.34051513671875,
+                382.5334777832031,
+                498.0055236816406
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 5,
+          "flags": 0,
+          "bbox": [
+            260.2008056640625,
+            423.6630554199219,
+            397.46978759765625,
+            436.90704345703125
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.0,
+                  "flags": 20,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "FrutigerLTStd-Black",
+                  "color": 16777215,
+                  "alpha": 255,
+                  "ascender": 0.9539999961853027,
+                  "descender": -0.25,
+                  "text": "NUS OVERSEAS COLLEGE",
+                  "origin": [
+                    260.2008056640625,
+                    434.15704345703125
+                  ],
+                  "bbox": [
+                    260.2008056640625,
+                    423.6630554199219,
+                    397.46978759765625,
+                    436.90704345703125
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                260.2008056640625,
+                423.6630554199219,
+                397.46978759765625,
+                436.90704345703125
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 6,
+          "flags": 0,
+          "bbox": [
+            34.01570129394531,
+            149.76173400878906,
+            190.9846954345703,
+            263.9448547363281
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 9.0,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "FrutigerLTStd-Roman",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9350000023841858,
+                  "descender": -0.25,
+                  "text": "Students spend a semester reading ",
+                  "origin": [
+                    34.01570129394531,
+                    158.17672729492188
+                  ],
+                  "bbox": [
+                    34.01570129394531,
+                    149.76173400878906,
+                    179.68069458007812,
+                    160.42672729492188
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                34.01570129394531,
+                149.76173400878906,
+                179.68069458007812,
+                160.42672729492188
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 9.0,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "FrutigerLTStd-Roman",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9350000023841858,
+                  "descender": -0.25,
+                  "text": "courses at an overseas partner ",
+                  "origin": [
+                    34.01570129394531,
+                    169.67874145507812
+                  ],
+                  "bbox": [
+                    34.01570129394531,
+                    161.2637481689453,
+                    160.4477081298828,
+                    171.92874145507812
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                34.01570129394531,
+                161.2637481689453,
+                160.4477081298828,
+                171.92874145507812
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 9.0,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "FrutigerLTStd-Roman",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9350000023841858,
+                  "descender": -0.25,
+                  "text": "university, and in doing so, gain ",
+                  "origin": [
+                    34.01570129394531,
+                    181.18075561523438
+                  ],
+                  "bbox": [
+                    34.01570129394531,
+                    172.76576232910156,
+                    166.99969482421875,
+                    183.43075561523438
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                34.01570129394531,
+                172.76576232910156,
+                166.99969482421875,
+                183.43075561523438
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 9.0,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "FrutigerLTStd-Roman",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9350000023841858,
+                  "descender": -0.25,
+                  "text": "invaluable experiences abroad in a ",
+                  "origin": [
+                    34.01570129394531,
+                    192.68276977539062
+                  ],
+                  "bbox": [
+                    34.01570129394531,
+                    184.2677764892578,
+                    179.095703125,
+                    194.93276977539062
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                34.01570129394531,
+                184.2677764892578,
+                179.095703125,
+                194.93276977539062
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 9.0,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "FrutigerLTStd-Roman",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9350000023841858,
+                  "descender": -0.25,
+                  "text": "different cultural environment that ",
+                  "origin": [
+                    34.01570129394531,
+                    204.18478393554688
+                  ],
+                  "bbox": [
+                    34.01570129394531,
+                    195.76979064941406,
+                    181.83079528808594,
+                    206.43478393554688
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                34.01570129394531,
+                195.76979064941406,
+                181.83079528808594,
+                206.43478393554688
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 9.0,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "FrutigerLTStd-Roman",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9350000023841858,
+                  "descender": -0.25,
+                  "text": "broadens their outlook and approach ",
+                  "origin": [
+                    34.01570129394531,
+                    215.68679809570312
+                  ],
+                  "bbox": [
+                    34.01570129394531,
+                    207.2718048095703,
+                    190.9846954345703,
+                    217.93679809570312
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                34.01570129394531,
+                207.2718048095703,
+                190.9846954345703,
+                217.93679809570312
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 9.0,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "FrutigerLTStd-Roman",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9350000023841858,
+                  "descender": -0.25,
+                  "text": "to doing business. Students can also ",
+                  "origin": [
+                    34.01570129394531,
+                    227.18881225585938
+                  ],
+                  "bbox": [
+                    34.01570129394531,
+                    218.77381896972656,
+                    183.8927001953125,
+                    229.43881225585938
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                34.01570129394531,
+                218.77381896972656,
+                183.8927001953125,
+                229.43881225585938
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 9.0,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "FrutigerLTStd-Roman",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9350000023841858,
+                  "descender": -0.25,
+                  "text": "choose from a wide array of summer ",
+                  "origin": [
+                    34.01570129394531,
+                    238.69082641601562
+                  ],
+                  "bbox": [
+                    34.01570129394531,
+                    230.2758331298828,
+                    187.58180236816406,
+                    240.94082641601562
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                34.01570129394531,
+                230.2758331298828,
+                187.58180236816406,
+                240.94082641601562
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 9.0,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "FrutigerLTStd-Roman",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9350000023841858,
+                  "descender": -0.25,
+                  "text": "or winter programmes which are ",
+                  "origin": [
+                    34.01570129394531,
+                    250.19284057617188
+                  ],
+                  "bbox": [
+                    34.01570129394531,
+                    241.77784729003906,
+                    171.93170166015625,
+                    252.44284057617188
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                34.01570129394531,
+                241.77784729003906,
+                171.93170166015625,
+                252.44284057617188
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 9.0,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "FrutigerLTStd-Roman",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9350000023841858,
+                  "descender": -0.25,
+                  "text": "shorter in duration than SEP.",
+                  "origin": [
+                    34.01570129394531,
+                    261.6948547363281
+                  ],
+                  "bbox": [
+                    34.01570129394531,
+                    253.2798614501953,
+                    151.36671447753906,
+                    263.9448547363281
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                34.01570129394531,
+                253.2798614501953,
+                151.36671447753906,
+                263.9448547363281
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 7,
+          "flags": 0,
+          "bbox": [
+            40.185001373291016,
+            107.39015197753906,
+            158.3359832763672,
+            133.83416748046875
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 11.0,
+                  "flags": 20,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "FrutigerLTStd-Black",
+                  "color": 16777215,
+                  "alpha": 255,
+                  "ascender": 0.9539999961853027,
+                  "descender": -0.25,
+                  "text": "STUDENT EXCHANGE ",
+                  "origin": [
+                    40.185001373291016,
+                    117.8841552734375
+                  ],
+                  "bbox": [
+                    40.185001373291016,
+                    107.39015197753906,
+                    158.3359832763672,
+                    120.6341552734375
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                40.185001373291016,
+                107.39015197753906,
+                158.3359832763672,
+                120.6341552734375
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 11.0,
+                  "flags": 20,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "FrutigerLTStd-Black",
+                  "color": 16777215,
+                  "alpha": 255,
+                  "ascender": 0.9539999961853027,
+                  "descender": -0.25,
+                  "text": "PROGRAMME (SEP)",
+                  "origin": [
+                    40.185001373291016,
+                    131.08416748046875
+                  ],
+                  "bbox": [
+                    40.185001373291016,
+                    120.59016418457031,
+                    146.52198791503906,
+                    133.83416748046875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                40.185001373291016,
+                120.59016418457031,
+                146.52198791503906,
+                133.83416748046875
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 8,
+          "flags": 0,
+          "bbox": [
+            34.01570129394531,
+            43.93421173095703,
+            250.28472900390625,
+            71.189208984375
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 23.0,
+                  "flags": 20,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "FrutigerLTStd-Bold",
+                  "color": 16777215,
+                  "alpha": 255,
+                  "ascender": 0.9350000023841858,
+                  "descender": -0.25,
+                  "text": "GLOBAL IMMERSION",
+                  "origin": [
+                    34.01570129394531,
+                    65.439208984375
+                  ],
+                  "bbox": [
+                    34.01570129394531,
+                    43.93421173095703,
+                    250.28472900390625,
+                    71.189208984375
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                34.01570129394531,
+                43.93421173095703,
+                250.28472900390625,
+                71.189208984375
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 9,
+          "flags": 0,
+          "bbox": [
+            340.3851013183594,
+            554.6976318359375,
+            429.27752685546875,
+            562.9926147460938
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 7.0,
+                  "flags": 20,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "FrutigerLTStd-Bold",
+                  "color": 16777215,
+                  "alpha": 255,
+                  "ascender": 0.9350000023841858,
+                  "descender": -0.25,
+                  "text": "FOR MORE INFORMATION, ",
+                  "origin": [
+                    340.3851013183594,
+                    561.2426147460938
+                  ],
+                  "bbox": [
+                    340.3851013183594,
+                    554.6976318359375,
+                    429.27752685546875,
+                    562.9926147460938
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                340.3851013183594,
+                554.6976318359375,
+                429.27752685546875,
+                562.9926147460938
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 10,
+          "flags": 0,
+          "bbox": [
+            363.8280944824219,
+            562.6986694335938,
+            403.8890686035156,
+            570.99365234375
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 7.0,
+                  "flags": 20,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "FrutigerLTStd-Bold",
+                  "color": 16777215,
+                  "alpha": 255,
+                  "ascender": 0.9350000023841858,
+                  "descender": -0.25,
+                  "text": "SCAN HERE!",
+                  "origin": [
+                    363.8280944824219,
+                    569.24365234375
+                  ],
+                  "bbox": [
+                    363.8280944824219,
+                    562.6986694335938,
+                    403.8890686035156,
+                    570.99365234375
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                363.8280944824219,
+                562.6986694335938,
+                403.8890686035156,
+                570.99365234375
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 11,
+          "flags": 0,
+          "bbox": [
+            33.86149978637695,
+            636.0872802734375,
+            43.82346725463867,
+            647.7608032226562
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 9.000004768371582,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "FrutigerLTStd-Roman",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.9350000023841858,
+                  "descender": -0.25,
+                  "text": "10",
+                  "origin": [
+                    33.86149978637695,
+                    645.5004272460938
+                  ],
+                  "bbox": [
+                    33.86149978637695,
+                    636.0872802734375,
+                    43.82346725463867,
+                    647.7608032226562
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                0.9953963160514832,
+                -0.0958440899848938
+              ],
+              "bbox": [
+                33.86149978637695,
+                636.0872802734375,
+                43.82346725463867,
+                647.7608032226562
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 12,
+          "flags": 0,
+          "bbox": [
+            53.94977951049805,
+            280.1010437011719,
+            170.51266479492188,
+            304.3980407714844
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 6.999985218048096,
+                  "flags": 20,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "FrutigerLTStd-Bold",
+                  "color": 2176104,
+                  "alpha": 255,
+                  "ascender": 0.9350000023841858,
+                  "descender": -0.25,
+                  "text": "https://bba.nus.edu.sg/student-",
+                  "origin": [
+                    53.94977951049805,
+                    286.6460266113281
+                  ],
+                  "bbox": [
+                    53.94977951049805,
+                    280.1010437011719,
+                    158.55740356445312,
+                    288.3960266113281
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                53.94977951049805,
+                280.1010437011719,
+                158.55740356445312,
+                288.3960266113281
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 6.999985218048096,
+                  "flags": 20,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "FrutigerLTStd-Bold",
+                  "color": 2176104,
+                  "alpha": 255,
+                  "ascender": 0.9350000023841858,
+                  "descender": -0.25,
+                  "text": "experience/exchange-programmes/",
+                  "origin": [
+                    53.94977951049805,
+                    294.64703369140625
+                  ],
+                  "bbox": [
+                    53.94977951049805,
+                    288.10205078125,
+                    170.51266479492188,
+                    296.39703369140625
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                53.94977951049805,
+                288.10205078125,
+                170.51266479492188,
+                296.39703369140625
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 6.999985218048096,
+                  "flags": 20,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "FrutigerLTStd-Bold",
+                  "color": 2176104,
+                  "alpha": 255,
+                  "ascender": 0.9350000023841858,
+                  "descender": -0.25,
+                  "text": "about-us/",
+                  "origin": [
+                    53.94977951049805,
+                    302.6480407714844
+                  ],
+                  "bbox": [
+                    53.94977951049805,
+                    296.1030578613281,
+                    85.83467102050781,
+                    304.3980407714844
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                53.94977951049805,
+                296.1030578613281,
+                85.83467102050781,
+                304.3980407714844
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "extraction_flags": 195,
+    "sort": false
+  },
+  "images": {
+    "status": "ok",
+    "options": {
+      "hashes": true,
+      "xrefs": true
+    },
+    "digest_algorithm": "md5",
+    "digest_encoding": "hex",
+    "items": [
+      {
+        "number": 0,
+        "bbox": [
+          0.0,
+          0.0,
+          438.0,
+          528.0
+        ],
+        "transform": [
+          438.0,
+          0.0,
+          0.0,
+          528.0,
+          0.0,
+          0.0
+        ],
+        "width": 438,
+        "height": 528,
+        "colorspace": 3,
+        "cs-name": "DeviceRGB",
+        "xres": 96,
+        "yres": 96,
+        "bpc": 8,
+        "size": 693792,
+        "digest": "7e96e4730a32683a1c37de5f2ee33c31",
+        "has-mask": false,
+        "xref": 0
+      },
+      {
+        "number": 1,
+        "bbox": [
+          0.0,
+          0.0,
+          304.0,
+          393.0
+        ],
+        "transform": [
+          304.0,
+          0.0,
+          0.0,
+          393.0,
+          0.0,
+          0.0
+        ],
+        "width": 304,
+        "height": 393,
+        "colorspace": 3,
+        "cs-name": "DeviceRGB",
+        "xres": 96,
+        "yres": 96,
+        "bpc": 8,
+        "size": 358416,
+        "digest": "f40c0e7f2efe3e8b59d360c80ae4a7af",
+        "has-mask": false,
+        "xref": 0
+      },
+      {
+        "number": 2,
+        "bbox": [
+          -9.604827880859375,
+          -19.54315185546875,
+          302.74017333984375,
+          391.1813659667969
+        ],
+        "transform": [
+          -312.3450012207031,
+          -0.0,
+          -0.0,
+          -410.7245178222656,
+          302.74017333984375,
+          391.1813659667969
+        ],
+        "width": 625,
+        "height": 822,
+        "colorspace": 3,
+        "cs-name": "ICCBased(RGB,sRGB IEC61966-2.1)",
+        "xres": 96,
+        "yres": 96,
+        "bpc": 8,
+        "size": 143713,
+        "digest": "4e98539875a51a939fb4f4e0f343a130",
+        "has-mask": true,
+        "xref": 937
+      },
+      {
+        "number": 3,
+        "bbox": [
+          58.558502197265625,
+          8.1734619140625,
+          497.24322509765625,
+          382.1263427734375
+        ],
+        "transform": [
+          438.6847229003906,
+          0.0,
+          -0.0,
+          373.952880859375,
+          58.558502197265625,
+          8.1734619140625
+        ],
+        "width": 878,
+        "height": 748,
+        "colorspace": 3,
+        "cs-name": "ICCBased(RGB,sRGB IEC61966-2.1)",
+        "xres": 96,
+        "yres": 96,
+        "bpc": 8,
+        "size": 68518,
+        "digest": "275a95360579d4d5493ce7189530d295",
+        "has-mask": true,
+        "xref": 464
+      },
+      {
+        "number": 4,
+        "bbox": [
+          0.0,
+          0.0,
+          438.0,
+          528.0
+        ],
+        "transform": [
+          438.0,
+          0.0,
+          0.0,
+          528.0,
+          0.0,
+          0.0
+        ],
+        "width": 438,
+        "height": 528,
+        "colorspace": 3,
+        "cs-name": "DeviceRGB",
+        "xres": 96,
+        "yres": 96,
+        "bpc": 8,
+        "size": 693792,
+        "digest": "7e96e4730a32683a1c37de5f2ee33c31",
+        "has-mask": false,
+        "xref": 0
+      },
+      {
+        "number": 5,
+        "bbox": [
+          0.0,
+          0.0,
+          304.0,
+          393.0
+        ],
+        "transform": [
+          304.0,
+          0.0,
+          0.0,
+          393.0,
+          0.0,
+          0.0
+        ],
+        "width": 304,
+        "height": 393,
+        "colorspace": 3,
+        "cs-name": "DeviceRGB",
+        "xres": 96,
+        "yres": 96,
+        "bpc": 8,
+        "size": 358416,
+        "digest": "f40c0e7f2efe3e8b59d360c80ae4a7af",
+        "has-mask": false,
+        "xref": 0
+      },
+      {
+        "number": 6,
+        "bbox": [
+          -1.1029052734375,
+          -1.122314453125,
+          302.74017333984375,
+          391.181396484375
+        ],
+        "transform": [
+          -303.84307861328125,
+          -0.0,
+          -0.0,
+          -392.3037109375,
+          302.74017333984375,
+          391.181396484375
+        ],
+        "width": 608,
+        "height": 785,
+        "colorspace": 3,
+        "cs-name": "ICCBased(RGB,sRGB IEC61966-2.1)",
+        "xres": 96,
+        "yres": 96,
+        "bpc": 8,
+        "size": 133718,
+        "digest": "318f8ed9d4a5cf8e8a95ec0177b576ba",
+        "has-mask": true,
+        "xref": 930
+      },
+      {
+        "number": 7,
+        "bbox": [
+          -4.69362211227417,
+          242.20790100097656,
+          292.2713623046875,
+          473.3588562011719
+        ],
+        "transform": [
+          296.9649963378906,
+          10.191925048828125,
+          -0.0,
+          220.9590301513672,
+          -4.69362211227417,
+          242.20790100097656
+        ],
+        "width": 595,
+        "height": 442,
+        "colorspace": 3,
+        "cs-name": "ICCBased(RGB,sRGB IEC61966-2.1)",
+        "xres": 96,
+        "yres": 96,
+        "bpc": 8,
+        "size": 45166,
+        "digest": "7e2e0db294abc97dcd1fcc3ecb39ee29",
+        "has-mask": false,
+        "xref": 465
+      },
+      {
+        "number": 8,
+        "bbox": [
+          252.13258361816406,
+          284.26800537109375,
+          463.1170654296875,
+          451.1543884277344
+        ],
+        "transform": [
+          210.98448181152344,
+          7.24105167388916,
+          -0.0,
+          159.64532470703125,
+          252.13258361816406,
+          284.26800537109375
+        ],
+        "width": 423,
+        "height": 320,
+        "colorspace": 3,
+        "cs-name": "ICCBased(RGB,sRGB IEC61966-2.1)",
+        "xres": 96,
+        "yres": 96,
+        "bpc": 8,
+        "size": 36918,
+        "digest": "23c9539801c7fbc0d1a17d523917ae7d",
+        "has-mask": false,
+        "xref": 467
+      },
+      {
+        "number": 9,
+        "bbox": [
+          19.357023239135742,
+          434.9595947265625,
+          169.35702514648438,
+          475.4595947265625
+        ],
+        "transform": [
+          150.0,
+          0.0,
+          -0.0,
+          40.5,
+          19.357023239135742,
+          434.9595947265625
+        ],
+        "width": 300,
+        "height": 81,
+        "colorspace": 1,
+        "cs-name": "DeviceGray",
+        "xres": 96,
+        "yres": 96,
+        "bpc": 8,
+        "size": 1392,
+        "digest": "d995ea789b181e1f4420d8205fb4eec0",
+        "has-mask": false,
+        "xref": 0
+      },
+      {
+        "number": 15,
+        "bbox": [
+          239.52708435058594,
+          404.2420959472656,
+          415.527099609375,
+          444.7420959472656
+        ],
+        "transform": [
+          176.0,
+          0.0,
+          -0.0,
+          40.5,
+          239.52708435058594,
+          404.2420959472656
+        ],
+        "width": 352,
+        "height": 81,
+        "colorspace": 1,
+        "cs-name": "DeviceGray",
+        "xres": 96,
+        "yres": 96,
+        "bpc": 8,
+        "size": 1496,
+        "digest": "a16805a9c3a4841324980c6614227d23",
+        "has-mask": false,
+        "xref": 0
+      },
+      {
+        "number": 18,
+        "bbox": [
+          19.511350631713867,
+          87.96929931640625,
+          193.5113525390625,
+          141.46929931640625
+        ],
+        "transform": [
+          174.0,
+          0.0,
+          -0.0,
+          53.5,
+          19.511350631713867,
+          87.96929931640625
+        ],
+        "width": 348,
+        "height": 107,
+        "colorspace": 1,
+        "cs-name": "DeviceGray",
+        "xres": 96,
+        "yres": 96,
+        "bpc": 8,
+        "size": 1558,
+        "digest": "41d5f88dd8e42c158d20903476443769",
+        "has-mask": false,
+        "xref": 0
+      },
+      {
+        "number": 20,
+        "bbox": [
+          270.0,
+          34.0,
+          287.0,
+          80.0
+        ],
+        "transform": [
+          17.0,
+          0.0,
+          0.0,
+          46.0,
+          270.0,
+          34.0
+        ],
+        "width": 17,
+        "height": 46,
+        "colorspace": 3,
+        "cs-name": "DeviceRGB",
+        "xres": 96,
+        "yres": 96,
+        "bpc": 8,
+        "size": 2346,
+        "digest": "85003a6b1bbfb6b158e1537a539c6cba",
+        "has-mask": false,
+        "xref": 0
+      },
+      {
+        "number": 21,
+        "bbox": [
+          0.0,
+          34.0,
+          271.0,
+          80.0
+        ],
+        "transform": [
+          271.0,
+          0.0,
+          0.0,
+          46.0,
+          0.0,
+          34.0
+        ],
+        "width": 271,
+        "height": 46,
+        "colorspace": 3,
+        "cs-name": "DeviceRGB",
+        "xres": 96,
+        "yres": 96,
+        "bpc": 8,
+        "size": 37398,
+        "digest": "bc901e59e2506cec96ff795c561c2f17",
+        "has-mask": false,
+        "xref": 0
+      },
+      {
+        "number": 23,
+        "bbox": [
+          360.4742126464844,
+          573.2839965820312,
+          407.24237060546875,
+          620.0521240234375
+        ],
+        "transform": [
+          46.76814651489258,
+          0.0,
+          -0.0,
+          46.76814651489258,
+          360.4742126464844,
+          573.2839965820312
+        ],
+        "width": 94,
+        "height": 94,
+        "colorspace": 1,
+        "cs-name": "Indexed(253,ICCBased(RGB,sRGB IEC61966-2.1))",
+        "xres": 96,
+        "yres": 96,
+        "bpc": 8,
+        "size": 12876,
+        "digest": "49ad000e908fb54ab5ead15fcd7f9fcd",
+        "has-mask": false,
+        "xref": 469
+      }
+    ]
+  },
+  "render": {
+    "status": "ok",
+    "dpi": 144,
+    "dpi_rule": null,
+    "width": 993,
+    "height": 1333,
+    "coordinate_system": "rendered_page_image_pixels",
+    "origin": "top_left",
+    "unit": "pixel",
+    "render_color_order": "RGB",
+    "input_color_order": "BGR",
+    "annotation_included": true,
+    "pixmap_origin_pixels": [
+      0,
+      0
+    ],
+    "pixel_to_pdf_matrix": [
+      0.5,
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      0.0
+    ]
+  },
+  "page_image": {
+    "path": "documents/d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a/page_00012.png",
+    "sha256": "0ff861c5b5a921fba5f4bd6be4b5606a664ea55e55a2a3475a6f805f080b743e"
+  },
+  "parsing": {
+    "page_id": "d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a:p12",
+    "source": "pp_structure_v3",
+    "status": "ok",
+    "raw": {
+      "res": {
+        "input_path": null,
+        "page_index": null,
+        "page_count": null,
+        "width": 993,
+        "height": 1333,
+        "model_settings": {
+          "use_doc_preprocessor": true,
+          "use_seal_recognition": false,
+          "use_table_recognition": true,
+          "use_formula_recognition": true,
+          "use_chart_recognition": true,
+          "use_region_detection": true,
+          "format_block_content": false,
+          "markdown_ignore_labels": []
+        },
+        "parsing_res_list": [
+          {
+            "block_label": "doc_title",
+            "block_content": "GLOBAL IMMERSION ",
+            "block_bbox": [
+              67,
+              93,
+              500,
+              132
+            ],
+            "block_id": 0,
+            "block_order": 1
+          },
+          {
+            "block_label": "image",
+            "block_content": "",
+            "block_bbox": [
+              393,
+              181,
+              924,
+              597
+            ],
+            "block_id": 1,
+            "block_order": null
+          },
+          {
+            "block_label": "image",
+            "block_content": "NUS OVERSEAS COLLEGE \n",
+            "block_bbox": [
+              503,
+              585,
+              923,
+              874
+            ],
+            "block_id": 2,
+            "block_order": null
+          },
+          {
+            "block_label": "paragraph_title",
+            "block_content": "STUDENT EXCHANGE PROGRAMME (SEP)",
+            "block_bbox": [
+              76,
+              215,
+              309,
+              262
+            ],
+            "block_id": 3,
+            "block_order": 2
+          },
+          {
+            "block_label": "text",
+            "block_content": "Students spend a semester reading courses at an overseas partner university, and in doing so, gain invaluable experiences abroad in a different cultural environment that broadens their outlook and approach to doing business. Students can also choose from a wide array of summer or winter programmes which are shorter in duration than SEP.",
+            "block_bbox": [
+              63,
+              299,
+              376,
+              523
+            ],
+            "block_id": 4,
+            "block_order": 3
+          },
+          {
+            "block_label": "image",
+            "block_content": "",
+            "block_bbox": [
+              65,
+              558,
+              97,
+              591
+            ],
+            "block_id": 5,
+            "block_order": null
+          },
+          {
+            "block_label": "text",
+            "block_content": "https://bba.nus.edu.sg/studentexperience/exchange-programmes/about-us/\n",
+            "block_bbox": [
+              105,
+              559,
+              340,
+              604
+            ],
+            "block_id": 6,
+            "block_order": 4
+          },
+          {
+            "block_label": "image",
+            "block_content": "",
+            "block_bbox": [
+              66,
+              627,
+              483,
+              902
+            ],
+            "block_id": 7,
+            "block_order": null
+          },
+          {
+            "block_label": "figure_title",
+            "block_content": "STEER PROGRAMME ",
+            "block_bbox": [
+              76,
+              910,
+              302,
+              930
+            ],
+            "block_id": 8,
+            "block_order": null
+          },
+          {
+            "block_label": "text",
+            "block_content": "The STEER programme is designed to build and cultivate familiarity and interests in burgeoning economies in India, the Middle East, Vietnam,China and Brazil.\n",
+            "block_bbox": [
+              63,
+              966,
+              458,
+              1052
+            ],
+            "block_id": 9,
+            "block_order": 5
+          },
+          {
+            "block_label": "image",
+            "block_content": "",
+            "block_bbox": [
+              66,
+              1090,
+              95,
+              1118
+            ],
+            "block_id": 10,
+            "block_order": null
+          },
+          {
+            "block_label": "text",
+            "block_content": "https://www.nus.edu.sg/gro/global-programmes/specialglobal-programmes/steer \n",
+            "block_bbox": [
+              104,
+              1088,
+              483,
+              1120
+            ],
+            "block_id": 11,
+            "block_order": 6
+          },
+          {
+            "block_label": "text",
+            "block_content": "A prestigious entrepreneurship development programme that gives NUS students opportunities to work and study in leading entrepreneurial and academic hubs for up to a year.\n",
+            "block_bbox": [
+              503,
+              905,
+              919,
+              993
+            ],
+            "block_id": 12,
+            "block_order": 7
+          },
+          {
+            "block_label": "text",
+            "block_content": "https://bba.nus.edu.sg/academic-programmes/specialprogrammes/nus-overseas-colleges/\n",
+            "block_bbox": [
+              528,
+              1026,
+              903,
+              1057
+            ],
+            "block_id": 13,
+            "block_order": 8
+          },
+          {
+            "block_label": "image",
+            "block_content": "FOR MORE INFORMATION,\nSCAN HERE!\n\n",
+            "block_bbox": [
+              587,
+              1069,
+              922,
+              1278
+            ],
+            "block_id": 14,
+            "block_order": null
+          },
+          {
+            "block_label": "number",
+            "block_content": "10",
+            "block_bbox": [
+              67,
+              1274,
+              86,
+              1291
+            ],
+            "block_id": 15,
+            "block_order": 9
+          }
+        ],
+        "doc_preprocessor_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_orientation_classify": false,
+            "use_doc_unwarping": false
+          },
+          "angle": -1
+        },
+        "layout_det_res": {
+          "input_path": null,
+          "page_index": null,
+          "boxes": [
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9837935566902161,
+              "coordinate": [
+                63.80104064941406,
+                299.6861572265625,
+                376.29583740234375,
+                523.5884399414062
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9794527292251587,
+              "coordinate": [
+                63.8321533203125,
+                966.9932861328125,
+                458.6177978515625,
+                1052.9967041015625
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9751734733581543,
+              "coordinate": [
+                503.7080383300781,
+                905.749267578125,
+                919.393798828125,
+                993.4599609375
+              ]
+            },
+            {
+              "cls_id": 1,
+              "label": "image",
+              "score": 0.961125910282135,
+              "coordinate": [
+                66.1109619140625,
+                627.56005859375,
+                483.3775634765625,
+                902.83935546875
+              ]
+            },
+            {
+              "cls_id": 1,
+              "label": "image",
+              "score": 0.9370912909507751,
+              "coordinate": [
+                393.3929443359375,
+                181.03591918945312,
+                924.180908203125,
+                597.8642578125
+              ]
+            },
+            {
+              "cls_id": 3,
+              "label": "number",
+              "score": 0.8959324359893799,
+              "coordinate": [
+                67.04653930664062,
+                1274.6295166015625,
+                86.71749877929688,
+                1291.2161865234375
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.8707399964332581,
+              "coordinate": [
+                105.10572814941406,
+                559.697021484375,
+                340.7147216796875,
+                604.93359375
+              ]
+            },
+            {
+              "cls_id": 1,
+              "label": "image",
+              "score": 0.8695123195648193,
+              "coordinate": [
+                503.43963623046875,
+                585.1680908203125,
+                923.0974731445312,
+                874.4827880859375
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.8237101435661316,
+              "coordinate": [
+                104.33781433105469,
+                1088.3038330078125,
+                483.1160888671875,
+                1120.0142822265625
+              ]
+            },
+            {
+              "cls_id": 0,
+              "label": "paragraph_title",
+              "score": 0.7662723660469055,
+              "coordinate": [
+                76.755615234375,
+                215.86837768554688,
+                309.76641845703125,
+                262.7134094238281
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.7479434609413147,
+              "coordinate": [
+                528.1310424804688,
+                1026.5894775390625,
+                903.1378784179688,
+                1057.9632568359375
+              ]
+            },
+            {
+              "cls_id": 1,
+              "label": "image",
+              "score": 0.6399840116500854,
+              "coordinate": [
+                587.3394775390625,
+                1069.872314453125,
+                922.7152099609375,
+                1278.137451171875
+              ]
+            },
+            {
+              "cls_id": 1,
+              "label": "image",
+              "score": 0.6377588510513306,
+              "coordinate": [
+                66.18196105957031,
+                1090.447509765625,
+                95.67033386230469,
+                1118.922607421875
+              ]
+            },
+            {
+              "cls_id": 1,
+              "label": "image",
+              "score": 0.5530402064323425,
+              "coordinate": [
+                65.31908416748047,
+                558.667236328125,
+                97.32027435302734,
+                591.493408203125
+              ]
+            },
+            {
+              "cls_id": 10,
+              "label": "doc_title",
+              "score": 0.5510621666908264,
+              "coordinate": [
+                67.2060546875,
+                93.56999206542969,
+                500.76641845703125,
+                132.16493225097656
+              ]
+            },
+            {
+              "cls_id": 6,
+              "label": "figure_title",
+              "score": 0.5147504806518555,
+              "coordinate": [
+                76.94509887695312,
+                910.209228515625,
+                302.6381530761719,
+                930.646484375
+              ]
+            }
+          ]
+        },
+        "overall_ocr_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_preprocessor": false,
+            "use_textline_orientation": true
+          },
+          "dt_polys": [
+            [
+              [
+                68,
+                94
+              ],
+              [
+                502,
+                94
+              ],
+              [
+                502,
+                134
+              ],
+              [
+                68,
+                134
+              ]
+            ],
+            [
+              [
+                78,
+                217
+              ],
+              [
+                309,
+                217
+              ],
+              [
+                309,
+                237
+              ],
+              [
+                78,
+                237
+              ]
+            ],
+            [
+              [
+                77,
+                244
+              ],
+              [
+                291,
+                244
+              ],
+              [
+                291,
+                265
+              ],
+              [
+                77,
+                265
+              ]
+            ],
+            [
+              [
+                66,
+                300
+              ],
+              [
+                354,
+                300
+              ],
+              [
+                354,
+                319
+              ],
+              [
+                66,
+                319
+              ]
+            ],
+            [
+              [
+                66,
+                324
+              ],
+              [
+                316,
+                324
+              ],
+              [
+                316,
+                341
+              ],
+              [
+                66,
+                341
+              ]
+            ],
+            [
+              [
+                66,
+                346
+              ],
+              [
+                329,
+                346
+              ],
+              [
+                329,
+                366
+              ],
+              [
+                66,
+                366
+              ]
+            ],
+            [
+              [
+                67,
+                370
+              ],
+              [
+                353,
+                370
+              ],
+              [
+                353,
+                387
+              ],
+              [
+                67,
+                387
+              ]
+            ],
+            [
+              [
+                67,
+                393
+              ],
+              [
+                359,
+                393
+              ],
+              [
+                359,
+                410
+              ],
+              [
+                67,
+                410
+              ]
+            ],
+            [
+              [
+                66,
+                415
+              ],
+              [
+                377,
+                415
+              ],
+              [
+                377,
+                434
+              ],
+              [
+                66,
+                434
+              ]
+            ],
+            [
+              [
+                65,
+                437
+              ],
+              [
+                363,
+                437
+              ],
+              [
+                363,
+                457
+              ],
+              [
+                65,
+                457
+              ]
+            ],
+            [
+              [
+                66,
+                460
+              ],
+              [
+                371,
+                460
+              ],
+              [
+                371,
+                480
+              ],
+              [
+                66,
+                480
+              ]
+            ],
+            [
+              [
+                66,
+                484
+              ],
+              [
+                340,
+                484
+              ],
+              [
+                340,
+                504
+              ],
+              [
+                66,
+                504
+              ]
+            ],
+            [
+              [
+                66,
+                508
+              ],
+              [
+                302,
+                508
+              ],
+              [
+                302,
+                525
+              ],
+              [
+                66,
+                525
+              ]
+            ],
+            [
+              [
+                106,
+                559
+              ],
+              [
+                317,
+                559
+              ],
+              [
+                317,
+                576
+              ],
+              [
+                106,
+                576
+              ]
+            ],
+            [
+              [
+                106,
+                577
+              ],
+              [
+                340,
+                577
+              ],
+              [
+                340,
+                591
+              ],
+              [
+                106,
+                591
+              ]
+            ],
+            [
+              [
+                106,
+                592
+              ],
+              [
+                172,
+                592
+              ],
+              [
+                172,
+                606
+              ],
+              [
+                106,
+                606
+              ]
+            ],
+            [
+              [
+                518,
+                848
+              ],
+              [
+                797,
+                848
+              ],
+              [
+                797,
+                871
+              ],
+              [
+                518,
+                871
+              ]
+            ],
+            [
+              [
+                78,
+                911
+              ],
+              [
+                303,
+                911
+              ],
+              [
+                303,
+                931
+              ],
+              [
+                78,
+                931
+              ]
+            ],
+            [
+              [
+                507,
+                906
+              ],
+              [
+                879,
+                906
+              ],
+              [
+                879,
+                925
+              ],
+              [
+                507,
+                925
+              ]
+            ],
+            [
+              [
+                507,
+                930
+              ],
+              [
+                921,
+                930
+              ],
+              [
+                921,
+                950
+              ],
+              [
+                507,
+                950
+              ]
+            ],
+            [
+              [
+                507,
+                954
+              ],
+              [
+                916,
+                954
+              ],
+              [
+                916,
+                971
+              ],
+              [
+                507,
+                971
+              ]
+            ],
+            [
+              [
+                67,
+                969
+              ],
+              [
+                456,
+                969
+              ],
+              [
+                456,
+                986
+              ],
+              [
+                67,
+                986
+              ]
+            ],
+            [
+              [
+                506,
+                975
+              ],
+              [
+                766,
+                976
+              ],
+              [
+                766,
+                996
+              ],
+              [
+                505,
+                995
+              ]
+            ],
+            [
+              [
+                66,
+                991
+              ],
+              [
+                460,
+                991
+              ],
+              [
+                460,
+                1011
+              ],
+              [
+                66,
+                1011
+              ]
+            ],
+            [
+              [
+                65,
+                1014
+              ],
+              [
+                443,
+                1014
+              ],
+              [
+                443,
+                1033
+              ],
+              [
+                65,
+                1033
+              ]
+            ],
+            [
+              [
+                546,
+                1027
+              ],
+              [
+                905,
+                1027
+              ],
+              [
+                905,
+                1043
+              ],
+              [
+                546,
+                1043
+              ]
+            ],
+            [
+              [
+                66,
+                1037
+              ],
+              [
+                207,
+                1037
+              ],
+              [
+                207,
+                1054
+              ],
+              [
+                66,
+                1054
+              ]
+            ],
+            [
+              [
+                545,
+                1043
+              ],
+              [
+                785,
+                1042
+              ],
+              [
+                785,
+                1059
+              ],
+              [
+                545,
+                1060
+              ]
+            ],
+            [
+              [
+                106,
+                1090
+              ],
+              [
+                483,
+                1090
+              ],
+              [
+                483,
+                1104
+              ],
+              [
+                106,
+                1104
+              ]
+            ],
+            [
+              [
+                105,
+                1105
+              ],
+              [
+                276,
+                1105
+              ],
+              [
+                276,
+                1122
+              ],
+              [
+                105,
+                1122
+              ]
+            ],
+            [
+              [
+                679,
+                1110
+              ],
+              [
+                854,
+                1110
+              ],
+              [
+                854,
+                1124
+              ],
+              [
+                679,
+                1124
+              ]
+            ],
+            [
+              [
+                726,
+                1126
+              ],
+              [
+                808,
+                1126
+              ],
+              [
+                808,
+                1140
+              ],
+              [
+                726,
+                1140
+              ]
+            ],
+            [
+              [
+                64,
+                1272
+              ],
+              [
+                90,
+                1272
+              ],
+              [
+                90,
+                1295
+              ],
+              [
+                64,
+                1295
+              ]
+            ]
+          ],
+          "text_det_params": {
+            "limit_side_len": 736,
+            "limit_type": "min",
+            "thresh": 0.3,
+            "max_side_limit": 4000,
+            "box_thresh": 0.6,
+            "unclip_ratio": 1.5
+          },
+          "text_type": "general",
+          "textline_orientation_angles": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "text_rec_score_thresh": 0.0,
+          "return_word_box": false,
+          "rec_texts": [
+            "GLOBAL IMMERSION",
+            "STUDENT EXCHANGE",
+            "PROGRAMME (SEP)",
+            "Students spend a semester reading",
+            "courses at an overseas partner",
+            "university, and in doing so, gain",
+            "invaluable experiences abroad in a",
+            "different cultural environment that",
+            "broadens their outlook and approach",
+            "to doing business. Students can also",
+            "choose from a wide array of summer",
+            "or winter programmes which are",
+            "shorter in duration than SEP.",
+            "https://bba.nus.edu.sg/student-",
+            "experience/exchange-programmes/",
+            "about-us/",
+            "NUS OVERSEAS COLLEGE",
+            "STEER PROGRAMME",
+            "A prestigious entrepreneurship development",
+            "programme that gives NUS students opportunities",
+            "to work and study in leading entrepreneurial and",
+            "The STEER programme is designed to build and",
+            "academic hubs for up to a year.",
+            "cultivate familiarity and interests in burgeoning",
+            "economies in India, the Middle East, Vietnam,",
+            "https://bba.nus.edu.sg/academic-programmes/special-",
+            "China and Brazil.",
+            "programmes/nus-overseas-colleges/",
+            "https://www.nus.edu.sg/gro/global-programmes/special-",
+            "global-programmes/steer",
+            "FOR MORE INFORMATION,",
+            "SCAN HERE!",
+            "10"
+          ],
+          "rec_scores": [
+            0.9991672039031982,
+            0.9997304081916809,
+            0.9995042085647583,
+            0.9999906420707703,
+            0.9941040873527527,
+            0.9999918937683105,
+            0.9999409914016724,
+            0.9999882578849792,
+            0.9999887943267822,
+            0.9999806880950928,
+            0.9974936246871948,
+            0.9999853372573853,
+            0.9999839663505554,
+            0.9999858140945435,
+            0.9999855160713196,
+            0.9999959468841553,
+            0.9997811317443848,
+            0.9999284148216248,
+            0.9999623894691467,
+            0.9999869465827942,
+            0.9999858736991882,
+            0.9906384944915771,
+            0.9948750138282776,
+            0.9999951124191284,
+            0.9974907040596008,
+            0.9999856948852539,
+            0.9999871850013733,
+            0.9998719096183777,
+            0.9999760389328003,
+            0.9999969601631165,
+            0.9997109174728394,
+            0.999642014503479,
+            0.9999346733093262
+          ],
+          "rec_polys": [
+            [
+              [
+                68,
+                94
+              ],
+              [
+                502,
+                94
+              ],
+              [
+                502,
+                134
+              ],
+              [
+                68,
+                134
+              ]
+            ],
+            [
+              [
+                78,
+                217
+              ],
+              [
+                309,
+                217
+              ],
+              [
+                309,
+                237
+              ],
+              [
+                78,
+                237
+              ]
+            ],
+            [
+              [
+                77,
+                244
+              ],
+              [
+                291,
+                244
+              ],
+              [
+                291,
+                265
+              ],
+              [
+                77,
+                265
+              ]
+            ],
+            [
+              [
+                66,
+                300
+              ],
+              [
+                354,
+                300
+              ],
+              [
+                354,
+                319
+              ],
+              [
+                66,
+                319
+              ]
+            ],
+            [
+              [
+                66,
+                324
+              ],
+              [
+                316,
+                324
+              ],
+              [
+                316,
+                341
+              ],
+              [
+                66,
+                341
+              ]
+            ],
+            [
+              [
+                66,
+                346
+              ],
+              [
+                329,
+                346
+              ],
+              [
+                329,
+                366
+              ],
+              [
+                66,
+                366
+              ]
+            ],
+            [
+              [
+                67,
+                370
+              ],
+              [
+                353,
+                370
+              ],
+              [
+                353,
+                387
+              ],
+              [
+                67,
+                387
+              ]
+            ],
+            [
+              [
+                67,
+                393
+              ],
+              [
+                359,
+                393
+              ],
+              [
+                359,
+                410
+              ],
+              [
+                67,
+                410
+              ]
+            ],
+            [
+              [
+                66,
+                415
+              ],
+              [
+                377,
+                415
+              ],
+              [
+                377,
+                434
+              ],
+              [
+                66,
+                434
+              ]
+            ],
+            [
+              [
+                65,
+                437
+              ],
+              [
+                363,
+                437
+              ],
+              [
+                363,
+                457
+              ],
+              [
+                65,
+                457
+              ]
+            ],
+            [
+              [
+                66,
+                460
+              ],
+              [
+                371,
+                460
+              ],
+              [
+                371,
+                480
+              ],
+              [
+                66,
+                480
+              ]
+            ],
+            [
+              [
+                66,
+                484
+              ],
+              [
+                340,
+                484
+              ],
+              [
+                340,
+                504
+              ],
+              [
+                66,
+                504
+              ]
+            ],
+            [
+              [
+                66,
+                508
+              ],
+              [
+                302,
+                508
+              ],
+              [
+                302,
+                525
+              ],
+              [
+                66,
+                525
+              ]
+            ],
+            [
+              [
+                106,
+                559
+              ],
+              [
+                317,
+                559
+              ],
+              [
+                317,
+                576
+              ],
+              [
+                106,
+                576
+              ]
+            ],
+            [
+              [
+                106,
+                577
+              ],
+              [
+                340,
+                577
+              ],
+              [
+                340,
+                591
+              ],
+              [
+                106,
+                591
+              ]
+            ],
+            [
+              [
+                106,
+                592
+              ],
+              [
+                172,
+                592
+              ],
+              [
+                172,
+                606
+              ],
+              [
+                106,
+                606
+              ]
+            ],
+            [
+              [
+                518,
+                848
+              ],
+              [
+                797,
+                848
+              ],
+              [
+                797,
+                871
+              ],
+              [
+                518,
+                871
+              ]
+            ],
+            [
+              [
+                78,
+                911
+              ],
+              [
+                303,
+                911
+              ],
+              [
+                303,
+                931
+              ],
+              [
+                78,
+                931
+              ]
+            ],
+            [
+              [
+                507,
+                906
+              ],
+              [
+                879,
+                906
+              ],
+              [
+                879,
+                925
+              ],
+              [
+                507,
+                925
+              ]
+            ],
+            [
+              [
+                507,
+                930
+              ],
+              [
+                921,
+                930
+              ],
+              [
+                921,
+                950
+              ],
+              [
+                507,
+                950
+              ]
+            ],
+            [
+              [
+                507,
+                954
+              ],
+              [
+                916,
+                954
+              ],
+              [
+                916,
+                971
+              ],
+              [
+                507,
+                971
+              ]
+            ],
+            [
+              [
+                67,
+                969
+              ],
+              [
+                456,
+                969
+              ],
+              [
+                456,
+                986
+              ],
+              [
+                67,
+                986
+              ]
+            ],
+            [
+              [
+                506,
+                975
+              ],
+              [
+                766,
+                976
+              ],
+              [
+                766,
+                996
+              ],
+              [
+                505,
+                995
+              ]
+            ],
+            [
+              [
+                66,
+                991
+              ],
+              [
+                460,
+                991
+              ],
+              [
+                460,
+                1011
+              ],
+              [
+                66,
+                1011
+              ]
+            ],
+            [
+              [
+                65,
+                1014
+              ],
+              [
+                443,
+                1014
+              ],
+              [
+                443,
+                1033
+              ],
+              [
+                65,
+                1033
+              ]
+            ],
+            [
+              [
+                546,
+                1027
+              ],
+              [
+                905,
+                1027
+              ],
+              [
+                905,
+                1043
+              ],
+              [
+                546,
+                1043
+              ]
+            ],
+            [
+              [
+                66,
+                1037
+              ],
+              [
+                207,
+                1037
+              ],
+              [
+                207,
+                1054
+              ],
+              [
+                66,
+                1054
+              ]
+            ],
+            [
+              [
+                545,
+                1043
+              ],
+              [
+                785,
+                1042
+              ],
+              [
+                785,
+                1059
+              ],
+              [
+                545,
+                1060
+              ]
+            ],
+            [
+              [
+                106,
+                1090
+              ],
+              [
+                483,
+                1090
+              ],
+              [
+                483,
+                1104
+              ],
+              [
+                106,
+                1104
+              ]
+            ],
+            [
+              [
+                105,
+                1105
+              ],
+              [
+                276,
+                1105
+              ],
+              [
+                276,
+                1122
+              ],
+              [
+                105,
+                1122
+              ]
+            ],
+            [
+              [
+                679,
+                1110
+              ],
+              [
+                854,
+                1110
+              ],
+              [
+                854,
+                1124
+              ],
+              [
+                679,
+                1124
+              ]
+            ],
+            [
+              [
+                726,
+                1126
+              ],
+              [
+                808,
+                1126
+              ],
+              [
+                808,
+                1140
+              ],
+              [
+                726,
+                1140
+              ]
+            ],
+            [
+              [
+                64,
+                1272
+              ],
+              [
+                90,
+                1272
+              ],
+              [
+                90,
+                1295
+              ],
+              [
+                64,
+                1295
+              ]
+            ]
+          ],
+          "rec_boxes": [
+            [
+              68,
+              94,
+              502,
+              134
+            ],
+            [
+              78,
+              217,
+              309,
+              237
+            ],
+            [
+              77,
+              244,
+              291,
+              265
+            ],
+            [
+              66,
+              300,
+              354,
+              319
+            ],
+            [
+              66,
+              324,
+              316,
+              341
+            ],
+            [
+              66,
+              346,
+              329,
+              366
+            ],
+            [
+              67,
+              370,
+              353,
+              387
+            ],
+            [
+              67,
+              393,
+              359,
+              410
+            ],
+            [
+              66,
+              415,
+              377,
+              434
+            ],
+            [
+              65,
+              437,
+              363,
+              457
+            ],
+            [
+              66,
+              460,
+              371,
+              480
+            ],
+            [
+              66,
+              484,
+              340,
+              504
+            ],
+            [
+              66,
+              508,
+              302,
+              525
+            ],
+            [
+              106,
+              559,
+              317,
+              576
+            ],
+            [
+              106,
+              577,
+              340,
+              591
+            ],
+            [
+              106,
+              592,
+              172,
+              606
+            ],
+            [
+              518,
+              848,
+              797,
+              871
+            ],
+            [
+              78,
+              911,
+              303,
+              931
+            ],
+            [
+              507,
+              906,
+              879,
+              925
+            ],
+            [
+              507,
+              930,
+              921,
+              950
+            ],
+            [
+              507,
+              954,
+              916,
+              971
+            ],
+            [
+              67,
+              969,
+              456,
+              986
+            ],
+            [
+              505,
+              975,
+              766,
+              996
+            ],
+            [
+              66,
+              991,
+              460,
+              1011
+            ],
+            [
+              65,
+              1014,
+              443,
+              1033
+            ],
+            [
+              546,
+              1027,
+              905,
+              1043
+            ],
+            [
+              66,
+              1037,
+              207,
+              1054
+            ],
+            [
+              545,
+              1042,
+              785,
+              1060
+            ],
+            [
+              106,
+              1090,
+              483,
+              1104
+            ],
+            [
+              105,
+              1105,
+              276,
+              1122
+            ],
+            [
+              679,
+              1110,
+              854,
+              1124
+            ],
+            [
+              726,
+              1126,
+              808,
+              1140
+            ],
+            [
+              64,
+              1272,
+              90,
+              1295
+            ]
+          ]
+        }
+      }
+    },
+    "blocks": [
+      {
+        "element_id": "d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a:p12:structure:0",
+        "id_origin": "project_generated",
+        "page_id": "d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a:p12",
+        "source": "pp_structure_v3",
+        "source_list_index": 0,
+        "model_block_id": 0,
+        "model_block_order": 1,
+        "model_group_id": null,
+        "label": "doc_title",
+        "content": "GLOBAL IMMERSION ",
+        "bbox_image_pixels": [
+          67.0,
+          93.0,
+          500.0,
+          132.0
+        ],
+        "polygon_pdf_points": [
+          [
+            33.5,
+            46.5
+          ],
+          [
+            250.0,
+            46.5
+          ],
+          [
+            250.0,
+            66.0
+          ],
+          [
+            33.5,
+            66.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          33.5,
+          46.5,
+          250.0,
+          66.0
+        ]
+      },
+      {
+        "element_id": "d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a:p12:structure:1",
+        "id_origin": "project_generated",
+        "page_id": "d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a:p12",
+        "source": "pp_structure_v3",
+        "source_list_index": 1,
+        "model_block_id": 1,
+        "model_block_order": null,
+        "model_group_id": null,
+        "label": "image",
+        "content": "",
+        "bbox_image_pixels": [
+          393.0,
+          181.0,
+          924.0,
+          597.0
+        ],
+        "polygon_pdf_points": [
+          [
+            196.5,
+            90.5
+          ],
+          [
+            462.0,
+            90.5
+          ],
+          [
+            462.0,
+            298.5
+          ],
+          [
+            196.5,
+            298.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          196.5,
+          90.5,
+          462.0,
+          298.5
+        ]
+      },
+      {
+        "element_id": "d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a:p12:structure:2",
+        "id_origin": "project_generated",
+        "page_id": "d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a:p12",
+        "source": "pp_structure_v3",
+        "source_list_index": 2,
+        "model_block_id": 2,
+        "model_block_order": null,
+        "model_group_id": null,
+        "label": "image",
+        "content": "NUS OVERSEAS COLLEGE \n",
+        "bbox_image_pixels": [
+          503.0,
+          585.0,
+          923.0,
+          874.0
+        ],
+        "polygon_pdf_points": [
+          [
+            251.5,
+            292.5
+          ],
+          [
+            461.5,
+            292.5
+          ],
+          [
+            461.5,
+            437.0
+          ],
+          [
+            251.5,
+            437.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          251.5,
+          292.5,
+          461.5,
+          437.0
+        ]
+      },
+      {
+        "element_id": "d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a:p12:structure:3",
+        "id_origin": "project_generated",
+        "page_id": "d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a:p12",
+        "source": "pp_structure_v3",
+        "source_list_index": 3,
+        "model_block_id": 3,
+        "model_block_order": 2,
+        "model_group_id": null,
+        "label": "paragraph_title",
+        "content": "STUDENT EXCHANGE PROGRAMME (SEP)",
+        "bbox_image_pixels": [
+          76.0,
+          215.0,
+          309.0,
+          262.0
+        ],
+        "polygon_pdf_points": [
+          [
+            38.0,
+            107.5
+          ],
+          [
+            154.5,
+            107.5
+          ],
+          [
+            154.5,
+            131.0
+          ],
+          [
+            38.0,
+            131.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          38.0,
+          107.5,
+          154.5,
+          131.0
+        ]
+      },
+      {
+        "element_id": "d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a:p12:structure:4",
+        "id_origin": "project_generated",
+        "page_id": "d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a:p12",
+        "source": "pp_structure_v3",
+        "source_list_index": 4,
+        "model_block_id": 4,
+        "model_block_order": 3,
+        "model_group_id": null,
+        "label": "text",
+        "content": "Students spend a semester reading courses at an overseas partner university, and in doing so, gain invaluable experiences abroad in a different cultural environment that broadens their outlook and approach to doing business. Students can also choose from a wide array of summer or winter programmes which are shorter in duration than SEP.",
+        "bbox_image_pixels": [
+          63.0,
+          299.0,
+          376.0,
+          523.0
+        ],
+        "polygon_pdf_points": [
+          [
+            31.5,
+            149.5
+          ],
+          [
+            188.0,
+            149.5
+          ],
+          [
+            188.0,
+            261.5
+          ],
+          [
+            31.5,
+            261.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          31.5,
+          149.5,
+          188.0,
+          261.5
+        ]
+      },
+      {
+        "element_id": "d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a:p12:structure:5",
+        "id_origin": "project_generated",
+        "page_id": "d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a:p12",
+        "source": "pp_structure_v3",
+        "source_list_index": 5,
+        "model_block_id": 5,
+        "model_block_order": null,
+        "model_group_id": null,
+        "label": "image",
+        "content": "",
+        "bbox_image_pixels": [
+          65.0,
+          558.0,
+          97.0,
+          591.0
+        ],
+        "polygon_pdf_points": [
+          [
+            32.5,
+            279.0
+          ],
+          [
+            48.5,
+            279.0
+          ],
+          [
+            48.5,
+            295.5
+          ],
+          [
+            32.5,
+            295.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          32.5,
+          279.0,
+          48.5,
+          295.5
+        ]
+      },
+      {
+        "element_id": "d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a:p12:structure:6",
+        "id_origin": "project_generated",
+        "page_id": "d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a:p12",
+        "source": "pp_structure_v3",
+        "source_list_index": 6,
+        "model_block_id": 6,
+        "model_block_order": 4,
+        "model_group_id": null,
+        "label": "text",
+        "content": "https://bba.nus.edu.sg/studentexperience/exchange-programmes/about-us/\n",
+        "bbox_image_pixels": [
+          105.0,
+          559.0,
+          340.0,
+          604.0
+        ],
+        "polygon_pdf_points": [
+          [
+            52.5,
+            279.5
+          ],
+          [
+            170.0,
+            279.5
+          ],
+          [
+            170.0,
+            302.0
+          ],
+          [
+            52.5,
+            302.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          52.5,
+          279.5,
+          170.0,
+          302.0
+        ]
+      },
+      {
+        "element_id": "d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a:p12:structure:7",
+        "id_origin": "project_generated",
+        "page_id": "d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a:p12",
+        "source": "pp_structure_v3",
+        "source_list_index": 7,
+        "model_block_id": 7,
+        "model_block_order": null,
+        "model_group_id": null,
+        "label": "image",
+        "content": "",
+        "bbox_image_pixels": [
+          66.0,
+          627.0,
+          483.0,
+          902.0
+        ],
+        "polygon_pdf_points": [
+          [
+            33.0,
+            313.5
+          ],
+          [
+            241.5,
+            313.5
+          ],
+          [
+            241.5,
+            451.0
+          ],
+          [
+            33.0,
+            451.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          33.0,
+          313.5,
+          241.5,
+          451.0
+        ]
+      },
+      {
+        "element_id": "d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a:p12:structure:8",
+        "id_origin": "project_generated",
+        "page_id": "d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a:p12",
+        "source": "pp_structure_v3",
+        "source_list_index": 8,
+        "model_block_id": 8,
+        "model_block_order": null,
+        "model_group_id": null,
+        "label": "figure_title",
+        "content": "STEER PROGRAMME ",
+        "bbox_image_pixels": [
+          76.0,
+          910.0,
+          302.0,
+          930.0
+        ],
+        "polygon_pdf_points": [
+          [
+            38.0,
+            455.0
+          ],
+          [
+            151.0,
+            455.0
+          ],
+          [
+            151.0,
+            465.0
+          ],
+          [
+            38.0,
+            465.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          38.0,
+          455.0,
+          151.0,
+          465.0
+        ]
+      },
+      {
+        "element_id": "d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a:p12:structure:9",
+        "id_origin": "project_generated",
+        "page_id": "d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a:p12",
+        "source": "pp_structure_v3",
+        "source_list_index": 9,
+        "model_block_id": 9,
+        "model_block_order": 5,
+        "model_group_id": null,
+        "label": "text",
+        "content": "The STEER programme is designed to build and cultivate familiarity and interests in burgeoning economies in India, the Middle East, Vietnam,China and Brazil.\n",
+        "bbox_image_pixels": [
+          63.0,
+          966.0,
+          458.0,
+          1052.0
+        ],
+        "polygon_pdf_points": [
+          [
+            31.5,
+            483.0
+          ],
+          [
+            229.0,
+            483.0
+          ],
+          [
+            229.0,
+            526.0
+          ],
+          [
+            31.5,
+            526.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          31.5,
+          483.0,
+          229.0,
+          526.0
+        ]
+      },
+      {
+        "element_id": "d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a:p12:structure:10",
+        "id_origin": "project_generated",
+        "page_id": "d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a:p12",
+        "source": "pp_structure_v3",
+        "source_list_index": 10,
+        "model_block_id": 10,
+        "model_block_order": null,
+        "model_group_id": null,
+        "label": "image",
+        "content": "",
+        "bbox_image_pixels": [
+          66.0,
+          1090.0,
+          95.0,
+          1118.0
+        ],
+        "polygon_pdf_points": [
+          [
+            33.0,
+            545.0
+          ],
+          [
+            47.5,
+            545.0
+          ],
+          [
+            47.5,
+            559.0
+          ],
+          [
+            33.0,
+            559.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          33.0,
+          545.0,
+          47.5,
+          559.0
+        ]
+      },
+      {
+        "element_id": "d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a:p12:structure:11",
+        "id_origin": "project_generated",
+        "page_id": "d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a:p12",
+        "source": "pp_structure_v3",
+        "source_list_index": 11,
+        "model_block_id": 11,
+        "model_block_order": 6,
+        "model_group_id": null,
+        "label": "text",
+        "content": "https://www.nus.edu.sg/gro/global-programmes/specialglobal-programmes/steer \n",
+        "bbox_image_pixels": [
+          104.0,
+          1088.0,
+          483.0,
+          1120.0
+        ],
+        "polygon_pdf_points": [
+          [
+            52.0,
+            544.0
+          ],
+          [
+            241.5,
+            544.0
+          ],
+          [
+            241.5,
+            560.0
+          ],
+          [
+            52.0,
+            560.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          52.0,
+          544.0,
+          241.5,
+          560.0
+        ]
+      },
+      {
+        "element_id": "d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a:p12:structure:12",
+        "id_origin": "project_generated",
+        "page_id": "d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a:p12",
+        "source": "pp_structure_v3",
+        "source_list_index": 12,
+        "model_block_id": 12,
+        "model_block_order": 7,
+        "model_group_id": null,
+        "label": "text",
+        "content": "A prestigious entrepreneurship development programme that gives NUS students opportunities to work and study in leading entrepreneurial and academic hubs for up to a year.\n",
+        "bbox_image_pixels": [
+          503.0,
+          905.0,
+          919.0,
+          993.0
+        ],
+        "polygon_pdf_points": [
+          [
+            251.5,
+            452.5
+          ],
+          [
+            459.5,
+            452.5
+          ],
+          [
+            459.5,
+            496.5
+          ],
+          [
+            251.5,
+            496.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          251.5,
+          452.5,
+          459.5,
+          496.5
+        ]
+      },
+      {
+        "element_id": "d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a:p12:structure:13",
+        "id_origin": "project_generated",
+        "page_id": "d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a:p12",
+        "source": "pp_structure_v3",
+        "source_list_index": 13,
+        "model_block_id": 13,
+        "model_block_order": 8,
+        "model_group_id": null,
+        "label": "text",
+        "content": "https://bba.nus.edu.sg/academic-programmes/specialprogrammes/nus-overseas-colleges/\n",
+        "bbox_image_pixels": [
+          528.0,
+          1026.0,
+          903.0,
+          1057.0
+        ],
+        "polygon_pdf_points": [
+          [
+            264.0,
+            513.0
+          ],
+          [
+            451.5,
+            513.0
+          ],
+          [
+            451.5,
+            528.5
+          ],
+          [
+            264.0,
+            528.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          264.0,
+          513.0,
+          451.5,
+          528.5
+        ]
+      },
+      {
+        "element_id": "d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a:p12:structure:14",
+        "id_origin": "project_generated",
+        "page_id": "d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a:p12",
+        "source": "pp_structure_v3",
+        "source_list_index": 14,
+        "model_block_id": 14,
+        "model_block_order": null,
+        "model_group_id": null,
+        "label": "image",
+        "content": "FOR MORE INFORMATION,\nSCAN HERE!\n\n",
+        "bbox_image_pixels": [
+          587.0,
+          1069.0,
+          922.0,
+          1278.0
+        ],
+        "polygon_pdf_points": [
+          [
+            293.5,
+            534.5
+          ],
+          [
+            461.0,
+            534.5
+          ],
+          [
+            461.0,
+            639.0
+          ],
+          [
+            293.5,
+            639.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          293.5,
+          534.5,
+          461.0,
+          639.0
+        ]
+      },
+      {
+        "element_id": "d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a:p12:structure:15",
+        "id_origin": "project_generated",
+        "page_id": "d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a:p12",
+        "source": "pp_structure_v3",
+        "source_list_index": 15,
+        "model_block_id": 15,
+        "model_block_order": 9,
+        "model_group_id": null,
+        "label": "number",
+        "content": "10",
+        "bbox_image_pixels": [
+          67.0,
+          1274.0,
+          86.0,
+          1291.0
+        ],
+        "polygon_pdf_points": [
+          [
+            33.5,
+            637.0
+          ],
+          [
+            43.0,
+            637.0
+          ],
+          [
+            43.0,
+            645.5
+          ],
+          [
+            33.5,
+            645.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          33.5,
+          637.0,
+          43.0,
+          645.5
+        ]
+      }
+    ],
+    "block_count": 16,
+    "character_count": 1011,
+    "input_image": {
+      "width": 993,
+      "height": 1333,
+      "color_order": "BGR",
+      "coordinate_system": "rendered_page_image_pixels"
+    },
+    "result_images": {
+      "status": "ok",
+      "items": [
+        {
+          "reference": "imgs/img_in_image_box_393_181_924_597.jpg",
+          "path": "documents/d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a/page_00012/imgs/img_in_image_box_393_181_924_597.jpg",
+          "sha256": "31dbc99a0356014fbeade94e10317d6b7e16655f411408abd7029ec1b0c772c2"
+        },
+        {
+          "reference": "imgs/img_in_image_box_503_585_923_874.jpg",
+          "path": "documents/d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a/page_00012/imgs/img_in_image_box_503_585_923_874.jpg",
+          "sha256": "54d2b424c337fc0cba717c698ccec6afdbb1b4f3e7fdbf0aa04b4c1fb7c09ab1"
+        },
+        {
+          "reference": "imgs/img_in_image_box_587_1069_922_1278.jpg",
+          "path": "documents/d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a/page_00012/imgs/img_in_image_box_587_1069_922_1278.jpg",
+          "sha256": "efcd53c39a56878aaec3f87a61eaec49d58af0c1f8857fadba81eb660a432b83"
+        },
+        {
+          "reference": "imgs/img_in_image_box_65_558_97_591.jpg",
+          "path": "documents/d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a/page_00012/imgs/img_in_image_box_65_558_97_591.jpg",
+          "sha256": "1ef0561c2e556a46a26c7f803a727438a08994a65d63af3023cbb81a62b82bdd"
+        },
+        {
+          "reference": "imgs/img_in_image_box_66_1090_95_1118.jpg",
+          "path": "documents/d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a/page_00012/imgs/img_in_image_box_66_1090_95_1118.jpg",
+          "sha256": "6278ecbb305ffae330813f8d8ebb35e77a9c66e1b9a6b30805f4e942ce39b6e4"
+        },
+        {
+          "reference": "imgs/img_in_image_box_66_627_483_902.jpg",
+          "path": "documents/d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a/page_00012/imgs/img_in_image_box_66_627_483_902.jpg",
+          "sha256": "e8477e8cff030740dc03452d5639482440d1ffc87cc9f7459c2cf066d4f14795"
+        }
+      ]
+    },
+    "elapsed_seconds": 27.65186639293097,
+    "project_textline_orientation": {
+      "classified_180": 0,
+      "kept_upright": 0,
+      "lines": []
+    },
+    "coordinate_status": "ok"
+  },
+  "review": {
+    "review_page_number": 12,
+    "status": "ok",
+    "drawn_count": 16,
+    "warnings": [],
+    "boundary_rounding": [],
+    "boundary_tolerance_points": 0.5,
+    "json_path": "documents/d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a/page_00012.json",
+    "path": "documents/d1df921242ee22ac749ee6e7cffd6977509b73ab4ff533b6d22c5821646e1a9a/review_structure.pdf"
+  },
+  "elapsed_seconds": 29.467178624123335,
+  "experiment": {
+    "run_id": "f7ec070b-d496-4b96-996a-84a707705dc7",
+    "stage_run_id": "cb53e22a-f4c5-4f9b-b29d-599536f42f54"
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "accepted": 1,
+  "blocks_jsonl_sha256": "14bec98a2c01cabad8968d4ccb6196a826bfd621d653d320f07d83af1a11e400",
+  "elapsed_seconds": 351.4584645240102,
+  "finished_at_utc": "2026-11-16T04:33:41.872657+00:00",
+  "input_run": "/home/yeeun-hwang/abs-sandbox/MMDocIR_Multimodal_RAG/outputs/parsing_structure_20261115T230635858744Z",
+  "output_dir": "/home/yeeun-hwang/abs-sandbox/MMDocIR_Multimodal_RAG/outputs/table_resplit_structure_20261116T042750414220Z",
+  "schema_version": "project.table_resplit.v1",
+  "status": "completed",
+  "tables": [
+    {
+      "chosen_pieces": 3,
+      "element_id": "de7c2798d40a0c5c32b38e3ba65c0e70f93ab1ddad234a554ed74afa49ccf9b1:p6:structure:3",
+      "original_grid": {
+        "columns": 6,
+        "rows": 63,
+        "unfilled_slots": 2
+      },
+      "text_layer_rows": 74,
+      "tried": [
+        {
+          "candidate": true,
+          "cuts": [
+            702
+          ],
+          "grid": {
+            "columns": 6,
+            "rows": 71,
+            "unfilled_slots": 0
+          },
+          "pieces": 2,
+          "seconds": 103.37993747199653,
+          "structure_tokens": [
+            280,
+            288
+          ]
+        },
+        {
+          "candidate": true,
+          "cuts": [
+            473,
+            951
+          ],
+          "grid": {
+            "columns": 6,
+            "rows": 72,
+            "unfilled_slots": 0
+          },
+          "pieces": 3,
+          "seconds": 114.91869281599065,
+          "structure_tokens": [
+            184,
+            200,
+            192
+          ]
+        },
+        {
+          "candidate": true,
+          "cuts": [
+            358,
+            702,
+            1066
+          ],
+          "grid": {
+            "columns": 6,
+            "rows": 72,
+            "unfilled_slots": 0
+          },
+          "pieces": 4,
+          "seconds": 132.5171115169651,
+          "structure_tokens": [
+            136,
+            144,
+            152,
+            144
+          ]
+        }
+      ]
+    }
+  ],
+  "targets": 1
+}

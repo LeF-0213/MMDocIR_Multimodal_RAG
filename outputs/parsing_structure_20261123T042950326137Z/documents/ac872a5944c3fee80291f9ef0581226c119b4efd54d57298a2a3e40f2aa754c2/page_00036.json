@@ -1,0 +1,1430 @@
+{
+  "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p36",
+  "id_origin": "project_generated",
+  "document_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2",
+  "document_name": "competitiveoutcomes-091006065143-phpapp01_95",
+  "page_number": 36,
+  "page_numbering": "pdf_viewer_1_based",
+  "page_index": 35,
+  "source_sha256": "964fc4748a7698dd5af398a714f97cf430ff93f8646b75021c43bfb392fae870",
+  "status": "ok",
+  "geometry": {
+    "coordinate_system": "pymupdf_unrotated_page_points",
+    "origin": "top_left_of_unrotated_page",
+    "unit": "point_1/72_inch",
+    "rotation_degrees": 0,
+    "mediabox": [
+      0.0,
+      0.0,
+      768.0,
+      576.0
+    ],
+    "cropbox": [
+      0.0,
+      0.0,
+      768.0,
+      576.0
+    ],
+    "rotated_page_rect": [
+      0.0,
+      0.0,
+      768.0,
+      576.0
+    ]
+  },
+  "native": {
+    "status": "empty",
+    "text": "",
+    "raw": {
+      "width": 768.0,
+      "height": 576.0,
+      "blocks": []
+    },
+    "extraction_flags": 195,
+    "sort": false
+  },
+  "images": {
+    "status": "ok",
+    "options": {
+      "hashes": true,
+      "xrefs": true
+    },
+    "digest_algorithm": "md5",
+    "digest_encoding": "hex",
+    "items": [
+      {
+        "number": 0,
+        "bbox": [
+          0.0,
+          0.0,
+          768.0,
+          576.0
+        ],
+        "transform": [
+          768.0,
+          0.0,
+          -0.0,
+          576.0,
+          0.0,
+          0.0
+        ],
+        "width": 1024,
+        "height": 768,
+        "colorspace": 3,
+        "cs-name": "DeviceRGB",
+        "xres": 96,
+        "yres": 96,
+        "bpc": 8,
+        "size": 147021,
+        "digest": "202e1d4c8239d6c24b1b0b5b01eefe34",
+        "has-mask": false,
+        "xref": 109
+      }
+    ]
+  },
+  "render": {
+    "status": "ok",
+    "dpi": 144,
+    "dpi_rule": null,
+    "width": 1536,
+    "height": 1152,
+    "coordinate_system": "rendered_page_image_pixels",
+    "origin": "top_left",
+    "unit": "pixel",
+    "render_color_order": "RGB",
+    "input_color_order": "BGR",
+    "annotation_included": true,
+    "pixmap_origin_pixels": [
+      0,
+      0
+    ],
+    "pixel_to_pdf_matrix": [
+      0.5,
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      0.0
+    ]
+  },
+  "page_image": {
+    "path": "documents/ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2/page_00036.png",
+    "sha256": "69d1bc908ecfbf89294668a2f9dc46d05f5fe6154c1cf0af45e8ec1923a6f905"
+  },
+  "parsing": {
+    "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p36",
+    "source": "pp_structure_v3",
+    "status": "ok",
+    "raw": {
+      "res": {
+        "input_path": null,
+        "page_index": null,
+        "page_count": null,
+        "width": 1536,
+        "height": 1152,
+        "model_settings": {
+          "use_doc_preprocessor": true,
+          "use_seal_recognition": false,
+          "use_table_recognition": true,
+          "use_formula_recognition": true,
+          "use_chart_recognition": true,
+          "use_region_detection": true,
+          "format_block_content": false,
+          "markdown_ignore_labels": []
+        },
+        "parsing_res_list": [
+          {
+            "block_label": "doc_title",
+            "block_content": "Examples of hours accumulation ",
+            "block_bbox": [
+              152,
+              101,
+              1381,
+              186
+            ],
+            "block_id": 0,
+            "block_order": 1
+          },
+          {
+            "block_label": "image",
+            "block_content": "Jerry Rice \n",
+            "block_bbox": [
+              0,
+              254,
+              1108,
+              1149
+            ],
+            "block_id": 1,
+            "block_order": null
+          },
+          {
+            "block_label": "paragraph_title",
+            "block_content": "Career Records ",
+            "block_bbox": [
+              1124,
+              258,
+              1424,
+              300
+            ],
+            "block_id": 2,
+            "block_order": 2
+          },
+          {
+            "block_label": "text",
+            "block_content": "•All-purpose yards (23,546)\n•Touchdowns (208)•Receptions (1,549)Playoff Records •Yards receiving (2,245)\n•Touchdowns (22)•Receptions (151)SuperBowl Records •All-purpose yards (604)\n•Touchdowns (8)•Yards receiving in a single game (215)",
+            "block_bbox": [
+              1121,
+              299,
+              1506,
+              1150
+            ],
+            "block_id": 3,
+            "block_order": 3
+          }
+        ],
+        "doc_preprocessor_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_orientation_classify": false,
+            "use_doc_unwarping": false
+          },
+          "angle": -1
+        },
+        "layout_det_res": {
+          "input_path": null,
+          "page_index": null,
+          "boxes": [
+            {
+              "cls_id": 1,
+              "label": "image",
+              "score": 0.9708079695701599,
+              "coordinate": [
+                0,
+                254.2879638671875,
+                1108.0986328125,
+                1149.99755859375
+              ]
+            },
+            {
+              "cls_id": 0,
+              "label": "paragraph_title",
+              "score": 0.716988742351532,
+              "coordinate": [
+                1124.8355712890625,
+                258.79498291015625,
+                1424.1002197265625,
+                300.17120361328125
+              ]
+            },
+            {
+              "cls_id": 10,
+              "label": "doc_title",
+              "score": 0.6575998663902283,
+              "coordinate": [
+                152.35504150390625,
+                101.56428527832031,
+                1381.34619140625,
+                186.06065368652344
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.6312176585197449,
+              "coordinate": [
+                1126.72900390625,
+                597.3301391601562,
+                1433.1689453125,
+                696.8540649414062
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.6164693236351013,
+              "coordinate": [
+                1126.880615234375,
+                878.280029296875,
+                1485.283935546875,
+                977.685791015625
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.5587130188941956,
+              "coordinate": [
+                1127.1767578125,
+                313.1172790527344,
+                1484.705322265625,
+                416.0091857910156
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.514534056186676,
+              "coordinate": [
+                1126.89892578125,
+                425.4683837890625,
+                1495.31005859375,
+                470.7647705078125
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.49431800842285156,
+              "coordinate": [
+                1126.529296875,
+                1047.31689453125,
+                1510.609375,
+                1150.135986328125
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.4939801096916199,
+              "coordinate": [
+                1121.9189453125,
+                299.756103515625,
+                1506.98193359375,
+                1150.697509765625
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.47323983907699585,
+              "coordinate": [
+                1126.878173828125,
+                707.6646728515625,
+                1473.220458984375,
+                752.9947509765625
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.4479190409183502,
+              "coordinate": [
+                1126.958984375,
+                989.761474609375,
+                1449.9892578125,
+                1035.227294921875
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.43044355511665344,
+              "coordinate": [
+                1125.155029296875,
+                766.4852905273438,
+                1504.731689453125,
+                865.3381958007812
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.4218617081642151,
+              "coordinate": [
+                1127.355224609375,
+                483.613525390625,
+                1501.681884765625,
+                527.8428955078125
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.4081105589866638,
+              "coordinate": [
+                1127.393798828125,
+                765.9671630859375,
+                1466.790283203125,
+                809.6676025390625
+              ]
+            },
+            {
+              "cls_id": 0,
+              "label": "paragraph_title",
+              "score": 0.36421388387680054,
+              "coordinate": [
+                1124.758056640625,
+                820.8931884765625,
+                1505.632568359375,
+                865.5877685546875
+              ]
+            },
+            {
+              "cls_id": 0,
+              "label": "paragraph_title",
+              "score": 0.3641568422317505,
+              "coordinate": [
+                1126.137451171875,
+                538.42138671875,
+                1430.906494140625,
+                583.8541259765625
+              ]
+            }
+          ]
+        },
+        "overall_ocr_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_preprocessor": false,
+            "use_textline_orientation": true
+          },
+          "dt_polys": [
+            [
+              [
+                141,
+                95
+              ],
+              [
+                1393,
+                87
+              ],
+              [
+                1393,
+                192
+              ],
+              [
+                141,
+                200
+              ]
+            ],
+            [
+              [
+                1127,
+                259
+              ],
+              [
+                1423,
+                259
+              ],
+              [
+                1423,
+                300
+              ],
+              [
+                1127,
+                300
+              ]
+            ],
+            [
+              [
+                381,
+                274
+              ],
+              [
+                655,
+                274
+              ],
+              [
+                655,
+                340
+              ],
+              [
+                381,
+                340
+              ]
+            ],
+            [
+              [
+                1127,
+                312
+              ],
+              [
+                1483,
+                314
+              ],
+              [
+                1483,
+                362
+              ],
+              [
+                1127,
+                360
+              ]
+            ],
+            [
+              [
+                1145,
+                369
+              ],
+              [
+                1309,
+                369
+              ],
+              [
+                1309,
+                419
+              ],
+              [
+                1145,
+                419
+              ]
+            ],
+            [
+              [
+                1130,
+                425
+              ],
+              [
+                1496,
+                425
+              ],
+              [
+                1496,
+                473
+              ],
+              [
+                1130,
+                473
+              ]
+            ],
+            [
+              [
+                1129,
+                483
+              ],
+              [
+                1504,
+                483
+              ],
+              [
+                1504,
+                530
+              ],
+              [
+                1129,
+                530
+              ]
+            ],
+            [
+              [
+                1127,
+                539
+              ],
+              [
+                1431,
+                539
+              ],
+              [
+                1431,
+                584
+              ],
+              [
+                1127,
+                584
+              ]
+            ],
+            [
+              [
+                1126,
+                593
+              ],
+              [
+                1434,
+                595
+              ],
+              [
+                1434,
+                643
+              ],
+              [
+                1126,
+                641
+              ]
+            ],
+            [
+              [
+                1144,
+                648
+              ],
+              [
+                1286,
+                648
+              ],
+              [
+                1286,
+                703
+              ],
+              [
+                1144,
+                703
+              ]
+            ],
+            [
+              [
+                1129,
+                707
+              ],
+              [
+                1472,
+                707
+              ],
+              [
+                1472,
+                755
+              ],
+              [
+                1129,
+                755
+              ]
+            ],
+            [
+              [
+                1126,
+                763
+              ],
+              [
+                1471,
+                765
+              ],
+              [
+                1471,
+                813
+              ],
+              [
+                1126,
+                811
+              ]
+            ],
+            [
+              [
+                1125,
+                820
+              ],
+              [
+                1507,
+                820
+              ],
+              [
+                1507,
+                867
+              ],
+              [
+                1125,
+                867
+              ]
+            ],
+            [
+              [
+                1128,
+                876
+              ],
+              [
+                1483,
+                878
+              ],
+              [
+                1483,
+                926
+              ],
+              [
+                1128,
+                924
+              ]
+            ],
+            [
+              [
+                1141,
+                928
+              ],
+              [
+                1252,
+                928
+              ],
+              [
+                1252,
+                985
+              ],
+              [
+                1141,
+                985
+              ]
+            ],
+            [
+              [
+                1128,
+                989
+              ],
+              [
+                1451,
+                989
+              ],
+              [
+                1451,
+                1037
+              ],
+              [
+                1128,
+                1037
+              ]
+            ],
+            [
+              [
+                1128,
+                1045
+              ],
+              [
+                1512,
+                1045
+              ],
+              [
+                1512,
+                1092
+              ],
+              [
+                1128,
+                1092
+              ]
+            ],
+            [
+              [
+                1145,
+                1102
+              ],
+              [
+                1485,
+                1102
+              ],
+              [
+                1485,
+                1150
+              ],
+              [
+                1145,
+                1150
+              ]
+            ]
+          ],
+          "text_det_params": {
+            "limit_side_len": 736,
+            "limit_type": "min",
+            "thresh": 0.3,
+            "max_side_limit": 4000,
+            "box_thresh": 0.6,
+            "unclip_ratio": 1.5
+          },
+          "text_type": "general",
+          "textline_orientation_angles": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "text_rec_score_thresh": 0.0,
+          "return_word_box": false,
+          "rec_texts": [
+            "Examples of hours accumulation",
+            "Career Records",
+            "Jerry Rice",
+            "•All-purpose yards",
+            "(23,546)",
+            "•Touchdowns (208)",
+            "•Receptions (1,549)",
+            "Playoff Records",
+            "•Yards receiving",
+            "(2,245)",
+            "•Touchdowns (22)",
+            "•Receptions (151)",
+            "SuperBowl Records",
+            "•All-purpose yards",
+            "(604)",
+            "•Touchdowns (8)",
+            "•Yards receiving in a",
+            "single game (215)"
+          ],
+          "rec_scores": [
+            0.999986469745636,
+            0.9999969601631165,
+            0.9999688267707825,
+            0.9999171495437622,
+            0.9999775290489197,
+            0.9921203851699829,
+            0.9999052286148071,
+            0.999996542930603,
+            0.9995576739311218,
+            0.9999915361404419,
+            0.9997913241386414,
+            0.9995773434638977,
+            0.999987006187439,
+            0.999953031539917,
+            0.999993622303009,
+            0.9996108412742615,
+            0.9999397993087769,
+            0.999982476234436
+          ],
+          "rec_polys": [
+            [
+              [
+                141,
+                95
+              ],
+              [
+                1393,
+                87
+              ],
+              [
+                1393,
+                192
+              ],
+              [
+                141,
+                200
+              ]
+            ],
+            [
+              [
+                1127,
+                259
+              ],
+              [
+                1423,
+                259
+              ],
+              [
+                1423,
+                300
+              ],
+              [
+                1127,
+                300
+              ]
+            ],
+            [
+              [
+                381,
+                274
+              ],
+              [
+                655,
+                274
+              ],
+              [
+                655,
+                340
+              ],
+              [
+                381,
+                340
+              ]
+            ],
+            [
+              [
+                1127,
+                312
+              ],
+              [
+                1483,
+                314
+              ],
+              [
+                1483,
+                362
+              ],
+              [
+                1127,
+                360
+              ]
+            ],
+            [
+              [
+                1145,
+                369
+              ],
+              [
+                1309,
+                369
+              ],
+              [
+                1309,
+                419
+              ],
+              [
+                1145,
+                419
+              ]
+            ],
+            [
+              [
+                1130,
+                425
+              ],
+              [
+                1496,
+                425
+              ],
+              [
+                1496,
+                473
+              ],
+              [
+                1130,
+                473
+              ]
+            ],
+            [
+              [
+                1129,
+                483
+              ],
+              [
+                1504,
+                483
+              ],
+              [
+                1504,
+                530
+              ],
+              [
+                1129,
+                530
+              ]
+            ],
+            [
+              [
+                1127,
+                539
+              ],
+              [
+                1431,
+                539
+              ],
+              [
+                1431,
+                584
+              ],
+              [
+                1127,
+                584
+              ]
+            ],
+            [
+              [
+                1126,
+                593
+              ],
+              [
+                1434,
+                595
+              ],
+              [
+                1434,
+                643
+              ],
+              [
+                1126,
+                641
+              ]
+            ],
+            [
+              [
+                1144,
+                648
+              ],
+              [
+                1286,
+                648
+              ],
+              [
+                1286,
+                703
+              ],
+              [
+                1144,
+                703
+              ]
+            ],
+            [
+              [
+                1129,
+                707
+              ],
+              [
+                1472,
+                707
+              ],
+              [
+                1472,
+                755
+              ],
+              [
+                1129,
+                755
+              ]
+            ],
+            [
+              [
+                1126,
+                763
+              ],
+              [
+                1471,
+                765
+              ],
+              [
+                1471,
+                813
+              ],
+              [
+                1126,
+                811
+              ]
+            ],
+            [
+              [
+                1125,
+                820
+              ],
+              [
+                1507,
+                820
+              ],
+              [
+                1507,
+                867
+              ],
+              [
+                1125,
+                867
+              ]
+            ],
+            [
+              [
+                1128,
+                876
+              ],
+              [
+                1483,
+                878
+              ],
+              [
+                1483,
+                926
+              ],
+              [
+                1128,
+                924
+              ]
+            ],
+            [
+              [
+                1141,
+                928
+              ],
+              [
+                1252,
+                928
+              ],
+              [
+                1252,
+                985
+              ],
+              [
+                1141,
+                985
+              ]
+            ],
+            [
+              [
+                1128,
+                989
+              ],
+              [
+                1451,
+                989
+              ],
+              [
+                1451,
+                1037
+              ],
+              [
+                1128,
+                1037
+              ]
+            ],
+            [
+              [
+                1128,
+                1045
+              ],
+              [
+                1512,
+                1045
+              ],
+              [
+                1512,
+                1092
+              ],
+              [
+                1128,
+                1092
+              ]
+            ],
+            [
+              [
+                1145,
+                1102
+              ],
+              [
+                1485,
+                1102
+              ],
+              [
+                1485,
+                1150
+              ],
+              [
+                1145,
+                1150
+              ]
+            ]
+          ],
+          "rec_boxes": [
+            [
+              141,
+              87,
+              1393,
+              200
+            ],
+            [
+              1127,
+              259,
+              1423,
+              300
+            ],
+            [
+              381,
+              274,
+              655,
+              340
+            ],
+            [
+              1127,
+              312,
+              1483,
+              362
+            ],
+            [
+              1145,
+              369,
+              1309,
+              419
+            ],
+            [
+              1130,
+              425,
+              1496,
+              473
+            ],
+            [
+              1129,
+              483,
+              1504,
+              530
+            ],
+            [
+              1127,
+              539,
+              1431,
+              584
+            ],
+            [
+              1126,
+              593,
+              1434,
+              643
+            ],
+            [
+              1144,
+              648,
+              1286,
+              703
+            ],
+            [
+              1129,
+              707,
+              1472,
+              755
+            ],
+            [
+              1126,
+              763,
+              1471,
+              813
+            ],
+            [
+              1125,
+              820,
+              1507,
+              867
+            ],
+            [
+              1128,
+              876,
+              1483,
+              926
+            ],
+            [
+              1141,
+              928,
+              1252,
+              985
+            ],
+            [
+              1128,
+              989,
+              1451,
+              1037
+            ],
+            [
+              1128,
+              1045,
+              1512,
+              1092
+            ],
+            [
+              1145,
+              1102,
+              1485,
+              1150
+            ]
+          ]
+        }
+      }
+    },
+    "blocks": [
+      {
+        "element_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p36:structure:0",
+        "id_origin": "project_generated",
+        "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p36",
+        "source": "pp_structure_v3",
+        "source_list_index": 0,
+        "model_block_id": 0,
+        "model_block_order": 1,
+        "model_group_id": null,
+        "label": "doc_title",
+        "content": "Examples of hours accumulation ",
+        "bbox_image_pixels": [
+          152.0,
+          101.0,
+          1381.0,
+          186.0
+        ],
+        "polygon_pdf_points": [
+          [
+            76.0,
+            50.5
+          ],
+          [
+            690.5,
+            50.5
+          ],
+          [
+            690.5,
+            93.0
+          ],
+          [
+            76.0,
+            93.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          76.0,
+          50.5,
+          690.5,
+          93.0
+        ]
+      },
+      {
+        "element_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p36:structure:1",
+        "id_origin": "project_generated",
+        "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p36",
+        "source": "pp_structure_v3",
+        "source_list_index": 1,
+        "model_block_id": 1,
+        "model_block_order": null,
+        "model_group_id": null,
+        "label": "image",
+        "content": "Jerry Rice \n",
+        "bbox_image_pixels": [
+          0.0,
+          254.0,
+          1108.0,
+          1149.0
+        ],
+        "polygon_pdf_points": [
+          [
+            0.0,
+            127.0
+          ],
+          [
+            554.0,
+            127.0
+          ],
+          [
+            554.0,
+            574.5
+          ],
+          [
+            0.0,
+            574.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          0.0,
+          127.0,
+          554.0,
+          574.5
+        ]
+      },
+      {
+        "element_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p36:structure:2",
+        "id_origin": "project_generated",
+        "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p36",
+        "source": "pp_structure_v3",
+        "source_list_index": 2,
+        "model_block_id": 2,
+        "model_block_order": 2,
+        "model_group_id": null,
+        "label": "paragraph_title",
+        "content": "Career Records ",
+        "bbox_image_pixels": [
+          1124.0,
+          258.0,
+          1424.0,
+          300.0
+        ],
+        "polygon_pdf_points": [
+          [
+            562.0,
+            129.0
+          ],
+          [
+            712.0,
+            129.0
+          ],
+          [
+            712.0,
+            150.0
+          ],
+          [
+            562.0,
+            150.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          562.0,
+          129.0,
+          712.0,
+          150.0
+        ]
+      },
+      {
+        "element_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p36:structure:3",
+        "id_origin": "project_generated",
+        "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p36",
+        "source": "pp_structure_v3",
+        "source_list_index": 3,
+        "model_block_id": 3,
+        "model_block_order": 3,
+        "model_group_id": null,
+        "label": "text",
+        "content": "•All-purpose yards (23,546)\n•Touchdowns (208)•Receptions (1,549)Playoff Records •Yards receiving (2,245)\n•Touchdowns (22)•Receptions (151)SuperBowl Records •All-purpose yards (604)\n•Touchdowns (8)•Yards receiving in a single game (215)",
+        "bbox_image_pixels": [
+          1121.0,
+          299.0,
+          1506.0,
+          1150.0
+        ],
+        "polygon_pdf_points": [
+          [
+            560.5,
+            149.5
+          ],
+          [
+            753.0,
+            149.5
+          ],
+          [
+            753.0,
+            575.0
+          ],
+          [
+            560.5,
+            575.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          560.5,
+          149.5,
+          753.0,
+          575.0
+        ]
+      }
+    ],
+    "block_count": 4,
+    "character_count": 289,
+    "input_image": {
+      "width": 1536,
+      "height": 1152,
+      "color_order": "BGR",
+      "coordinate_system": "rendered_page_image_pixels"
+    },
+    "result_images": {
+      "status": "ok",
+      "items": [
+        {
+          "reference": "imgs/img_in_image_box_0_254_1108_1149.jpg",
+          "path": "documents/ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2/page_00036/imgs/img_in_image_box_0_254_1108_1149.jpg",
+          "sha256": "90b0d6a6717c393411599e98a92bef31e6cb056ee50549ba3ce2b08a879f24e1"
+        }
+      ]
+    },
+    "elapsed_seconds": 20.873029372887686,
+    "project_textline_orientation": {
+      "classified_180": 0,
+      "kept_upright": 0,
+      "lines": []
+    },
+    "coordinate_status": "ok"
+  },
+  "review": {
+    "review_page_number": 36,
+    "status": "ok",
+    "drawn_count": 4,
+    "warnings": [],
+    "boundary_rounding": [],
+    "boundary_tolerance_points": 0.5,
+    "json_path": "documents/ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2/page_00036.json",
+    "path": "documents/ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2/review_structure.pdf"
+  },
+  "elapsed_seconds": 22.743467891123146,
+  "experiment": {
+    "run_id": "f7ec070b-d496-4b96-996a-84a707705dc7",
+    "stage_run_id": "cb53e22a-f4c5-4f9b-b29d-599536f42f54"
+  }
+}

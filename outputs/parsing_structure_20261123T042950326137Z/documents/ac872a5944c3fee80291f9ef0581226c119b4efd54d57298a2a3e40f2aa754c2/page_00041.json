@@ -1,0 +1,1223 @@
+{
+  "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p41",
+  "id_origin": "project_generated",
+  "document_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2",
+  "document_name": "competitiveoutcomes-091006065143-phpapp01_95",
+  "page_number": 41,
+  "page_numbering": "pdf_viewer_1_based",
+  "page_index": 40,
+  "source_sha256": "964fc4748a7698dd5af398a714f97cf430ff93f8646b75021c43bfb392fae870",
+  "status": "ok",
+  "geometry": {
+    "coordinate_system": "pymupdf_unrotated_page_points",
+    "origin": "top_left_of_unrotated_page",
+    "unit": "point_1/72_inch",
+    "rotation_degrees": 0,
+    "mediabox": [
+      0.0,
+      0.0,
+      768.0,
+      576.0
+    ],
+    "cropbox": [
+      0.0,
+      0.0,
+      768.0,
+      576.0
+    ],
+    "rotated_page_rect": [
+      0.0,
+      0.0,
+      768.0,
+      576.0
+    ]
+  },
+  "native": {
+    "status": "empty",
+    "text": "",
+    "raw": {
+      "width": 768.0,
+      "height": 576.0,
+      "blocks": []
+    },
+    "extraction_flags": 195,
+    "sort": false
+  },
+  "images": {
+    "status": "ok",
+    "options": {
+      "hashes": true,
+      "xrefs": true
+    },
+    "digest_algorithm": "md5",
+    "digest_encoding": "hex",
+    "items": [
+      {
+        "number": 0,
+        "bbox": [
+          0.0,
+          0.0,
+          768.0,
+          576.0
+        ],
+        "transform": [
+          768.0,
+          0.0,
+          -0.0,
+          576.0,
+          0.0,
+          0.0
+        ],
+        "width": 1024,
+        "height": 768,
+        "colorspace": 3,
+        "cs-name": "DeviceRGB",
+        "xres": 96,
+        "yres": 96,
+        "bpc": 8,
+        "size": 113913,
+        "digest": "4497021116f5dd3996c5822bc06e0e78",
+        "has-mask": false,
+        "xref": 124
+      }
+    ]
+  },
+  "render": {
+    "status": "ok",
+    "dpi": 144,
+    "dpi_rule": null,
+    "width": 1536,
+    "height": 1152,
+    "coordinate_system": "rendered_page_image_pixels",
+    "origin": "top_left",
+    "unit": "pixel",
+    "render_color_order": "RGB",
+    "input_color_order": "BGR",
+    "annotation_included": true,
+    "pixmap_origin_pixels": [
+      0,
+      0
+    ],
+    "pixel_to_pdf_matrix": [
+      0.5,
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      0.0
+    ]
+  },
+  "page_image": {
+    "path": "documents/ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2/page_00041.png",
+    "sha256": "421ab3a321a228fe2f75682acff43284d70cf6f69543db2e2a6b1e39728c834c"
+  },
+  "parsing": {
+    "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p41",
+    "source": "pp_structure_v3",
+    "status": "ok",
+    "raw": {
+      "res": {
+        "input_path": null,
+        "page_index": null,
+        "page_count": null,
+        "width": 1536,
+        "height": 1152,
+        "model_settings": {
+          "use_doc_preprocessor": true,
+          "use_seal_recognition": false,
+          "use_table_recognition": true,
+          "use_formula_recognition": true,
+          "use_chart_recognition": true,
+          "use_region_detection": true,
+          "format_block_content": false,
+          "markdown_ignore_labels": []
+        },
+        "parsing_res_list": [
+          {
+            "block_label": "doc_title",
+            "block_content": "Bobby Fischer ",
+            "block_bbox": [
+              498,
+              101,
+              1033,
+              187
+            ],
+            "block_id": 0,
+            "block_order": 1
+          },
+          {
+            "block_label": "paragraph_title",
+            "block_content": "International chess grand master at 15.",
+            "block_bbox": [
+              81,
+              272,
+              1122,
+              328
+            ],
+            "block_id": 1,
+            "block_order": 2
+          },
+          {
+            "block_label": "text",
+            "block_content": "Started playing at age 6",
+            "block_bbox": [
+              84,
+              349,
+              762,
+              407
+            ],
+            "block_id": 2,
+            "block_order": 3
+          },
+          {
+            "block_label": "text",
+            "block_content": "At 7, began weekly tutoring by president of Brooklyn chess club ",
+            "block_bbox": [
+              85,
+              427,
+              995,
+              544
+            ],
+            "block_id": 3,
+            "block_order": 4
+          },
+          {
+            "block_label": "text",
+            "block_content": "At 12, joined one of the strongest chess clubs in the world and met several times a week with chess master Jack Collins with access to his library of chess books.\n",
+            "block_bbox": [
+              83,
+              565,
+              1104,
+              867
+            ],
+            "block_id": 4,
+            "block_order": 5
+          },
+          {
+            "block_label": "image",
+            "block_content": "",
+            "block_bbox": [
+              1149,
+              279,
+              1496,
+              739
+            ],
+            "block_id": 5,
+            "block_order": null
+          },
+          {
+            "block_label": "text",
+            "block_content": "Result: Mastery in 9 years instead of 10 (probably resulting from intensity and hours of training).",
+            "block_bbox": [
+              55,
+              938,
+              1352,
+              1077
+            ],
+            "block_id": 6,
+            "block_order": 6
+          }
+        ],
+        "doc_preprocessor_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_orientation_classify": false,
+            "use_doc_unwarping": false
+          },
+          "angle": -1
+        },
+        "layout_det_res": {
+          "input_path": null,
+          "page_index": null,
+          "boxes": [
+            {
+              "cls_id": 1,
+              "label": "image",
+              "score": 0.9606706500053406,
+              "coordinate": [
+                1149.529541015625,
+                279.60205078125,
+                1496.726318359375,
+                739.022216796875
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9329641461372375,
+              "coordinate": [
+                83.47216796875,
+                565.6932373046875,
+                1104.87744140625,
+                867.5948486328125
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.8881075978279114,
+              "coordinate": [
+                55.338134765625,
+                938.7857666015625,
+                1352.247314453125,
+                1077.10009765625
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.8305478692054749,
+              "coordinate": [
+                85.1798095703125,
+                427.74237060546875,
+                995.7196044921875,
+                544.9566040039062
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.7745919823646545,
+              "coordinate": [
+                84.9775390625,
+                349.640625,
+                762.024658203125,
+                407.3609619140625
+              ]
+            },
+            {
+              "cls_id": 10,
+              "label": "doc_title",
+              "score": 0.6264619827270508,
+              "coordinate": [
+                498.2508544921875,
+                101.95687866210938,
+                1033.3726806640625,
+                187.34121704101562
+              ]
+            },
+            {
+              "cls_id": 0,
+              "label": "paragraph_title",
+              "score": 0.5493658185005188,
+              "coordinate": [
+                81.675048828125,
+                272.89251708984375,
+                1122.917724609375,
+                328.89544677734375
+              ]
+            }
+          ]
+        },
+        "overall_ocr_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_preprocessor": false,
+            "use_textline_orientation": true
+          },
+          "dt_polys": [
+            [
+              [
+                495,
+                98
+              ],
+              [
+                1042,
+                98
+              ],
+              [
+                1042,
+                194
+              ],
+              [
+                495,
+                194
+              ]
+            ],
+            [
+              [
+                88,
+                270
+              ],
+              [
+                1128,
+                270
+              ],
+              [
+                1128,
+                334
+              ],
+              [
+                88,
+                334
+              ]
+            ],
+            [
+              [
+                141,
+                346
+              ],
+              [
+                762,
+                349
+              ],
+              [
+                762,
+                414
+              ],
+              [
+                141,
+                411
+              ]
+            ],
+            [
+              [
+                141,
+                424
+              ],
+              [
+                945,
+                426
+              ],
+              [
+                945,
+                491
+              ],
+              [
+                141,
+                489
+              ]
+            ],
+            [
+              [
+                143,
+                486
+              ],
+              [
+                993,
+                484
+              ],
+              [
+                993,
+                552
+              ],
+              [
+                143,
+                554
+              ]
+            ],
+            [
+              [
+                142,
+                561
+              ],
+              [
+                1022,
+                564
+              ],
+              [
+                1022,
+                628
+              ],
+              [
+                142,
+                625
+              ]
+            ],
+            [
+              [
+                145,
+                625
+              ],
+              [
+                1003,
+                627
+              ],
+              [
+                1003,
+                685
+              ],
+              [
+                145,
+                683
+              ]
+            ],
+            [
+              [
+                145,
+                689
+              ],
+              [
+                978,
+                689
+              ],
+              [
+                978,
+                747
+              ],
+              [
+                145,
+                747
+              ]
+            ],
+            [
+              [
+                144,
+                750
+              ],
+              [
+                1104,
+                748
+              ],
+              [
+                1104,
+                806
+              ],
+              [
+                144,
+                808
+              ]
+            ],
+            [
+              [
+                144,
+                810
+              ],
+              [
+                728,
+                810
+              ],
+              [
+                728,
+                874
+              ],
+              [
+                144,
+                874
+              ]
+            ],
+            [
+              [
+                61,
+                937
+              ],
+              [
+                1356,
+                937
+              ],
+              [
+                1356,
+                1004
+              ],
+              [
+                61,
+                1004
+              ]
+            ],
+            [
+              [
+                58,
+                1012
+              ],
+              [
+                1262,
+                1014
+              ],
+              [
+                1262,
+                1082
+              ],
+              [
+                58,
+                1080
+              ]
+            ]
+          ],
+          "text_det_params": {
+            "limit_side_len": 736,
+            "limit_type": "min",
+            "thresh": 0.3,
+            "max_side_limit": 4000,
+            "box_thresh": 0.6,
+            "unclip_ratio": 1.5
+          },
+          "text_type": "general",
+          "textline_orientation_angles": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "text_rec_score_thresh": 0.0,
+          "return_word_box": false,
+          "rec_texts": [
+            "Bobby Fischer",
+            "International chess grand master at 15.",
+            "Started playing at age 6",
+            "At 7, began weekly tutoring by",
+            "president of Brooklyn chess club",
+            "At 12, joined one of the strongest",
+            "chess clubs in the world and met",
+            "several times a week with chess",
+            "master Jack Collins with access to his",
+            "library of chess books.",
+            "Result: Mastery in 9 years instead of 10 (probably",
+            "resulting from intensity and hours of training)."
+          ],
+          "rec_scores": [
+            0.9999593496322632,
+            0.9975287318229675,
+            0.9999923706054688,
+            0.9999715089797974,
+            0.9999876618385315,
+            0.9917863011360168,
+            0.9996064901351929,
+            0.9999950528144836,
+            0.9928159117698669,
+            0.9999944567680359,
+            0.998880922794342,
+            0.9999961853027344
+          ],
+          "rec_polys": [
+            [
+              [
+                495,
+                98
+              ],
+              [
+                1042,
+                98
+              ],
+              [
+                1042,
+                194
+              ],
+              [
+                495,
+                194
+              ]
+            ],
+            [
+              [
+                88,
+                270
+              ],
+              [
+                1128,
+                270
+              ],
+              [
+                1128,
+                334
+              ],
+              [
+                88,
+                334
+              ]
+            ],
+            [
+              [
+                141,
+                346
+              ],
+              [
+                762,
+                349
+              ],
+              [
+                762,
+                414
+              ],
+              [
+                141,
+                411
+              ]
+            ],
+            [
+              [
+                141,
+                424
+              ],
+              [
+                945,
+                426
+              ],
+              [
+                945,
+                491
+              ],
+              [
+                141,
+                489
+              ]
+            ],
+            [
+              [
+                143,
+                486
+              ],
+              [
+                993,
+                484
+              ],
+              [
+                993,
+                552
+              ],
+              [
+                143,
+                554
+              ]
+            ],
+            [
+              [
+                142,
+                561
+              ],
+              [
+                1022,
+                564
+              ],
+              [
+                1022,
+                628
+              ],
+              [
+                142,
+                625
+              ]
+            ],
+            [
+              [
+                145,
+                625
+              ],
+              [
+                1003,
+                627
+              ],
+              [
+                1003,
+                685
+              ],
+              [
+                145,
+                683
+              ]
+            ],
+            [
+              [
+                145,
+                689
+              ],
+              [
+                978,
+                689
+              ],
+              [
+                978,
+                747
+              ],
+              [
+                145,
+                747
+              ]
+            ],
+            [
+              [
+                144,
+                750
+              ],
+              [
+                1104,
+                748
+              ],
+              [
+                1104,
+                806
+              ],
+              [
+                144,
+                808
+              ]
+            ],
+            [
+              [
+                144,
+                810
+              ],
+              [
+                728,
+                810
+              ],
+              [
+                728,
+                874
+              ],
+              [
+                144,
+                874
+              ]
+            ],
+            [
+              [
+                61,
+                937
+              ],
+              [
+                1356,
+                937
+              ],
+              [
+                1356,
+                1004
+              ],
+              [
+                61,
+                1004
+              ]
+            ],
+            [
+              [
+                58,
+                1012
+              ],
+              [
+                1262,
+                1014
+              ],
+              [
+                1262,
+                1082
+              ],
+              [
+                58,
+                1080
+              ]
+            ]
+          ],
+          "rec_boxes": [
+            [
+              495,
+              98,
+              1042,
+              194
+            ],
+            [
+              88,
+              270,
+              1128,
+              334
+            ],
+            [
+              141,
+              346,
+              762,
+              414
+            ],
+            [
+              141,
+              424,
+              945,
+              491
+            ],
+            [
+              143,
+              484,
+              993,
+              554
+            ],
+            [
+              142,
+              561,
+              1022,
+              628
+            ],
+            [
+              145,
+              625,
+              1003,
+              685
+            ],
+            [
+              145,
+              689,
+              978,
+              747
+            ],
+            [
+              144,
+              748,
+              1104,
+              808
+            ],
+            [
+              144,
+              810,
+              728,
+              874
+            ],
+            [
+              61,
+              937,
+              1356,
+              1004
+            ],
+            [
+              58,
+              1012,
+              1262,
+              1082
+            ]
+          ]
+        }
+      }
+    },
+    "blocks": [
+      {
+        "element_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p41:structure:0",
+        "id_origin": "project_generated",
+        "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p41",
+        "source": "pp_structure_v3",
+        "source_list_index": 0,
+        "model_block_id": 0,
+        "model_block_order": 1,
+        "model_group_id": null,
+        "label": "doc_title",
+        "content": "Bobby Fischer ",
+        "bbox_image_pixels": [
+          498.0,
+          101.0,
+          1033.0,
+          187.0
+        ],
+        "polygon_pdf_points": [
+          [
+            249.0,
+            50.5
+          ],
+          [
+            516.5,
+            50.5
+          ],
+          [
+            516.5,
+            93.5
+          ],
+          [
+            249.0,
+            93.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          249.0,
+          50.5,
+          516.5,
+          93.5
+        ]
+      },
+      {
+        "element_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p41:structure:1",
+        "id_origin": "project_generated",
+        "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p41",
+        "source": "pp_structure_v3",
+        "source_list_index": 1,
+        "model_block_id": 1,
+        "model_block_order": 2,
+        "model_group_id": null,
+        "label": "paragraph_title",
+        "content": "International chess grand master at 15.",
+        "bbox_image_pixels": [
+          81.0,
+          272.0,
+          1122.0,
+          328.0
+        ],
+        "polygon_pdf_points": [
+          [
+            40.5,
+            136.0
+          ],
+          [
+            561.0,
+            136.0
+          ],
+          [
+            561.0,
+            164.0
+          ],
+          [
+            40.5,
+            164.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          40.5,
+          136.0,
+          561.0,
+          164.0
+        ]
+      },
+      {
+        "element_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p41:structure:2",
+        "id_origin": "project_generated",
+        "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p41",
+        "source": "pp_structure_v3",
+        "source_list_index": 2,
+        "model_block_id": 2,
+        "model_block_order": 3,
+        "model_group_id": null,
+        "label": "text",
+        "content": "Started playing at age 6",
+        "bbox_image_pixels": [
+          84.0,
+          349.0,
+          762.0,
+          407.0
+        ],
+        "polygon_pdf_points": [
+          [
+            42.0,
+            174.5
+          ],
+          [
+            381.0,
+            174.5
+          ],
+          [
+            381.0,
+            203.5
+          ],
+          [
+            42.0,
+            203.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          42.0,
+          174.5,
+          381.0,
+          203.5
+        ]
+      },
+      {
+        "element_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p41:structure:3",
+        "id_origin": "project_generated",
+        "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p41",
+        "source": "pp_structure_v3",
+        "source_list_index": 3,
+        "model_block_id": 3,
+        "model_block_order": 4,
+        "model_group_id": null,
+        "label": "text",
+        "content": "At 7, began weekly tutoring by president of Brooklyn chess club ",
+        "bbox_image_pixels": [
+          85.0,
+          427.0,
+          995.0,
+          544.0
+        ],
+        "polygon_pdf_points": [
+          [
+            42.5,
+            213.5
+          ],
+          [
+            497.5,
+            213.5
+          ],
+          [
+            497.5,
+            272.0
+          ],
+          [
+            42.5,
+            272.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          42.5,
+          213.5,
+          497.5,
+          272.0
+        ]
+      },
+      {
+        "element_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p41:structure:4",
+        "id_origin": "project_generated",
+        "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p41",
+        "source": "pp_structure_v3",
+        "source_list_index": 4,
+        "model_block_id": 4,
+        "model_block_order": 5,
+        "model_group_id": null,
+        "label": "text",
+        "content": "At 12, joined one of the strongest chess clubs in the world and met several times a week with chess master Jack Collins with access to his library of chess books.\n",
+        "bbox_image_pixels": [
+          83.0,
+          565.0,
+          1104.0,
+          867.0
+        ],
+        "polygon_pdf_points": [
+          [
+            41.5,
+            282.5
+          ],
+          [
+            552.0,
+            282.5
+          ],
+          [
+            552.0,
+            433.5
+          ],
+          [
+            41.5,
+            433.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          41.5,
+          282.5,
+          552.0,
+          433.5
+        ]
+      },
+      {
+        "element_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p41:structure:5",
+        "id_origin": "project_generated",
+        "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p41",
+        "source": "pp_structure_v3",
+        "source_list_index": 5,
+        "model_block_id": 5,
+        "model_block_order": null,
+        "model_group_id": null,
+        "label": "image",
+        "content": "",
+        "bbox_image_pixels": [
+          1149.0,
+          279.0,
+          1496.0,
+          739.0
+        ],
+        "polygon_pdf_points": [
+          [
+            574.5,
+            139.5
+          ],
+          [
+            748.0,
+            139.5
+          ],
+          [
+            748.0,
+            369.5
+          ],
+          [
+            574.5,
+            369.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          574.5,
+          139.5,
+          748.0,
+          369.5
+        ]
+      },
+      {
+        "element_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p41:structure:6",
+        "id_origin": "project_generated",
+        "page_id": "ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2:p41",
+        "source": "pp_structure_v3",
+        "source_list_index": 6,
+        "model_block_id": 6,
+        "model_block_order": 6,
+        "model_group_id": null,
+        "label": "text",
+        "content": "Result: Mastery in 9 years instead of 10 (probably resulting from intensity and hours of training).",
+        "bbox_image_pixels": [
+          55.0,
+          938.0,
+          1352.0,
+          1077.0
+        ],
+        "polygon_pdf_points": [
+          [
+            27.5,
+            469.0
+          ],
+          [
+            676.0,
+            469.0
+          ],
+          [
+            676.0,
+            538.5
+          ],
+          [
+            27.5,
+            538.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          27.5,
+          469.0,
+          676.0,
+          538.5
+        ]
+      }
+    ],
+    "block_count": 7,
+    "character_count": 400,
+    "input_image": {
+      "width": 1536,
+      "height": 1152,
+      "color_order": "BGR",
+      "coordinate_system": "rendered_page_image_pixels"
+    },
+    "result_images": {
+      "status": "ok",
+      "items": [
+        {
+          "reference": "imgs/img_in_image_box_1149_279_1496_739.jpg",
+          "path": "documents/ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2/page_00041/imgs/img_in_image_box_1149_279_1496_739.jpg",
+          "sha256": "304ac9381e2404c59a560de2467df46d5df8c35fba3bff6ca9b61398cc709462"
+        }
+      ]
+    },
+    "elapsed_seconds": 22.41279679001309,
+    "project_textline_orientation": {
+      "classified_180": 0,
+      "kept_upright": 0,
+      "lines": []
+    },
+    "coordinate_status": "ok"
+  },
+  "review": {
+    "review_page_number": 41,
+    "status": "ok",
+    "drawn_count": 7,
+    "warnings": [],
+    "boundary_rounding": [],
+    "boundary_tolerance_points": 0.5,
+    "json_path": "documents/ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2/page_00041.json",
+    "path": "documents/ac872a5944c3fee80291f9ef0581226c119b4efd54d57298a2a3e40f2aa754c2/review_structure.pdf"
+  },
+  "elapsed_seconds": 24.2249501880724,
+  "experiment": {
+    "run_id": "f7ec070b-d496-4b96-996a-84a707705dc7",
+    "stage_run_id": "cb53e22a-f4c5-4f9b-b29d-599536f42f54"
+  }
+}

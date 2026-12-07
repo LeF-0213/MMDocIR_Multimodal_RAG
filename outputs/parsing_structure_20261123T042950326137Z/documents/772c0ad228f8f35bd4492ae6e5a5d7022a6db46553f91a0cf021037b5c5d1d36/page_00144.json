@@ -1,0 +1,5178 @@
+{
+  "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p144",
+  "id_origin": "project_generated",
+  "document_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36",
+  "document_name": "3M_2018_10K",
+  "page_number": 144,
+  "page_numbering": "pdf_viewer_1_based",
+  "page_index": 143,
+  "source_sha256": "faf10c53fc6f1a8aa346ec3db79145e3ae6fbb3753c8064924e174d0a973934d",
+  "status": "ok",
+  "geometry": {
+    "coordinate_system": "pymupdf_unrotated_page_points",
+    "origin": "top_left_of_unrotated_page",
+    "unit": "point_1/72_inch",
+    "rotation_degrees": 0,
+    "mediabox": [
+      0.0,
+      0.0,
+      612.0,
+      792.0
+    ],
+    "cropbox": [
+      0.0,
+      0.0,
+      612.0,
+      792.0
+    ],
+    "rotated_page_rect": [
+      0.0,
+      0.0,
+      612.0,
+      792.0
+    ]
+  },
+  "native": {
+    "status": "ok",
+    "text": "Participant understands that the Company may hold certain personal information about Participant, including, but not limited to,\nParticipant's name, home address, email address and telephone number, date of birth, passport, social insurance number or other\nidentification number, salary, nationality, job title, any shares of stock or directorships held in the Company, details of all stock options,\ndeferred stock units or any other entitlement to shares of stock awarded, canceled, exercised, vested, unvested or outstanding in\nParticipant's favor (“Data”), for the purpose of implementing, administering and managing the Plan.\nParticipant understands that Data will be transferred to Fidelity Investments, or such other stock plan service provider as may be\nselected by the Company in the future, which is assisting the Company with the implementation, administration and management of the\nPlan.  Participant understands that the recipients of the Data may be located in the United States or elsewhere, and that the recipients’\ncountry (e.g., the United States) may have different data privacy laws and protections than Participant's country.  Participant understands\nthat if Participant resides outside the United States Participant may request a list with the names and addresses of any potential recipients of\nthe Data by contacting Participant's local human resources representative.  Participant authorizes the Company, Fidelity Investments and\nany other possible recipients which may assist the Company (presently or in the future) with implementing, administering and managing\nthe Plan to receive, possess, use, retain and transfer the Data, in electronic or other form, for the purpose of implementing, administering\nand managing the Plan.  Participant understands that Data will be held only as long as is necessary to implement, administer and manage\nthe Plan.  Participant understands that if Participant resides outside the United States, Participant may, at any time, view Data, request\ninformation about the storage and processing of Data, require any necessary amendments to Data or refuse or withdraw the consents herein,\nin any case without cost, by contacting in writing Participant's local human resources representative.  Further, Participant understands that\nParticipant is providing the consents herein on a purely voluntary basis.  If Participant does not consent, or if Participant later seeks to\nrevoke Participant's consent, Participant's service with the Company will not be affected; the only consequence of refusing or withdrawing\nParticipant's consent is that the Company may not be able to grant additional shares of Common Stock or other equity awards to\nParticipant or administer or maintain such awards.  Therefore, Participant understands that refusing or withdrawing Participant's consent\nmay affect Participant's ability to participate in the Plan.  For more information on the consequences of Participant's refusal to consent or\nwithdrawal of consent, Participant understands that Participant may contact Participant's local human resources representative.\n3.6\n Adjustments.  Participant acknowledges that this Award is subject to adjustment, modification and termination in\ncertain events as provided in this Agreement and the Plan.\n \n3.7\n Defined Terms; Titles.  Capitalized terms not defined in this Agreement have the meanings given to them in the Plan.\nTitles are provided herein for convenience only and are not to serve as a basis for interpretation or construction of this Agreement.\n \n3.8\n Conformity to Applicable Laws.  Participant acknowledges that the Plan and this Agreement are intended to conform to\nthe extent necessary with all Applicable Laws and, to the extent Applicable Laws permit, will be deemed amended as necessary to\nconform to Applicable Laws.\n \n3.9\n Successors and Assigns.  The Company may assign any of its rights under this Agreement to single or multiple\nassignees, and this Agreement will inure to the benefit of the successors and assigns of the Company.  Subject to the transfer provisions\nset forth in the Plan, this Agreement will be binding upon and inure to the benefit of the heirs, legatees, legal representatives, successors\nand assigns of the parties hereto.\n \n3.10\n Entire Agreement and Imposition of Other Terms.  The Plan and this Agreement constitute the entire agreement of the\nparties and supersede in their entirety all prior undertakings and agreements of the Company and Participant with respect to the subject\nmatter hereof.  Nonetheless, the Company reserves the right to impose other requirements on Participant’s participation in the Plan and\non any shares of Common Stock acquired under the Plan, to the extent the Company determines it is necessary or advisable for legal or\nadministrative reasons, and to require Participant to sign any additional agreements or undertakings that may be necessary to accomplish\nthe foregoing.  In the event of any inconsistency between the Plan and this Agreement, the terms of the Plan will control.\n \n3.11\n Severability.  In the event that any provision of this Agreement is held illegal or invalid, the provision will be severable\nfrom, and the illegality or invalidity of the provision will not be construed to have any effect on, the remaining provisions of this\nAgreement.\n \n4\n ",
+    "raw": {
+      "width": 612.0,
+      "height": 792.0,
+      "blocks": [
+        {
+          "type": 0,
+          "number": 0,
+          "flags": 0,
+          "bbox": [
+            82.5,
+            19.749267578125,
+            518.9500732421875,
+            59.58710861206055
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Participant understands that the Company may hold certain personal information about Participant, including, but not limited to,",
+                  "origin": [
+                    111.30000305175781,
+                    26.699951171875
+                  ],
+                  "bbox": [
+                    111.30000305175781,
+                    19.749267578125,
+                    518.4312744140625,
+                    28.387157440185547
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                111.30000305175781,
+                19.749267578125,
+                518.4312744140625,
+                28.387157440185547
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Participant's name, home address, email address and telephone number, date of birth, passport, social insurance number or other",
+                  "origin": [
+                    82.5,
+                    34.5
+                  ],
+                  "bbox": [
+                    82.5,
+                    27.54931640625,
+                    517.8052368164062,
+                    36.18720626831055
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                82.5,
+                27.54931640625,
+                517.8052368164062,
+                36.18720626831055
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "identification number, salary, nationality, job title, any shares of stock or directorships held in the Company, details of all stock options,",
+                  "origin": [
+                    82.5,
+                    42.300048828125
+                  ],
+                  "bbox": [
+                    82.5,
+                    35.349365234375,
+                    516.0406494140625,
+                    43.98725509643555
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                82.5,
+                35.349365234375,
+                516.0406494140625,
+                43.98725509643555
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "deferred stock units or any other entitlement to shares of stock awarded, canceled, exercised, vested, unvested or outstanding in",
+                  "origin": [
+                    82.5,
+                    50.10009765625
+                  ],
+                  "bbox": [
+                    82.5,
+                    43.1494140625,
+                    518.9500732421875,
+                    51.78730392456055
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                82.5,
+                43.1494140625,
+                518.9500732421875,
+                51.78730392456055
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Participant's favor (“Data”), for the purpose of implementing, administering and managing the Plan.",
+                  "origin": [
+                    82.5,
+                    57.89990234375
+                  ],
+                  "bbox": [
+                    82.5,
+                    50.94921875,
+                    394.5781555175781,
+                    59.58710861206055
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                82.5,
+                50.94921875,
+                394.5781555175781,
+                59.58710861206055
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 1,
+          "flags": 0,
+          "bbox": [
+            82.5,
+            68.349365234375,
+            518.7802734375,
+            209.5871124267578
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Participant understands that Data will be transferred to Fidelity Investments, or such other stock plan service provider as may be",
+                  "origin": [
+                    111.30000305175781,
+                    75.300048828125
+                  ],
+                  "bbox": [
+                    111.30000305175781,
+                    68.349365234375,
+                    518.55078125,
+                    76.98725891113281
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                111.30000305175781,
+                68.349365234375,
+                518.55078125,
+                76.98725891113281
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "selected by the Company in the future, which is assisting the Company with the implementation, administration and management of the",
+                  "origin": [
+                    82.5,
+                    83.10009765625
+                  ],
+                  "bbox": [
+                    82.5,
+                    76.1494140625,
+                    518.3726806640625,
+                    84.78730773925781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                82.5,
+                76.1494140625,
+                518.3726806640625,
+                84.78730773925781
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Plan.  Participant understands that the recipients of the Data may be located in the United States or elsewhere, and that the recipients’",
+                  "origin": [
+                    82.5,
+                    90.89990234375
+                  ],
+                  "bbox": [
+                    82.5,
+                    83.94921875,
+                    518.5177001953125,
+                    92.58711242675781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                82.5,
+                83.94921875,
+                518.5177001953125,
+                92.58711242675781
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "country (e.g., the United States) may have different data privacy laws and protections than Participant's country.  Participant understands",
+                  "origin": [
+                    82.5,
+                    98.699951171875
+                  ],
+                  "bbox": [
+                    82.5,
+                    91.749267578125,
+                    518.0827026367188,
+                    100.38716125488281
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                82.5,
+                91.749267578125,
+                518.0827026367188,
+                100.38716125488281
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "that if Participant resides outside the United States Participant may request a list with the names and addresses of any potential recipients of",
+                  "origin": [
+                    82.5,
+                    106.5
+                  ],
+                  "bbox": [
+                    82.5,
+                    99.54931640625,
+                    518.6396484375,
+                    108.18721008300781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                82.5,
+                99.54931640625,
+                518.6396484375,
+                108.18721008300781
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "the Data by contacting Participant's local human resources representative.  Participant authorizes the Company, Fidelity Investments and",
+                  "origin": [
+                    82.5,
+                    114.300048828125
+                  ],
+                  "bbox": [
+                    82.5,
+                    107.349365234375,
+                    518.21875,
+                    115.98725891113281
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                82.5,
+                107.349365234375,
+                518.21875,
+                115.98725891113281
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "any other possible recipients which may assist the Company (presently or in the future) with implementing, administering and managing",
+                  "origin": [
+                    82.5,
+                    122.10009765625
+                  ],
+                  "bbox": [
+                    82.5,
+                    115.1494140625,
+                    518.565673828125,
+                    123.78730773925781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                82.5,
+                115.1494140625,
+                518.565673828125,
+                123.78730773925781
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "the Plan to receive, possess, use, retain and transfer the Data, in electronic or other form, for the purpose of implementing, administering",
+                  "origin": [
+                    82.5,
+                    129.89990234375
+                  ],
+                  "bbox": [
+                    82.5,
+                    122.94921875,
+                    518.5281982421875,
+                    131.5871124267578
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                82.5,
+                122.94921875,
+                518.5281982421875,
+                131.5871124267578
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "and managing the Plan.  Participant understands that Data will be held only as long as is necessary to implement, administer and manage",
+                  "origin": [
+                    82.5,
+                    137.699951171875
+                  ],
+                  "bbox": [
+                    82.5,
+                    130.749267578125,
+                    518.5882568359375,
+                    139.3871612548828
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                82.5,
+                130.749267578125,
+                518.5882568359375,
+                139.3871612548828
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "the Plan.  Participant understands that if Participant resides outside the United States, Participant may, at any time, view Data, request",
+                  "origin": [
+                    82.5,
+                    145.5
+                  ],
+                  "bbox": [
+                    82.5,
+                    138.54931640625,
+                    518.2559204101562,
+                    147.1872100830078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                82.5,
+                138.54931640625,
+                518.2559204101562,
+                147.1872100830078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "information about the storage and processing of Data, require any necessary amendments to Data or refuse or withdraw the consents herein,",
+                  "origin": [
+                    82.5,
+                    153.300048828125
+                  ],
+                  "bbox": [
+                    82.5,
+                    146.349365234375,
+                    518.4874877929688,
+                    154.9872589111328
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                82.5,
+                146.349365234375,
+                518.4874877929688,
+                154.9872589111328
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "in any case without cost, by contacting in writing Participant's local human resources representative.  Further, Participant understands that",
+                  "origin": [
+                    82.5,
+                    161.10009765625
+                  ],
+                  "bbox": [
+                    82.5,
+                    154.1494140625,
+                    518.1621704101562,
+                    162.7873077392578
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                82.5,
+                154.1494140625,
+                518.1621704101562,
+                162.7873077392578
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Participant is providing the consents herein on a purely voluntary basis.  If Participant does not consent, or if Participant later seeks to",
+                  "origin": [
+                    82.5,
+                    168.89990234375
+                  ],
+                  "bbox": [
+                    82.5,
+                    161.94921875,
+                    518.5,
+                    170.5871124267578
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                82.5,
+                161.94921875,
+                518.5,
+                170.5871124267578
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "revoke Participant's consent, Participant's service with the Company will not be affected; the only consequence of refusing or withdrawing",
+                  "origin": [
+                    82.5,
+                    176.699951171875
+                  ],
+                  "bbox": [
+                    82.5,
+                    169.749267578125,
+                    518.7719116210938,
+                    178.3871612548828
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                82.5,
+                169.749267578125,
+                518.7719116210938,
+                178.3871612548828
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Participant's consent is that the Company may not be able to grant additional shares of Common Stock or other equity awards to",
+                  "origin": [
+                    82.5,
+                    184.5
+                  ],
+                  "bbox": [
+                    82.5,
+                    177.54931640625,
+                    518.6500244140625,
+                    186.1872100830078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                82.5,
+                177.54931640625,
+                518.6500244140625,
+                186.1872100830078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Participant or administer or maintain such awards.  Therefore, Participant understands that refusing or withdrawing Participant's consent",
+                  "origin": [
+                    82.5,
+                    192.300048828125
+                  ],
+                  "bbox": [
+                    82.5,
+                    185.349365234375,
+                    518.5746459960938,
+                    193.9872589111328
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                82.5,
+                185.349365234375,
+                518.5746459960938,
+                193.9872589111328
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "may affect Participant's ability to participate in the Plan.  For more information on the consequences of Participant's refusal to consent or",
+                  "origin": [
+                    82.5,
+                    200.10009765625
+                  ],
+                  "bbox": [
+                    82.5,
+                    193.1494140625,
+                    518.7802734375,
+                    201.7873077392578
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                82.5,
+                193.1494140625,
+                518.7802734375,
+                201.7873077392578
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "withdrawal of consent, Participant understands that Participant may contact Participant's local human resources representative.",
+                  "origin": [
+                    82.5,
+                    207.89990234375
+                  ],
+                  "bbox": [
+                    82.5,
+                    200.94921875,
+                    477.2187805175781,
+                    209.5871124267578
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                82.5,
+                200.94921875,
+                477.2187805175781,
+                209.5871124267578
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 2,
+          "flags": 0,
+          "bbox": [
+            82.5,
+            218.349365234375,
+            493.60943603515625,
+            244.046875
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "3.6",
+                  "origin": [
+                    114.30000305175781,
+                    225.300048828125
+                  ],
+                  "bbox": [
+                    114.30000305175781,
+                    218.349365234375,
+                    124.018798828125,
+                    226.9872589111328
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                114.30000305175781,
+                218.349365234375,
+                124.018798828125,
+                226.9872589111328
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " Adjustments.  Participant acknowledges that this Award is subject to adjustment, modification and termination in",
+                  "origin": [
+                    138.3000030517578,
+                    225.300048828125
+                  ],
+                  "bbox": [
+                    138.3000030517578,
+                    218.349365234375,
+                    493.60943603515625,
+                    226.9872589111328
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                138.3000030517578,
+                218.349365234375,
+                493.60943603515625,
+                226.9872589111328
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "certain events as provided in this Agreement and the Plan.",
+                  "origin": [
+                    85.5,
+                    233.10009765625
+                  ],
+                  "bbox": [
+                    85.5,
+                    226.1494140625,
+                    266.9093933105469,
+                    234.7873077392578
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                85.5,
+                226.1494140625,
+                266.9093933105469,
+                234.7873077392578
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 9.0,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    82.5,
+                    242.10009765625
+                  ],
+                  "bbox": [
+                    82.5,
+                    234.080078125,
+                    84.73200225830078,
+                    244.046875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                82.5,
+                234.080078125,
+                84.73200225830078,
+                244.046875
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 3,
+          "flags": 0,
+          "bbox": [
+            82.5,
+            242.94921875,
+            506.7969055175781,
+            268.646728515625
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "3.7",
+                  "origin": [
+                    114.30000305175781,
+                    249.89990234375
+                  ],
+                  "bbox": [
+                    114.30000305175781,
+                    242.94921875,
+                    124.018798828125,
+                    251.5871124267578
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                114.30000305175781,
+                242.94921875,
+                124.018798828125,
+                251.5871124267578
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " Defined Terms; Titles.  Capitalized terms not defined in this Agreement have the meanings given to them in the Plan.",
+                  "origin": [
+                    138.3000030517578,
+                    249.89990234375
+                  ],
+                  "bbox": [
+                    138.3000030517578,
+                    242.94921875,
+                    506.7969055175781,
+                    251.5871124267578
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                138.3000030517578,
+                242.94921875,
+                506.7969055175781,
+                251.5871124267578
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Titles are provided herein for convenience only and are not to serve as a basis for interpretation or construction of this Agreement.",
+                  "origin": [
+                    85.5,
+                    257.699951171875
+                  ],
+                  "bbox": [
+                    85.5,
+                    250.749267578125,
+                    492.06878662109375,
+                    259.38714599609375
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                85.5,
+                250.749267578125,
+                492.06878662109375,
+                259.38714599609375
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 9.0,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    82.5,
+                    266.699951171875
+                  ],
+                  "bbox": [
+                    82.5,
+                    258.679931640625,
+                    84.73200225830078,
+                    268.646728515625
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                82.5,
+                258.679931640625,
+                84.73200225830078,
+                268.646728515625
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 4,
+          "flags": 0,
+          "bbox": [
+            82.5,
+            267.54931640625,
+            513.3812866210938,
+            301.046875
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "3.8",
+                  "origin": [
+                    114.30000305175781,
+                    274.5
+                  ],
+                  "bbox": [
+                    114.30000305175781,
+                    267.54931640625,
+                    124.018798828125,
+                    276.18719482421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                114.30000305175781,
+                267.54931640625,
+                124.018798828125,
+                276.18719482421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " Conformity to Applicable Laws.  Participant acknowledges that the Plan and this Agreement are intended to conform to",
+                  "origin": [
+                    138.3000030517578,
+                    274.5
+                  ],
+                  "bbox": [
+                    138.3000030517578,
+                    267.54931640625,
+                    513.3812866210938,
+                    276.18719482421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                138.3000030517578,
+                267.54931640625,
+                513.3812866210938,
+                276.18719482421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "the extent necessary with all Applicable Laws and, to the extent Applicable Laws permit, will be deemed amended as necessary to",
+                  "origin": [
+                    85.5,
+                    282.300048828125
+                  ],
+                  "bbox": [
+                    85.5,
+                    275.349365234375,
+                    491.9969482421875,
+                    283.98724365234375
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                85.5,
+                275.349365234375,
+                491.9969482421875,
+                283.98724365234375
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "conform to Applicable Laws.",
+                  "origin": [
+                    85.5,
+                    290.10009765625
+                  ],
+                  "bbox": [
+                    85.5,
+                    283.1494140625,
+                    176.84378051757812,
+                    291.78729248046875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                85.5,
+                283.1494140625,
+                176.84378051757812,
+                291.78729248046875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 9.0,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    82.5,
+                    299.10009765625
+                  ],
+                  "bbox": [
+                    82.5,
+                    291.080078125,
+                    84.73200225830078,
+                    301.046875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                82.5,
+                291.080078125,
+                84.73200225830078,
+                301.046875
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 5,
+          "flags": 0,
+          "bbox": [
+            82.5,
+            299.94921875,
+            509.8139343261719,
+            341.246826171875
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "3.9",
+                  "origin": [
+                    114.30000305175781,
+                    306.89990234375
+                  ],
+                  "bbox": [
+                    114.30000305175781,
+                    299.94921875,
+                    124.018798828125,
+                    308.58709716796875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                114.30000305175781,
+                299.94921875,
+                124.018798828125,
+                308.58709716796875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " Successors and Assigns.  The Company may assign any of its rights under this Agreement to single or multiple",
+                  "origin": [
+                    138.3000030517578,
+                    306.89990234375
+                  ],
+                  "bbox": [
+                    138.3000030517578,
+                    299.94921875,
+                    486.0570373535156,
+                    308.58709716796875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                138.3000030517578,
+                299.94921875,
+                486.0570373535156,
+                308.58709716796875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "assignees, and this Agreement will inure to the benefit of the successors and assigns of the Company.  Subject to the transfer provisions",
+                  "origin": [
+                    85.5,
+                    314.699951171875
+                  ],
+                  "bbox": [
+                    85.5,
+                    307.749267578125,
+                    508.52020263671875,
+                    316.38714599609375
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                85.5,
+                307.749267578125,
+                508.52020263671875,
+                316.38714599609375
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "set forth in the Plan, this Agreement will be binding upon and inure to the benefit of the heirs, legatees, legal representatives, successors",
+                  "origin": [
+                    85.5,
+                    322.5
+                  ],
+                  "bbox": [
+                    85.5,
+                    315.54931640625,
+                    509.8139343261719,
+                    324.18719482421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                85.5,
+                315.54931640625,
+                509.8139343261719,
+                324.18719482421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "and assigns of the parties hereto.",
+                  "origin": [
+                    85.5,
+                    330.300048828125
+                  ],
+                  "bbox": [
+                    85.5,
+                    323.349365234375,
+                    187.2312774658203,
+                    331.98724365234375
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                85.5,
+                323.349365234375,
+                187.2312774658203,
+                331.98724365234375
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 9.0,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    82.5,
+                    339.300048828125
+                  ],
+                  "bbox": [
+                    82.5,
+                    331.280029296875,
+                    84.73200225830078,
+                    341.246826171875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                82.5,
+                331.280029296875,
+                84.73200225830078,
+                341.246826171875
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 6,
+          "flags": 0,
+          "bbox": [
+            82.5,
+            340.1494140625,
+            511.75946044921875,
+            397.046875
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "3.10",
+                  "origin": [
+                    114.30000305175781,
+                    347.10009765625
+                  ],
+                  "bbox": [
+                    114.30000305175781,
+                    340.1494140625,
+                    127.9188003540039,
+                    348.78729248046875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                114.30000305175781,
+                340.1494140625,
+                127.9188003540039,
+                348.78729248046875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " Entire Agreement and Imposition of Other Terms.  The Plan and this Agreement constitute the entire agreement of the",
+                  "origin": [
+                    138.3000030517578,
+                    347.10009765625
+                  ],
+                  "bbox": [
+                    138.3000030517578,
+                    340.1494140625,
+                    508.81951904296875,
+                    348.78729248046875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                138.3000030517578,
+                340.1494140625,
+                508.81951904296875,
+                348.78729248046875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "parties and supersede in their entirety all prior undertakings and agreements of the Company and Participant with respect to the subject",
+                  "origin": [
+                    85.5,
+                    354.89990234375
+                  ],
+                  "bbox": [
+                    85.5,
+                    347.94921875,
+                    506.35906982421875,
+                    356.58709716796875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                85.5,
+                347.94921875,
+                506.35906982421875,
+                356.58709716796875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "matter hereof.  Nonetheless, the Company reserves the right to impose other requirements on Participant’s participation in the Plan and",
+                  "origin": [
+                    85.5,
+                    362.699951171875
+                  ],
+                  "bbox": [
+                    85.5,
+                    355.749267578125,
+                    506.5657043457031,
+                    364.38714599609375
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                85.5,
+                355.749267578125,
+                506.5657043457031,
+                364.38714599609375
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "on any shares of Common Stock acquired under the Plan, to the extent the Company determines it is necessary or advisable for legal or",
+                  "origin": [
+                    85.5,
+                    370.5
+                  ],
+                  "bbox": [
+                    85.5,
+                    363.54931640625,
+                    507.2396545410156,
+                    372.18719482421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                85.5,
+                363.54931640625,
+                507.2396545410156,
+                372.18719482421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "administrative reasons, and to require Participant to sign any additional agreements or undertakings that may be necessary to accomplish",
+                  "origin": [
+                    85.5,
+                    378.300048828125
+                  ],
+                  "bbox": [
+                    85.5,
+                    371.349365234375,
+                    511.75946044921875,
+                    379.98724365234375
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                85.5,
+                371.349365234375,
+                511.75946044921875,
+                379.98724365234375
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "the foregoing.  In the event of any inconsistency between the Plan and this Agreement, the terms of the Plan will control.",
+                  "origin": [
+                    85.5,
+                    386.10009765625
+                  ],
+                  "bbox": [
+                    85.5,
+                    379.1494140625,
+                    462.6500244140625,
+                    387.78729248046875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                85.5,
+                379.1494140625,
+                462.6500244140625,
+                387.78729248046875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 9.0,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    82.5,
+                    395.10009765625
+                  ],
+                  "bbox": [
+                    82.5,
+                    387.080078125,
+                    84.73200225830078,
+                    397.046875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                82.5,
+                387.080078125,
+                84.73200225830078,
+                397.046875
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 7,
+          "flags": 0,
+          "bbox": [
+            82.5,
+            395.94921875,
+            512.6163940429688,
+            429.44677734375
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "3.11",
+                  "origin": [
+                    114.30000305175781,
+                    402.89990234375
+                  ],
+                  "bbox": [
+                    114.30000305175781,
+                    395.94921875,
+                    127.9188003540039,
+                    404.58709716796875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                114.30000305175781,
+                395.94921875,
+                127.9188003540039,
+                404.58709716796875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " Severability.  In the event that any provision of this Agreement is held illegal or invalid, the provision will be severable",
+                  "origin": [
+                    138.3000030517578,
+                    402.89990234375
+                  ],
+                  "bbox": [
+                    138.3000030517578,
+                    395.94921875,
+                    512.6163940429688,
+                    404.58709716796875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                138.3000030517578,
+                395.94921875,
+                512.6163940429688,
+                404.58709716796875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "from, and the illegality or invalidity of the provision will not be construed to have any effect on, the remaining provisions of this",
+                  "origin": [
+                    85.5,
+                    410.699951171875
+                  ],
+                  "bbox": [
+                    85.5,
+                    403.749267578125,
+                    486.5170593261719,
+                    412.38714599609375
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                85.5,
+                403.749267578125,
+                486.5170593261719,
+                412.38714599609375
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Agreement.",
+                  "origin": [
+                    85.5,
+                    418.5
+                  ],
+                  "bbox": [
+                    85.5,
+                    411.54931640625,
+                    122.06565856933594,
+                    420.18719482421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                85.5,
+                411.54931640625,
+                122.06565856933594,
+                420.18719482421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 9.0,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    82.5,
+                    427.5
+                  ],
+                  "bbox": [
+                    82.5,
+                    419.47998046875,
+                    84.73200225830078,
+                    429.44677734375
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                82.5,
+                419.47998046875,
+                84.73200225830078,
+                429.44677734375
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 8,
+          "flags": 0,
+          "bbox": [
+            295.8000183105469,
+            438.080078125,
+            300.2640075683594,
+            448.046875
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 9.0,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "4",
+                  "origin": [
+                    295.8000183105469,
+                    446.10009765625
+                  ],
+                  "bbox": [
+                    295.8000183105469,
+                    438.080078125,
+                    300.2640075683594,
+                    448.046875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                295.8000183105469,
+                438.080078125,
+                300.2640075683594,
+                448.046875
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 9,
+          "flags": 0,
+          "bbox": [
+            82.5,
+            463.34521484375,
+            84.88079833984375,
+            473.9764709472656
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 9.600000381469727,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    82.5,
+                    471.89990234375
+                  ],
+                  "bbox": [
+                    82.5,
+                    463.34521484375,
+                    84.88079833984375,
+                    473.9764709472656
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                82.5,
+                463.34521484375,
+                84.88079833984375,
+                473.9764709472656
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "extraction_flags": 195,
+    "sort": false
+  },
+  "images": {
+    "status": "ok",
+    "options": {
+      "hashes": true,
+      "xrefs": true
+    },
+    "digest_algorithm": "md5",
+    "digest_encoding": "hex",
+    "items": []
+  },
+  "render": {
+    "status": "ok",
+    "dpi": 144,
+    "dpi_rule": null,
+    "width": 1224,
+    "height": 1584,
+    "coordinate_system": "rendered_page_image_pixels",
+    "origin": "top_left",
+    "unit": "pixel",
+    "render_color_order": "RGB",
+    "input_color_order": "BGR",
+    "annotation_included": true,
+    "pixmap_origin_pixels": [
+      0,
+      0
+    ],
+    "pixel_to_pdf_matrix": [
+      0.5,
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      0.0
+    ]
+  },
+  "page_image": {
+    "path": "documents/772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36/page_00144.png",
+    "sha256": "1026f7c827422608afbdd2fe6de5a823a625e2f929542e57ce8cd5628b21d31a"
+  },
+  "parsing": {
+    "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p144",
+    "source": "pp_structure_v3",
+    "status": "ok",
+    "raw": {
+      "res": {
+        "input_path": null,
+        "page_index": null,
+        "page_count": null,
+        "width": 1224,
+        "height": 1584,
+        "model_settings": {
+          "use_doc_preprocessor": true,
+          "use_seal_recognition": false,
+          "use_table_recognition": true,
+          "use_formula_recognition": true,
+          "use_chart_recognition": true,
+          "use_region_detection": true,
+          "format_block_content": false,
+          "markdown_ignore_labels": []
+        },
+        "parsing_res_list": [
+          {
+            "block_label": "text",
+            "block_content": "Participant understands that the Company may hold certain personal information about Participant, including, but not limited to,Participant's name, home address, email address and telephone number, date of birth, passport, social insurance number or other identification number, salary, nationality, job title, any shares of stock or directorships held in the Company, details of all stock options,deferred stock units or any other entitlement to shares of stock awarded, canceled, exercised, vested, unvested or outstanding in Participant's favor (\"Data\"), for the purpose of implementing, administering and managing the Plan.",
+            "block_bbox": [
+              159,
+              38,
+              1037,
+              118
+            ],
+            "block_id": 0,
+            "block_order": 1
+          },
+          {
+            "block_label": "text",
+            "block_content": "Participant understands that Data will be transferred to Fidelity Investments, or such other stock plan service provider as may be selected by the Company in the future, which is assisting the Company with the implementation, administration and management of the Plan. Participant understands that the recipients of the Data may be located in the United States or elsewhere, and that the recipients'country (e.g., the United States) may have different data privacy laws and protections than Participant's country. Participant understands that if Participant resides outside the United States Participant may request a list with the names and addresses of any potential recipients of the Data by contacting Participant's local human resources representative. Participant authorizes the Company, Fidelity Investments and any other possible recipients which may assist the Company (presently or in the future) with implementing, administering and managing the Plan to receive, possess, use, retain and transfer the Data, in electronic or other form, for the purpose of implementing, administering and managing the Plan. Participant understands that Data will be held only as long as is necessary to implement, administer and manage the Plan. Participant understands that if Participant resides outside the United States, Participant may, at any time, view Data, request information about the storage and processing of Data, require any necessary amendments to Data or refuse or withdraw the consents herein,in any case without cost, by contacting in writing Participant's local human resources representative. Further, Participant understands that Participant is providing the consents herein on a purely voluntary basis. If Participant does not consent, or if Participant later seeks to revoke Participant's consent, Participant's service with the Company will not be affected; the only consequence of refusing or withdrawing Participant's consent is that the Company may not be able to grant additional shares of Common Stock or other equity awards to Participant or administer or maintain such awards. Therefore, Participant understands that refusing or withdrawing Participant's consent may affect Participant's ability to participate in the Plan. For more information on the consequences of Participant's refusal to consent or withdrawal of consent, Participant understands that Participant may contact Participant's local human resources representative.",
+            "block_bbox": [
+              159,
+              137,
+              1036,
+              418
+            ],
+            "block_id": 1,
+            "block_order": 2
+          },
+          {
+            "block_label": "text",
+            "block_content": "3.6Adjustments. Participant acknowledges that this Award is subject to adjustment, modification and termination in certain events as provided in this Agreement and the Plan.\n",
+            "block_bbox": [
+              164,
+              437,
+              987,
+              467
+            ],
+            "block_id": 2,
+            "block_order": 3
+          },
+          {
+            "block_label": "text",
+            "block_content": "3.7Defined Terms; Titles. Capitalized terms not defined in this Agreement have the meanings given to them in the Plan.Titles are provided herein for convenience only and are not to serve as a basis for interpretation or construction of this Agreement.",
+            "block_bbox": [
+              165,
+              486,
+              1013,
+              516
+            ],
+            "block_id": 3,
+            "block_order": 4
+          },
+          {
+            "block_label": "text",
+            "block_content": "3.8Conformity to Applicable Laws. Participant acknowledges that the Plan and this Agreement are intended to conform to the extent necessary with all Applicable Laws and, to the extent Applicable Laws permit, will be deemed amended as necessary to conform to Applicable Laws.\n",
+            "block_bbox": [
+              164,
+              535,
+              1025,
+              581
+            ],
+            "block_id": 4,
+            "block_order": 5
+          },
+          {
+            "block_label": "text",
+            "block_content": "3.9Successors and Assigns. The Company may assign any of its rights under this Agreement to single or multiple assignees, and this Agreement will inure to the benefit of the successors and assigns of the Company. Subject to the transfer provisions set forth in the Plan, this Agreement will be binding upon and inure to the benefit of the heirs, legatees, legal representatives, successors and assigns of the parties hereto.\n",
+            "block_bbox": [
+              164,
+              600,
+              1018,
+              662
+            ],
+            "block_id": 5,
+            "block_order": 6
+          },
+          {
+            "block_label": "text",
+            "block_content": "3.10 Entire Agreement and Imposition of Other Terms. The Plan and this Agreement constitute the entire agreement of the parties and supersede in their entirety all prior undertakings and agreements of the Company and Participant with respect to the subject matter hereof. Nonetheless, the Company reserves the right to impose other requirements on Participant's participation in the Plan and on any shares of Common Stock acquired under the Plan, to the extent the Company determines it is necessary or advisable for legal or administrative reasons, and to require Participant to sign any additional agreements or undertakings that may be necessary to accomplish the foregoing. In the event of any inconsistency between the Plan and this Agreement, the terms of the Plan will control.",
+            "block_bbox": [
+              164,
+              680,
+              1022,
+              774
+            ],
+            "block_id": 6,
+            "block_order": 7
+          },
+          {
+            "block_label": "text",
+            "block_content": "3.11 Severability. In the event that any provision of this Agreement is held illegal or invalid, the provision will be severable from, and the illegality or invalidity of the provision will not be construed to have any effect on, the remaining provisions of this Agreement.\n",
+            "block_bbox": [
+              165,
+              792,
+              1024,
+              838
+            ],
+            "block_id": 7,
+            "block_order": 8
+          },
+          {
+            "block_label": "number",
+            "block_content": "4",
+            "block_bbox": [
+              589,
+              878,
+              599,
+              890
+            ],
+            "block_id": 8,
+            "block_order": 9
+          }
+        ],
+        "doc_preprocessor_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_orientation_classify": false,
+            "use_doc_unwarping": false
+          },
+          "angle": -1
+        },
+        "layout_det_res": {
+          "input_path": null,
+          "page_index": null,
+          "boxes": [
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9862169027328491,
+              "coordinate": [
+                159.1033935546875,
+                137.56964111328125,
+                1036.9515380859375,
+                418.14984130859375
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9799758791923523,
+              "coordinate": [
+                164.88088989257812,
+                680.459716796875,
+                1022.6708984375,
+                774.266845703125
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9773042798042297,
+              "coordinate": [
+                159.0916748046875,
+                38.882652282714844,
+                1037.2889404296875,
+                118.55614471435547
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9733344316482544,
+              "coordinate": [
+                164.68222045898438,
+                600.4481201171875,
+                1018.972412109375,
+                662.4351806640625
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9668867588043213,
+              "coordinate": [
+                164.6182861328125,
+                535.5492553710938,
+                1025.5745849609375,
+                581.2656860351562
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9613015651702881,
+              "coordinate": [
+                165.54434204101562,
+                792.2130126953125,
+                1024.452880859375,
+                838.4544677734375
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.944179356098175,
+              "coordinate": [
+                165.35922241210938,
+                486.39111328125,
+                1013.0245361328125,
+                516.6876220703125
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9011666774749756,
+              "coordinate": [
+                164.55429077148438,
+                437.42279052734375,
+                987.0848388671875,
+                467.85504150390625
+              ]
+            },
+            {
+              "cls_id": 3,
+              "label": "number",
+              "score": 0.7931556701660156,
+              "coordinate": [
+                589.7447509765625,
+                878.4307861328125,
+                599.2122802734375,
+                890.7630615234375
+              ]
+            }
+          ]
+        },
+        "overall_ocr_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_preprocessor": false,
+            "use_textline_orientation": true
+          },
+          "dt_polys": [
+            [
+              [
+                219,
+                39
+              ],
+              [
+                1037,
+                40
+              ],
+              [
+                1037,
+                56
+              ],
+              [
+                219,
+                55
+              ]
+            ],
+            [
+              [
+                164,
+                57
+              ],
+              [
+                1036,
+                57
+              ],
+              [
+                1036,
+                71
+              ],
+              [
+                164,
+                71
+              ]
+            ],
+            [
+              [
+                164,
+                73
+              ],
+              [
+                1033,
+                73
+              ],
+              [
+                1033,
+                87
+              ],
+              [
+                164,
+                87
+              ]
+            ],
+            [
+              [
+                164,
+                88
+              ],
+              [
+                1038,
+                88
+              ],
+              [
+                1038,
+                102
+              ],
+              [
+                164,
+                102
+              ]
+            ],
+            [
+              [
+                164,
+                105
+              ],
+              [
+                788,
+                105
+              ],
+              [
+                788,
+                118
+              ],
+              [
+                164,
+                118
+              ]
+            ],
+            [
+              [
+                220,
+                139
+              ],
+              [
+                1037,
+                139
+              ],
+              [
+                1037,
+                152
+              ],
+              [
+                220,
+                152
+              ]
+            ],
+            [
+              [
+                164,
+                154
+              ],
+              [
+                1037,
+                154
+              ],
+              [
+                1037,
+                168
+              ],
+              [
+                164,
+                168
+              ]
+            ],
+            [
+              [
+                164,
+                170
+              ],
+              [
+                1036,
+                170
+              ],
+              [
+                1036,
+                184
+              ],
+              [
+                164,
+                184
+              ]
+            ],
+            [
+              [
+                164,
+                185
+              ],
+              [
+                1037,
+                185
+              ],
+              [
+                1037,
+                199
+              ],
+              [
+                164,
+                199
+              ]
+            ],
+            [
+              [
+                164,
+                201
+              ],
+              [
+                1039,
+                201
+              ],
+              [
+                1039,
+                215
+              ],
+              [
+                164,
+                215
+              ]
+            ],
+            [
+              [
+                164,
+                218
+              ],
+              [
+                1037,
+                218
+              ],
+              [
+                1037,
+                232
+              ],
+              [
+                164,
+                232
+              ]
+            ],
+            [
+              [
+                162,
+                231
+              ],
+              [
+                1038,
+                232
+              ],
+              [
+                1038,
+                248
+              ],
+              [
+                162,
+                247
+              ]
+            ],
+            [
+              [
+                164,
+                248
+              ],
+              [
+                1037,
+                248
+              ],
+              [
+                1037,
+                262
+              ],
+              [
+                164,
+                262
+              ]
+            ],
+            [
+              [
+                164,
+                263
+              ],
+              [
+                1037,
+                263
+              ],
+              [
+                1037,
+                277
+              ],
+              [
+                164,
+                277
+              ]
+            ],
+            [
+              [
+                164,
+                278
+              ],
+              [
+                1036,
+                278
+              ],
+              [
+                1036,
+                292
+              ],
+              [
+                164,
+                292
+              ]
+            ],
+            [
+              [
+                164,
+                295
+              ],
+              [
+                1036,
+                295
+              ],
+              [
+                1036,
+                309
+              ],
+              [
+                164,
+                309
+              ]
+            ],
+            [
+              [
+                164,
+                311
+              ],
+              [
+                1037,
+                311
+              ],
+              [
+                1037,
+                325
+              ],
+              [
+                164,
+                325
+              ]
+            ],
+            [
+              [
+                164,
+                327
+              ],
+              [
+                1037,
+                327
+              ],
+              [
+                1037,
+                341
+              ],
+              [
+                164,
+                341
+              ]
+            ],
+            [
+              [
+                164,
+                342
+              ],
+              [
+                1037,
+                342
+              ],
+              [
+                1037,
+                355
+              ],
+              [
+                164,
+                355
+              ]
+            ],
+            [
+              [
+                164,
+                357
+              ],
+              [
+                1037,
+                357
+              ],
+              [
+                1037,
+                371
+              ],
+              [
+                164,
+                371
+              ]
+            ],
+            [
+              [
+                164,
+                373
+              ],
+              [
+                1038,
+                373
+              ],
+              [
+                1038,
+                387
+              ],
+              [
+                164,
+                387
+              ]
+            ],
+            [
+              [
+                164,
+                389
+              ],
+              [
+                1038,
+                389
+              ],
+              [
+                1038,
+                402
+              ],
+              [
+                164,
+                402
+              ]
+            ],
+            [
+              [
+                165,
+                405
+              ],
+              [
+                953,
+                405
+              ],
+              [
+                953,
+                418
+              ],
+              [
+                165,
+                418
+              ]
+            ],
+            [
+              [
+                225,
+                438
+              ],
+              [
+                252,
+                438
+              ],
+              [
+                252,
+                453
+              ],
+              [
+                225,
+                453
+              ]
+            ],
+            [
+              [
+                277,
+                440
+              ],
+              [
+                986,
+                440
+              ],
+              [
+                986,
+                453
+              ],
+              [
+                277,
+                453
+              ]
+            ],
+            [
+              [
+                170,
+                454
+              ],
+              [
+                533,
+                454
+              ],
+              [
+                533,
+                468
+              ],
+              [
+                170,
+                468
+              ]
+            ],
+            [
+              [
+                225,
+                486
+              ],
+              [
+                252,
+                486
+              ],
+              [
+                252,
+                502
+              ],
+              [
+                225,
+                502
+              ]
+            ],
+            [
+              [
+                277,
+                488
+              ],
+              [
+                1013,
+                488
+              ],
+              [
+                1013,
+                502
+              ],
+              [
+                277,
+                502
+              ]
+            ],
+            [
+              [
+                171,
+                503
+              ],
+              [
+                982,
+                503
+              ],
+              [
+                982,
+                517
+              ],
+              [
+                171,
+                517
+              ]
+            ],
+            [
+              [
+                225,
+                536
+              ],
+              [
+                252,
+                536
+              ],
+              [
+                252,
+                551
+              ],
+              [
+                225,
+                551
+              ]
+            ],
+            [
+              [
+                277,
+                538
+              ],
+              [
+                1027,
+                538
+              ],
+              [
+                1027,
+                551
+              ],
+              [
+                277,
+                551
+              ]
+            ],
+            [
+              [
+                170,
+                553
+              ],
+              [
+                983,
+                553
+              ],
+              [
+                983,
+                567
+              ],
+              [
+                170,
+                567
+              ]
+            ],
+            [
+              [
+                170,
+                568
+              ],
+              [
+                352,
+                568
+              ],
+              [
+                352,
+                582
+              ],
+              [
+                170,
+                582
+              ]
+            ],
+            [
+              [
+                224,
+                600
+              ],
+              [
+                252,
+                600
+              ],
+              [
+                252,
+                616
+              ],
+              [
+                224,
+                616
+              ]
+            ],
+            [
+              [
+                277,
+                602
+              ],
+              [
+                971,
+                602
+              ],
+              [
+                971,
+                616
+              ],
+              [
+                277,
+                616
+              ]
+            ],
+            [
+              [
+                170,
+                618
+              ],
+              [
+                1017,
+                618
+              ],
+              [
+                1017,
+                632
+              ],
+              [
+                170,
+                632
+              ]
+            ],
+            [
+              [
+                170,
+                634
+              ],
+              [
+                1019,
+                634
+              ],
+              [
+                1019,
+                647
+              ],
+              [
+                170,
+                647
+              ]
+            ],
+            [
+              [
+                170,
+                649
+              ],
+              [
+                374,
+                649
+              ],
+              [
+                374,
+                663
+              ],
+              [
+                170,
+                663
+              ]
+            ],
+            [
+              [
+                225,
+                680
+              ],
+              [
+                1018,
+                680
+              ],
+              [
+                1018,
+                697
+              ],
+              [
+                225,
+                697
+              ]
+            ],
+            [
+              [
+                170,
+                698
+              ],
+              [
+                1014,
+                698
+              ],
+              [
+                1014,
+                712
+              ],
+              [
+                170,
+                712
+              ]
+            ],
+            [
+              [
+                169,
+                714
+              ],
+              [
+                1014,
+                714
+              ],
+              [
+                1014,
+                728
+              ],
+              [
+                169,
+                728
+              ]
+            ],
+            [
+              [
+                170,
+                730
+              ],
+              [
+                1015,
+                730
+              ],
+              [
+                1015,
+                743
+              ],
+              [
+                170,
+                743
+              ]
+            ],
+            [
+              [
+                170,
+                744
+              ],
+              [
+                1022,
+                744
+              ],
+              [
+                1022,
+                758
+              ],
+              [
+                170,
+                758
+              ]
+            ],
+            [
+              [
+                170,
+                760
+              ],
+              [
+                925,
+                760
+              ],
+              [
+                925,
+                774
+              ],
+              [
+                170,
+                774
+              ]
+            ],
+            [
+              [
+                225,
+                792
+              ],
+              [
+                1026,
+                792
+              ],
+              [
+                1026,
+                809
+              ],
+              [
+                225,
+                809
+              ]
+            ],
+            [
+              [
+                168,
+                807
+              ],
+              [
+                973,
+                808
+              ],
+              [
+                973,
+                825
+              ],
+              [
+                168,
+                824
+              ]
+            ],
+            [
+              [
+                170,
+                826
+              ],
+              [
+                244,
+                826
+              ],
+              [
+                244,
+                840
+              ],
+              [
+                170,
+                840
+              ]
+            ],
+            [
+              [
+                589,
+                877
+              ],
+              [
+                603,
+                877
+              ],
+              [
+                603,
+                893
+              ],
+              [
+                589,
+                893
+              ]
+            ]
+          ],
+          "text_det_params": {
+            "limit_side_len": 736,
+            "limit_type": "min",
+            "thresh": 0.3,
+            "max_side_limit": 4000,
+            "box_thresh": 0.6,
+            "unclip_ratio": 1.5
+          },
+          "text_type": "general",
+          "textline_orientation_angles": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "text_rec_score_thresh": 0.0,
+          "return_word_box": false,
+          "rec_texts": [
+            "Participant understands that the Company may hold certain personal information about Participant, including, but not limited to,",
+            "Participant's name, home address, email address and telephone number, date of birth, passport, social insurance number or other",
+            "identification number, salary, nationality, job title, any shares of stock or directorships held in the Company, details of all stock options,",
+            "deferred stock units or any other entitlement to shares of stock awarded, canceled, exercised, vested, unvested or outstanding in",
+            "Participant's favor (\"Data\"), for the purpose of implementing, administering and managing the Plan.",
+            "Participant understands that Data will be transferred to Fidelity Investments, or such other stock plan service provider as may be",
+            "selected by the Company in the future, which is assisting the Company with the implementation, administration and management of the",
+            "Plan. Participant understands that the recipients of the Data may be located in the United States or elsewhere, and that the recipients'",
+            "country (e.g., the United States) may have different data privacy laws and protections than Participant's country. Participant understands",
+            "that if Participant resides outside the United States Participant may request a list with the names and addresses of any potential recipients of",
+            "the Data by contacting Participant's local human resources representative. Participant authorizes the Company, Fidelity Investments and",
+            "any other possible recipients which may assist the Company (presently or in the future) with implementing, administering and managing",
+            "the Plan to receive, possess, use, retain and transfer the Data, in electronic or other form, for the purpose of implementing, administering",
+            "and managing the Plan. Participant understands that Data will be held only as long as is necessary to implement, administer and manage",
+            "the Plan. Participant understands that if Participant resides outside the United States, Participant may, at any time, view Data, request",
+            "information about the storage and processing of Data, require any necessary amendments to Data or refuse or withdraw the consents herein,",
+            "in any case without cost, by contacting in writing Participant's local human resources representative. Further, Participant understands that",
+            "Participant is providing the consents herein on a purely voluntary basis. If Participant does not consent, or if Participant later seeks to",
+            "revoke Participant's consent, Participant's service with the Company will not be affected; the only consequence of refusing or withdrawing",
+            "Participant's consent is that the Company may not be able to grant additional shares of Common Stock or other equity awards to",
+            "Participant or administer or maintain such awards. Therefore, Participant understands that refusing or withdrawing Participant's consent",
+            "may affect Participant's ability to participate in the Plan. For more information on the consequences of Participant's refusal to consent or",
+            "withdrawal of consent, Participant understands that Participant may contact Participant's local human resources representative.",
+            "3.6",
+            "Adjustments. Participant acknowledges that this Award is subject to adjustment, modification and termination in",
+            "certain events as provided in this Agreement and the Plan.",
+            "3.7",
+            "Defined Terms; Titles. Capitalized terms not defined in this Agreement have the meanings given to them in the Plan.",
+            "Titles are provided herein for convenience only and are not to serve as a basis for interpretation or construction of this Agreement.",
+            "3.8",
+            "Conformity to Applicable Laws. Participant acknowledges that the Plan and this Agreement are intended to conform to",
+            "the extent necessary with all Applicable Laws and, to the extent Applicable Laws permit, will be deemed amended as necessary to",
+            "conform to Applicable Laws.",
+            "3.9",
+            "Successors and Assigns. The Company may assign any of its rights under this Agreement to single or multiple",
+            "assignees, and this Agreement will inure to the benefit of the successors and assigns of the Company. Subject to the transfer provisions",
+            "set forth in the Plan, this Agreement will be binding upon and inure to the benefit of the heirs, legatees, legal representatives, successors",
+            "and assigns of the parties hereto.",
+            "3.10 Entire Agreement and Imposition of Other Terms. The Plan and this Agreement constitute the entire agreement of the",
+            "parties and supersede in their entirety all prior undertakings and agreements of the Company and Participant with respect to the subject",
+            "matter hereof. Nonetheless, the Company reserves the right to impose other requirements on Participant's participation in the Plan and",
+            "on any shares of Common Stock acquired under the Plan, to the extent the Company determines it is necessary or advisable for legal or",
+            "administrative reasons, and to require Participant to sign any additional agreements or undertakings that may be necessary to accomplish",
+            "the foregoing. In the event of any inconsistency between the Plan and this Agreement, the terms of the Plan will control.",
+            "3.11 Severability. In the event that any provision of this Agreement is held illegal or invalid, the provision will be severable",
+            "from, and the illegality or invalidity of the provision will not be construed to have any effect on, the remaining provisions of this",
+            "Agreement.",
+            "4"
+          ],
+          "rec_scores": [
+            0.9953081607818604,
+            0.9969868659973145,
+            0.9966144561767578,
+            0.996574342250824,
+            0.9956802725791931,
+            0.9991560578346252,
+            0.9996287822723389,
+            0.9996205568313599,
+            0.9999520182609558,
+            0.9979366660118103,
+            0.9962475895881653,
+            0.999981164932251,
+            0.9980230927467346,
+            0.9944741725921631,
+            0.9982812404632568,
+            0.9950693845748901,
+            0.9999834299087524,
+            0.998374879360199,
+            0.9999720454216003,
+            0.9981369972229004,
+            0.9969884157180786,
+            0.9964261651039124,
+            0.9973669052124023,
+            0.9999777674674988,
+            0.9984961748123169,
+            0.999975860118866,
+            0.9998577237129211,
+            0.9935566186904907,
+            0.9980651140213013,
+            0.9999467730522156,
+            0.9951659440994263,
+            0.9985131621360779,
+            0.9875805974006653,
+            0.9999555945396423,
+            0.9937465786933899,
+            0.995977520942688,
+            0.994401216506958,
+            0.9999951720237732,
+            0.9939289093017578,
+            0.9951757788658142,
+            0.9946091175079346,
+            0.9965075850486755,
+            0.9933379888534546,
+            0.9974635243415833,
+            0.9949460625648499,
+            0.9885274767875671,
+            0.9999758005142212,
+            0.999974250793457
+          ],
+          "rec_polys": [
+            [
+              [
+                219,
+                39
+              ],
+              [
+                1037,
+                40
+              ],
+              [
+                1037,
+                56
+              ],
+              [
+                219,
+                55
+              ]
+            ],
+            [
+              [
+                164,
+                57
+              ],
+              [
+                1036,
+                57
+              ],
+              [
+                1036,
+                71
+              ],
+              [
+                164,
+                71
+              ]
+            ],
+            [
+              [
+                164,
+                73
+              ],
+              [
+                1033,
+                73
+              ],
+              [
+                1033,
+                87
+              ],
+              [
+                164,
+                87
+              ]
+            ],
+            [
+              [
+                164,
+                88
+              ],
+              [
+                1038,
+                88
+              ],
+              [
+                1038,
+                102
+              ],
+              [
+                164,
+                102
+              ]
+            ],
+            [
+              [
+                164,
+                105
+              ],
+              [
+                788,
+                105
+              ],
+              [
+                788,
+                118
+              ],
+              [
+                164,
+                118
+              ]
+            ],
+            [
+              [
+                220,
+                139
+              ],
+              [
+                1037,
+                139
+              ],
+              [
+                1037,
+                152
+              ],
+              [
+                220,
+                152
+              ]
+            ],
+            [
+              [
+                164,
+                154
+              ],
+              [
+                1037,
+                154
+              ],
+              [
+                1037,
+                168
+              ],
+              [
+                164,
+                168
+              ]
+            ],
+            [
+              [
+                164,
+                170
+              ],
+              [
+                1036,
+                170
+              ],
+              [
+                1036,
+                184
+              ],
+              [
+                164,
+                184
+              ]
+            ],
+            [
+              [
+                164,
+                185
+              ],
+              [
+                1037,
+                185
+              ],
+              [
+                1037,
+                199
+              ],
+              [
+                164,
+                199
+              ]
+            ],
+            [
+              [
+                164,
+                201
+              ],
+              [
+                1039,
+                201
+              ],
+              [
+                1039,
+                215
+              ],
+              [
+                164,
+                215
+              ]
+            ],
+            [
+              [
+                164,
+                218
+              ],
+              [
+                1037,
+                218
+              ],
+              [
+                1037,
+                232
+              ],
+              [
+                164,
+                232
+              ]
+            ],
+            [
+              [
+                162,
+                231
+              ],
+              [
+                1038,
+                232
+              ],
+              [
+                1038,
+                248
+              ],
+              [
+                162,
+                247
+              ]
+            ],
+            [
+              [
+                164,
+                248
+              ],
+              [
+                1037,
+                248
+              ],
+              [
+                1037,
+                262
+              ],
+              [
+                164,
+                262
+              ]
+            ],
+            [
+              [
+                164,
+                263
+              ],
+              [
+                1037,
+                263
+              ],
+              [
+                1037,
+                277
+              ],
+              [
+                164,
+                277
+              ]
+            ],
+            [
+              [
+                164,
+                278
+              ],
+              [
+                1036,
+                278
+              ],
+              [
+                1036,
+                292
+              ],
+              [
+                164,
+                292
+              ]
+            ],
+            [
+              [
+                164,
+                295
+              ],
+              [
+                1036,
+                295
+              ],
+              [
+                1036,
+                309
+              ],
+              [
+                164,
+                309
+              ]
+            ],
+            [
+              [
+                164,
+                311
+              ],
+              [
+                1037,
+                311
+              ],
+              [
+                1037,
+                325
+              ],
+              [
+                164,
+                325
+              ]
+            ],
+            [
+              [
+                164,
+                327
+              ],
+              [
+                1037,
+                327
+              ],
+              [
+                1037,
+                341
+              ],
+              [
+                164,
+                341
+              ]
+            ],
+            [
+              [
+                164,
+                342
+              ],
+              [
+                1037,
+                342
+              ],
+              [
+                1037,
+                355
+              ],
+              [
+                164,
+                355
+              ]
+            ],
+            [
+              [
+                164,
+                357
+              ],
+              [
+                1037,
+                357
+              ],
+              [
+                1037,
+                371
+              ],
+              [
+                164,
+                371
+              ]
+            ],
+            [
+              [
+                164,
+                373
+              ],
+              [
+                1038,
+                373
+              ],
+              [
+                1038,
+                387
+              ],
+              [
+                164,
+                387
+              ]
+            ],
+            [
+              [
+                164,
+                389
+              ],
+              [
+                1038,
+                389
+              ],
+              [
+                1038,
+                402
+              ],
+              [
+                164,
+                402
+              ]
+            ],
+            [
+              [
+                165,
+                405
+              ],
+              [
+                953,
+                405
+              ],
+              [
+                953,
+                418
+              ],
+              [
+                165,
+                418
+              ]
+            ],
+            [
+              [
+                225,
+                438
+              ],
+              [
+                252,
+                438
+              ],
+              [
+                252,
+                453
+              ],
+              [
+                225,
+                453
+              ]
+            ],
+            [
+              [
+                277,
+                440
+              ],
+              [
+                986,
+                440
+              ],
+              [
+                986,
+                453
+              ],
+              [
+                277,
+                453
+              ]
+            ],
+            [
+              [
+                170,
+                454
+              ],
+              [
+                533,
+                454
+              ],
+              [
+                533,
+                468
+              ],
+              [
+                170,
+                468
+              ]
+            ],
+            [
+              [
+                225,
+                486
+              ],
+              [
+                252,
+                486
+              ],
+              [
+                252,
+                502
+              ],
+              [
+                225,
+                502
+              ]
+            ],
+            [
+              [
+                277,
+                488
+              ],
+              [
+                1013,
+                488
+              ],
+              [
+                1013,
+                502
+              ],
+              [
+                277,
+                502
+              ]
+            ],
+            [
+              [
+                171,
+                503
+              ],
+              [
+                982,
+                503
+              ],
+              [
+                982,
+                517
+              ],
+              [
+                171,
+                517
+              ]
+            ],
+            [
+              [
+                225,
+                536
+              ],
+              [
+                252,
+                536
+              ],
+              [
+                252,
+                551
+              ],
+              [
+                225,
+                551
+              ]
+            ],
+            [
+              [
+                277,
+                538
+              ],
+              [
+                1027,
+                538
+              ],
+              [
+                1027,
+                551
+              ],
+              [
+                277,
+                551
+              ]
+            ],
+            [
+              [
+                170,
+                553
+              ],
+              [
+                983,
+                553
+              ],
+              [
+                983,
+                567
+              ],
+              [
+                170,
+                567
+              ]
+            ],
+            [
+              [
+                170,
+                568
+              ],
+              [
+                352,
+                568
+              ],
+              [
+                352,
+                582
+              ],
+              [
+                170,
+                582
+              ]
+            ],
+            [
+              [
+                224,
+                600
+              ],
+              [
+                252,
+                600
+              ],
+              [
+                252,
+                616
+              ],
+              [
+                224,
+                616
+              ]
+            ],
+            [
+              [
+                277,
+                602
+              ],
+              [
+                971,
+                602
+              ],
+              [
+                971,
+                616
+              ],
+              [
+                277,
+                616
+              ]
+            ],
+            [
+              [
+                170,
+                618
+              ],
+              [
+                1017,
+                618
+              ],
+              [
+                1017,
+                632
+              ],
+              [
+                170,
+                632
+              ]
+            ],
+            [
+              [
+                170,
+                634
+              ],
+              [
+                1019,
+                634
+              ],
+              [
+                1019,
+                647
+              ],
+              [
+                170,
+                647
+              ]
+            ],
+            [
+              [
+                170,
+                649
+              ],
+              [
+                374,
+                649
+              ],
+              [
+                374,
+                663
+              ],
+              [
+                170,
+                663
+              ]
+            ],
+            [
+              [
+                225,
+                680
+              ],
+              [
+                1018,
+                680
+              ],
+              [
+                1018,
+                697
+              ],
+              [
+                225,
+                697
+              ]
+            ],
+            [
+              [
+                170,
+                698
+              ],
+              [
+                1014,
+                698
+              ],
+              [
+                1014,
+                712
+              ],
+              [
+                170,
+                712
+              ]
+            ],
+            [
+              [
+                169,
+                714
+              ],
+              [
+                1014,
+                714
+              ],
+              [
+                1014,
+                728
+              ],
+              [
+                169,
+                728
+              ]
+            ],
+            [
+              [
+                170,
+                730
+              ],
+              [
+                1015,
+                730
+              ],
+              [
+                1015,
+                743
+              ],
+              [
+                170,
+                743
+              ]
+            ],
+            [
+              [
+                170,
+                744
+              ],
+              [
+                1022,
+                744
+              ],
+              [
+                1022,
+                758
+              ],
+              [
+                170,
+                758
+              ]
+            ],
+            [
+              [
+                170,
+                760
+              ],
+              [
+                925,
+                760
+              ],
+              [
+                925,
+                774
+              ],
+              [
+                170,
+                774
+              ]
+            ],
+            [
+              [
+                225,
+                792
+              ],
+              [
+                1026,
+                792
+              ],
+              [
+                1026,
+                809
+              ],
+              [
+                225,
+                809
+              ]
+            ],
+            [
+              [
+                168,
+                807
+              ],
+              [
+                973,
+                808
+              ],
+              [
+                973,
+                825
+              ],
+              [
+                168,
+                824
+              ]
+            ],
+            [
+              [
+                170,
+                826
+              ],
+              [
+                244,
+                826
+              ],
+              [
+                244,
+                840
+              ],
+              [
+                170,
+                840
+              ]
+            ],
+            [
+              [
+                589,
+                877
+              ],
+              [
+                603,
+                877
+              ],
+              [
+                603,
+                893
+              ],
+              [
+                589,
+                893
+              ]
+            ]
+          ],
+          "rec_boxes": [
+            [
+              219,
+              39,
+              1037,
+              56
+            ],
+            [
+              164,
+              57,
+              1036,
+              71
+            ],
+            [
+              164,
+              73,
+              1033,
+              87
+            ],
+            [
+              164,
+              88,
+              1038,
+              102
+            ],
+            [
+              164,
+              105,
+              788,
+              118
+            ],
+            [
+              220,
+              139,
+              1037,
+              152
+            ],
+            [
+              164,
+              154,
+              1037,
+              168
+            ],
+            [
+              164,
+              170,
+              1036,
+              184
+            ],
+            [
+              164,
+              185,
+              1037,
+              199
+            ],
+            [
+              164,
+              201,
+              1039,
+              215
+            ],
+            [
+              164,
+              218,
+              1037,
+              232
+            ],
+            [
+              162,
+              231,
+              1038,
+              248
+            ],
+            [
+              164,
+              248,
+              1037,
+              262
+            ],
+            [
+              164,
+              263,
+              1037,
+              277
+            ],
+            [
+              164,
+              278,
+              1036,
+              292
+            ],
+            [
+              164,
+              295,
+              1036,
+              309
+            ],
+            [
+              164,
+              311,
+              1037,
+              325
+            ],
+            [
+              164,
+              327,
+              1037,
+              341
+            ],
+            [
+              164,
+              342,
+              1037,
+              355
+            ],
+            [
+              164,
+              357,
+              1037,
+              371
+            ],
+            [
+              164,
+              373,
+              1038,
+              387
+            ],
+            [
+              164,
+              389,
+              1038,
+              402
+            ],
+            [
+              165,
+              405,
+              953,
+              418
+            ],
+            [
+              225,
+              438,
+              252,
+              453
+            ],
+            [
+              277,
+              440,
+              986,
+              453
+            ],
+            [
+              170,
+              454,
+              533,
+              468
+            ],
+            [
+              225,
+              486,
+              252,
+              502
+            ],
+            [
+              277,
+              488,
+              1013,
+              502
+            ],
+            [
+              171,
+              503,
+              982,
+              517
+            ],
+            [
+              225,
+              536,
+              252,
+              551
+            ],
+            [
+              277,
+              538,
+              1027,
+              551
+            ],
+            [
+              170,
+              553,
+              983,
+              567
+            ],
+            [
+              170,
+              568,
+              352,
+              582
+            ],
+            [
+              224,
+              600,
+              252,
+              616
+            ],
+            [
+              277,
+              602,
+              971,
+              616
+            ],
+            [
+              170,
+              618,
+              1017,
+              632
+            ],
+            [
+              170,
+              634,
+              1019,
+              647
+            ],
+            [
+              170,
+              649,
+              374,
+              663
+            ],
+            [
+              225,
+              680,
+              1018,
+              697
+            ],
+            [
+              170,
+              698,
+              1014,
+              712
+            ],
+            [
+              169,
+              714,
+              1014,
+              728
+            ],
+            [
+              170,
+              730,
+              1015,
+              743
+            ],
+            [
+              170,
+              744,
+              1022,
+              758
+            ],
+            [
+              170,
+              760,
+              925,
+              774
+            ],
+            [
+              225,
+              792,
+              1026,
+              809
+            ],
+            [
+              168,
+              807,
+              973,
+              825
+            ],
+            [
+              170,
+              826,
+              244,
+              840
+            ],
+            [
+              589,
+              877,
+              603,
+              893
+            ]
+          ]
+        }
+      }
+    },
+    "blocks": [
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p144:structure:0",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p144",
+        "source": "pp_structure_v3",
+        "source_list_index": 0,
+        "model_block_id": 0,
+        "model_block_order": 1,
+        "model_group_id": null,
+        "label": "text",
+        "content": "Participant understands that the Company may hold certain personal information about Participant, including, but not limited to,Participant's name, home address, email address and telephone number, date of birth, passport, social insurance number or other identification number, salary, nationality, job title, any shares of stock or directorships held in the Company, details of all stock options,deferred stock units or any other entitlement to shares of stock awarded, canceled, exercised, vested, unvested or outstanding in Participant's favor (\"Data\"), for the purpose of implementing, administering and managing the Plan.",
+        "bbox_image_pixels": [
+          159.0,
+          38.0,
+          1037.0,
+          118.0
+        ],
+        "polygon_pdf_points": [
+          [
+            79.5,
+            19.0
+          ],
+          [
+            518.5,
+            19.0
+          ],
+          [
+            518.5,
+            59.0
+          ],
+          [
+            79.5,
+            59.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          79.5,
+          19.0,
+          518.5,
+          59.0
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p144:structure:1",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p144",
+        "source": "pp_structure_v3",
+        "source_list_index": 1,
+        "model_block_id": 1,
+        "model_block_order": 2,
+        "model_group_id": null,
+        "label": "text",
+        "content": "Participant understands that Data will be transferred to Fidelity Investments, or such other stock plan service provider as may be selected by the Company in the future, which is assisting the Company with the implementation, administration and management of the Plan. Participant understands that the recipients of the Data may be located in the United States or elsewhere, and that the recipients'country (e.g., the United States) may have different data privacy laws and protections than Participant's country. Participant understands that if Participant resides outside the United States Participant may request a list with the names and addresses of any potential recipients of the Data by contacting Participant's local human resources representative. Participant authorizes the Company, Fidelity Investments and any other possible recipients which may assist the Company (presently or in the future) with implementing, administering and managing the Plan to receive, possess, use, retain and transfer the Data, in electronic or other form, for the purpose of implementing, administering and managing the Plan. Participant understands that Data will be held only as long as is necessary to implement, administer and manage the Plan. Participant understands that if Participant resides outside the United States, Participant may, at any time, view Data, request information about the storage and processing of Data, require any necessary amendments to Data or refuse or withdraw the consents herein,in any case without cost, by contacting in writing Participant's local human resources representative. Further, Participant understands that Participant is providing the consents herein on a purely voluntary basis. If Participant does not consent, or if Participant later seeks to revoke Participant's consent, Participant's service with the Company will not be affected; the only consequence of refusing or withdrawing Participant's consent is that the Company may not be able to grant additional shares of Common Stock or other equity awards to Participant or administer or maintain such awards. Therefore, Participant understands that refusing or withdrawing Participant's consent may affect Participant's ability to participate in the Plan. For more information on the consequences of Participant's refusal to consent or withdrawal of consent, Participant understands that Participant may contact Participant's local human resources representative.",
+        "bbox_image_pixels": [
+          159.0,
+          137.0,
+          1036.0,
+          418.0
+        ],
+        "polygon_pdf_points": [
+          [
+            79.5,
+            68.5
+          ],
+          [
+            518.0,
+            68.5
+          ],
+          [
+            518.0,
+            209.0
+          ],
+          [
+            79.5,
+            209.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          79.5,
+          68.5,
+          518.0,
+          209.0
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p144:structure:2",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p144",
+        "source": "pp_structure_v3",
+        "source_list_index": 2,
+        "model_block_id": 2,
+        "model_block_order": 3,
+        "model_group_id": null,
+        "label": "text",
+        "content": "3.6Adjustments. Participant acknowledges that this Award is subject to adjustment, modification and termination in certain events as provided in this Agreement and the Plan.\n",
+        "bbox_image_pixels": [
+          164.0,
+          437.0,
+          987.0,
+          467.0
+        ],
+        "polygon_pdf_points": [
+          [
+            82.0,
+            218.5
+          ],
+          [
+            493.5,
+            218.5
+          ],
+          [
+            493.5,
+            233.5
+          ],
+          [
+            82.0,
+            233.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          82.0,
+          218.5,
+          493.5,
+          233.5
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p144:structure:3",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p144",
+        "source": "pp_structure_v3",
+        "source_list_index": 3,
+        "model_block_id": 3,
+        "model_block_order": 4,
+        "model_group_id": null,
+        "label": "text",
+        "content": "3.7Defined Terms; Titles. Capitalized terms not defined in this Agreement have the meanings given to them in the Plan.Titles are provided herein for convenience only and are not to serve as a basis for interpretation or construction of this Agreement.",
+        "bbox_image_pixels": [
+          165.0,
+          486.0,
+          1013.0,
+          516.0
+        ],
+        "polygon_pdf_points": [
+          [
+            82.5,
+            243.0
+          ],
+          [
+            506.5,
+            243.0
+          ],
+          [
+            506.5,
+            258.0
+          ],
+          [
+            82.5,
+            258.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          82.5,
+          243.0,
+          506.5,
+          258.0
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p144:structure:4",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p144",
+        "source": "pp_structure_v3",
+        "source_list_index": 4,
+        "model_block_id": 4,
+        "model_block_order": 5,
+        "model_group_id": null,
+        "label": "text",
+        "content": "3.8Conformity to Applicable Laws. Participant acknowledges that the Plan and this Agreement are intended to conform to the extent necessary with all Applicable Laws and, to the extent Applicable Laws permit, will be deemed amended as necessary to conform to Applicable Laws.\n",
+        "bbox_image_pixels": [
+          164.0,
+          535.0,
+          1025.0,
+          581.0
+        ],
+        "polygon_pdf_points": [
+          [
+            82.0,
+            267.5
+          ],
+          [
+            512.5,
+            267.5
+          ],
+          [
+            512.5,
+            290.5
+          ],
+          [
+            82.0,
+            290.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          82.0,
+          267.5,
+          512.5,
+          290.5
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p144:structure:5",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p144",
+        "source": "pp_structure_v3",
+        "source_list_index": 5,
+        "model_block_id": 5,
+        "model_block_order": 6,
+        "model_group_id": null,
+        "label": "text",
+        "content": "3.9Successors and Assigns. The Company may assign any of its rights under this Agreement to single or multiple assignees, and this Agreement will inure to the benefit of the successors and assigns of the Company. Subject to the transfer provisions set forth in the Plan, this Agreement will be binding upon and inure to the benefit of the heirs, legatees, legal representatives, successors and assigns of the parties hereto.\n",
+        "bbox_image_pixels": [
+          164.0,
+          600.0,
+          1018.0,
+          662.0
+        ],
+        "polygon_pdf_points": [
+          [
+            82.0,
+            300.0
+          ],
+          [
+            509.0,
+            300.0
+          ],
+          [
+            509.0,
+            331.0
+          ],
+          [
+            82.0,
+            331.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          82.0,
+          300.0,
+          509.0,
+          331.0
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p144:structure:6",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p144",
+        "source": "pp_structure_v3",
+        "source_list_index": 6,
+        "model_block_id": 6,
+        "model_block_order": 7,
+        "model_group_id": null,
+        "label": "text",
+        "content": "3.10 Entire Agreement and Imposition of Other Terms. The Plan and this Agreement constitute the entire agreement of the parties and supersede in their entirety all prior undertakings and agreements of the Company and Participant with respect to the subject matter hereof. Nonetheless, the Company reserves the right to impose other requirements on Participant's participation in the Plan and on any shares of Common Stock acquired under the Plan, to the extent the Company determines it is necessary or advisable for legal or administrative reasons, and to require Participant to sign any additional agreements or undertakings that may be necessary to accomplish the foregoing. In the event of any inconsistency between the Plan and this Agreement, the terms of the Plan will control.",
+        "bbox_image_pixels": [
+          164.0,
+          680.0,
+          1022.0,
+          774.0
+        ],
+        "polygon_pdf_points": [
+          [
+            82.0,
+            340.0
+          ],
+          [
+            511.0,
+            340.0
+          ],
+          [
+            511.0,
+            387.0
+          ],
+          [
+            82.0,
+            387.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          82.0,
+          340.0,
+          511.0,
+          387.0
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p144:structure:7",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p144",
+        "source": "pp_structure_v3",
+        "source_list_index": 7,
+        "model_block_id": 7,
+        "model_block_order": 8,
+        "model_group_id": null,
+        "label": "text",
+        "content": "3.11 Severability. In the event that any provision of this Agreement is held illegal or invalid, the provision will be severable from, and the illegality or invalidity of the provision will not be construed to have any effect on, the remaining provisions of this Agreement.\n",
+        "bbox_image_pixels": [
+          165.0,
+          792.0,
+          1024.0,
+          838.0
+        ],
+        "polygon_pdf_points": [
+          [
+            82.5,
+            396.0
+          ],
+          [
+            512.0,
+            396.0
+          ],
+          [
+            512.0,
+            419.0
+          ],
+          [
+            82.5,
+            419.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          82.5,
+          396.0,
+          512.0,
+          419.0
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p144:structure:8",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p144",
+        "source": "pp_structure_v3",
+        "source_list_index": 8,
+        "model_block_id": 8,
+        "model_block_order": 9,
+        "model_group_id": null,
+        "label": "number",
+        "content": "4",
+        "bbox_image_pixels": [
+          589.0,
+          878.0,
+          599.0,
+          890.0
+        ],
+        "polygon_pdf_points": [
+          [
+            294.5,
+            439.0
+          ],
+          [
+            299.5,
+            439.0
+          ],
+          [
+            299.5,
+            445.0
+          ],
+          [
+            294.5,
+            445.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          294.5,
+          439.0,
+          299.5,
+          445.0
+        ]
+      }
+    ],
+    "block_count": 9,
+    "character_count": 5263,
+    "input_image": {
+      "width": 1224,
+      "height": 1584,
+      "color_order": "BGR",
+      "coordinate_system": "rendered_page_image_pixels"
+    },
+    "result_images": {
+      "status": "ok",
+      "items": []
+    },
+    "elapsed_seconds": 101.79722140193917,
+    "project_textline_orientation": {
+      "classified_180": 0,
+      "kept_upright": 0,
+      "lines": []
+    },
+    "coordinate_status": "ok"
+  },
+  "review": {
+    "review_page_number": 144,
+    "status": "ok",
+    "drawn_count": 9,
+    "warnings": [],
+    "boundary_rounding": [],
+    "boundary_tolerance_points": 0.5,
+    "json_path": "documents/772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36/page_00144.json",
+    "path": "documents/772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36/review_structure.pdf"
+  },
+  "elapsed_seconds": 103.42114086612128,
+  "experiment": {
+    "run_id": "f7ec070b-d496-4b96-996a-84a707705dc7",
+    "stage_run_id": "cb53e22a-f4c5-4f9b-b29d-599536f42f54"
+  }
+}

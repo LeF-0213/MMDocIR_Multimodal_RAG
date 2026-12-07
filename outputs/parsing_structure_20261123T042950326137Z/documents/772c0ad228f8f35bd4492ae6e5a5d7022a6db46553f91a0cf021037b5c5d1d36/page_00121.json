@@ -1,0 +1,4960 @@
+{
+  "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p121",
+  "id_origin": "project_generated",
+  "document_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36",
+  "document_name": "3M_2018_10K",
+  "page_number": 121,
+  "page_numbering": "pdf_viewer_1_based",
+  "page_index": 120,
+  "source_sha256": "faf10c53fc6f1a8aa346ec3db79145e3ae6fbb3753c8064924e174d0a973934d",
+  "status": "ok",
+  "geometry": {
+    "coordinate_system": "pymupdf_unrotated_page_points",
+    "origin": "top_left_of_unrotated_page",
+    "unit": "point_1/72_inch",
+    "rotation_degrees": 0,
+    "mediabox": [
+      0.0,
+      0.0,
+      612.0,
+      792.0
+    ],
+    "cropbox": [
+      0.0,
+      0.0,
+      612.0,
+      792.0
+    ],
+    "rotated_page_rect": [
+      0.0,
+      0.0,
+      612.0,
+      792.0
+    ]
+  },
+  "native": {
+    "status": "ok",
+    "text": "Table of Contents \n \nIn June 2016, the Company was served with a putative class action filed in the Ontario Superior Court of Justice for all Canadian residents who underwent\nvarious joint arthroplasty, cardiovascular, and other surgeries and later developed surgical site infections due to the use of the Bair Hugger™ patient\nwarming system. The representative plaintiff seeks relief (including punitive damages) under Canadian law based on theories similar to those asserted in the\nMDL. No liability has been recorded for the Bair Hugger™ litigation because the Company believes that any such liability is not probable and estimable at\nthis time.\n \nIn September 2011, 3M Oral Care launched Lava Ultimate CAD/CAM dental restorative material. The product was originally indicated for inlay, onlay,\nveneer, and crown applications. In June 2015, 3M Oral Care voluntarily removed crown applications from the product’s instructions for use, following\nreports from dentists of patients’ crowns debonding, requiring additional treatment. The product remains on the market for other applications. 3M\ncommunicated with the U.S. Food and Drug Administration, as well as regulators outside the United States. 3M also informed customers and distributors of\nits action, offered to accept return of unused materials and provide refunds. In May 2018, 3M reached a preliminary settlement for an amount that did not\nhave a material impact to the Company of the lawsuit pending in the U.S. District Court for the District of Minnesota that sought certification of a class of\ndentists in the United States and its territories. The settlement is subject to the court’s approval and certification of the settlement class, with a right of class\nmembers to opt-out of the settlement and bring individual claims against the Company.\n \nIn December 2018, a military veteran filed an individual lawsuit against 3M in the San Bernardino Superior Court in California alleging that he sustained\npersonal injuries while serving in the military caused by 3M’s Dual-Ended Combat Arms earplugs – Version 2, a product no longer sold by the Company or\nits subsidiary Aearo Technologies. The plaintiff asserts claims of product liability and fraudulent misrepresentation and concealment. The plaintiff seeks\nvarious damages, including medical and related expenses, loss of income, and punitive damages. In 2019, approximately 26 other lawsuits have been filed\nagainst 3M by former or current military personnel in various state and federal courts in California, Oklahoma, Minnesota, Louisiana, Missouri, Texas,\nFlorida, and the District of Columbia making similar allegations.\n \nFor product liability litigation matters described in this section for which a liability has been recorded, the Company believes the amount recorded is not\nmaterial to the Company’s consolidated results of operations or financial condition. In addition, the Company is not able to estimate a possible loss or range\nof loss in excess of the established accruals at this time.\n \n NOTE 17.  Stock-Based Compensation \n \nThe 3M 2016 Long-Term Incentive Plan provides for the issuance or delivery of up to 123,965,000 shares of 3M common stock pursuant to awards granted\nunder the plan. Awards may be issued in the form of incentive stock options, nonqualified stock options, progressive stock options, stock appreciation\nrights, restricted stock, restricted stock units, other stock awards, and performance units and performance shares. As of December 31, 2018, the remaining\nshares available for grant under the LTIP Program are 26.3 million and there were approximately 7,700 participants with outstanding options, restricted\nstock, or restricted stock units.\n \nThe Company’s annual stock option and restricted stock unit grant is made in February to provide a strong and immediate link between the performance of\nindividuals during the preceding year and the size of their annual stock compensation grants. The grant to eligible employees uses the closing stock price on\nthe grant date. Accounting rules require recognition of expense under a non-substantive vesting period approach, requiring compensation expense\nrecognition when an employee is eligible to retire. Employees are considered eligible to retire at age 55 and after having completed ten years of service.\nThis retiree-eligible population represents 38 percent of the annual stock-based compensation award expense dollars; therefore, higher stock-based\ncompensation expense is recognized in the first quarter.\n \nIn addition to the annual grants, the Company makes other minor grants of stock options, restricted stock units and other stock-based grants. The Company\nissues cash settled restricted stock units and stock appreciation rights in certain countries. These grants do not result in the issuance of common stock and\nare considered immaterial by the Company.\n \nBeginning in 2016, as a result of the Company’s application of ASU No. 2016-09, Improvements to Employee Share-Based Payment Accounting, certain\nexcess tax benefits at the time of exercise (for an option) or upon vesting (for restricted stock units) are recognized as income tax benefits in the statement\nof income. These amounts totaled $100 million, $228 million, and $184 million for 2018, 2017 and 2016, respectively, and are reflected in the “income tax\nbenefits” line within the stock-based compensation table below.\n \n121\n ",
+    "raw": {
+      "width": 612.0,
+      "height": 792.0,
+      "blocks": [
+        {
+          "type": 0,
+          "number": 0,
+          "flags": 0,
+          "bbox": [
+            56.70000076293945,
+            19.75244140625,
+            114.43440246582031,
+            28.390331268310547
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 353217,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Table of Contents ",
+                  "origin": [
+                    56.70000076293945,
+                    26.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    19.75244140625,
+                    114.43440246582031,
+                    28.390331268310547
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                19.75244140625,
+                114.43440246582031,
+                28.390331268310547
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 1,
+          "flags": 0,
+          "bbox": [
+            56.70000076293945,
+            52.75244140625,
+            544.2008056640625,
+            511.39031982421875
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    59.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    52.75244140625,
+                    58.6343994140625,
+                    61.39033126831055
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                52.75244140625,
+                58.6343994140625,
+                61.39033126831055
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "In June 2016, the Company was served with a putative class action filed in the Ontario Superior Court of Justice for all Canadian residents who underwent",
+                  "origin": [
+                    56.70000076293945,
+                    68.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    61.75244140625,
+                    539.0496826171875,
+                    70.39033508300781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                61.75244140625,
+                539.0496826171875,
+                70.39033508300781
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "various joint arthroplasty, cardiovascular, and other surgeries and later developed surgical site infections due to the use of the Bair Hugger™ patient",
+                  "origin": [
+                    56.70000076293945,
+                    77.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    70.75244140625,
+                    519.1840209960938,
+                    79.39033508300781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                70.75244140625,
+                519.1840209960938,
+                79.39033508300781
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "warming system. The representative plaintiff seeks relief (including punitive damages) under Canadian law based on theories similar to those asserted in the",
+                  "origin": [
+                    56.70000076293945,
+                    86.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    79.75244140625,
+                    544.2008056640625,
+                    88.39033508300781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                79.75244140625,
+                544.2008056640625,
+                88.39033508300781
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "MDL. No liability has been recorded for the Bair Hugger™ litigation because the Company believes that any such liability is not probable and estimable at",
+                  "origin": [
+                    56.70000076293945,
+                    95.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    88.75244140625,
+                    540.8496704101562,
+                    97.39033508300781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                88.75244140625,
+                540.8496704101562,
+                97.39033508300781
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "this time.",
+                  "origin": [
+                    56.70000076293945,
+                    104.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    97.75244140625,
+                    85.70002746582031,
+                    106.39033508300781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                97.75244140625,
+                85.70002746582031,
+                106.39033508300781
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    113.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    106.75244140625,
+                    58.6343994140625,
+                    115.39033508300781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                106.75244140625,
+                58.6343994140625,
+                115.39033508300781
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "In September 2011, 3M Oral Care launched Lava Ultimate CAD/CAM dental restorative material. The product was originally indicated for inlay, onlay,",
+                  "origin": [
+                    56.70000076293945,
+                    122.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    115.75244140625,
+                    532.1000366210938,
+                    124.39033508300781
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                115.75244140625,
+                532.1000366210938,
+                124.39033508300781
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "veneer, and crown applications. In June 2015, 3M Oral Care voluntarily removed crown applications from the product’s instructions for use, following",
+                  "origin": [
+                    56.70000076293945,
+                    131.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    124.75244140625,
+                    527.378173828125,
+                    133.3903350830078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                124.75244140625,
+                527.378173828125,
+                133.3903350830078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "reports from dentists of patients’ crowns debonding, requiring additional treatment. The product remains on the market for other applications. 3M",
+                  "origin": [
+                    56.70000076293945,
+                    140.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    133.75244140625,
+                    511.348388671875,
+                    142.3903350830078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                133.75244140625,
+                511.348388671875,
+                142.3903350830078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "communicated with the U.S. Food and Drug Administration, as well as regulators outside the United States. 3M also informed customers and distributors of",
+                  "origin": [
+                    56.70000076293945,
+                    149.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    142.75244140625,
+                    543.3989868164062,
+                    151.3903350830078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                142.75244140625,
+                543.3989868164062,
+                151.3903350830078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "its action, offered to accept return of unused materials and provide refunds. In May 2018, 3M reached a preliminary settlement for an amount that did not",
+                  "origin": [
+                    56.70000076293945,
+                    158.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    151.75244140625,
+                    535.1871948242188,
+                    160.3903350830078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                151.75244140625,
+                535.1871948242188,
+                160.3903350830078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "have a material impact to the Company of the lawsuit pending in the U.S. District Court for the District of Minnesota that sought certification of a class of",
+                  "origin": [
+                    56.70000076293945,
+                    167.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    160.75244140625,
+                    537.5302734375,
+                    169.3903350830078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                160.75244140625,
+                537.5302734375,
+                169.3903350830078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "dentists in the United States and its territories. The settlement is subject to the court’s approval and certification of the settlement class, with a right of class",
+                  "origin": [
+                    56.70000076293945,
+                    176.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    169.75244140625,
+                    541.17333984375,
+                    178.3903350830078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                169.75244140625,
+                541.17333984375,
+                178.3903350830078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "members to opt-out of the settlement and bring individual claims against the Company.",
+                  "origin": [
+                    56.70000076293945,
+                    185.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    178.75244140625,
+                    328.8687744140625,
+                    187.3903350830078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                178.75244140625,
+                328.8687744140625,
+                187.3903350830078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    194.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    187.75244140625,
+                    58.6343994140625,
+                    196.3903350830078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                187.75244140625,
+                58.6343994140625,
+                196.3903350830078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "In December 2018, a military veteran filed an individual lawsuit against 3M in the San Bernardino Superior Court in California alleging that he sustained",
+                  "origin": [
+                    56.70000076293945,
+                    203.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    196.75244140625,
+                    535.159423828125,
+                    205.3903350830078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                196.75244140625,
+                535.159423828125,
+                205.3903350830078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "personal injuries while serving in the military caused by 3M’s Dual-Ended Combat Arms earplugs – Version 2, a product no longer sold by the Company or",
+                  "origin": [
+                    56.70000076293945,
+                    212.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    205.75244140625,
+                    543.8583984375,
+                    214.3903350830078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                205.75244140625,
+                543.8583984375,
+                214.3903350830078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "its subsidiary Aearo Technologies. The plaintiff asserts claims of product liability and fraudulent misrepresentation and concealment. The plaintiff seeks",
+                  "origin": [
+                    56.70000076293945,
+                    221.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    214.75244140625,
+                    532.5296020507812,
+                    223.3903350830078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                214.75244140625,
+                532.5296020507812,
+                223.3903350830078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "various damages, including medical and related expenses, loss of income, and punitive damages. In 2019, approximately 26 other lawsuits have been filed",
+                  "origin": [
+                    56.70000076293945,
+                    230.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    223.75244140625,
+                    538.1968994140625,
+                    232.3903350830078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                223.75244140625,
+                538.1968994140625,
+                232.3903350830078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "against 3M by former or current military personnel in various state and federal courts in California, Oklahoma, Minnesota, Louisiana, Missouri, Texas,",
+                  "origin": [
+                    56.70000076293945,
+                    239.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    232.75244140625,
+                    528.2281494140625,
+                    241.3903350830078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                232.75244140625,
+                528.2281494140625,
+                241.3903350830078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Florida, and the District of Columbia making similar allegations.",
+                  "origin": [
+                    56.70000076293945,
+                    248.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    241.75244140625,
+                    258.91253662109375,
+                    250.3903350830078
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                241.75244140625,
+                258.91253662109375,
+                250.3903350830078
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    257.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    250.75244140625,
+                    58.6343994140625,
+                    259.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                250.75244140625,
+                58.6343994140625,
+                259.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "For product liability litigation matters described in this section for which a liability has been recorded, the Company believes the amount recorded is not",
+                  "origin": [
+                    56.70000076293945,
+                    266.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    259.75244140625,
+                    531.7184448242188,
+                    268.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                259.75244140625,
+                531.7184448242188,
+                268.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "material to the Company’s consolidated results of operations or financial condition. In addition, the Company is not able to estimate a possible loss or range",
+                  "origin": [
+                    56.70000076293945,
+                    275.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    268.75244140625,
+                    543.4039306640625,
+                    277.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                268.75244140625,
+                543.4039306640625,
+                277.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "of loss in excess of the established accruals at this time.",
+                  "origin": [
+                    56.70000076293945,
+                    284.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    277.75244140625,
+                    230.07504272460938,
+                    286.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                277.75244140625,
+                230.07504272460938,
+                286.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    293.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    286.75244140625,
+                    58.6343994140625,
+                    295.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                286.75244140625,
+                58.6343994140625,
+                295.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    302.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    295.75244140625,
+                    58.6343994140625,
+                    304.39031982421875
+                  ]
+                },
+                {
+                  "size": 7.800000190734863,
+                  "flags": 20,
+                  "bidi": 0,
+                  "char_flags": 24,
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "NOTE 17.  Stock-Based Compensation ",
+                  "origin": [
+                    58.5,
+                    302.703125
+                  ],
+                  "bbox": [
+                    58.5,
+                    295.75244140625,
+                    188.83441162109375,
+                    304.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                295.75244140625,
+                188.83441162109375,
+                304.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    311.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    304.75244140625,
+                    58.6343994140625,
+                    313.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                304.75244140625,
+                58.6343994140625,
+                313.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "The 3M 2016 Long-Term Incentive Plan provides for the issuance or delivery of up to 123,965,000 shares of 3M common stock pursuant to awards granted",
+                  "origin": [
+                    56.70000076293945,
+                    320.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    313.75244140625,
+                    543.0062866210938,
+                    322.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                313.75244140625,
+                543.0062866210938,
+                322.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "under the plan. Awards may be issued in the form of incentive stock options, nonqualified stock options, progressive stock options, stock appreciation",
+                  "origin": [
+                    56.70000076293945,
+                    329.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    322.75244140625,
+                    525.015625,
+                    331.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                322.75244140625,
+                525.015625,
+                331.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "rights, restricted stock, restricted stock units, other stock awards, and performance units and performance shares. As of December 31, 2018, the remaining",
+                  "origin": [
+                    56.70000076293945,
+                    338.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    331.75244140625,
+                    537.2781982421875,
+                    340.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                331.75244140625,
+                537.2781982421875,
+                340.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "shares available for grant under the LTIP Program are 26.3 million and there were approximately 7,700 participants with outstanding options, restricted",
+                  "origin": [
+                    56.70000076293945,
+                    347.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    340.75244140625,
+                    529.75,
+                    349.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                340.75244140625,
+                529.75,
+                349.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "stock, or restricted stock units.",
+                  "origin": [
+                    56.70000076293945,
+                    356.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    349.75244140625,
+                    151.94378662109375,
+                    358.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                349.75244140625,
+                151.94378662109375,
+                358.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    365.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    358.75244140625,
+                    58.6343994140625,
+                    367.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                358.75244140625,
+                58.6343994140625,
+                367.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "The Company’s annual stock option and restricted stock unit grant is made in February to provide a strong and immediate link between the performance of",
+                  "origin": [
+                    56.70000076293945,
+                    374.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    367.75244140625,
+                    540.3802490234375,
+                    376.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                367.75244140625,
+                540.3802490234375,
+                376.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "individuals during the preceding year and the size of their annual stock compensation grants. The grant to eligible employees uses the closing stock price on",
+                  "origin": [
+                    56.70000076293945,
+                    383.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    376.75244140625,
+                    543.6063232421875,
+                    385.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                376.75244140625,
+                543.6063232421875,
+                385.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "the grant date. Accounting rules require recognition of expense under a non-substantive vesting period approach, requiring compensation expense",
+                  "origin": [
+                    56.70000076293945,
+                    392.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    385.75244140625,
+                    511.56640625,
+                    394.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                385.75244140625,
+                511.56640625,
+                394.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "recognition when an employee is eligible to retire. Employees are considered eligible to retire at age 55 and after having completed ten years of service.",
+                  "origin": [
+                    56.70000076293945,
+                    401.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    394.75244140625,
+                    530.3656616210938,
+                    403.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                394.75244140625,
+                530.3656616210938,
+                403.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "This retiree-eligible population represents 38 percent of the annual stock-based compensation award expense dollars; therefore, higher stock-based",
+                  "origin": [
+                    56.70000076293945,
+                    410.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    403.75244140625,
+                    514.534423828125,
+                    412.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                403.75244140625,
+                514.534423828125,
+                412.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "compensation expense is recognized in the first quarter.",
+                  "origin": [
+                    56.70000076293945,
+                    419.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    412.75244140625,
+                    230.30941772460938,
+                    421.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                412.75244140625,
+                230.30941772460938,
+                421.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    428.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    421.75244140625,
+                    58.6343994140625,
+                    430.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                421.75244140625,
+                58.6343994140625,
+                430.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "In addition to the annual grants, the Company makes other minor grants of stock options, restricted stock units and other stock-based grants. The Company",
+                  "origin": [
+                    56.70000076293945,
+                    437.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    430.75244140625,
+                    540.3906860351562,
+                    439.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                430.75244140625,
+                540.3906860351562,
+                439.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "issues cash settled restricted stock units and stock appreciation rights in certain countries. These grants do not result in the issuance of common stock and",
+                  "origin": [
+                    56.70000076293945,
+                    446.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    439.75244140625,
+                    534.90625,
+                    448.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                439.75244140625,
+                534.90625,
+                448.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "are considered immaterial by the Company.",
+                  "origin": [
+                    56.70000076293945,
+                    455.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    448.75244140625,
+                    193.08128356933594,
+                    457.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                448.75244140625,
+                193.08128356933594,
+                457.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    464.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    457.75244140625,
+                    58.6343994140625,
+                    466.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                457.75244140625,
+                58.6343994140625,
+                466.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Beginning in 2016, as a result of the Company’s application of ASU No. 2016-09, ",
+                  "origin": [
+                    56.70000076293945,
+                    473.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    466.75244140625,
+                    315.4531555175781,
+                    475.39031982421875
+                  ]
+                },
+                {
+                  "size": 7.800000190734863,
+                  "flags": 6,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPS-ItalicMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "Improvements to Employee Share-Based Payment Accounting",
+                  "origin": [
+                    313.5,
+                    473.703125
+                  ],
+                  "bbox": [
+                    313.5,
+                    466.75244140625,
+                    506.78131103515625,
+                    475.39031982421875
+                  ]
+                },
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": ", certain",
+                  "origin": [
+                    506.1000061035156,
+                    473.703125
+                  ],
+                  "bbox": [
+                    506.1000061035156,
+                    466.75244140625,
+                    531.175048828125,
+                    475.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                466.75244140625,
+                531.175048828125,
+                475.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "excess tax benefits at the time of exercise (for an option) or upon vesting (for restricted stock units) are recognized as income tax benefits in the statement",
+                  "origin": [
+                    56.70000076293945,
+                    482.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    475.75244140625,
+                    536.8558959960938,
+                    484.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                475.75244140625,
+                536.8558959960938,
+                484.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "of income. These amounts totaled $100 million, $228 million, and $184 million for 2018, 2017 and 2016, respectively, and are reflected in the “income tax",
+                  "origin": [
+                    56.70000076293945,
+                    491.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    484.75244140625,
+                    540.878173828125,
+                    493.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                484.75244140625,
+                540.878173828125,
+                493.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "benefits” line within the stock-based compensation table below.",
+                  "origin": [
+                    56.70000076293945,
+                    500.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    493.75244140625,
+                    255.85629272460938,
+                    502.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                493.75244140625,
+                255.85629272460938,
+                502.39031982421875
+              ]
+            },
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    509.703125
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    502.75244140625,
+                    58.6343994140625,
+                    511.39031982421875
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                502.75244140625,
+                58.6343994140625,
+                511.39031982421875
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 2,
+          "flags": 0,
+          "bbox": [
+            291.6000061035156,
+            530.95556640625,
+            303.2688293457031,
+            539.5934448242188
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 7.800000190734863,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": "121",
+                  "origin": [
+                    291.6000061035156,
+                    537.90625
+                  ],
+                  "bbox": [
+                    291.6000061035156,
+                    530.95556640625,
+                    303.2688293457031,
+                    539.5934448242188
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                291.6000061035156,
+                530.95556640625,
+                303.2688293457031,
+                539.5934448242188
+              ]
+            }
+          ]
+        },
+        {
+          "type": 0,
+          "number": 3,
+          "flags": 0,
+          "bbox": [
+            56.70000076293945,
+            555.75,
+            59.08080291748047,
+            566.3812255859375
+          ],
+          "lines": [
+            {
+              "spans": [
+                {
+                  "size": 9.600000381469727,
+                  "flags": 4,
+                  "bidi": 0,
+                  "char_flags": 16,
+                  "font": "TimesNewRomanPSMT",
+                  "color": 0,
+                  "alpha": 255,
+                  "ascender": 0.89111328125,
+                  "descender": -0.21630859375,
+                  "text": " ",
+                  "origin": [
+                    56.70000076293945,
+                    564.3046875
+                  ],
+                  "bbox": [
+                    56.70000076293945,
+                    555.75,
+                    59.08080291748047,
+                    566.3812255859375
+                  ]
+                }
+              ],
+              "wmode": 0,
+              "dir": [
+                1.0,
+                0.0
+              ],
+              "bbox": [
+                56.70000076293945,
+                555.75,
+                59.08080291748047,
+                566.3812255859375
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "extraction_flags": 195,
+    "sort": false
+  },
+  "images": {
+    "status": "ok",
+    "options": {
+      "hashes": true,
+      "xrefs": true
+    },
+    "digest_algorithm": "md5",
+    "digest_encoding": "hex",
+    "items": []
+  },
+  "render": {
+    "status": "ok",
+    "dpi": 144,
+    "dpi_rule": null,
+    "width": 1224,
+    "height": 1584,
+    "coordinate_system": "rendered_page_image_pixels",
+    "origin": "top_left",
+    "unit": "pixel",
+    "render_color_order": "RGB",
+    "input_color_order": "BGR",
+    "annotation_included": true,
+    "pixmap_origin_pixels": [
+      0,
+      0
+    ],
+    "pixel_to_pdf_matrix": [
+      0.5,
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      0.0
+    ]
+  },
+  "page_image": {
+    "path": "documents/772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36/page_00121.png",
+    "sha256": "b63df02a18335d1ddc800897cd3635a5c0bc294440f00210869a549ac0f88b9f"
+  },
+  "parsing": {
+    "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p121",
+    "source": "pp_structure_v3",
+    "status": "ok",
+    "raw": {
+      "res": {
+        "input_path": null,
+        "page_index": null,
+        "page_count": null,
+        "width": 1224,
+        "height": 1584,
+        "model_settings": {
+          "use_doc_preprocessor": true,
+          "use_seal_recognition": false,
+          "use_table_recognition": true,
+          "use_formula_recognition": true,
+          "use_chart_recognition": true,
+          "use_region_detection": true,
+          "format_block_content": false,
+          "markdown_ignore_labels": []
+        },
+        "parsing_res_list": [
+          {
+            "block_label": "header",
+            "block_content": "Table of Contents ",
+            "block_bbox": [
+              110,
+              39,
+              223,
+              53
+            ],
+            "block_id": 0,
+            "block_order": 1
+          },
+          {
+            "block_label": "text",
+            "block_content": "In June 2016, the Company was served with a putative class action filed in the Ontario Superior Court of Justice for all Canadian residents who underwent various joint arthroplasty, cardiovascular, and other surgeries and later developed surgical site infections due to the use of the Bair HuggerT™ patient warming system. The representative plaintiff seeks relief (including punitive damages) under Canadian law based on theories similar to those asserted in the MDL. No liability has been recorded for the Bair Hugger™ litigation because the Company believes that any such liability is not probable and estimable at this time.\n",
+            "block_bbox": [
+              107,
+              123,
+              1087,
+              210
+            ],
+            "block_id": 1,
+            "block_order": 2
+          },
+          {
+            "block_label": "text",
+            "block_content": "In September 2011, 3M Oral Care launched Lava Ultimate CAD/CAM dental restorative material. The product was originally indicated for inlay, onlay,veneer, and crown applications. In June 2015, 3M Oral Care voluntarily removed crown applications from the product's instructions for use, following reports from dentists of patients' crowns debonding, requiring additional treatment. The product remains on the market for other applications. 3M communicated with the U.S. Food and Drug Administration, as well as regulators outside the United States. 3M also informed customers and distributors of its action, offered to accept return of unused materials and provide refunds. In May 2018, 3M reached a preliminary settlement for an amount that did not have a material impact to the Company of the lawsuit pending in the U.S. District Court for the District of Minnesota that sought certification of a class of dentists in the United States and its territories. The settlement is subject to the court's approval and certification of the settlement class, with a right of class members to opt-out of the settlement and bring individual claims against the Company.\n",
+            "block_bbox": [
+              107,
+              230,
+              1088,
+              373
+            ],
+            "block_id": 2,
+            "block_order": 3
+          },
+          {
+            "block_label": "text",
+            "block_content": "In December 2018, a military veteran filed an individual lawsuit against 3M in the San Bernardino Superior Court in California alleging that he sustained personal injuries while serving in the military caused by 3M's Dual-Ended Combat Arms earplugs – Version 2, a product no longer sold by the Company or its subsidiary Aearo Technologies. The plaintiff asserts claims of product liability and fraudulent misrepresentation and concealment. The plaintiff seeks various damages, including medical and related expenses, loss of income, and punitive damages. In 2019, approximately 26 other lawsuits have been filed against 3M by former or current military personnel in various state and federal courts in California, Oklahoma, Minnesota, Louisiana, Missouri, Texas,Florida, and the District of Columbia making similar allegations.\n",
+            "block_bbox": [
+              107,
+              392,
+              1087,
+              498
+            ],
+            "block_id": 3,
+            "block_order": 4
+          },
+          {
+            "block_label": "text",
+            "block_content": "For product liability litigation matters described in this section for which a liability has been recorded, the Company believes the amount recorded is not material to the Company's consolidated results of operations or financial condition. In addition, the Company is not able to estimate a possible loss or range of loss in excess of the established accruals at this time.\n",
+            "block_bbox": [
+              107,
+              519,
+              1086,
+              570
+            ],
+            "block_id": 4,
+            "block_order": 5
+          },
+          {
+            "block_label": "paragraph_title",
+            "block_content": "NOTE 17. Stock-Based Compensation ",
+            "block_bbox": [
+              111,
+              591,
+              373,
+              605
+            ],
+            "block_id": 5,
+            "block_order": 6
+          },
+          {
+            "block_label": "text",
+            "block_content": "The 3M 2016 Long-Term Incentive Plan provides for the issuance or delivery of up to 123,965,000 shares of 3M common stock pursuant to awards granted under the plan. Awards may be issued in the form of incentive stock options, nonqualified stock options, progressive stock options, stock appreciation rights, restricted stock, restricted stock units, other stock awards, and performance units and performance shares. As of December 31, 2018, the remaining shares available for grant under the LTIP Program are 26.3 million and there were approximately 7,700 participants with outstanding options, restricted stock, or restricted stock units.\n",
+            "block_bbox": [
+              107,
+              626,
+              1085,
+              713
+            ],
+            "block_id": 6,
+            "block_order": 7
+          },
+          {
+            "block_label": "text",
+            "block_content": "The Company's annual stock option and restricted stock unit grant is made in February to provide a strong and immediate link between the performance of individuals during the preceding year and the size of their annual stock compensation grants. The grant to eligible employees uses the closing stock price on the grant date. Accounting rules require recognition of expense under a non-substantive vesting period approach, requiring compensation expense recognition when an employee is eligible to retire. Employees are considered eligible to retire at age 55 and after having completed ten years of service.This retiree-eligible population represents 38 percent of the annual stock-based compensation award expense dollars; therefore, higher stock-based compensation expense is recognized in the first quarter.\n",
+            "block_bbox": [
+              107,
+              735,
+              1085,
+              841
+            ],
+            "block_id": 7,
+            "block_order": 8
+          },
+          {
+            "block_label": "text",
+            "block_content": "In addition to the annual grants, the Company makes other minor grants of stock options, restricted stock units and other stock-based grants. The Company issues cash settled restricted stock units and stock appreciation rights in certain countries. These grants do not result in the issuance of common stock and are considered immaterial by the Company.\n",
+            "block_bbox": [
+              108,
+              861,
+              1080,
+              912
+            ],
+            "block_id": 8,
+            "block_order": 9
+          },
+          {
+            "block_label": "text",
+            "block_content": "Beginning in 2016, as a result of the Company's application of ASU No. 2016-09,Improvements to Employee Share-Based Payment Accounting, certain excess tax benefits at the time of exercise (for an option) or upon vesting (for restricted stock units) are recognized as income tax benefits in the statement of income. These amounts totaled $100 million, $228 million, and $184 million for 2018, 2017 and 2016, respectively, and are reflected in the \"income tax benefits\" line within the stock-based compensation table below.\n",
+            "block_bbox": [
+              108,
+              933,
+              1080,
+              1002
+            ],
+            "block_id": 9,
+            "block_order": 10
+          },
+          {
+            "block_label": "number",
+            "block_content": "121",
+            "block_bbox": [
+              581,
+              1063,
+              603,
+              1075
+            ],
+            "block_id": 10,
+            "block_order": 11
+          }
+        ],
+        "doc_preprocessor_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_orientation_classify": false,
+            "use_doc_unwarping": false
+          },
+          "angle": -1
+        },
+        "layout_det_res": {
+          "input_path": null,
+          "page_index": null,
+          "boxes": [
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9853120446205139,
+              "coordinate": [
+                107.5382080078125,
+                230.5281982421875,
+                1088.0302734375,
+                373.14886474609375
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9840613007545471,
+              "coordinate": [
+                107.5765380859375,
+                735.1451416015625,
+                1085.5408935546875,
+                841.1221923828125
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9838125705718994,
+              "coordinate": [
+                107.65383911132812,
+                392.730224609375,
+                1087.0252685546875,
+                498.56781005859375
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9807144999504089,
+              "coordinate": [
+                107.63607788085938,
+                626.92138671875,
+                1085.0289306640625,
+                713.59130859375
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9802538752555847,
+              "coordinate": [
+                107.8663330078125,
+                123.12333679199219,
+                1087.7322998046875,
+                210.49473571777344
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.977665901184082,
+              "coordinate": [
+                108.04702758789062,
+                933.2320556640625,
+                1080.4853515625,
+                1002.8187255859375
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9733617901802063,
+              "coordinate": [
+                108.027099609375,
+                861.01171875,
+                1080.379638671875,
+                912.6976318359375
+              ]
+            },
+            {
+              "cls_id": 2,
+              "label": "text",
+              "score": 0.9702242016792297,
+              "coordinate": [
+                107.94677734375,
+                519.07666015625,
+                1086.23779296875,
+                570.02978515625
+              ]
+            },
+            {
+              "cls_id": 0,
+              "label": "paragraph_title",
+              "score": 0.9191964268684387,
+              "coordinate": [
+                111.97085571289062,
+                591.1463012695312,
+                373.1022644042969,
+                605.7190551757812
+              ]
+            },
+            {
+              "cls_id": 12,
+              "label": "header",
+              "score": 0.8990852236747742,
+              "coordinate": [
+                110.37026977539062,
+                39.164344787597656,
+                223.07241821289062,
+                53.274559020996094
+              ]
+            },
+            {
+              "cls_id": 3,
+              "label": "number",
+              "score": 0.8688181638717651,
+              "coordinate": [
+                581.9566650390625,
+                1063.201904296875,
+                603.8446044921875,
+                1075.566162109375
+              ]
+            }
+          ]
+        },
+        "overall_ocr_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_preprocessor": false,
+            "use_textline_orientation": true
+          },
+          "dt_polys": [
+            [
+              [
+                111,
+                40
+              ],
+              [
+                226,
+                40
+              ],
+              [
+                226,
+                56
+              ],
+              [
+                111,
+                56
+              ]
+            ],
+            [
+              [
+                113,
+                124
+              ],
+              [
+                1077,
+                124
+              ],
+              [
+                1077,
+                138
+              ],
+              [
+                113,
+                138
+              ]
+            ],
+            [
+              [
+                113,
+                143
+              ],
+              [
+                1038,
+                143
+              ],
+              [
+                1038,
+                156
+              ],
+              [
+                113,
+                156
+              ]
+            ],
+            [
+              [
+                113,
+                161
+              ],
+              [
+                1087,
+                161
+              ],
+              [
+                1087,
+                175
+              ],
+              [
+                113,
+                175
+              ]
+            ],
+            [
+              [
+                113,
+                179
+              ],
+              [
+                1082,
+                179
+              ],
+              [
+                1082,
+                193
+              ],
+              [
+                113,
+                193
+              ]
+            ],
+            [
+              [
+                112,
+                197
+              ],
+              [
+                171,
+                197
+              ],
+              [
+                171,
+                211
+              ],
+              [
+                112,
+                211
+              ]
+            ],
+            [
+              [
+                111,
+                231
+              ],
+              [
+                1064,
+                232
+              ],
+              [
+                1064,
+                248
+              ],
+              [
+                111,
+                247
+              ]
+            ],
+            [
+              [
+                113,
+                250
+              ],
+              [
+                1054,
+                250
+              ],
+              [
+                1054,
+                264
+              ],
+              [
+                113,
+                264
+              ]
+            ],
+            [
+              [
+                113,
+                269
+              ],
+              [
+                1023,
+                269
+              ],
+              [
+                1023,
+                283
+              ],
+              [
+                113,
+                283
+              ]
+            ],
+            [
+              [
+                113,
+                287
+              ],
+              [
+                1088,
+                287
+              ],
+              [
+                1088,
+                301
+              ],
+              [
+                113,
+                301
+              ]
+            ],
+            [
+              [
+                113,
+                305
+              ],
+              [
+                1071,
+                305
+              ],
+              [
+                1071,
+                319
+              ],
+              [
+                113,
+                319
+              ]
+            ],
+            [
+              [
+                113,
+                324
+              ],
+              [
+                1077,
+                324
+              ],
+              [
+                1077,
+                338
+              ],
+              [
+                113,
+                338
+              ]
+            ],
+            [
+              [
+                113,
+                342
+              ],
+              [
+                1082,
+                342
+              ],
+              [
+                1082,
+                355
+              ],
+              [
+                113,
+                355
+              ]
+            ],
+            [
+              [
+                111,
+                357
+              ],
+              [
+                658,
+                358
+              ],
+              [
+                658,
+                375
+              ],
+              [
+                111,
+                374
+              ]
+            ],
+            [
+              [
+                113,
+                395
+              ],
+              [
+                1070,
+                395
+              ],
+              [
+                1070,
+                409
+              ],
+              [
+                113,
+                409
+              ]
+            ],
+            [
+              [
+                113,
+                414
+              ],
+              [
+                1087,
+                414
+              ],
+              [
+                1087,
+                428
+              ],
+              [
+                113,
+                428
+              ]
+            ],
+            [
+              [
+                113,
+                432
+              ],
+              [
+                1065,
+                432
+              ],
+              [
+                1065,
+                446
+              ],
+              [
+                113,
+                446
+              ]
+            ],
+            [
+              [
+                113,
+                449
+              ],
+              [
+                1076,
+                449
+              ],
+              [
+                1076,
+                463
+              ],
+              [
+                113,
+                463
+              ]
+            ],
+            [
+              [
+                113,
+                467
+              ],
+              [
+                1055,
+                467
+              ],
+              [
+                1055,
+                481
+              ],
+              [
+                113,
+                481
+              ]
+            ],
+            [
+              [
+                113,
+                485
+              ],
+              [
+                516,
+                485
+              ],
+              [
+                516,
+                499
+              ],
+              [
+                113,
+                499
+              ]
+            ],
+            [
+              [
+                113,
+                522
+              ],
+              [
+                1064,
+                522
+              ],
+              [
+                1064,
+                535
+              ],
+              [
+                113,
+                535
+              ]
+            ],
+            [
+              [
+                113,
+                540
+              ],
+              [
+                1086,
+                540
+              ],
+              [
+                1086,
+                553
+              ],
+              [
+                113,
+                553
+              ]
+            ],
+            [
+              [
+                114,
+                557
+              ],
+              [
+                459,
+                557
+              ],
+              [
+                459,
+                570
+              ],
+              [
+                114,
+                570
+              ]
+            ],
+            [
+              [
+                116,
+                592
+              ],
+              [
+                372,
+                592
+              ],
+              [
+                372,
+                606
+              ],
+              [
+                116,
+                606
+              ]
+            ],
+            [
+              [
+                112,
+                627
+              ],
+              [
+                1086,
+                628
+              ],
+              [
+                1086,
+                644
+              ],
+              [
+                112,
+                643
+              ]
+            ],
+            [
+              [
+                113,
+                647
+              ],
+              [
+                1050,
+                647
+              ],
+              [
+                1050,
+                661
+              ],
+              [
+                113,
+                661
+              ]
+            ],
+            [
+              [
+                113,
+                665
+              ],
+              [
+                1074,
+                665
+              ],
+              [
+                1074,
+                679
+              ],
+              [
+                113,
+                679
+              ]
+            ],
+            [
+              [
+                113,
+                683
+              ],
+              [
+                1059,
+                683
+              ],
+              [
+                1059,
+                697
+              ],
+              [
+                113,
+                697
+              ]
+            ],
+            [
+              [
+                113,
+                702
+              ],
+              [
+                303,
+                702
+              ],
+              [
+                303,
+                715
+              ],
+              [
+                113,
+                715
+              ]
+            ],
+            [
+              [
+                114,
+                738
+              ],
+              [
+                1082,
+                738
+              ],
+              [
+                1082,
+                751
+              ],
+              [
+                114,
+                751
+              ]
+            ],
+            [
+              [
+                113,
+                754
+              ],
+              [
+                1085,
+                754
+              ],
+              [
+                1085,
+                768
+              ],
+              [
+                113,
+                768
+              ]
+            ],
+            [
+              [
+                113,
+                773
+              ],
+              [
+                1023,
+                773
+              ],
+              [
+                1023,
+                787
+              ],
+              [
+                113,
+                787
+              ]
+            ],
+            [
+              [
+                113,
+                792
+              ],
+              [
+                1060,
+                792
+              ],
+              [
+                1060,
+                805
+              ],
+              [
+                113,
+                805
+              ]
+            ],
+            [
+              [
+                113,
+                810
+              ],
+              [
+                1029,
+                810
+              ],
+              [
+                1029,
+                824
+              ],
+              [
+                113,
+                824
+              ]
+            ],
+            [
+              [
+                113,
+                828
+              ],
+              [
+                460,
+                828
+              ],
+              [
+                460,
+                842
+              ],
+              [
+                113,
+                842
+              ]
+            ],
+            [
+              [
+                113,
+                863
+              ],
+              [
+                1079,
+                863
+              ],
+              [
+                1079,
+                877
+              ],
+              [
+                113,
+                877
+              ]
+            ],
+            [
+              [
+                113,
+                881
+              ],
+              [
+                1069,
+                881
+              ],
+              [
+                1069,
+                895
+              ],
+              [
+                113,
+                895
+              ]
+            ],
+            [
+              [
+                113,
+                900
+              ],
+              [
+                386,
+                900
+              ],
+              [
+                386,
+                914
+              ],
+              [
+                113,
+                914
+              ]
+            ],
+            [
+              [
+                113,
+                936
+              ],
+              [
+                1062,
+                936
+              ],
+              [
+                1062,
+                949
+              ],
+              [
+                113,
+                949
+              ]
+            ],
+            [
+              [
+                113,
+                953
+              ],
+              [
+                1074,
+                953
+              ],
+              [
+                1074,
+                967
+              ],
+              [
+                113,
+                967
+              ]
+            ],
+            [
+              [
+                113,
+                971
+              ],
+              [
+                1080,
+                971
+              ],
+              [
+                1080,
+                985
+              ],
+              [
+                113,
+                985
+              ]
+            ],
+            [
+              [
+                113,
+                989
+              ],
+              [
+                510,
+                989
+              ],
+              [
+                510,
+                1003
+              ],
+              [
+                113,
+                1003
+              ]
+            ],
+            [
+              [
+                580,
+                1060
+              ],
+              [
+                609,
+                1060
+              ],
+              [
+                609,
+                1080
+              ],
+              [
+                580,
+                1080
+              ]
+            ]
+          ],
+          "text_det_params": {
+            "limit_side_len": 736,
+            "limit_type": "min",
+            "thresh": 0.3,
+            "max_side_limit": 4000,
+            "box_thresh": 0.6,
+            "unclip_ratio": 1.5
+          },
+          "text_type": "general",
+          "textline_orientation_angles": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "text_rec_score_thresh": 0.0,
+          "return_word_box": false,
+          "rec_texts": [
+            "Table of Contents",
+            "In June 2016, the Company was served with a putative class action filed in the Ontario Superior Court of Justice for all Canadian residents who underwent",
+            "various joint arthroplasty, cardiovascular, and other surgeries and later developed surgical site infections due to the use of the Bair HuggerT™ patient",
+            "warming system. The representative plaintiff seeks relief (including punitive damages) under Canadian law based on theories similar to those asserted in the",
+            "MDL. No liability has been recorded for the Bair Hugger™ litigation because the Company believes that any such liability is not probable and estimable at",
+            "this time.",
+            "In September 2011, 3M Oral Care launched Lava Ultimate CAD/CAM dental restorative material. The product was originally indicated for inlay, onlay,",
+            "veneer, and crown applications. In June 2015, 3M Oral Care voluntarily removed crown applications from the product's instructions for use, following",
+            "reports from dentists of patients' crowns debonding, requiring additional treatment. The product remains on the market for other applications. 3M",
+            "communicated with the U.S. Food and Drug Administration, as well as regulators outside the United States. 3M also informed customers and distributors of",
+            "its action, offered to accept return of unused materials and provide refunds. In May 2018, 3M reached a preliminary settlement for an amount that did not",
+            "have a material impact to the Company of the lawsuit pending in the U.S. District Court for the District of Minnesota that sought certification of a class of",
+            "dentists in the United States and its territories. The settlement is subject to the court's approval and certification of the settlement class, with a right of class",
+            "members to opt-out of the settlement and bring individual claims against the Company.",
+            "In December 2018, a military veteran filed an individual lawsuit against 3M in the San Bernardino Superior Court in California alleging that he sustained",
+            "personal injuries while serving in the military caused by 3M's Dual-Ended Combat Arms earplugs – Version 2, a product no longer sold by the Company or",
+            "its subsidiary Aearo Technologies. The plaintiff asserts claims of product liability and fraudulent misrepresentation and concealment. The plaintiff seeks",
+            "various damages, including medical and related expenses, loss of income, and punitive damages. In 2019, approximately 26 other lawsuits have been filed",
+            "against 3M by former or current military personnel in various state and federal courts in California, Oklahoma, Minnesota, Louisiana, Missouri, Texas,",
+            "Florida, and the District of Columbia making similar allegations.",
+            "For product liability litigation matters described in this section for which a liability has been recorded, the Company believes the amount recorded is not",
+            "material to the Company's consolidated results of operations or financial condition. In addition, the Company is not able to estimate a possible loss or range",
+            "of loss in excess of the established accruals at this time.",
+            "NOTE 17. Stock-Based Compensation",
+            "The 3M 2016 Long-Term Incentive Plan provides for the issuance or delivery of up to 123,965,000 shares of 3M common stock pursuant to awards granted",
+            "under the plan. Awards may be issued in the form of incentive stock options, nonqualified stock options, progressive stock options, stock appreciation",
+            "rights, restricted stock, restricted stock units, other stock awards, and performance units and performance shares. As of December 31, 2018, the remaining",
+            "shares available for grant under the LTIP Program are 26.3 million and there were approximately 7,700 participants with outstanding options, restricted",
+            "stock, or restricted stock units.",
+            "The Company's annual stock option and restricted stock unit grant is made in February to provide a strong and immediate link between the performance of",
+            "individuals during the preceding year and the size of their annual stock compensation grants. The grant to eligible employees uses the closing stock price on",
+            "the grant date. Accounting rules require recognition of expense under a non-substantive vesting period approach, requiring compensation expense",
+            "recognition when an employee is eligible to retire. Employees are considered eligible to retire at age 55 and after having completed ten years of service.",
+            "This retiree-eligible population represents 38 percent of the annual stock-based compensation award expense dollars; therefore, higher stock-based",
+            "compensation expense is recognized in the first quarter.",
+            "In addition to the annual grants, the Company makes other minor grants of stock options, restricted stock units and other stock-based grants. The Company",
+            "issues cash settled restricted stock units and stock appreciation rights in certain countries. These grants do not result in the issuance of common stock and",
+            "are considered immaterial by the Company.",
+            "Beginning in 2016, as a result of the Company's application of ASU No. 2016-09,Improvements to Employee Share-Based Payment Accounting, certain",
+            "excess tax benefits at the time of exercise (for an option) or upon vesting (for restricted stock units) are recognized as income tax benefits in the statement",
+            "of income. These amounts totaled $100 million, $228 million, and $184 million for 2018, 2017 and 2016, respectively, and are reflected in the \"income tax",
+            "benefits\" line within the stock-based compensation table below.",
+            "121"
+          ],
+          "rec_scores": [
+            0.9996080994606018,
+            0.9969569444656372,
+            0.9922893047332764,
+            0.9990599155426025,
+            0.9969829320907593,
+            0.9999157190322876,
+            0.9986428022384644,
+            0.9917925000190735,
+            0.9978941679000854,
+            0.9927091002464294,
+            0.9980933666229248,
+            0.9986986517906189,
+            0.9995396733283997,
+            0.9995404481887817,
+            0.9985955953598022,
+            0.9972535967826843,
+            0.9998454451560974,
+            0.9967947602272034,
+            0.9998795390129089,
+            0.9997943639755249,
+            0.996437132358551,
+            0.9955726265907288,
+            0.9954743385314941,
+            0.9952802062034607,
+            0.9999272227287292,
+            0.9981046319007874,
+            0.9999781847000122,
+            0.9977879524230957,
+            0.9999790787696838,
+            0.9990924596786499,
+            0.9959732294082642,
+            0.9966646432876587,
+            0.9973111748695374,
+            0.9976003766059875,
+            0.9999793767929077,
+            0.9999904036521912,
+            0.9998646378517151,
+            0.999968945980072,
+            0.9955632090568542,
+            0.9964500069618225,
+            0.9938344359397888,
+            0.9953458309173584,
+            0.9999939799308777
+          ],
+          "rec_polys": [
+            [
+              [
+                111,
+                40
+              ],
+              [
+                226,
+                40
+              ],
+              [
+                226,
+                56
+              ],
+              [
+                111,
+                56
+              ]
+            ],
+            [
+              [
+                113,
+                124
+              ],
+              [
+                1077,
+                124
+              ],
+              [
+                1077,
+                138
+              ],
+              [
+                113,
+                138
+              ]
+            ],
+            [
+              [
+                113,
+                143
+              ],
+              [
+                1038,
+                143
+              ],
+              [
+                1038,
+                156
+              ],
+              [
+                113,
+                156
+              ]
+            ],
+            [
+              [
+                113,
+                161
+              ],
+              [
+                1087,
+                161
+              ],
+              [
+                1087,
+                175
+              ],
+              [
+                113,
+                175
+              ]
+            ],
+            [
+              [
+                113,
+                179
+              ],
+              [
+                1082,
+                179
+              ],
+              [
+                1082,
+                193
+              ],
+              [
+                113,
+                193
+              ]
+            ],
+            [
+              [
+                112,
+                197
+              ],
+              [
+                171,
+                197
+              ],
+              [
+                171,
+                211
+              ],
+              [
+                112,
+                211
+              ]
+            ],
+            [
+              [
+                111,
+                231
+              ],
+              [
+                1064,
+                232
+              ],
+              [
+                1064,
+                248
+              ],
+              [
+                111,
+                247
+              ]
+            ],
+            [
+              [
+                113,
+                250
+              ],
+              [
+                1054,
+                250
+              ],
+              [
+                1054,
+                264
+              ],
+              [
+                113,
+                264
+              ]
+            ],
+            [
+              [
+                113,
+                269
+              ],
+              [
+                1023,
+                269
+              ],
+              [
+                1023,
+                283
+              ],
+              [
+                113,
+                283
+              ]
+            ],
+            [
+              [
+                113,
+                287
+              ],
+              [
+                1088,
+                287
+              ],
+              [
+                1088,
+                301
+              ],
+              [
+                113,
+                301
+              ]
+            ],
+            [
+              [
+                113,
+                305
+              ],
+              [
+                1071,
+                305
+              ],
+              [
+                1071,
+                319
+              ],
+              [
+                113,
+                319
+              ]
+            ],
+            [
+              [
+                113,
+                324
+              ],
+              [
+                1077,
+                324
+              ],
+              [
+                1077,
+                338
+              ],
+              [
+                113,
+                338
+              ]
+            ],
+            [
+              [
+                113,
+                342
+              ],
+              [
+                1082,
+                342
+              ],
+              [
+                1082,
+                355
+              ],
+              [
+                113,
+                355
+              ]
+            ],
+            [
+              [
+                111,
+                357
+              ],
+              [
+                658,
+                358
+              ],
+              [
+                658,
+                375
+              ],
+              [
+                111,
+                374
+              ]
+            ],
+            [
+              [
+                113,
+                395
+              ],
+              [
+                1070,
+                395
+              ],
+              [
+                1070,
+                409
+              ],
+              [
+                113,
+                409
+              ]
+            ],
+            [
+              [
+                113,
+                414
+              ],
+              [
+                1087,
+                414
+              ],
+              [
+                1087,
+                428
+              ],
+              [
+                113,
+                428
+              ]
+            ],
+            [
+              [
+                113,
+                432
+              ],
+              [
+                1065,
+                432
+              ],
+              [
+                1065,
+                446
+              ],
+              [
+                113,
+                446
+              ]
+            ],
+            [
+              [
+                113,
+                449
+              ],
+              [
+                1076,
+                449
+              ],
+              [
+                1076,
+                463
+              ],
+              [
+                113,
+                463
+              ]
+            ],
+            [
+              [
+                113,
+                467
+              ],
+              [
+                1055,
+                467
+              ],
+              [
+                1055,
+                481
+              ],
+              [
+                113,
+                481
+              ]
+            ],
+            [
+              [
+                113,
+                485
+              ],
+              [
+                516,
+                485
+              ],
+              [
+                516,
+                499
+              ],
+              [
+                113,
+                499
+              ]
+            ],
+            [
+              [
+                113,
+                522
+              ],
+              [
+                1064,
+                522
+              ],
+              [
+                1064,
+                535
+              ],
+              [
+                113,
+                535
+              ]
+            ],
+            [
+              [
+                113,
+                540
+              ],
+              [
+                1086,
+                540
+              ],
+              [
+                1086,
+                553
+              ],
+              [
+                113,
+                553
+              ]
+            ],
+            [
+              [
+                114,
+                557
+              ],
+              [
+                459,
+                557
+              ],
+              [
+                459,
+                570
+              ],
+              [
+                114,
+                570
+              ]
+            ],
+            [
+              [
+                116,
+                592
+              ],
+              [
+                372,
+                592
+              ],
+              [
+                372,
+                606
+              ],
+              [
+                116,
+                606
+              ]
+            ],
+            [
+              [
+                112,
+                627
+              ],
+              [
+                1086,
+                628
+              ],
+              [
+                1086,
+                644
+              ],
+              [
+                112,
+                643
+              ]
+            ],
+            [
+              [
+                113,
+                647
+              ],
+              [
+                1050,
+                647
+              ],
+              [
+                1050,
+                661
+              ],
+              [
+                113,
+                661
+              ]
+            ],
+            [
+              [
+                113,
+                665
+              ],
+              [
+                1074,
+                665
+              ],
+              [
+                1074,
+                679
+              ],
+              [
+                113,
+                679
+              ]
+            ],
+            [
+              [
+                113,
+                683
+              ],
+              [
+                1059,
+                683
+              ],
+              [
+                1059,
+                697
+              ],
+              [
+                113,
+                697
+              ]
+            ],
+            [
+              [
+                113,
+                702
+              ],
+              [
+                303,
+                702
+              ],
+              [
+                303,
+                715
+              ],
+              [
+                113,
+                715
+              ]
+            ],
+            [
+              [
+                114,
+                738
+              ],
+              [
+                1082,
+                738
+              ],
+              [
+                1082,
+                751
+              ],
+              [
+                114,
+                751
+              ]
+            ],
+            [
+              [
+                113,
+                754
+              ],
+              [
+                1085,
+                754
+              ],
+              [
+                1085,
+                768
+              ],
+              [
+                113,
+                768
+              ]
+            ],
+            [
+              [
+                113,
+                773
+              ],
+              [
+                1023,
+                773
+              ],
+              [
+                1023,
+                787
+              ],
+              [
+                113,
+                787
+              ]
+            ],
+            [
+              [
+                113,
+                792
+              ],
+              [
+                1060,
+                792
+              ],
+              [
+                1060,
+                805
+              ],
+              [
+                113,
+                805
+              ]
+            ],
+            [
+              [
+                113,
+                810
+              ],
+              [
+                1029,
+                810
+              ],
+              [
+                1029,
+                824
+              ],
+              [
+                113,
+                824
+              ]
+            ],
+            [
+              [
+                113,
+                828
+              ],
+              [
+                460,
+                828
+              ],
+              [
+                460,
+                842
+              ],
+              [
+                113,
+                842
+              ]
+            ],
+            [
+              [
+                113,
+                863
+              ],
+              [
+                1079,
+                863
+              ],
+              [
+                1079,
+                877
+              ],
+              [
+                113,
+                877
+              ]
+            ],
+            [
+              [
+                113,
+                881
+              ],
+              [
+                1069,
+                881
+              ],
+              [
+                1069,
+                895
+              ],
+              [
+                113,
+                895
+              ]
+            ],
+            [
+              [
+                113,
+                900
+              ],
+              [
+                386,
+                900
+              ],
+              [
+                386,
+                914
+              ],
+              [
+                113,
+                914
+              ]
+            ],
+            [
+              [
+                113,
+                936
+              ],
+              [
+                1062,
+                936
+              ],
+              [
+                1062,
+                949
+              ],
+              [
+                113,
+                949
+              ]
+            ],
+            [
+              [
+                113,
+                953
+              ],
+              [
+                1074,
+                953
+              ],
+              [
+                1074,
+                967
+              ],
+              [
+                113,
+                967
+              ]
+            ],
+            [
+              [
+                113,
+                971
+              ],
+              [
+                1080,
+                971
+              ],
+              [
+                1080,
+                985
+              ],
+              [
+                113,
+                985
+              ]
+            ],
+            [
+              [
+                113,
+                989
+              ],
+              [
+                510,
+                989
+              ],
+              [
+                510,
+                1003
+              ],
+              [
+                113,
+                1003
+              ]
+            ],
+            [
+              [
+                580,
+                1060
+              ],
+              [
+                609,
+                1060
+              ],
+              [
+                609,
+                1080
+              ],
+              [
+                580,
+                1080
+              ]
+            ]
+          ],
+          "rec_boxes": [
+            [
+              111,
+              40,
+              226,
+              56
+            ],
+            [
+              113,
+              124,
+              1077,
+              138
+            ],
+            [
+              113,
+              143,
+              1038,
+              156
+            ],
+            [
+              113,
+              161,
+              1087,
+              175
+            ],
+            [
+              113,
+              179,
+              1082,
+              193
+            ],
+            [
+              112,
+              197,
+              171,
+              211
+            ],
+            [
+              111,
+              231,
+              1064,
+              248
+            ],
+            [
+              113,
+              250,
+              1054,
+              264
+            ],
+            [
+              113,
+              269,
+              1023,
+              283
+            ],
+            [
+              113,
+              287,
+              1088,
+              301
+            ],
+            [
+              113,
+              305,
+              1071,
+              319
+            ],
+            [
+              113,
+              324,
+              1077,
+              338
+            ],
+            [
+              113,
+              342,
+              1082,
+              355
+            ],
+            [
+              111,
+              357,
+              658,
+              375
+            ],
+            [
+              113,
+              395,
+              1070,
+              409
+            ],
+            [
+              113,
+              414,
+              1087,
+              428
+            ],
+            [
+              113,
+              432,
+              1065,
+              446
+            ],
+            [
+              113,
+              449,
+              1076,
+              463
+            ],
+            [
+              113,
+              467,
+              1055,
+              481
+            ],
+            [
+              113,
+              485,
+              516,
+              499
+            ],
+            [
+              113,
+              522,
+              1064,
+              535
+            ],
+            [
+              113,
+              540,
+              1086,
+              553
+            ],
+            [
+              114,
+              557,
+              459,
+              570
+            ],
+            [
+              116,
+              592,
+              372,
+              606
+            ],
+            [
+              112,
+              627,
+              1086,
+              644
+            ],
+            [
+              113,
+              647,
+              1050,
+              661
+            ],
+            [
+              113,
+              665,
+              1074,
+              679
+            ],
+            [
+              113,
+              683,
+              1059,
+              697
+            ],
+            [
+              113,
+              702,
+              303,
+              715
+            ],
+            [
+              114,
+              738,
+              1082,
+              751
+            ],
+            [
+              113,
+              754,
+              1085,
+              768
+            ],
+            [
+              113,
+              773,
+              1023,
+              787
+            ],
+            [
+              113,
+              792,
+              1060,
+              805
+            ],
+            [
+              113,
+              810,
+              1029,
+              824
+            ],
+            [
+              113,
+              828,
+              460,
+              842
+            ],
+            [
+              113,
+              863,
+              1079,
+              877
+            ],
+            [
+              113,
+              881,
+              1069,
+              895
+            ],
+            [
+              113,
+              900,
+              386,
+              914
+            ],
+            [
+              113,
+              936,
+              1062,
+              949
+            ],
+            [
+              113,
+              953,
+              1074,
+              967
+            ],
+            [
+              113,
+              971,
+              1080,
+              985
+            ],
+            [
+              113,
+              989,
+              510,
+              1003
+            ],
+            [
+              580,
+              1060,
+              609,
+              1080
+            ]
+          ]
+        }
+      }
+    },
+    "blocks": [
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p121:structure:0",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p121",
+        "source": "pp_structure_v3",
+        "source_list_index": 0,
+        "model_block_id": 0,
+        "model_block_order": 1,
+        "model_group_id": null,
+        "label": "header",
+        "content": "Table of Contents ",
+        "bbox_image_pixels": [
+          110.0,
+          39.0,
+          223.0,
+          53.0
+        ],
+        "polygon_pdf_points": [
+          [
+            55.0,
+            19.5
+          ],
+          [
+            111.5,
+            19.5
+          ],
+          [
+            111.5,
+            26.5
+          ],
+          [
+            55.0,
+            26.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          55.0,
+          19.5,
+          111.5,
+          26.5
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p121:structure:1",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p121",
+        "source": "pp_structure_v3",
+        "source_list_index": 1,
+        "model_block_id": 1,
+        "model_block_order": 2,
+        "model_group_id": null,
+        "label": "text",
+        "content": "In June 2016, the Company was served with a putative class action filed in the Ontario Superior Court of Justice for all Canadian residents who underwent various joint arthroplasty, cardiovascular, and other surgeries and later developed surgical site infections due to the use of the Bair HuggerT™ patient warming system. The representative plaintiff seeks relief (including punitive damages) under Canadian law based on theories similar to those asserted in the MDL. No liability has been recorded for the Bair Hugger™ litigation because the Company believes that any such liability is not probable and estimable at this time.\n",
+        "bbox_image_pixels": [
+          107.0,
+          123.0,
+          1087.0,
+          210.0
+        ],
+        "polygon_pdf_points": [
+          [
+            53.5,
+            61.5
+          ],
+          [
+            543.5,
+            61.5
+          ],
+          [
+            543.5,
+            105.0
+          ],
+          [
+            53.5,
+            105.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          53.5,
+          61.5,
+          543.5,
+          105.0
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p121:structure:2",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p121",
+        "source": "pp_structure_v3",
+        "source_list_index": 2,
+        "model_block_id": 2,
+        "model_block_order": 3,
+        "model_group_id": null,
+        "label": "text",
+        "content": "In September 2011, 3M Oral Care launched Lava Ultimate CAD/CAM dental restorative material. The product was originally indicated for inlay, onlay,veneer, and crown applications. In June 2015, 3M Oral Care voluntarily removed crown applications from the product's instructions for use, following reports from dentists of patients' crowns debonding, requiring additional treatment. The product remains on the market for other applications. 3M communicated with the U.S. Food and Drug Administration, as well as regulators outside the United States. 3M also informed customers and distributors of its action, offered to accept return of unused materials and provide refunds. In May 2018, 3M reached a preliminary settlement for an amount that did not have a material impact to the Company of the lawsuit pending in the U.S. District Court for the District of Minnesota that sought certification of a class of dentists in the United States and its territories. The settlement is subject to the court's approval and certification of the settlement class, with a right of class members to opt-out of the settlement and bring individual claims against the Company.\n",
+        "bbox_image_pixels": [
+          107.0,
+          230.0,
+          1088.0,
+          373.0
+        ],
+        "polygon_pdf_points": [
+          [
+            53.5,
+            115.0
+          ],
+          [
+            544.0,
+            115.0
+          ],
+          [
+            544.0,
+            186.5
+          ],
+          [
+            53.5,
+            186.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          53.5,
+          115.0,
+          544.0,
+          186.5
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p121:structure:3",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p121",
+        "source": "pp_structure_v3",
+        "source_list_index": 3,
+        "model_block_id": 3,
+        "model_block_order": 4,
+        "model_group_id": null,
+        "label": "text",
+        "content": "In December 2018, a military veteran filed an individual lawsuit against 3M in the San Bernardino Superior Court in California alleging that he sustained personal injuries while serving in the military caused by 3M's Dual-Ended Combat Arms earplugs – Version 2, a product no longer sold by the Company or its subsidiary Aearo Technologies. The plaintiff asserts claims of product liability and fraudulent misrepresentation and concealment. The plaintiff seeks various damages, including medical and related expenses, loss of income, and punitive damages. In 2019, approximately 26 other lawsuits have been filed against 3M by former or current military personnel in various state and federal courts in California, Oklahoma, Minnesota, Louisiana, Missouri, Texas,Florida, and the District of Columbia making similar allegations.\n",
+        "bbox_image_pixels": [
+          107.0,
+          392.0,
+          1087.0,
+          498.0
+        ],
+        "polygon_pdf_points": [
+          [
+            53.5,
+            196.0
+          ],
+          [
+            543.5,
+            196.0
+          ],
+          [
+            543.5,
+            249.0
+          ],
+          [
+            53.5,
+            249.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          53.5,
+          196.0,
+          543.5,
+          249.0
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p121:structure:4",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p121",
+        "source": "pp_structure_v3",
+        "source_list_index": 4,
+        "model_block_id": 4,
+        "model_block_order": 5,
+        "model_group_id": null,
+        "label": "text",
+        "content": "For product liability litigation matters described in this section for which a liability has been recorded, the Company believes the amount recorded is not material to the Company's consolidated results of operations or financial condition. In addition, the Company is not able to estimate a possible loss or range of loss in excess of the established accruals at this time.\n",
+        "bbox_image_pixels": [
+          107.0,
+          519.0,
+          1086.0,
+          570.0
+        ],
+        "polygon_pdf_points": [
+          [
+            53.5,
+            259.5
+          ],
+          [
+            543.0,
+            259.5
+          ],
+          [
+            543.0,
+            285.0
+          ],
+          [
+            53.5,
+            285.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          53.5,
+          259.5,
+          543.0,
+          285.0
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p121:structure:5",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p121",
+        "source": "pp_structure_v3",
+        "source_list_index": 5,
+        "model_block_id": 5,
+        "model_block_order": 6,
+        "model_group_id": null,
+        "label": "paragraph_title",
+        "content": "NOTE 17. Stock-Based Compensation ",
+        "bbox_image_pixels": [
+          111.0,
+          591.0,
+          373.0,
+          605.0
+        ],
+        "polygon_pdf_points": [
+          [
+            55.5,
+            295.5
+          ],
+          [
+            186.5,
+            295.5
+          ],
+          [
+            186.5,
+            302.5
+          ],
+          [
+            55.5,
+            302.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          55.5,
+          295.5,
+          186.5,
+          302.5
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p121:structure:6",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p121",
+        "source": "pp_structure_v3",
+        "source_list_index": 6,
+        "model_block_id": 6,
+        "model_block_order": 7,
+        "model_group_id": null,
+        "label": "text",
+        "content": "The 3M 2016 Long-Term Incentive Plan provides for the issuance or delivery of up to 123,965,000 shares of 3M common stock pursuant to awards granted under the plan. Awards may be issued in the form of incentive stock options, nonqualified stock options, progressive stock options, stock appreciation rights, restricted stock, restricted stock units, other stock awards, and performance units and performance shares. As of December 31, 2018, the remaining shares available for grant under the LTIP Program are 26.3 million and there were approximately 7,700 participants with outstanding options, restricted stock, or restricted stock units.\n",
+        "bbox_image_pixels": [
+          107.0,
+          626.0,
+          1085.0,
+          713.0
+        ],
+        "polygon_pdf_points": [
+          [
+            53.5,
+            313.0
+          ],
+          [
+            542.5,
+            313.0
+          ],
+          [
+            542.5,
+            356.5
+          ],
+          [
+            53.5,
+            356.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          53.5,
+          313.0,
+          542.5,
+          356.5
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p121:structure:7",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p121",
+        "source": "pp_structure_v3",
+        "source_list_index": 7,
+        "model_block_id": 7,
+        "model_block_order": 8,
+        "model_group_id": null,
+        "label": "text",
+        "content": "The Company's annual stock option and restricted stock unit grant is made in February to provide a strong and immediate link between the performance of individuals during the preceding year and the size of their annual stock compensation grants. The grant to eligible employees uses the closing stock price on the grant date. Accounting rules require recognition of expense under a non-substantive vesting period approach, requiring compensation expense recognition when an employee is eligible to retire. Employees are considered eligible to retire at age 55 and after having completed ten years of service.This retiree-eligible population represents 38 percent of the annual stock-based compensation award expense dollars; therefore, higher stock-based compensation expense is recognized in the first quarter.\n",
+        "bbox_image_pixels": [
+          107.0,
+          735.0,
+          1085.0,
+          841.0
+        ],
+        "polygon_pdf_points": [
+          [
+            53.5,
+            367.5
+          ],
+          [
+            542.5,
+            367.5
+          ],
+          [
+            542.5,
+            420.5
+          ],
+          [
+            53.5,
+            420.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          53.5,
+          367.5,
+          542.5,
+          420.5
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p121:structure:8",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p121",
+        "source": "pp_structure_v3",
+        "source_list_index": 8,
+        "model_block_id": 8,
+        "model_block_order": 9,
+        "model_group_id": null,
+        "label": "text",
+        "content": "In addition to the annual grants, the Company makes other minor grants of stock options, restricted stock units and other stock-based grants. The Company issues cash settled restricted stock units and stock appreciation rights in certain countries. These grants do not result in the issuance of common stock and are considered immaterial by the Company.\n",
+        "bbox_image_pixels": [
+          108.0,
+          861.0,
+          1080.0,
+          912.0
+        ],
+        "polygon_pdf_points": [
+          [
+            54.0,
+            430.5
+          ],
+          [
+            540.0,
+            430.5
+          ],
+          [
+            540.0,
+            456.0
+          ],
+          [
+            54.0,
+            456.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          54.0,
+          430.5,
+          540.0,
+          456.0
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p121:structure:9",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p121",
+        "source": "pp_structure_v3",
+        "source_list_index": 9,
+        "model_block_id": 9,
+        "model_block_order": 10,
+        "model_group_id": null,
+        "label": "text",
+        "content": "Beginning in 2016, as a result of the Company's application of ASU No. 2016-09,Improvements to Employee Share-Based Payment Accounting, certain excess tax benefits at the time of exercise (for an option) or upon vesting (for restricted stock units) are recognized as income tax benefits in the statement of income. These amounts totaled $100 million, $228 million, and $184 million for 2018, 2017 and 2016, respectively, and are reflected in the \"income tax benefits\" line within the stock-based compensation table below.\n",
+        "bbox_image_pixels": [
+          108.0,
+          933.0,
+          1080.0,
+          1002.0
+        ],
+        "polygon_pdf_points": [
+          [
+            54.0,
+            466.5
+          ],
+          [
+            540.0,
+            466.5
+          ],
+          [
+            540.0,
+            501.0
+          ],
+          [
+            54.0,
+            501.0
+          ]
+        ],
+        "bbox_pdf_points": [
+          54.0,
+          466.5,
+          540.0,
+          501.0
+        ]
+      },
+      {
+        "element_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p121:structure:10",
+        "id_origin": "project_generated",
+        "page_id": "772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36:p121",
+        "source": "pp_structure_v3",
+        "source_list_index": 10,
+        "model_block_id": 10,
+        "model_block_order": 11,
+        "model_group_id": null,
+        "label": "number",
+        "content": "121",
+        "bbox_image_pixels": [
+          581.0,
+          1063.0,
+          603.0,
+          1075.0
+        ],
+        "polygon_pdf_points": [
+          [
+            290.5,
+            531.5
+          ],
+          [
+            301.5,
+            531.5
+          ],
+          [
+            301.5,
+            537.5
+          ],
+          [
+            290.5,
+            537.5
+          ]
+        ],
+        "bbox_pdf_points": [
+          290.5,
+          531.5,
+          301.5,
+          537.5
+        ]
+      }
+    ],
+    "block_count": 11,
+    "character_count": 5364,
+    "input_image": {
+      "width": 1224,
+      "height": 1584,
+      "color_order": "BGR",
+      "coordinate_system": "rendered_page_image_pixels"
+    },
+    "result_images": {
+      "status": "ok",
+      "items": []
+    },
+    "elapsed_seconds": 98.27094863122329,
+    "project_textline_orientation": {
+      "classified_180": 0,
+      "kept_upright": 0,
+      "lines": []
+    },
+    "coordinate_status": "ok"
+  },
+  "review": {
+    "review_page_number": 121,
+    "status": "ok",
+    "drawn_count": 11,
+    "warnings": [],
+    "boundary_rounding": [],
+    "boundary_tolerance_points": 0.5,
+    "json_path": "documents/772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36/page_00121.json",
+    "path": "documents/772c0ad228f8f35bd4492ae6e5a5d7022a6db46553f91a0cf021037b5c5d1d36/review_structure.pdf"
+  },
+  "elapsed_seconds": 99.75516854785383,
+  "experiment": {
+    "run_id": "f7ec070b-d496-4b96-996a-84a707705dc7",
+    "stage_run_id": "cb53e22a-f4c5-4f9b-b29d-599536f42f54"
+  }
+}

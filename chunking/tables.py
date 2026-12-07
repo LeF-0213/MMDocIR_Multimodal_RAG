@@ -27,6 +27,19 @@ HEADER_PATH_SEPARATOR = " / "
 PAIR_SEPARATOR = "; "
 # 파이프 표의 열 구분자다. 차트 블록이 이 형식으로 값을 돌려준다.
 PIPE = "|"
+# <th> 없는 표에서 머리글 행 수를 늘리는 규칙 이름이다(C-12, docs/chunking/log/2026-11-13_vl.md 5.1절).
+# rowspan: 머리글 행에서 시작한 칸의 rowspan이 끝나는 행까지 머리글로 본다.
+# empty_header: 머리글 행의 글자가 모두 비었으면 다음 행을 머리글에 넣는다.
+# year_row: 다음 행에서 첫 열을 뺀 비지 않은 칸이 둘 이상이고 모두 연도·날짜이면 머리글에 넣는다.
+HEADER_RULES = ("rowspan", "empty_header", "year_row")
+# year_row 규칙이 연도·날짜로 보는 칸 모양이다. 영어 재무·보고서 표의 열 머리 형식이며 언어 규칙이다.
+# 예: 2018, FY2018, December 31, 2018, Dec. 31, 2018. 기간("2011-2015")은 넣지 않는다(병합 머리 아래 값과 구분하기 어려움).
+YEAR_OR_DATE_CELL = re.compile(
+    r"(?:FY\s?)?(?:19|20)\d{2}"
+    r"|(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec)[a-z]*\.?\s+\d{1,2},\s+(?:19|20)\d{2}",
+    re.IGNORECASE)
+# year_row 규칙에 필요한 최소 칸 수다. 칸 하나는 데이터 값일 수도 있어 둘 이상일 때만 머리글 줄로 본다.
+YEAR_ROW_MIN_CELLS = 2
 
 
 @dataclass
@@ -41,7 +54,12 @@ class TableRows:
     reason: str | None = None
 
     def row_texts(self) -> list[str]:
-        """행마다 "열 제목: 값" 쌍을 이은 문자열이다. 값이 빈 칸은 쌍을 만들지 않는다."""
+        """행마다 "열 제목: 값" 쌍을 이은 문자열이다. 값이 빈 칸은 쌍을 만들지 않는다.
+
+        열 제목은 그 열에 값이 있을 때만 쌍 앞에 붙어 나온다. 값이 하나도 없는 열의 제목은 맨 끝에 한 줄로 따로 남긴다.
+        머리글 규칙이 본문 행을 머리글로 잘못 보면(여러 행을 덮는 빈 칸이 첫 행에 있는 표 등) 그 행의 글이 값 없는
+        열 제목이 되는데, 이 줄이 없으면 청크에서 조용히 사라진다(2026-11-23, 표 재분할 조각에서 텍스트층 단어 90개 손실).
+        """
         texts = []
         for row in self.rows:
             pairs = []
@@ -52,6 +70,10 @@ class TableRows:
                 pairs.append(f"{header}: {value}" if header and header != value else value)
             if pairs:
                 texts.append(PAIR_SEPARATOR.join(pairs))
+        unused_headers = [header for index, header in enumerate(self.headers)
+                          if header and not any(index < len(row) and row[index] for row in self.rows)]
+        if unused_headers:
+            texts.append(PAIR_SEPARATOR.join(unused_headers))
         return texts
 
 
@@ -156,8 +178,45 @@ def _expand(rows: list[list[dict]]) -> list[list[dict | None]]:
     return [line + [None] * (width - len(line)) for line in grid]
 
 
-def html_table_rows(html: str, header_rows_without_th: int) -> TableRows:
-    """HTML 표를 행 목록으로 바꾼다. <th>가 없으면 앞의 header_rows_without_th 행을 헤더로 본다."""
+def header_rows_by_rules(grid: list[list[dict | None]], start: int, rules) -> int:
+    """<th>가 없을 때 기본 머리글 행 수(start)에서 규칙을 더 바뀌지 않을 때까지 적용한 행 수다.
+
+    마지막 행은 데이터로 남긴다. 규칙이 비어 있으면 start를 그대로 돌려준다.
+    """
+    unknown = set(rules) - set(HEADER_RULES)
+    if unknown:
+        raise ValueError(f"알 수 없는 머리글 규칙입니다: {sorted(unknown)}")
+    limit = max(len(grid) - 1, 0)
+    # 펼친 격자에서는 병합 셀 객체가 여러 칸에 반복된다. 처음 나온 행이 그 셀이 시작한 행이다.
+    first_row: dict[int, int] = {}
+    for r, line in enumerate(grid):
+        for cell in line:
+            if cell is not None:
+                first_row.setdefault(id(cell), r)
+    count = min(start, limit)
+    changed = True
+    while changed and count < limit:
+        changed = False
+        if "rowspan" in rules:
+            end = max((first_row[id(cell)] + cell["rowspan"] for line in grid[:count] for cell in line
+                       if cell is not None and first_row[id(cell)] < count), default=count)
+            if min(end, limit) > count:
+                count, changed = min(end, limit), True
+                continue
+        if "empty_header" in rules and count and not any(
+                cell is not None and (cell["text"] or cell["image"]) for line in grid[:count] for cell in line):
+            count, changed = count + 1, True
+            continue
+        if "year_row" in rules:
+            values = [cell["text"] for cell in grid[count][1:] if cell is not None and cell["text"]]
+            if len(values) >= YEAR_ROW_MIN_CELLS and all(YEAR_OR_DATE_CELL.fullmatch(v) for v in values):
+                count, changed = count + 1, True
+    return count
+
+
+def html_table_rows(html: str, header_rows_without_th: int, header_rules=()) -> TableRows:
+    """HTML 표를 행 목록으로 바꾼다. <th>가 없으면 앞의 header_rows_without_th 행에서 시작해
+    header_rules(HEADER_RULES 중 고른 것)로 다단 머리글을 늘린다."""
     parser = _GridParser()
     try:
         parser.feed(html)
@@ -175,7 +234,7 @@ def html_table_rows(html: str, header_rows_without_th: int) -> TableRows:
         else:
             break
     if header_count == 0:
-        header_count = min(header_rows_without_th, max(len(grid) - 1, 0))
+        header_count = header_rows_by_rules(grid, header_rows_without_th, header_rules)
     width = len(grid[0]) if grid else 0
     headers = []
     for column in range(width):

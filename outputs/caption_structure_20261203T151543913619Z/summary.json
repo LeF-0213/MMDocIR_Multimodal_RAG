@@ -1,0 +1,29 @@
+{
+  "accepted": 3,
+  "blocks_jsonl_sha256": "3f393fce3bb2debbd58110e1e429e4640e4f399d3a067d4995c2a69d9ee8c327",
+  "by_status": {
+    "accepted": 3,
+    "invalid_format": 23,
+    "rejected_by_rules": 11
+  },
+  "elapsed_seconds": 984.412848707987,
+  "finished_at_utc": "2026-12-03T15:32:08.324966+00:00",
+  "grounding_terms": 71,
+  "grounding_unverified_terms": 6,
+  "input_parser": "structure",
+  "input_run": "/home/yeeun-hwang/abs-sandbox/MMDocIR_Multimodal_RAG/outputs/parsing_structure_20261123T004101886702Z",
+  "model_seconds": 978.6475396628957,
+  "ocr_agreement_run": {
+    "lines_jsonl_sha256": "b25e8b51d24efbc8a8b734872eceb7b303cde0f7b8f808f3583ac357aa37de9c",
+    "path": "/home/yeeun-hwang/abs-sandbox/MMDocIR_Multimodal_RAG/outputs/ocr_agreement_structure_20261123T031434034333Z",
+    "run_json_sha256": "e98ee1689fb412af03015c9e8dbcea9112cd9460fb74ad1c7810fe0ea50837c1"
+  },
+  "output_dir": "/home/yeeun-hwang/abs-sandbox/MMDocIR_Multimodal_RAG/outputs/caption_structure_20261203T151543913619Z",
+  "peak_rss_kib": 8526900,
+  "quantized_layers": 301,
+  "reached_max_new_tokens": 13,
+  "resumed": false,
+  "schema_version": "project.caption.v2",
+  "status": "completed",
+  "targets": 37
+}

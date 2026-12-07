@@ -1,0 +1,17 @@
+{
+  "dev": [
+    "NYSE_TM_2021",
+    "0b85477387a9d0cc33fca0f4becaa0e5",
+    "0e94b4197b10096b1f4c699701570fbf"
+  ],
+  "dev_documents": 3,
+  "rule": "sort_by_document_id_sha256_take_first_dev_documents",
+  "test": [
+    "3M_2018_10K",
+    "2005.12872v3",
+    "competitiveoutcomes-091006065143-phpapp01_95",
+    "NUS-Business-School-BBA-Brochure-2024",
+    "2312.10997v5",
+    "91521110100M_4K_UHD_Display_User_Manual_V1.1"
+  ]
+}
